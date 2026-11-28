@@ -1,6 +1,6 @@
 {
- "date": "2026-11-27",
- "generated": "2026-11-27T14:18-06:00",
+ "date": "2026-11-28",
+ "generated": "2026-11-28T13:08-06:00",
  "postings": [
   {
    "id": "3m-brand-design-intern-sibg-2027",
@@ -368,8 +368,8 @@
    "title": "CGI Imaging Internship - Summer 2027",
    "url": "https://www.uline.jobs/JobDetails?culture=en&jobid=R268436",
    "lastVerified": "2026-11-18",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 403, blocked by the site's bot protection"
   },
   {
    "id": "weber-technical-communications-designer",
@@ -1475,8 +1475,8 @@
    "title": "2027 Summer Industrial Design Intern",
    "url": "https://careers.steelcase.com/external/JobDescription?folderId=10686&source=Smart+Recruiter",
    "lastVerified": "2026-11-10",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "gone",
+   "detail": "HTTP 404"
   },
   {
    "id": "stellantis-2027-product-design-office-pdo-auto-design-internship",
@@ -2168,8 +2168,8 @@
    "title": "UX Design Internship - Summer 2027",
    "url": "https://www.uline.jobs/JobDetails?culture=en&jobid=R268775",
    "lastVerified": "2026-11-18",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 403, blocked by the site's bot protection"
   },
   {
    "id": "viget-product-web-designer-intern-2027",
