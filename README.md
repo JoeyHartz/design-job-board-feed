@@ -139,7 +139,7 @@ You can run it by hand from the **Actions** tab: **Daily maintenance** → **Run
 
 It is a single file with the numbers built in and nothing loaded from outside, so it works three ways:
 
-- **GitHub Pages (best for sharing with faculty).** In the repo, go to **Settings → Pages**, set **Source** to "Deploy from a branch", choose `main` and `/ (root)`, and save. A minute later the dashboard is at `https://<owner>.github.io/<repo>/reports/skills.html`, and it updates itself every Monday. Everything in a public repo is already public, so this exposes nothing new.
+- **GitHub Pages (best for sharing with faculty).** The **Publish skills dashboard** Action (`.github/workflows/pages.yml`) publishes this one file, and nothing else from the repo, as a web page at `https://<owner>.github.io/<repo>/`. It runs after each Daily maintenance run, so the page follows the Monday report, and you can run it by hand from the **Actions** tab. It needs one setting, made once: **Settings → Pages → Build and deployment → Source: "GitHub Actions"**. Until then the Action fails at its last step and nothing is published.
 - **Download it.** Open `reports/skills.html` on GitHub, click the download button, and open the file in a browser.
 - **Email it.** The file can be attached to an email as is.
 
