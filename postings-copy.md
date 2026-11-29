@@ -1,22 +1,230 @@
 # Copy-and-paste job list
 
-**240 open jobs** · updated Nov 28, 2026 · [readable version](postings.md)
+**262 open jobs** · updated Nov 29, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (152) · [Graphic Design](#graphic-design) (42) · [UI/UX & Digital Product](#uiux--digital-product) (37) · [ID + GD](#id--gd) (9)
+Jump to: [New this week](#new-this-week) (15) · [Industrial Design](#industrial-design) (167) · [Graphic Design](#graphic-design) (45) · [UI/UX & Digital Product](#uiux--digital-product) (41) · [ID + GD](#id--gd) (9)
 
 ## New this week
 
 Added in the last 7 days, newest first.
 
-None right now.
+````text
+Crown Equipment
+Industrial Design Co-op – Summer 2027 (Kinston, NC)
+Kinston, NC
+https://us-careers.crown.com/job/Kinston-Industrial-Design-Co-op-Summer-2027-NC-28504/1453150700/
+````
+
+````text
+Disney Consumer Products
+Product Design (Accessories) Intern, Spring 2027
+Glendale, CA · in office Monday–Thursday, remote Fridays
+https://www.disneycareers.com/en/job/glendale/product-design-accessories-intern-spring-2027/391/101275223024
+````
+
+````text
+PriestmanGoode
+Internships 2027/28 – Industrial Design / CMF / Transportation Design (Year Placement)
+London, United Kingdom
+https://www.priestmangoode.com/work-with-us/internships-2027-28/
+````
+
+````text
+SharkNinja
+Spring 2027: Industrial Design Co-op (January through June) – New York, NY
+New York, NY · on-site 5 days a week
+https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006
+````
+
+````text
+PTC (Arena)
+UI/UX Design Intern (Summer 2027)
+San Mateo, CA
+https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-San-Mateo-CA/UI-UX-Designer-Intern--Summer-2027-_JR112956
+````
+
+````text
+NBCUniversal (Universal Studios Hollywood)
+Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027
+Universal City, CA (on-site)
+https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904
+````
+
+````text
+BAT
+Design Intern
+Southampton, United Kingdom
+https://careers.bat.com/en/job/southampton/design-intern/1045/45418113472
+````
+
+````text
+McDonald's
+UX Intern
+Chicago, IL (hybrid)
+https://jobs.mcdonalds.com/job/Chicago-UX-Intern-IL-60607/1453120800/
+````
+
+````text
+Crate & Barrel
+Assistant Designer, Crate&Barrel Kids
+Northbrook, IL (on-site Monday–Thursday, remote Fridays)
+https://crateandbarrel.wd1.myworkdayjobs.com/CBH/job/Corporate-Headquarters/Assistant-Designer_R27596-1
+````
+
+````text
+Lucid Motors
+Intern, Exterior Design, Summer 2027
+Newark, CA (on-site)
+https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007
+````
+
+````text
+Ogilvy
+2027 Ogilvy Creative Summer Internship (Chicago)
+Chicago, IL (hybrid, 3–4 days in office)
+https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005
+````
+
+````text
+Ogilvy
+2027 Ogilvy Creative Summer Internship (New York)
+New York, NY (hybrid, 3–4 days in office)
+https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005
+````
+
+````text
+Pratt Industries
+Design Intern (Rockwall Corrugating)
+Rockwall, TX
+https://careers.prattindustries.com/en/jobs/125-24836/design-intern/
+````
+
+````text
+Procter & Gamble
+Spring Design Co-op – Beauty House
+Cincinnati, OH
+https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Design-Co-op-Spring-2027_R000156511
+````
+
+````text
+Specialized
+Early Career Industrial Designer
+Morgan Hill, CA (office)
+https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Industrial-Designer_R0012126
+````
 
 [Back to top](#copy-and-paste-job-list)
 
 ## Industrial Design
 
 Newest first.
+
+````text
+Crown Equipment
+Industrial Design Co-op – Summer 2027 (Kinston, NC)
+Kinston, NC
+https://us-careers.crown.com/job/Kinston-Industrial-Design-Co-op-Summer-2027-NC-28504/1453150700/
+````
+
+````text
+Disney Consumer Products
+Product Design (Accessories) Intern, Spring 2027
+Glendale, CA · in office Monday–Thursday, remote Fridays
+https://www.disneycareers.com/en/job/glendale/product-design-accessories-intern-spring-2027/391/101275223024
+````
+
+````text
+PriestmanGoode
+Internships 2027/28 – Industrial Design / CMF / Transportation Design (Year Placement)
+London, United Kingdom
+https://www.priestmangoode.com/work-with-us/internships-2027-28/
+````
+
+````text
+SharkNinja
+Spring 2027: Industrial Design Co-op (January through June) – New York, NY
+New York, NY · on-site 5 days a week
+https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006
+````
+
+````text
+NBCUniversal (Universal Studios Hollywood)
+Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027
+Universal City, CA (on-site)
+https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904
+````
+
+````text
+BAT
+Design Intern
+Southampton, United Kingdom
+https://careers.bat.com/en/job/southampton/design-intern/1045/45418113472
+````
+
+````text
+Crate & Barrel
+Assistant Designer, Crate&Barrel Kids
+Northbrook, IL (on-site Monday–Thursday, remote Fridays)
+https://crateandbarrel.wd1.myworkdayjobs.com/CBH/job/Corporate-Headquarters/Assistant-Designer_R27596-1
+````
+
+````text
+Lucid Motors
+Intern, Exterior Design, Summer 2027
+Newark, CA (on-site)
+https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007
+````
+
+````text
+Pratt Industries
+Design Intern (Rockwall Corrugating)
+Rockwall, TX
+https://careers.prattindustries.com/en/jobs/125-24836/design-intern/
+````
+
+````text
+Specialized
+Early Career Industrial Designer
+Morgan Hill, CA (office)
+https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Industrial-Designer_R0012126
+````
+
+````text
+BMW Group Designworks
+Intern, Automotive Design - Spring 2027
+Santa Monica, CA (hybrid)
+https://jobs.bmwgroup.com/job/Santa-Monica-Intern%2C-Automotive-Design-Spring-2027-Cali/1447251833/
+````
+
+````text
+LIGANOVA GmbH
+Internship Retail Design (Feb/March 2027)
+Amsterdam, Netherlands (on-site)
+https://join.com/companies/liganova/16798700-internship-retail-design-all-genders-feb-march-2027
+````
+
+````text
+Scout Motors
+Intern, Design (2027 Internship Program)
+Novi, MI (on-site)
+https://job-boards.greenhouse.io/scoutmotors/jobs/5287121007
+````
+
+````text
+Weave Robotics
+Industrial Designer, CMF
+San Francisco, CA (on-site)
+https://www.weaverobotics.com/careers/ed12571e-6c37-40b2-abc5-2aa43c7ba57c
+````
+
+````text
+Weave Robotics
+Industrial Designer, Intern
+San Francisco, CA (on-site)
+https://www.weaverobotics.com/careers/90fb3e3b-f11e-4089-8627-f7cee876ae51
+````
 
 ````text
 Target
@@ -1089,6 +1297,27 @@ https://www.trig.com/careers/industrial-design-internship-design-development-tea
 Newest first.
 
 ````text
+Ogilvy
+2027 Ogilvy Creative Summer Internship (Chicago)
+Chicago, IL (hybrid, 3–4 days in office)
+https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005
+````
+
+````text
+Ogilvy
+2027 Ogilvy Creative Summer Internship (New York)
+New York, NY (hybrid, 3–4 days in office)
+https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005
+````
+
+````text
+Procter & Gamble
+Spring Design Co-op – Beauty House
+Cincinnati, OH
+https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Design-Co-op-Spring-2027_R000156511
+````
+
+````text
 Field Museum
 Junior Graphic Designer
 Chicago, IL (on-site)
@@ -1387,6 +1616,34 @@ https://www.mortenson.com/careers/hq-business-support/graphic-design-intern-2335
 ## UI/UX & Digital Product
 
 Newest first.
+
+````text
+PTC (Arena)
+UI/UX Design Intern (Summer 2027)
+San Mateo, CA
+https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-San-Mateo-CA/UI-UX-Designer-Intern--Summer-2027-_JR112956
+````
+
+````text
+McDonald's
+UX Intern
+Chicago, IL (hybrid)
+https://jobs.mcdonalds.com/job/Chicago-UX-Intern-IL-60607/1453120800/
+````
+
+````text
+Whipsaw
+Experience Designer I (UX/UI)
+San Francisco, CA (hybrid)
+https://www.whipsaw.com/open-position/experience-designer-ux-ui
+````
+
+````text
+Zoox
+UX Designer Intern [Summer 2027] (Visual Experience Design, Future Platforms)
+Foster City, CA (hybrid)
+https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93
+````
 
 ````text
 Stanley Black & Decker

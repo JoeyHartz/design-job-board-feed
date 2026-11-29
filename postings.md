@@ -2,17 +2,17 @@
 
 Open internships, co-ops and entry-level jobs for Industrial Design, Graphic Design and UI/UX students in the School of Art & Design at the University of Illinois Urbana-Champaign.
 
-**240 open jobs** · updated Nov 28, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**262 open jobs** · updated Nov 29, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (12)
-- [New this week](#new-this-week) (0)
-- **[Industrial Design](#industrial-design)** (152): [Chicago area](#industrial-design--chicago-area) (4) · [Midwest](#industrial-design--midwest) (39) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (70) · [International](#industrial-design--international) (38)
-- **[Graphic Design](#graphic-design)** (42): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (12) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (18) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (37): [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (19) · [International](#uiux--digital-product--international) (2)
+- [New this week](#new-this-week) (15)
+- **[Industrial Design](#industrial-design)** (167): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (40) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (80) · [International](#industrial-design--international) (41)
+- **[Graphic Design](#graphic-design)** (45): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (3)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (41): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (22) · [International](#uiux--digital-product--international) (2)
 - **[ID + GD](#id--gd)** (9): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (6) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -41,15 +41,93 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 
 Added in the last 7 days, newest first.
 
-None this week.
+**[Industrial Design Co-op – Summer 2027 (Kinston, NC)](https://us-careers.crown.com/job/Kinston-Industrial-Design-Co-op-Summer-2027-NC-28504/1453150700/)**  
+Crown Equipment · Industrial Design · Co-op · Summer 2027  
+Kinston, NC · Pay: not listed · Found Nov 27  
+_Forklift and material-handling ID co-op at Crown's Kinston, NC site for students in a bachelor's Industrial Design program; no visa sponsorship._
+
+**[Product Design (Accessories) Intern, Spring 2027](https://www.disneycareers.com/en/job/glendale/product-design-accessories-intern-spring-2027/391/101275223024)**  
+Disney Consumer Products · Industrial Design · Internship · Jan 11 – Jun 4, 2027, full-time  
+Glendale, CA · in office Monday–Thursday, remote Fridays · Pay: $23.00/hour · Found Nov 27  
+_Softlines accessories (bags, headwear, jewelry, eyewear) internship; seniors preferred, portfolio link required on the résumé. Reposted on Nov 23, 2026 after an earlier listing closed._
+
+**[Internships 2027/28 – Industrial Design / CMF / Transportation Design (Year Placement)](https://www.priestmangoode.com/work-with-us/internships-2027-28/)**  
+PriestmanGoode · Industrial Design · Internship · Year-long placement, 2027/28  
+London, United Kingdom · Pay: Paid (London Living Wage; rate not listed) · **Apply by Mar 1, 2027** · Found Nov 27  
+_Year-long paid placement in London with three tracks (Industrial Design, CMF, Transportation Design); apply by email with CV and portfolio using the subject line given on the page. No visa information is stated._
+
+**[Spring 2027: Industrial Design Co-op (January through June) – New York, NY](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006)**  
+SharkNinja · Industrial Design · Co-op · January–June 2027  
+New York, NY · on-site 5 days a week · Pay: $30–$36/hour · Found Nov 27  
+_New York-based requisition of the Spring 2027 ID co-op (the Needham, MA one is listed separately); one line in the posting still says Needham, so confirm the location with the recruiter._
+
+**[UI/UX Design Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-San-Mateo-CA/UI-UX-Designer-Intern--Summer-2027-_JR112956)**  
+PTC (Arena) · UI/UX & Digital Product · Internship · Summer 2027 (10 weeks)  
+San Mateo, CA · Pay: $32–$36 per hour · Found Nov 26  
+_Visual and UI design for Arena's cloud product software; Graphic Design, Visual Design and UI/UX are named majors, and applicants need US work authorization without sponsorship._
+
+**[Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904)**  
+NBCUniversal (Universal Studios Hollywood) · Industrial Design · Internship · Summer 2027 (Jun 7 – Aug 13 for semester schools; Jun 21 – Aug 27 for quarter schools)  
+Universal City, CA (on-site) · Pay: $22.00–$25.00 per hour · **Apply by Dec 18, 2026** · Found Nov 25  
+_Themed-entertainment design for live theme park events; Industrial Design is a named major, and applicants must be enrolled students (sophomore or above) authorized to work in the US without sponsorship._
+
+**[Design Intern](https://careers.bat.com/en/job/southampton/design-intern/1045/45418113472)**  
+BAT · Industrial Design · Internship · 12 months from September 2027  
+Southampton, United Kingdom · Pay: Paid (rate not listed) · **Apply by Dec 31, 2026** · Found Nov 24  
+_Year-long UK packaging design placement for current design undergraduates; the posting does not state UK right-to-work rules and may close before 31 December._
+
+**[UX Intern](https://jobs.mcdonalds.com/job/Chicago-UX-Intern-IL-60607/1453120800/)**  
+McDonald's · UI/UX & Digital Product · Internship · Summer 2027 (June to August, about 10 weeks)  
+Chicago, IL (hybrid) · Pay: $32/hour (expected) · Found Nov 24  
+_Experience design internship in McDonald's Global Technology program for rising college seniors; Visual/Graphic Design majors are named and a portfolio is required._
+
+**[Assistant Designer, Crate&Barrel Kids](https://crateandbarrel.wd1.myworkdayjobs.com/CBH/job/Corporate-Headquarters/Assistant-Designer_R27596-1)**  
+Crate & Barrel · Industrial Design · Entry-level · Full-time  
+Northbrook, IL (on-site Monday–Thursday, remote Fridays) · Pay: not listed · Found Nov 23  
+_Furniture, lighting and decor design for the Kids brand; asks for a BFA in industrial or furniture design, 1+ year of technical design experience and SolidWorks._
+
+**[Intern, Exterior Design, Summer 2027](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007)**  
+Lucid Motors · Industrial Design · Internship · Summer 2027 (12 weeks, May–August or June–September)  
+Newark, CA (on-site) · Pay: $35–$51 (as listed; unit not stated) · Found Nov 23  
+_Automotive exterior design internship for students currently enrolled in a Bachelor's or Master's program; visa sponsorship is not guaranteed._
+
+**[2027 Ogilvy Creative Summer Internship (Chicago)](https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005)**  
+Ogilvy · Graphic Design · Internship · Summer 2027 (10 weeks, June–August)  
+Chicago, IL (hybrid, 3–4 days in office) · Pay: $20–$25/hour · **Apply by Jan 19, 2027** · Found Nov 23  
+_Creative-craft internship with art director and designer tracks (plus copywriter); portfolio link required and US work authorization needed._
+
+**[2027 Ogilvy Creative Summer Internship (New York)](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005)**  
+Ogilvy · Graphic Design · Internship · Summer 2027 (10 weeks, June–August)  
+New York, NY (hybrid, 3–4 days in office) · Pay: $20–$25/hour · **Apply by Jan 19, 2027** · Found Nov 23  
+_New York version of the creative-craft internship, with art director and designer tracks (plus copywriter); portfolio link required and US work authorization needed._
+
+**[Design Intern (Rockwall Corrugating)](https://careers.prattindustries.com/en/jobs/125-24836/design-intern/)**  
+Pratt Industries · Industrial Design · Internship · January 19 – August 7, 2027 (tentative)  
+Rockwall, TX · Pay: not listed · Found Nov 23  
+_Corrugated packaging design internship at a box plant for current college students in drafting, design, engineering or a related field._
+
+**[Spring Design Co-op – Beauty House](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Design-Co-op-Spring-2027_R000156511)**  
+Procter & Gamble · Graphic Design · Co-op · Spring 2027 (about January–April), full-time  
+Cincinnati, OH · Pay: $29–$50/hour · Found Nov 23  
+_Graphic design co-op in P&G's beauty design studio for students pursuing a BA/BS in Graphic Design; no immigration sponsorship._
+
+**[Early Career Industrial Designer](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Industrial-Designer_R0012126)**  
+Specialized · Industrial Design · Entry-level · Full-time  
+Morgan Hill, CA (office) · Pay: not listed · Found Nov 23  
+_Associate-level industrial design role on bicycles, components and equipment; internship, co-op or academic work counts toward the 1+ year of experience._
 
 [Back to top](#id--gd-job-board)
 
 ## Industrial Design
 
-152 jobs: [Chicago area](#industrial-design--chicago-area) (4) · [Midwest](#industrial-design--midwest) (39) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (70) · [International](#industrial-design--international) (38)
+167 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (40) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (80) · [International](#industrial-design--international) (41)
 
 ### Industrial Design · Chicago area
+
+**[Assistant Designer, Crate&Barrel Kids](https://crateandbarrel.wd1.myworkdayjobs.com/CBH/job/Corporate-Headquarters/Assistant-Designer_R27596-1)**  
+Crate & Barrel · Entry-level · Full-time  
+Northbrook, IL (on-site Monday–Thursday, remote Fridays) · Pay: not listed · Found Nov 23  
+_Furniture, lighting and decor design for the Kids brand; asks for a BFA in industrial or furniture design, 1+ year of technical design experience and SolidWorks._
 
 **[EvoShield Design Intern](https://careers-wilson.icims.com/jobs/5232/evoshield-design-intern/job)**  
 Wilson (EvoShield) · Internship · Summer 2027, about 12 weeks  
@@ -74,6 +152,11 @@ _Audio products; undergrad and grad students, portfolio required._
 [Back to top](#id--gd-job-board)
 
 ### Industrial Design · Midwest
+
+**[Intern, Design (2027 Internship Program)](https://job-boards.greenhouse.io/scoutmotors/jobs/5287121007)**  
+Scout Motors · Internship · Summer 2027 (June 7 – August 13, 10 weeks)  
+Novi, MI (on-site) · Pay: $25/hour · Found Nov 20  
+_Vehicle design studio internship open to industrial, transportation and UX design majors; no housing, relocation or visa sponsorship, and the form asks about living in the local market._
 
 **[Associate Product Designer - Furniture and Lighting](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Associate-Product-Designer--Furniture-and-Lighting_R0000480769)**  
 Target · Entry-level · Full-time  
@@ -278,6 +361,56 @@ _Open to recent grads with internship experience (or 1-3 years); apply by email 
 [Back to top](#id--gd-job-board)
 
 ### Industrial Design · Elsewhere in US
+
+**[Industrial Design Co-op – Summer 2027 (Kinston, NC)](https://us-careers.crown.com/job/Kinston-Industrial-Design-Co-op-Summer-2027-NC-28504/1453150700/)**  
+Crown Equipment · Co-op · Summer 2027  
+Kinston, NC · Pay: not listed · Found Nov 27  
+_Forklift and material-handling ID co-op at Crown's Kinston, NC site for students in a bachelor's Industrial Design program; no visa sponsorship._
+
+**[Product Design (Accessories) Intern, Spring 2027](https://www.disneycareers.com/en/job/glendale/product-design-accessories-intern-spring-2027/391/101275223024)**  
+Disney Consumer Products · Internship · Jan 11 – Jun 4, 2027, full-time  
+Glendale, CA · in office Monday–Thursday, remote Fridays · Pay: $23.00/hour · Found Nov 27  
+_Softlines accessories (bags, headwear, jewelry, eyewear) internship; seniors preferred, portfolio link required on the résumé. Reposted on Nov 23, 2026 after an earlier listing closed._
+
+**[Spring 2027: Industrial Design Co-op (January through June) – New York, NY](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006)**  
+SharkNinja · Co-op · January–June 2027  
+New York, NY · on-site 5 days a week · Pay: $30–$36/hour · Found Nov 27  
+_New York-based requisition of the Spring 2027 ID co-op (the Needham, MA one is listed separately); one line in the posting still says Needham, so confirm the location with the recruiter._
+
+**[Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904)**  
+NBCUniversal (Universal Studios Hollywood) · Internship · Summer 2027 (Jun 7 – Aug 13 for semester schools; Jun 21 – Aug 27 for quarter schools)  
+Universal City, CA (on-site) · Pay: $22.00–$25.00 per hour · **Apply by Dec 18, 2026** · Found Nov 25  
+_Themed-entertainment design for live theme park events; Industrial Design is a named major, and applicants must be enrolled students (sophomore or above) authorized to work in the US without sponsorship._
+
+**[Intern, Exterior Design, Summer 2027](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007)**  
+Lucid Motors · Internship · Summer 2027 (12 weeks, May–August or June–September)  
+Newark, CA (on-site) · Pay: $35–$51 (as listed; unit not stated) · Found Nov 23  
+_Automotive exterior design internship for students currently enrolled in a Bachelor's or Master's program; visa sponsorship is not guaranteed._
+
+**[Design Intern (Rockwall Corrugating)](https://careers.prattindustries.com/en/jobs/125-24836/design-intern/)**  
+Pratt Industries · Internship · January 19 – August 7, 2027 (tentative)  
+Rockwall, TX · Pay: not listed · Found Nov 23  
+_Corrugated packaging design internship at a box plant for current college students in drafting, design, engineering or a related field._
+
+**[Early Career Industrial Designer](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Industrial-Designer_R0012126)**  
+Specialized · Entry-level · Full-time  
+Morgan Hill, CA (office) · Pay: not listed · Found Nov 23  
+_Associate-level industrial design role on bicycles, components and equipment; internship, co-op or academic work counts toward the 1+ year of experience._
+
+**[Intern, Automotive Design - Spring 2027](https://jobs.bmwgroup.com/job/Santa-Monica-Intern%2C-Automotive-Design-Spring-2027-Cali/1447251833/)**  
+BMW Group Designworks · Internship · Spring 2027 (Jan 11 – May 14, 2027)  
+Santa Monica, CA (hybrid) · Pay: $25.30/hr (undergraduate); $32.20/hr (graduate) · Found Nov 20  
+_Full-time transportation design internship for students who have completed at least 60 credit hours with a 3.0+ GPA; no relocation help._
+
+**[Industrial Designer, CMF](https://www.weaverobotics.com/careers/ed12571e-6c37-40b2-abc5-2aa43c7ba57c)**  
+Weave Robotics · Internship · Six months from January 2027  
+San Francisco, CA (on-site) · Pay: not listed · Found Nov 20  
+_CMF-focused internship at a home robotics startup; open to current Industrial Design students and recent grads._
+
+**[Industrial Designer, Intern](https://www.weaverobotics.com/careers/90fb3e3b-f11e-4089-8627-f7cee876ae51)**  
+Weave Robotics · Internship · Six months from January 2027  
+San Francisco, CA (on-site) · Pay: not listed · Found Nov 20  
+_Home robotics startup; open to current Industrial Design students and recent grads._
 
 **[Kia Design - Designer](https://careers-americas.hyundai.com/hatci/job/Irvine-Kia-Design-Designer-CA-92606/1391889000/)**  
 Kia (Hyundai America Technical Center) · Entry-level · Full-time  
@@ -630,6 +763,21 @@ _Second-year coursework completed; apply by email with resume and portfolio._
 
 ### Industrial Design · International
 
+**[Internships 2027/28 – Industrial Design / CMF / Transportation Design (Year Placement)](https://www.priestmangoode.com/work-with-us/internships-2027-28/)**  
+PriestmanGoode · Internship · Year-long placement, 2027/28  
+London, United Kingdom · Pay: Paid (London Living Wage; rate not listed) · **Apply by Mar 1, 2027** · Found Nov 27  
+_Year-long paid placement in London with three tracks (Industrial Design, CMF, Transportation Design); apply by email with CV and portfolio using the subject line given on the page. No visa information is stated._
+
+**[Design Intern](https://careers.bat.com/en/job/southampton/design-intern/1045/45418113472)**  
+BAT · Internship · 12 months from September 2027  
+Southampton, United Kingdom · Pay: Paid (rate not listed) · **Apply by Dec 31, 2026** · Found Nov 24  
+_Year-long UK packaging design placement for current design undergraduates; the posting does not state UK right-to-work rules and may close before 31 December._
+
+**[Internship Retail Design (Feb/March 2027)](https://join.com/companies/liganova/16798700-internship-retail-design-all-genders-feb-march-2027)**  
+LIGANOVA GmbH · Internship · From February or March 2027 (full-time)  
+Amsterdam, Netherlands (on-site) · Pay: €800/month · Found Nov 20  
+_Retail and campaign display design internship in English; only for product or industrial design students whose program includes a 5–9 month compulsory internship, and a portfolio is required._
+
 **[Jr Industrial Designer](https://electrolux.wd3.myworkdayjobs.com/ElectroluxCareerSite/job/Curitiba/Jr-Industrial-Designer_JR82494)**  
 Electrolux Group · Entry-level · Full-time  
 Curitiba, PR, Brazil (Guabirotuba plant; flexible/hybrid 4x1) · Pay: not listed · **Apply by Nov 30, 2026** · Found Nov 18  
@@ -824,9 +972,14 @@ _Power tools and outdoor equipment; posting is in German._
 
 ## Graphic Design
 
-42 jobs: [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (12) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (18) · [International](#graphic-design--international) (3)
+45 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
+
+**[2027 Ogilvy Creative Summer Internship (Chicago)](https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005)**  
+Ogilvy · Internship · Summer 2027 (10 weeks, June–August)  
+Chicago, IL (hybrid, 3–4 days in office) · Pay: $20–$25/hour · **Apply by Jan 19, 2027** · Found Nov 23  
+_Creative-craft internship with art director and designer tracks (plus copywriter); portfolio link required and US work authorization needed._
 
 **[Junior Graphic Designer](https://www.builtinchicago.org/job/junior-graphic-designer/12327494)**  
 Field Museum · Entry-level · Part-time (19 hours/week)  
@@ -861,6 +1014,11 @@ _Book publisher marketing and print design; ideally 1–2 years of experience. L
 [Back to top](#id--gd-job-board)
 
 ### Graphic Design · Midwest
+
+**[Spring Design Co-op – Beauty House](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Design-Co-op-Spring-2027_R000156511)**  
+Procter & Gamble · Co-op · Spring 2027 (about January–April), full-time  
+Cincinnati, OH · Pay: $29–$50/hour · Found Nov 23  
+_Graphic design co-op in P&G's beauty design studio for students pursuing a BA/BS in Graphic Design; no immigration sponsorship._
 
 **[Graphic Designer I](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Columbus-OH/Graphic-Designer-I_REQ548890)**  
 JLL · Entry-level · Full-time  
@@ -944,6 +1102,11 @@ _Fashion retail marketing design; asks for 1–2 years in a fast-paced creative 
 [Back to top](#id--gd-job-board)
 
 ### Graphic Design · Elsewhere in US
+
+**[2027 Ogilvy Creative Summer Internship (New York)](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005)**  
+Ogilvy · Internship · Summer 2027 (10 weeks, June–August)  
+New York, NY (hybrid, 3–4 days in office) · Pay: $20–$25/hour · **Apply by Jan 19, 2027** · Found Nov 23  
+_New York version of the creative-craft internship, with art director and designer tracks (plus copywriter); portfolio link required and US work authorization needed._
 
 **[Summer 2027 \| 2D Character Artist Intern](https://job-boards.greenhouse.io/nex/jobs/5461348008)**  
 Nex · Internship · Summer 2027  
@@ -1058,9 +1221,14 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-37 jobs: [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (19) · [International](#uiux--digital-product--international) (2)
+41 jobs: [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (22) · [International](#uiux--digital-product--international) (2)
 
 ### UI/UX & Digital Product · Chicago area
+
+**[UX Intern](https://jobs.mcdonalds.com/job/Chicago-UX-Intern-IL-60607/1453120800/)**  
+McDonald's · Internship · Summer 2027 (June to August, about 10 weeks)  
+Chicago, IL (hybrid) · Pay: $32/hour (expected) · Found Nov 24  
+_Experience design internship in McDonald's Global Technology program for rising college seniors; Visual/Graphic Design majors are named and a portfolio is required._
 
 **[User Experience Design (UX) Intern](https://careersus-shure.icims.com/jobs/5003/user-experience-design-%28ux%29-intern/job)**  
 Shure · Internship · Summer 2027  
@@ -1153,6 +1321,21 @@ _Cybersecurity platform; open to freshers with 0–1 year of experience and a st
 [Back to top](#id--gd-job-board)
 
 ### UI/UX & Digital Product · Elsewhere in US
+
+**[UI/UX Design Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-San-Mateo-CA/UI-UX-Designer-Intern--Summer-2027-_JR112956)**  
+PTC (Arena) · Internship · Summer 2027 (10 weeks)  
+San Mateo, CA · Pay: $32–$36 per hour · Found Nov 26  
+_Visual and UI design for Arena's cloud product software; Graphic Design, Visual Design and UI/UX are named majors, and applicants need US work authorization without sponsorship._
+
+**[Experience Designer I (UX/UI)](https://www.whipsaw.com/open-position/experience-designer-ux-ui)**  
+Whipsaw · Entry-level  
+San Francisco, CA (hybrid) · Pay: $80,000-$100,000 USD per year · Found Nov 20  
+_Early-career UX/UI role at a product design consultancy; asks for about 2 years of experience and welcomes interaction, graphic or industrial design degrees._
+
+**[UX Designer Intern \[Summer 2027\] (Visual Experience Design, Future Platforms)](https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93)**  
+Zoox · Internship · Summer 2027 (12 weeks, May/June start)  
+Foster City, CA (hybrid) · Pay: $5,500–$7,500/month · Found Nov 20  
+_Robotaxi rider-experience internship open to interaction, industrial, visual and motion design majors graduating Fall 2027 to Summer 2028._
 
 **[UX/UI Designer](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/UX-UI-Designer_REQ-1000053714-1)**  
 Stanley Black & Decker · Entry-level · Full-time  
