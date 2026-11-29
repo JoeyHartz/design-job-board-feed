@@ -565,6 +565,42 @@
       "category": "Making and craft",
       "programs": ["GD"],
       "match": ["embroidery"]
+    },
+    {
+      "id": "injection-molding",
+      "name": "Injection molding",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["injection molding"]
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["javascript"]
+    },
+    {
+      "id": "miro",
+      "name": "Miro",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": [],
+      "matchCase": ["Miro"]
+    },
+    {
+      "id": "radix-ui",
+      "name": "Radix UI",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["radix ui"]
+    },
+    {
+      "id": "responsive-design",
+      "name": "Responsive design",
+      "category": "Making and craft",
+      "programs": ["UX"],
+      "match": ["responsive design"]
     }
   ]
 }

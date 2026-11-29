@@ -5260,6 +5260,98 @@
       }
     },
     {
+      "id": "miro",
+      "name": "Miro",
+      "category": "Software",
+      "programs": [
+        "GD"
+      ],
+      "overall": {
+        "count": 3,
+        "of": 492,
+        "share": 0.0061,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 2,
+          "of": 283,
+          "share": 0.0071,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 1,
+          "of": 138,
+          "share": 0.0072,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 89,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 1,
+          "of": 288,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 2,
+          "of": 204,
+          "share": 0.0098,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 128,
+            "share": 0.0156,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 32,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "premiere-pro",
       "name": "Premiere Pro",
       "category": "Software",
@@ -6087,6 +6179,98 @@
             "count": 1,
             "of": 32,
             "share": 0.0312,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "injection-molding",
+      "name": "Injection molding",
+      "category": "Making and craft",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 2,
+        "of": 492,
+        "share": 0.0041,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 2,
+          "of": 283,
+          "share": 0.0071,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 89,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 2,
+          "of": 204,
+          "share": 0.0098,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 128,
+            "share": 0.0156,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 32,
+            "share": 0.0,
             "smallSample": false
           }
         }
@@ -7108,6 +7292,282 @@
       }
     },
     {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 1,
+        "of": 492,
+        "share": 0.002,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 283,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 89,
+          "share": 0.0112,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 1,
+          "of": 288,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 0,
+          "of": 204,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 128,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 1,
+            "of": 57,
+            "share": 0.0175,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 32,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "radix-ui",
+      "name": "Radix UI",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 1,
+        "of": 492,
+        "share": 0.002,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 283,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 89,
+          "share": 0.0112,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 1,
+          "of": 204,
+          "share": 0.0049,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 128,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 32,
+            "share": 0.0312,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "responsive-design",
+      "name": "Responsive design",
+      "category": "Making and craft",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 1,
+        "of": 492,
+        "share": 0.002,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 283,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 89,
+          "share": 0.0112,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 1,
+          "of": 204,
+          "share": 0.0049,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 128,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 32,
+            "share": 0.0312,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "vred",
       "name": "VRED",
       "category": "Software",
@@ -7574,7 +8034,7 @@
   "categories": [
     {
       "name": "Software",
-      "skills": 41,
+      "skills": 44,
       "overall": {
         "count": 162,
         "of": 492,
@@ -7618,18 +8078,18 @@
     },
     {
       "name": "Making and craft",
-      "skills": 17,
+      "skills": 19,
       "overall": {
-        "count": 216,
+        "count": 218,
         "of": 492,
-        "share": 0.439,
+        "share": 0.4431,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 131,
+          "count": 132,
           "of": 283,
-          "share": 0.4629,
+          "share": 0.4664,
           "smallSample": false
         },
         "GD": {
@@ -7639,9 +8099,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 25,
+          "count": 26,
           "of": 89,
-          "share": 0.2809,
+          "share": 0.2921,
           "smallSample": false
         }
       },
@@ -7653,9 +8113,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 152,
+          "count": 154,
           "of": 204,
-          "share": 0.7451,
+          "share": 0.7549,
           "smallSample": false
         }
       }
@@ -7801,41 +8261,6 @@
         "anthropologie-home-design-intern-2027",
         "captech-ux-product-design-intern-summer-2027",
         "rush-street-gd-intern-spring-2027"
-      ]
-    },
-    {
-      "name": "Injection molding",
-      "count": 1,
-      "postings": [
-        "munchkin-industrial-designer"
-      ]
-    },
-    {
-      "name": "JavaScript",
-      "count": 1,
-      "postings": [
-        "texas-instruments-web-marketing-intern-ux-design"
-      ]
-    },
-    {
-      "name": "Miro",
-      "count": 1,
-      "postings": [
-        "jll-gd-intern-summer-2027-chicago"
-      ]
-    },
-    {
-      "name": "Radix UI",
-      "count": 1,
-      "postings": [
-        "tuniform-ui-ux-designer"
-      ]
-    },
-    {
-      "name": "Responsive design",
-      "count": 1,
-      "postings": [
-        "tuniform-ui-ux-designer"
       ]
     },
     {
@@ -8210,15 +8635,7 @@
       "count": 1
     },
     {
-      "term": "JavaScript",
-      "count": 1
-    },
-    {
       "term": "Mechanical",
-      "count": 1
-    },
-    {
-      "term": "Miro",
       "count": 1
     },
     {
@@ -8243,6 +8660,14 @@
     },
     {
       "term": "PLM",
+      "count": 1
+    },
+    {
+      "term": "Rising",
+      "count": 1
+    },
+    {
+      "term": "Rive",
       "count": 1
     }
   ]
