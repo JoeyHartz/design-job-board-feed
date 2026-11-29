@@ -17,7 +17,7 @@
   "note": "Hotel design team placement; requires UK right to work and a degree that requires the placement.",
   "status": "closed",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-11-02",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-23",
   "closedAt": "2026-11-02",
   "closedReason": "imported from artifact",
@@ -28,7 +28,13 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Bachelor's or master's student whose graphic design degree requires a 12-month placement; UK right to work without sponsorship; fluent English; starts 5 July 2027. Strong Microsoft Office (Excel, PowerPoint) and Adobe suite, good communication and organisation; portfolio."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "microsoft-office",
+    "adobe-creative-cloud"
+  ]
 }

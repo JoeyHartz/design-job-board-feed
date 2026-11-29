@@ -17,7 +17,7 @@
   "note": "Digital agency. Entry level.",
   "status": "closed",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-11-12",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-23",
   "closedAt": "2026-11-12",
   "closedReason": "no longer listed (re-checked 2026-11-12)",
@@ -33,7 +33,13 @@
       "reason": "no longer listed (re-checked 2026-11-12)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Entry-level role asking for a portfolio of digital projects showing sound design fundamentals, Figma proficiency, a good eye for typography and visual hierarchy, attention to detail, and the ability to explain design decisions clearly."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "figma",
+    "typography"
+  ]
 }

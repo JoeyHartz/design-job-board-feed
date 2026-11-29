@@ -17,7 +17,7 @@
   "note": "Broadcast news graphics; sophomores and above enrolled during the internship.",
   "status": "closed",
   "firstSeen": "2026-10-27",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-16",
   "closedAt": "2026-11-23",
   "closedReason": "deadline passed (2026-11-22)",
@@ -33,7 +33,17 @@
       "reason": "deadline passed (2026-11-22)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Enrolled undergraduate or graduate students, sophomore or above, who can work in person in New York. Photoshop and Illustrator proficiency plus some After Effects; solid grasp of layout, typography and color theory, design trends and current events; teamwork and communication. Portfolio link required."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "photoshop",
+    "illustrator",
+    "after-effects",
+    "layout",
+    "typography",
+    "collaboration"
+  ]
 }

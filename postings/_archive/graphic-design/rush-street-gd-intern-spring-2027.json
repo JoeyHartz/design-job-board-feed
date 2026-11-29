@@ -17,7 +17,7 @@
   "note": "Chicago-headquartered company; posting is remote.",
   "status": "closed",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-11-10",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-22",
   "closedAt": "2026-11-10",
   "closedReason": "no longer listed (re-checked 2026-11-10)",
@@ -33,7 +33,24 @@
       "reason": "no longer listed (re-checked 2026-11-10)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Student or recent grad in graphic design, visual communication or similar, with a portfolio showing layout, typography and color. Working Adobe Creative Suite (Photoshop, Illustrator; InDesign a plus). Preferred: Figma, motion interest (After Effects, Rive), AI design tools, agency-style experience."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "photoshop",
+    "illustrator",
+    "indesign",
+    "adobe-creative-cloud",
+    "figma",
+    "after-effects",
+    "motion-design",
+    "typography",
+    "layout"
+  ],
+  "newSkills": [
+    "Rive",
+    "Generative AI tools"
+  ]
 }

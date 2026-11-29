@@ -17,7 +17,7 @@
   "note": "Retail marketing team. For graphic design majors.",
   "status": "closed",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-11-12",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-23",
   "closedAt": "2026-11-12",
   "closedReason": "no longer listed (re-checked 2026-11-12)",
@@ -33,7 +33,20 @@
       "reason": "no longer listed (re-checked 2026-11-12)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Graphic design majors or equivalent with a firm grasp of layout, typography, composition and color. Mac proficiency in InDesign, Photoshop, Adobe XD, Illustrator, Figma and Acrobat; able to present ideas professionally, stay organized and communicate well."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "indesign",
+    "photoshop",
+    "adobe-xd",
+    "illustrator",
+    "figma",
+    "acrobat",
+    "layout",
+    "typography",
+    "presentation-skills"
+  ]
 }

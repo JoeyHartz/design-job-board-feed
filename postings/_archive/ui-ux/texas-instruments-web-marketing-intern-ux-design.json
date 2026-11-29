@@ -17,7 +17,7 @@
   "note": "UX and web experience design for TI.com; majors include UX design and web design; 3.0 GPA minimum.",
   "status": "closed",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-11-13",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-23",
   "closedAt": "2026-11-13",
   "closedReason": "no longer listed (re-checked 2026-11-13)",
@@ -33,7 +33,23 @@
       "reason": "no longer listed (re-checked 2026-11-13): WayUp listing now titled 'Web Marketing Intern - Front-end Developer'; the UX design role is no longer listed"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Bachelor's student in marketing, UX design, web design, MIS, CS or related, 3.0 GPA minimum. Preferred: UI/UX web portfolio; Figma, Sketch, UXPin or Axure plus Adobe CC; prototyping, UX research, analytics, design systems, information architecture; some HTML/CSS and JavaScript."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "figma",
+    "sketch-app",
+    "adobe-creative-cloud",
+    "prototyping",
+    "user-research",
+    "html-css"
+  ],
+  "newSkills": [
+    "UXPin",
+    "Axure",
+    "JavaScript",
+    "Design systems"
+  ]
 }

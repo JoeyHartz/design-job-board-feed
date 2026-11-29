@@ -17,7 +17,7 @@
   "note": "Apparel and merchandise graphics for music tours, e-commerce and retail; asks for some prior apparel/merch graphics experience.",
   "status": "closed",
   "firstSeen": "2026-10-28",
-  "lastUpdated": "2026-11-16",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-28",
   "closedAt": "2026-11-16",
   "closedReason": "no longer listed (re-checked 2026-11-16)",
@@ -33,7 +33,23 @@
       "reason": "no longer listed (re-checked 2026-11-16)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Prior apparel and merchandise graphics experience with a portfolio showing it. Adobe Creative Suite, mainly Illustrator and Photoshop; typography, composition and layout; knowledge of screen printing, embroidery and garment decoration; production-ready files, print proofs, mockups; teamwork."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "adobe-creative-cloud",
+    "typography",
+    "layout",
+    "production-prepress",
+    "print-production",
+    "collaboration"
+  ],
+  "newSkills": [
+    "Screen printing",
+    "Embroidery"
+  ]
 }

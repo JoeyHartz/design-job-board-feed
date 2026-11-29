@@ -17,7 +17,7 @@
   "note": "Marketing visuals and 3D renderings of aircraft. Photoshop required; 3ds Max or Maya a plus.",
   "status": "closed",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-11-13",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-23",
   "closedAt": "2026-11-13",
   "closedReason": "no longer listed (re-checked 2026-11-13)",
@@ -33,7 +33,19 @@
       "reason": "no longer listed (re-checked 2026-11-13): WayUp says no longer accepting applications"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Bachelor's students in digital arts, game art, graphic design, animation or VFX; US work authorization without sponsorship. Adobe Creative Suite, especially Photoshop; 3D modeling in 3ds Max or Maya preferred; Unreal Engine or Unity a plus; Microsoft Office; collaborative, strong communicator."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "adobe-creative-cloud",
+    "photoshop",
+    "3ds-max",
+    "maya",
+    "unreal-engine",
+    "unity",
+    "microsoft-office",
+    "collaboration"
+  ]
 }

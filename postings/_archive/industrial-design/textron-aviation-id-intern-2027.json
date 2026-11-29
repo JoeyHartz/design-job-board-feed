@@ -17,7 +17,7 @@
   "note": "Aircraft interiors and product. Deadline listed as Oct 31 and may change.",
   "status": "closed",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-11-02",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-22",
   "closedAt": "2026-11-02",
   "closedReason": "imported from artifact",
@@ -28,7 +28,15 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Pursuing a bachelor's in industrial, transportation or product design; must be US work-authorized with no sponsorship and able to work onsite. Needs strong visual communication, Adobe Suite, CAD modeling and rendering software, Microsoft Office, and good written and spoken communication."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "adobe-creative-cloud",
+    "cad-general",
+    "rendering",
+    "microsoft-office"
+  ]
 }

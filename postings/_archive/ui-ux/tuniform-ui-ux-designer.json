@@ -17,7 +17,7 @@
   "note": "Web and mobile UI and design system for a social app; portfolio of UI/UX case studies and Figma required.",
   "status": "closed",
   "firstSeen": "2026-11-04",
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-04",
   "closedAt": "2026-11-20",
   "closedReason": "no longer listed (re-checked 2026-11-20)",
@@ -33,7 +33,18 @@
       "reason": "no longer listed (re-checked 2026-11-20)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Figma, Radix UI and Tailwind design tokens for design system work; a grasp of responsive design and performance; visual taste that fits social apps for a Gen-Z audience; a portfolio with UI/UX case studies from shipped work."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "figma"
+  ],
+  "newSkills": [
+    "Radix UI",
+    "Tailwind CSS",
+    "Design systems",
+    "Responsive design"
+  ]
 }

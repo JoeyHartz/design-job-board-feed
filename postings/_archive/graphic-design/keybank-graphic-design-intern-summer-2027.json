@@ -17,7 +17,7 @@
   "note": "Leans toward motion graphics. Must have finished two years of study, 3.0 GPA, graduating by May 2028.",
   "status": "closed",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-12",
   "closedAt": "2026-11-14",
   "closedReason": "deadline passed (2026-11-13)",
@@ -33,7 +33,20 @@
       "reason": "deadline passed (2026-11-13)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Two years done of a four-year degree with motion graphics and graphic design coursework, 3.0 GPA, graduating by May 2028, no visa sponsorship. Familiar with After Effects, Illustrator and Premiere Pro; motion design and post-production; PowerPoint a plus; project management, presentation, teamwork."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "after-effects",
+    "illustrator",
+    "premiere-pro",
+    "microsoft-office",
+    "motion-design",
+    "video-editing",
+    "project-management",
+    "presentation-skills",
+    "collaboration"
+  ]
 }
