@@ -1,14 +1,56 @@
 # Copy-and-paste job list
 
-**260 open jobs** · updated Nov 29, 2026 · [readable version](postings.md)
+**266 open jobs** · updated Nov 29, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (15) · [Industrial Design](#industrial-design) (166) · [Graphic Design](#graphic-design) (44) · [UI/UX & Digital Product](#uiux--digital-product) (41) · [ID + GD](#id--gd) (9)
+Jump to: [New this week](#new-this-week) (21) · [Industrial Design](#industrial-design) (169) · [Graphic Design](#graphic-design) (44) · [UI/UX & Digital Product](#uiux--digital-product) (44) · [ID + GD](#id--gd) (9)
 
 ## New this week
 
 Added in the last 7 days, newest first.
+
+````text
+Above
+Industrial Design Internship
+Malmö or Stockholm, Sweden · on-site
+https://above.teamtailor.com/jobs/5040076-industrial-design-internship
+````
+
+````text
+BSH Home Appliances Group
+Mandatory Internship – Industrial Design (m/f/d)
+Munich, Germany · Siemens Design Studio
+https://jobs.bsh-group.de/46206-mandatory-internship-industrial-design-m-f-d/en/job.html
+````
+
+````text
+BSH Home Appliances Group
+Mandatory Internship User Interface Design (m/f/d)
+Munich, Germany · Siemens Design Studio
+https://jobs.bsh-group.de/46203-mandatory-internship-user-interface-design-m-f-d/en/job.html
+````
+
+````text
+Mous
+Junior Designer (Physical Products)
+London (Hoxton), UK · hybrid, at least three days a week in the office
+https://careers.mous.co/jobs/8790020-junior-designer-physical-products
+````
+
+````text
+SharkNinja
+Spring 2027: HW UX/UI Design Co-op (January through June)
+Needham, MA · on-site
+https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006
+````
+
+````text
+SharkNinja
+Summer 2027: HW UX/UI Design Intern (May through August)
+Needham, MA · on-site
+https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721309006
+````
 
 ````text
 Crown Equipment
@@ -120,6 +162,27 @@ https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/U
 ## Industrial Design
 
 Newest first.
+
+````text
+Above
+Industrial Design Internship
+Malmö or Stockholm, Sweden · on-site
+https://above.teamtailor.com/jobs/5040076-industrial-design-internship
+````
+
+````text
+BSH Home Appliances Group
+Mandatory Internship – Industrial Design (m/f/d)
+Munich, Germany · Siemens Design Studio
+https://jobs.bsh-group.de/46206-mandatory-internship-industrial-design-m-f-d/en/job.html
+````
+
+````text
+Mous
+Junior Designer (Physical Products)
+London (Hoxton), UK · hybrid, at least three days a week in the office
+https://careers.mous.co/jobs/8790020-junior-designer-physical-products
+````
 
 ````text
 Crown Equipment
@@ -1602,6 +1665,27 @@ https://www.mortenson.com/careers/hq-business-support/graphic-design-intern-2335
 ## UI/UX & Digital Product
 
 Newest first.
+
+````text
+BSH Home Appliances Group
+Mandatory Internship User Interface Design (m/f/d)
+Munich, Germany · Siemens Design Studio
+https://jobs.bsh-group.de/46203-mandatory-internship-user-interface-design-m-f-d/en/job.html
+````
+
+````text
+SharkNinja
+Spring 2027: HW UX/UI Design Co-op (January through June)
+Needham, MA · on-site
+https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006
+````
+
+````text
+SharkNinja
+Summer 2027: HW UX/UI Design Intern (May through August)
+Needham, MA · on-site
+https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721309006
+````
 
 ````text
 PTC (Arena)

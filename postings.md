@@ -2,17 +2,17 @@
 
 Open internships, co-ops and entry-level jobs for Industrial Design, Graphic Design and UI/UX students in the School of Art & Design at the University of Illinois Urbana-Champaign.
 
-**260 open jobs** · updated Nov 29, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**266 open jobs** · updated Nov 29, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (12)
-- [New this week](#new-this-week) (15)
-- **[Industrial Design](#industrial-design)** (166): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (40) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (79) · [International](#industrial-design--international) (41)
+- [New this week](#new-this-week) (21)
+- **[Industrial Design](#industrial-design)** (169): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (40) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (79) · [International](#industrial-design--international) (44)
 - **[Graphic Design](#graphic-design)** (44): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (41): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (22) · [International](#uiux--digital-product--international) (2)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (44): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (24) · [International](#uiux--digital-product--international) (3)
 - **[ID + GD](#id--gd)** (9): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (6) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -40,6 +40,36 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 ## New this week
 
 Added in the last 7 days, newest first.
+
+**[Industrial Design Internship](https://above.teamtailor.com/jobs/5040076-industrial-design-internship)**  
+Above · Industrial Design · Internship · 5–6 months; next intakes around February/March and August/September  
+Malmö or Stockholm, Sweden · on-site · Pay: Paid (rate not listed) · Found Nov 29  
+_Design and innovation consultancy; rolling interviews, portfolio required, visa and work-permit support offered. The posting text still refers to 2026 intakes, so ask about 2027 start dates._
+
+**[Mandatory Internship – Industrial Design (m/f/d)](https://jobs.bsh-group.de/46206-mandatory-internship-industrial-design-m-f-d/en/job.html)**  
+BSH Home Appliances Group · Industrial Design · Internship · From March 2027  
+Munich, Germany · Siemens Design Studio · Pay: not listed · Found Nov 29  
+_Home appliance design in the Siemens Design Studio; titled a mandatory internship, for students past their 3rd semester, 35 hours a week; very good English and/or German._
+
+**[Mandatory Internship User Interface Design (m/f/d)](https://jobs.bsh-group.de/46203-mandatory-internship-user-interface-design-m-f-d/en/job.html)**  
+BSH Home Appliances Group · UI/UX & Digital Product · Internship · From March 2027  
+Munich, Germany · Siemens Design Studio · Pay: not listed · Found Nov 29  
+_UI/UX for home appliances in the Siemens Design Studio; a mandatory internship for students past their 3rd semester, 35 hours a week; very good English and/or German._
+
+**[Junior Designer (Physical Products)](https://careers.mous.co/jobs/8790020-junior-designer-physical-products)**  
+Mous · Industrial Design · Entry-level · Full-time  
+London (Hoxton), UK · hybrid, at least three days a week in the office · Pay: not listed · Found Nov 29  
+_Phone cases, tech accessories and soft goods; aimed at early-career designers. The posting doesn't mention visa sponsorship or UK right to work._
+
+**[Spring 2027: HW UX/UI Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006)**  
+SharkNinja · UI/UX & Digital Product · Co-op · January–June 2027  
+Needham, MA · on-site · Pay: $28–$34/hour · Found Nov 29  
+_On-device UI and interaction design for Shark and Ninja hardware; full-time on-site co-op, no relocation or housing help._
+
+**[Summer 2027: HW UX/UI Design Intern (May through August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721309006)**  
+SharkNinja · UI/UX & Digital Product · Internship · May–August 2027  
+Needham, MA · on-site · Pay: $28–$34/hour · Found Nov 29  
+_On-device UI and interaction design for Shark and Ninja hardware; full-time, five days a week on-site, no relocation or housing help._
 
 **[Industrial Design Co-op – Summer 2027 (Kinston, NC)](https://us-careers.crown.com/job/Kinston-Industrial-Design-Co-op-Summer-2027-NC-28504/1453150700/)**  
 Crown Equipment · Industrial Design · Co-op · Summer 2027  
@@ -120,7 +150,7 @@ _Associate-level industrial design role on bicycles, components and equipment; i
 
 ## Industrial Design
 
-166 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (40) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (79) · [International](#industrial-design--international) (41)
+169 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (40) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (79) · [International](#industrial-design--international) (44)
 
 ### Industrial Design · Chicago area
 
@@ -758,6 +788,21 @@ _Second-year coursework completed; apply by email with resume and portfolio._
 
 ### Industrial Design · International
 
+**[Industrial Design Internship](https://above.teamtailor.com/jobs/5040076-industrial-design-internship)**  
+Above · Internship · 5–6 months; next intakes around February/March and August/September  
+Malmö or Stockholm, Sweden · on-site · Pay: Paid (rate not listed) · Found Nov 29  
+_Design and innovation consultancy; rolling interviews, portfolio required, visa and work-permit support offered. The posting text still refers to 2026 intakes, so ask about 2027 start dates._
+
+**[Mandatory Internship – Industrial Design (m/f/d)](https://jobs.bsh-group.de/46206-mandatory-internship-industrial-design-m-f-d/en/job.html)**  
+BSH Home Appliances Group · Internship · From March 2027  
+Munich, Germany · Siemens Design Studio · Pay: not listed · Found Nov 29  
+_Home appliance design in the Siemens Design Studio; titled a mandatory internship, for students past their 3rd semester, 35 hours a week; very good English and/or German._
+
+**[Junior Designer (Physical Products)](https://careers.mous.co/jobs/8790020-junior-designer-physical-products)**  
+Mous · Entry-level · Full-time  
+London (Hoxton), UK · hybrid, at least three days a week in the office · Pay: not listed · Found Nov 29  
+_Phone cases, tech accessories and soft goods; aimed at early-career designers. The posting doesn't mention visa sponsorship or UK right to work._
+
 **[Internships 2027/28 – Industrial Design / CMF / Transportation Design (Year Placement)](https://www.priestmangoode.com/work-with-us/internships-2027-28/)**  
 PriestmanGoode · Internship · Year-long placement, 2027/28  
 London, United Kingdom · Pay: Paid (London Living Wage; rate not listed) · **Apply by Mar 1, 2027** · Found Nov 27  
@@ -1211,7 +1256,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-41 jobs: [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (22) · [International](#uiux--digital-product--international) (2)
+44 jobs: [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (24) · [International](#uiux--digital-product--international) (3)
 
 ### UI/UX & Digital Product · Chicago area
 
@@ -1311,6 +1356,16 @@ _Cybersecurity platform; open to freshers with 0–1 year of experience and a st
 [Back to top](#id--gd-job-board)
 
 ### UI/UX & Digital Product · Elsewhere in US
+
+**[Spring 2027: HW UX/UI Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006)**  
+SharkNinja · Co-op · January–June 2027  
+Needham, MA · on-site · Pay: $28–$34/hour · Found Nov 29  
+_On-device UI and interaction design for Shark and Ninja hardware; full-time on-site co-op, no relocation or housing help._
+
+**[Summer 2027: HW UX/UI Design Intern (May through August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721309006)**  
+SharkNinja · Internship · May–August 2027  
+Needham, MA · on-site · Pay: $28–$34/hour · Found Nov 29  
+_On-device UI and interaction design for Shark and Ninja hardware; full-time, five days a week on-site, no relocation or housing help._
 
 **[UI/UX Design Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-San-Mateo-CA/UI-UX-Designer-Intern--Summer-2027-_JR112956)**  
 PTC (Arena) · Internship · Summer 2027 (10 weeks)  
@@ -1425,6 +1480,11 @@ _Graduating Dec 2027–Jun 2028; product, interaction or UI/UX design students._
 [Back to top](#id--gd-job-board)
 
 ### UI/UX & Digital Product · International
+
+**[Mandatory Internship User Interface Design (m/f/d)](https://jobs.bsh-group.de/46203-mandatory-internship-user-interface-design-m-f-d/en/job.html)**  
+BSH Home Appliances Group · Internship · From March 2027  
+Munich, Germany · Siemens Design Studio · Pay: not listed · Found Nov 29  
+_UI/UX for home appliances in the Siemens Design Studio; a mandatory internship for students past their 3rd semester, 35 hours a week; very good English and/or German._
 
 **[UI/UX Designer Intern (Stage – UI/UX Designer, Fashion)](https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/Stage---UI-UX-Designer--H-F-X----Mode---Janvier-2026_JOBREQ00117395)**  
 Chanel · Internship · From January 2027  
