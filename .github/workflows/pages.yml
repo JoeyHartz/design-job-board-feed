@@ -7,7 +7,7 @@ name: Publish skills dashboard
 
 on:
   workflow_run:
-    workflows: ["Daily maintenance"]   # the Monday run rewrites the dashboard
+    workflows: ["Daily maintenance", "Skill approvals"]   # both can rewrite the dashboard
     types: [completed]
   push:
     branches: [main]

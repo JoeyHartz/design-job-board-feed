@@ -331,7 +331,7 @@ class TaxonomyTests(unittest.TestCase):
         programs = set(Board(REPO).programs)
         for s in tax["skills"]:
             self.assertRegex(s["id"], r"^[a-z0-9][a-z0-9\-]*$")
-            self.assertTrue(s["name"] and s["match"], s["id"])
+            self.assertTrue(s["name"] and (s["match"] or s.get("matchCase")), s["id"])
             self.assertTrue(set(s["programs"]) <= programs, s["id"])
 
     def test_duplicate_id_is_rejected(self):

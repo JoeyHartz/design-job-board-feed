@@ -27,6 +27,7 @@ This repo is the only source of data. Every posting and every watchlist entry is
 | `config/board.json` | Programs, allowed values, feed columns, time zone and thresholds |
 | `config/criteria.md` | What counts as a qualifying job |
 | `config/skills.json` | The list of skills and tools the skills report looks for |
+| `config/skills-ignored.json` | Proposed skill names you rejected, so they aren't proposed again (created on the first rejection) |
 | `ROUTINE.md` | Steps for the daily collection run |
 | `schema/` | The file formats, as JSON Schema |
 | `scripts/` | `build_feed.py` (the build) and `list_index.py` (a one-line-per-file index) |
@@ -152,15 +153,16 @@ Two things to keep in mind when reading it:
 
 #### Adding skills as new ones appear
 
-New tools turn up all the time, so the list in `config/skills.json` needs a look now and then. No script and no routine ever changes that file; you do. This is how new skills reach you:
+New tools turn up all the time, so the list in `config/skills.json` needs to grow. Nothing is ever added without you: the routine can only propose a skill, and it reaches the list when you tick a box (or edit the file by hand). This is how it works:
 
 1. **The routine flags them.** (Suggested skills from job descriptions only ever use ids already in the list, so they can't surface a new tool; the routine's own reading does.) When a posting asks for a skill or tool that has no id, the routine names it in `facts.requirements` and adds it to a `newSkills` list on the posting, e.g. `["Grasshopper"]`.
 2. **The report collects them.** Every Monday the **Proposed skills** section of `reports/skills.md` lists those names with the number of postings asking for each. Below it, **Unmatched terms** is a second net: frequent capitalized words in the requirements that no skill matches, including ones nobody flagged.
-3. **The weekly digest tells you.** The Monday digest issue has a "Skills report" line with the proposed skills to review, so you don't have to remember to look.
-4. **You add the real ones** to `config/skills.json` (below), or ask Claude to. A good rule: add a skill once two or more postings ask for it. Ignore company and place names.
-5. **Old postings catch up on their own.** Because the tool is named in each posting's requirements, the next report counts every earlier posting that mentions it, with no posting edited. The name then drops off the proposed list, and the routine tags new postings with the new id.
+3. **The "Skills to review" issue lists them.** It is refreshed after every feed build and every Daily maintenance run, so new proposals show up within minutes of the routine finishing. Each proposed skill shows how many postings ask for it, in which programs, and links to up to five of them. GitHub notifies you (the issue mentions you) when a skill reaches two postings; the number is `skillApproval.notifyAtPostings` in `config/board.json`. The Monday digest also points to the issue.
+4. **You tick one box per skill.** To add a skill, tick the box for the kind of skill it is: "Add ... as Software", "... as Making and craft" and so on. Tick **Reject** to stop a name being proposed again (company names, degrees, things that aren't skills). Leave a skill unticked to decide later. A good rule: add a skill once two or more postings ask for it.
+5. **The Skill approvals Action applies your ticks** about a minute later. An added skill becomes a new entry at the end of `config/skills.json`: its id and match word come from the name, and its programs from the postings that asked for it. A one-word name of five letters or fewer ("Zed", "NX") is set to match only with exactly those capitals, so it can't match ordinary words. A rejected name goes into `config/skills-ignored.json`; delete it from that file to let it be proposed again. The Action then rewrites the skills report and the dashboard, and refreshes the issue. Only the people in `approval.approvers` (and repo admins) can do this, the same as for jobs.
+6. **Old postings catch up on their own.** Because the tool is named in each posting's requirements, the next report counts every earlier posting that mentions it, with no posting edited. The name then drops off the proposed list, and the routine tags new postings with the new id.
 
-**To add a skill,** edit `config/skills.json` by hand. Copy an existing entry and fill in:
+An entry added from the issue is deliberately simple. **To add a skill yourself, or to give one more spellings or exclusions,** edit `config/skills.json` by hand. Copy an existing entry and fill in:
 
 - `id`: lowercase words with hyphens, used nowhere else in the file. Don't rename or remove an id once postings are tagged with it; the build would warn that those tags are unknown.
 - `name`: how it appears in the report.

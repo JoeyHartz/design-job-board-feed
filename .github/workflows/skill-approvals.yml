@@ -1,0 +1,104 @@
+name: Skill approvals
+
+# Runs when someone ticks boxes in the "Skills to review" issue.
+# A skill ticked "Add ... as <category>" is added to config/skills.json; a skill
+# ticked Reject goes into config/skills-ignored.json and is never proposed again.
+# Then it rewrites the skills report and refreshes the issue.
+# Only people listed in config/board.json approval.approvers (or repo admins) count.
+
+on:
+  issues:
+    types: [edited]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: skill-approvals
+  cancel-in-progress: false
+
+jobs:
+  review:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.issue.labels.*.name, 'skills-to-review')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check who ticked the boxes
+        id: who
+        if: github.event_name == 'issues'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const cfg = JSON.parse(fs.readFileSync('config/board.json', 'utf8')).approval || {};
+            const sender = context.payload.sender.login;
+            let ok = (cfg.approvers || []).includes(sender);
+            if (!ok) {
+              try {
+                const { data } = await github.rest.repos.getCollaboratorPermissionLevel({ ...context.repo, username: sender });
+                ok = data.permission === 'admin';
+              } catch (e) { ok = false; }
+            }
+            if (!ok) core.notice(`Ignored an edit by ${sender}: not an approver.`);
+            core.setOutput('ok', ok ? 'true' : 'false');
+
+      - name: Apply ticked boxes
+        id: apply
+        if: github.event_name == 'issues' && steps.who.outputs.ok == 'true'
+        env:
+          BODY: ${{ github.event.issue.body }}
+          APPROVER: ${{ github.event.sender.login }}
+        run: |
+          printf '%s' "$BODY" > "$RUNNER_TEMP/body.md"
+          summary=$(python3 scripts/skill_approvals.py apply "$RUNNER_TEMP/body.md" --approver "$APPROVER")
+          echo "$summary"
+          echo "summary=$summary" >> "$GITHUB_OUTPUT"
+
+      - name: Check the skills list and rewrite the skills report
+        if: steps.apply.outcome == 'success'
+        run: |
+          python3 -m unittest tests.test_skills_report
+          python3 scripts/skills_report.py
+
+      - name: Commit and push
+        if: steps.apply.outcome == 'success'
+        env:
+          SUMMARY: ${{ steps.apply.outputs.summary }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898237+github-actions[bot]@users.noreply.github.com"
+          git add config/skills.json reports/skills.json reports/skills.md reports/skills.html
+          if [ -f config/skills-ignored.json ]; then git add config/skills-ignored.json; fi
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          a=$(python3 -c "import json,os;s=json.loads(os.environ['SUMMARY']);print(len(s['added']))")
+          r=$(python3 -c "import json,os;s=json.loads(os.environ['SUMMARY']);print(len(s['rejected']))")
+          git commit -m "Skills: $a added, $r rejected ($(TZ=America/Chicago date +%F)) [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo "Push failed after 3 tries." >&2
+          exit 1
+
+      - name: Refresh the skills-to-review list
+        if: always()
+        run: python3 scripts/skill_approvals.py render --repo-url "${{ github.server_url }}/${{ github.repository }}"
+
+      - name: Update the skills-to-review issue
+        if: always()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await require('./.github/scripts/skills_issue.js')({ github, context });

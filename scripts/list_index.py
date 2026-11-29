@@ -94,6 +94,13 @@ def skills():
     for s in tax.get("skills", []):
         print("\t".join(["K"] + [clean(s.get(c)) for c in ("id", "name", "category")]))
     print(f"# {len(tax.get('skills', []))} skills; use these ids in a posting's skills list")
+    try:
+        ignored = json.loads((ROOT / "config" / "skills-ignored.json").read_text(encoding="utf-8")).get("ignored", [])
+    except (OSError, ValueError, AttributeError):
+        ignored = []
+    names = [clean(e.get("name")) for e in ignored if isinstance(e, dict) and e.get("name")]
+    if names:
+        print("# REJECTED (never put these in newSkills)\t" + "\t".join(names))
 
 
 def searches():
