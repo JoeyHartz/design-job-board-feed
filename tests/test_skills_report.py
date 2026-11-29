@@ -1,0 +1,256 @@
+"""Offline tests for scripts/skills_report.py. No network."""
+
+import datetime as dt
+import hashlib
+import json
+import shutil
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+SAMPLES = Path(__file__).resolve().parent / "samples" / "skills"
+sys.path.insert(0, str(REPO / "scripts"))
+
+import skills_report  # noqa: E402
+from build_feed import Board  # noqa: E402
+
+TODAY = dt.date(2026, 11, 29)
+
+# sample file -> folder under postings/
+LAYOUT = {
+    "open-id": "industrial-design",
+    "open-ux": "ui-ux",
+    "open-bare": "graphic-design",
+    "pending-gd": "graphic-design",
+    "closed-multi": "_archive/multi-program",
+    "hidden-gd": "_archive/graphic-design",
+    "errored-gd": "_errors",
+}
+
+
+class MatchingTests(unittest.TestCase):
+    """Matching rules, checked against the real config/skills.json."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.matcher = skills_report.Matcher(skills_report.load_taxonomy(REPO))
+
+    def find(self, text, **kw):
+        return self.matcher.find(text, **kw)[0]
+
+    def test_whole_words_only(self):
+        self.assertIn("figma", self.find("Figma and a portfolio"))
+        self.assertIn("figma", self.find("knows FIGMA."))
+        self.assertEqual(self.find("Figmatic workflows and prefigma tools"), set())
+        self.assertNotIn("rhino", self.find("rhinos welcome"))
+        self.assertNotIn("cad-general", self.find("a cadence of reviews"))
+
+    def test_phrases_and_hyphens(self):
+        self.assertIn("after-effects", self.find("Photoshop/After Effects"))
+        self.assertIn("model-making", self.find("drawing and model-making"))
+        self.assertIn("3d-printing", self.find("3D printing a plus"))
+        self.assertNotIn("print-production", self.find("3D printing a plus"))
+
+    def test_ai_is_not_illustrator(self):
+        self.assertNotIn("illustrator", self.find("AI prototyping tools are a plus; AI/PS/ID"))
+        self.assertIn("illustrator", self.find("Adobe Illustrator"))
+        self.assertIn("illustrator", self.find("strong Illustrator skills"))
+
+    def test_illustrator_job_title_is_not_the_software(self):
+        self.assertNotIn("illustrator", self.find("Scientific Illustrator (16-week internship)", is_title=True))
+
+    def test_sketching_is_hand_sketching(self):
+        for text in ("strong sketching", "Hand sketching and CAD", "hand sketch ideas", "hand and iPad drawing",
+                     "Sketch and render concepts", "Research trends, sketch, make mood boards"):
+            found = self.find(text)
+            self.assertIn("hand-sketching", found, text)
+            self.assertNotIn("sketch-app", found, text)
+
+    def test_sketch_app_only_in_a_software_list(self):
+        for text in ("Familiar with Figma or Sketch", "Sketch, Figma and Adobe XD", "Sketch/Figma", "the Sketch app"):
+            found = self.find(text)
+            self.assertIn("sketch-app", found, text)
+            self.assertNotIn("hand-sketching", found, text)
+        self.assertNotIn("sketch-app", self.find("Sketch and CAD footwear"))
+
+    def test_excludes(self):
+        self.assertNotIn("hand-sketching", self.find("Gravity Sketch"))
+        self.assertIn("gravity-sketch", self.find("Gravity Sketch"))
+        self.assertNotIn("hand-sketching", self.find("2D technical drawing"))
+        self.assertIn("technical-drawings", self.find("2D technical drawing"))
+        self.assertNotIn("adobe-creative-cloud", self.find("Adobe Illustrator and Adobe Photoshop"))
+        self.assertIn("adobe-creative-cloud", self.find("Adobe CC (InDesign)"))
+
+    def test_premiere(self):
+        self.assertIn("premiere-pro", self.find("Premiere and After Effects"))
+        self.assertIn("premiere-pro", self.find("Premiere Pro"))
+        self.assertNotIn("premiere-pro", self.find("the premier studio; it premiered in May"))
+
+    def test_creo_and_keynote(self):
+        self.assertEqual(self.find("Creo; Keynote"), {"creo", "keynote"})
+
+
+class Repo(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp(prefix="skills-test-"))
+        shutil.copytree(REPO / "config", self.tmp / "config")
+        for name, folder in LAYOUT.items():
+            dest = self.tmp / "postings" / folder
+            dest.mkdir(parents=True, exist_ok=True)
+            shutil.copy(SAMPLES / f"{name}.json", dest / f"{name}.json")
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def posting(self, pid, folder="industrial-design", **kw):
+        d = json.loads((SAMPLES / "open-bare.json").read_text(encoding="utf-8"))
+        d.update(id=pid, **kw)
+        p = self.tmp / "postings" / folder / f"{pid}.json"
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(d, indent=2), encoding="utf-8")
+
+    def report(self):
+        return skills_report.build_report(self.tmp, TODAY)
+
+    def skill(self, report, sid):
+        return next(s for s in report["skills"] if s["id"] == sid)
+
+    def posting_hashes(self):
+        return {p.relative_to(self.tmp).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+                for p in sorted((self.tmp / "postings").rglob("*")) if p.is_file()}
+
+
+class ReportTests(Repo):
+    def test_pending_hidden_and_errors_left_out_closed_included(self):
+        r = self.report()
+        self.assertEqual(r["postings"]["counted"], 4)          # open-id, open-ux, open-bare, closed-multi
+        self.assertEqual(self.skill(r, "indesign")["overall"]["count"], 0)   # only in the left-out files
+        self.assertEqual(self.skill(r, "figma")["overall"]["count"], 1)      # open-ux only
+        self.assertEqual(self.skill(r, "photoshop")["overall"]["count"], 1)  # the closed posting
+
+    def test_open_posting_in_errors_folder_is_left_out(self):
+        self.posting("stray", folder="_errors", facts={"requirements": "InDesign"})
+        self.assertEqual(self.skill(self.report(), "indesign")["overall"]["count"], 0)
+
+    def test_skill_counts_once_per_posting(self):
+        # open-id mentions Rhino in duties and twice in requirements
+        self.assertEqual(self.skill(self.report(), "rhino")["overall"], {"count": 1, "of": 4, "share": None, "smallSample": True})
+
+    def test_multi_program_counts_toward_each_program(self):
+        r = self.report()
+        self.assertEqual(r["postings"]["byProgram"], {"ID": 2, "GD": 2, "UX": 1})
+        ill = self.skill(r, "illustrator")["byProgram"]
+        self.assertEqual((ill["ID"]["count"], ill["GD"]["count"], ill["UX"]["count"]), (1, 1, 0))
+        self.assertEqual(self.skill(r, "illustrator")["overall"]["count"], 1)
+
+    def test_months_and_coverage(self):
+        r = self.report()
+        self.assertEqual(r["postings"]["byMonth"], {"2026-10": 1, "2026-11": 3})
+        self.assertEqual(self.skill(r, "rhino")["byMonth"]["2026-10"]["count"], 1)
+        self.assertEqual(self.skill(r, "rhino")["byMonth"]["2026-11"]["count"], 0)
+        self.assertEqual((r["coverage"]["overall"]["count"], r["coverage"]["overall"]["of"]), (3, 4))
+        self.assertEqual(r["noSkillMatched"], ["open-bare"])
+
+    def test_categories(self):
+        cats = {c["name"]: c["overall"]["count"] for c in self.report()["categories"]}
+        self.assertEqual(cats["Software"], 3)
+        self.assertEqual(cats["Making and craft"], 1)
+        self.assertEqual(cats["Research and strategy"], 1)     # "concepts" in open-id's duties
+        self.assertEqual(cats["Business and communication"], 0)
+
+    def test_explicit_skills_list_counts(self):
+        self.posting("tagged", skills=["keynote", "not-a-skill", "rhino"])
+        r = self.report()
+        self.assertEqual(self.skill(r, "keynote")["overall"]["count"], 1)
+        self.assertEqual(self.skill(r, "rhino")["overall"]["count"], 2)
+        self.assertEqual(r["withSkillsField"]["count"], 1)
+
+    def test_small_sample_rule(self):
+        r = self.report()
+        text = skills_report.to_markdown(r, Board(self.tmp))
+        self.assertIn("1 of 2 ID postings (small sample)", text)
+        self.assertNotIn("%", text.split("## Top 15")[1].split("## Unmatched")[0])
+        for i in range(18):                                    # 2 ID postings -> 20
+            self.posting(f"extra-{i:02d}", programs=["ID"], facts={"requirements": "SolidWorks" if i < 4 else "A portfolio."})
+        r = self.report()
+        sw = self.skill(r, "solidworks")
+        self.assertEqual(sw["byProgram"]["ID"], {"count": 5, "of": 20, "share": 0.25, "smallSample": False})
+        self.assertTrue(sw["byProgram"]["GD"]["smallSample"])
+        self.assertIsNone(sw["byProgram"]["GD"]["share"])
+        text = skills_report.to_markdown(r, Board(self.tmp))
+        self.assertIn("5 of 20 ID postings (25%)", text)
+        self.assertIn("(small sample)", text)
+
+    def test_unmatched_terms(self):
+        terms = {t["term"]: t["count"] for t in self.report()["unmatchedTerms"]}
+        self.assertEqual(terms.get("Pantone"), 2)
+        self.assertEqual(terms.get("Grasshopper Studio"), 1)
+        self.assertNotIn("Grasshopper", terms)                 # only seen inside the phrase
+        for known in ("Rhino", "SolidWorks", "Illustrator", "Figma", "Sketch", "Familiar"):
+            self.assertNotIn(known, terms)
+
+    def test_unmatched_is_capped_and_sorted(self):
+        for i in range(60):
+            self.posting(f"tool-{i:02d}", facts={"requirements": f"uses Zeta{chr(65 + i % 26)}{i:02d}x daily"})
+        terms = self.report()["unmatchedTerms"]
+        self.assertEqual(len(terms), 40)
+        self.assertEqual(terms[0], {"term": "Pantone", "count": 2})
+        self.assertEqual([t["term"].casefold() for t in terms[1:]], sorted(t["term"].casefold() for t in terms[1:]))
+
+
+class RunTests(Repo):
+    def run_main(self, *args):
+        return skills_report.main(["--root", str(self.tmp), "--today", TODAY.isoformat(), *args])
+
+    def test_writes_reports_twice_identically_and_changes_no_posting(self):
+        before = self.posting_hashes()
+        taxonomy = (self.tmp / "config" / "skills.json").read_bytes()
+        self.assertEqual(self.run_main(), 0)
+        first = [(self.tmp / "reports" / n).read_bytes() for n in ("skills.json", "skills.md")]
+        self.assertEqual(self.run_main(), 0)
+        second = [(self.tmp / "reports" / n).read_bytes() for n in ("skills.json", "skills.md")]
+        self.assertEqual(first, second)
+        self.assertEqual(self.posting_hashes(), before)
+        self.assertEqual((self.tmp / "config" / "skills.json").read_bytes(), taxonomy)
+        report = json.loads(first[0])
+        self.assertEqual(report["date"], "2026-11-29")
+        md = first[1].decode("utf-8")
+        for heading in ("## Top 15 skills overall", "## Top 10 skills by program", "## Categories",
+                        "## Month by month: top 10 skills", "## Unmatched terms"):
+            self.assertIn(heading, md)
+        self.assertIn("3 of 4 postings (small sample) have written-up requirements", md)
+        self.assertIn("not the full posting text", md)
+
+    def test_unmatched_flag_writes_nothing(self):
+        self.assertEqual(self.run_main("--unmatched"), 0)
+        self.assertFalse((self.tmp / "reports").exists())
+
+
+class TaxonomyTests(unittest.TestCase):
+    def test_real_taxonomy_is_well_formed(self):
+        tax = skills_report.load_taxonomy(REPO)
+        self.assertEqual(tax["categories"], ["Software", "Making and craft", "Research and strategy",
+                                             "Business and communication", "Engineering and production"])
+        programs = set(Board(REPO).programs)
+        for s in tax["skills"]:
+            self.assertRegex(s["id"], r"^[a-z0-9][a-z0-9\-]*$")
+            self.assertTrue(s["name"] and s["match"], s["id"])
+            self.assertTrue(set(s["programs"]) <= programs, s["id"])
+
+    def test_duplicate_id_is_rejected(self):
+        tmp = Path(tempfile.mkdtemp(prefix="skills-tax-"))
+        try:
+            (tmp / "config").mkdir()
+            skill = {"id": "x", "name": "X", "category": "Software", "programs": ["ID"], "match": ["x"]}
+            (tmp / "config" / "skills.json").write_text(
+                json.dumps({"version": 1, "categories": ["Software"], "skills": [skill, skill]}), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                skills_report.load_taxonomy(tmp)
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+
+
+if __name__ == "__main__":
+    unittest.main()

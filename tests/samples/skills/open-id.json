@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "open-id",
+  "title": "Industrial Design Intern",
+  "company": "Sample Co",
+  "programs": [
+    "ID"
+  ],
+  "level": "Internship",
+  "url": "https://example.com/jobs/open-id",
+  "note": "",
+  "status": "open",
+  "firstSeen": "2026-10-28",
+  "facts": {
+    "duties": "Sketch and render concepts in Rhino.",
+    "requirements": "Rhino and SolidWorks; strong sketching. Rhino experience with Grasshopper Studio is a plus."
+  }
+}

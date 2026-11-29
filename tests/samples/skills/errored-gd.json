@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "errored-gd",
+  "title": "Design Intern",
+  "company": "Sample Co",
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "url": "https://example.com/jobs/errored-gd",
+  "note": "",
+  "status": "error",
+  "firstSeen": "2026-11-02",
+  "facts": {
+    "requirements": "Figma and InDesign."
+  },
+  "previousStatus": "open"
+}
