@@ -16,16 +16,16 @@
   },
   "coverage": {
     "overall": {
-      "count": 139,
+      "count": 140,
       "of": 486,
-      "share": 0.286,
+      "share": 0.2881,
       "smallSample": false
     },
     "byProgram": {
       "ID": {
-        "count": 95,
+        "count": 96,
         "of": 280,
-        "share": 0.3393,
+        "share": 0.3429,
         "smallSample": false
       },
       "GD": {
@@ -49,25 +49,25 @@
         "smallSample": false
       },
       "2026-11": {
-        "count": 139,
+        "count": 140,
         "of": 198,
-        "share": 0.702,
+        "share": 0.7071,
         "smallSample": false
       }
     }
   },
   "withAnySkill": {
     "overall": {
-      "count": 249,
+      "count": 250,
       "of": 486,
-      "share": 0.5123,
+      "share": 0.5144,
       "smallSample": false
     },
     "byProgram": {
       "ID": {
-        "count": 138,
+        "count": 139,
         "of": 280,
-        "share": 0.4929,
+        "share": 0.4964,
         "smallSample": false
       },
       "GD": {
@@ -91,9 +91,9 @@
         "smallSample": false
       },
       "2026-11": {
-        "count": 168,
+        "count": 169,
         "of": 198,
-        "share": 0.8485,
+        "share": 0.8535,
         "smallSample": false
       }
     }
@@ -101,28 +101,28 @@
   "sources": {
     "skillTags": {
       "overall": {
-        "count": 0,
+        "count": 10,
         "of": 486,
-        "share": 0.0,
+        "share": 0.0206,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 0,
+          "count": 8,
           "of": 280,
-          "share": 0.0,
+          "share": 0.0286,
           "smallSample": false
         },
         "GD": {
-          "count": 0,
+          "count": 1,
           "of": 138,
-          "share": 0.0,
+          "share": 0.0072,
           "smallSample": false
         },
         "UX": {
-          "count": 0,
+          "count": 1,
           "of": 86,
-          "share": 0.0,
+          "share": 0.0116,
           "smallSample": false
         }
       },
@@ -134,25 +134,25 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 0,
+          "count": 10,
           "of": 198,
-          "share": 0.0,
+          "share": 0.0505,
           "smallSample": false
         }
       }
     },
     "keywordMatch": {
       "overall": {
-        "count": 249,
+        "count": 250,
         "of": 486,
-        "share": 0.5123,
+        "share": 0.5144,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 138,
+          "count": 139,
           "of": 280,
-          "share": 0.4929,
+          "share": 0.4964,
           "smallSample": false
         },
         "GD": {
@@ -176,37 +176,37 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 168,
+          "count": 169,
           "of": 198,
-          "share": 0.8485,
+          "share": 0.8535,
           "smallSample": false
         }
       }
     },
     "both": {
       "overall": {
-        "count": 0,
+        "count": 10,
         "of": 486,
-        "share": 0.0,
+        "share": 0.0206,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 0,
+          "count": 8,
           "of": 280,
-          "share": 0.0,
+          "share": 0.0286,
           "smallSample": false
         },
         "GD": {
-          "count": 0,
+          "count": 1,
           "of": 138,
-          "share": 0.0,
+          "share": 0.0072,
           "smallSample": false
         },
         "UX": {
-          "count": 0,
+          "count": 1,
           "of": 86,
-          "share": 0.0,
+          "share": 0.0116,
           "smallSample": false
         }
       },
@@ -218,25 +218,25 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 0,
+          "count": 10,
           "of": 198,
-          "share": 0.0,
+          "share": 0.0505,
           "smallSample": false
         }
       }
     },
     "neither": {
       "overall": {
-        "count": 237,
+        "count": 236,
         "of": 486,
-        "share": 0.4877,
+        "share": 0.4856,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 142,
+          "count": 141,
           "of": 280,
-          "share": 0.5071,
+          "share": 0.5036,
           "smallSample": false
         },
         "GD": {
@@ -260,9 +260,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 30,
+          "count": 29,
           "of": 198,
-          "share": 0.1515,
+          "share": 0.1465,
           "smallSample": false
         }
       }
@@ -278,16 +278,16 @@
         "ID"
       ],
       "overall": {
-        "count": 69,
+        "count": 70,
         "of": 486,
-        "share": 0.142,
+        "share": 0.144,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 66,
+          "count": 67,
           "of": 280,
-          "share": 0.2357,
+          "share": 0.2393,
           "smallSample": false
         },
         "GD": {
@@ -311,9 +311,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 65,
+          "count": 66,
           "of": 198,
-          "share": 0.3283,
+          "share": 0.3333,
           "smallSample": false
         }
       },
@@ -326,9 +326,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 62,
+            "count": 63,
             "of": 125,
-            "share": 0.496,
+            "share": 0.504,
             "smallSample": false
           }
         },
@@ -363,6 +363,99 @@
       }
     },
     {
+      "id": "prototyping",
+      "name": "Prototyping",
+      "category": "Making and craft",
+      "programs": [
+        "ID",
+        "UX"
+      ],
+      "overall": {
+        "count": 61,
+        "of": 486,
+        "share": 0.1255,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 40,
+          "of": 280,
+          "share": 0.1429,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 8,
+          "of": 138,
+          "share": 0.058,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 16,
+          "of": 86,
+          "share": 0.186,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 5,
+          "of": 288,
+          "share": 0.0174,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 56,
+          "of": 198,
+          "share": 0.2828,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 3,
+            "of": 155,
+            "share": 0.0194,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 37,
+            "of": 125,
+            "share": 0.296,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 51,
+            "share": 0.1373,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 1,
+            "of": 57,
+            "share": 0.0175,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 15,
+            "of": 29,
+            "share": 0.5172,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "illustrator",
       "name": "Illustrator",
       "category": "Software",
@@ -371,16 +464,16 @@
         "GD"
       ],
       "overall": {
-        "count": 58,
+        "count": 59,
         "of": 486,
-        "share": 0.1193,
+        "share": 0.1214,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 38,
+          "count": 39,
           "of": 280,
-          "share": 0.1357,
+          "share": 0.1393,
           "smallSample": false
         },
         "GD": {
@@ -404,9 +497,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 57,
+          "count": 58,
           "of": 198,
-          "share": 0.2879,
+          "share": 0.2929,
           "smallSample": false
         }
       },
@@ -419,9 +512,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 37,
+            "count": 38,
             "of": 125,
-            "share": 0.296,
+            "share": 0.304,
             "smallSample": false
           }
         },
@@ -456,12 +549,12 @@
       }
     },
     {
-      "id": "prototyping",
-      "name": "Prototyping",
-      "category": "Making and craft",
+      "id": "photoshop",
+      "name": "Photoshop",
+      "category": "Software",
       "programs": [
         "ID",
-        "UX"
+        "GD"
       ],
       "overall": {
         "count": 58,
@@ -471,102 +564,9 @@
       },
       "byProgram": {
         "ID": {
-          "count": 38,
+          "count": 36,
           "of": 280,
-          "share": 0.1357,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 8,
-          "of": 138,
-          "share": 0.058,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 15,
-          "of": 86,
-          "share": 0.1744,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 5,
-          "of": 288,
-          "share": 0.0174,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 53,
-          "of": 198,
-          "share": 0.2677,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 3,
-            "of": 155,
-            "share": 0.0194,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 35,
-            "of": 125,
-            "share": 0.28,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 1,
-            "of": 87,
-            "share": 0.0115,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 7,
-            "of": 51,
-            "share": 0.1373,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 1,
-            "of": 57,
-            "share": 0.0175,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 14,
-            "of": 29,
-            "share": 0.4828,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "photoshop",
-      "name": "Photoshop",
-      "category": "Software",
-      "programs": [
-        "ID",
-        "GD"
-      ],
-      "overall": {
-        "count": 55,
-        "of": 486,
-        "share": 0.1132,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 33,
-          "of": 280,
-          "share": 0.1179,
+          "share": 0.1286,
           "smallSample": false
         },
         "GD": {
@@ -590,9 +590,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 54,
+          "count": 57,
           "of": 198,
-          "share": 0.2727,
+          "share": 0.2879,
           "smallSample": false
         }
       },
@@ -605,9 +605,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 33,
+            "count": 36,
             "of": 125,
-            "share": 0.264,
+            "share": 0.288,
             "smallSample": false
           }
         },
@@ -649,16 +649,16 @@
         "ID"
       ],
       "overall": {
-        "count": 54,
+        "count": 55,
         "of": 486,
-        "share": 0.1111,
+        "share": 0.1132,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 52,
+          "count": 53,
           "of": 280,
-          "share": 0.1857,
+          "share": 0.1893,
           "smallSample": false
         },
         "GD": {
@@ -682,9 +682,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 51,
+          "count": 52,
           "of": 198,
-          "share": 0.2576,
+          "share": 0.2626,
           "smallSample": false
         }
       },
@@ -697,9 +697,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 49,
+            "count": 50,
             "of": 125,
-            "share": 0.392,
+            "share": 0.4,
             "smallSample": false
           }
         },
@@ -833,16 +833,16 @@
         "ID"
       ],
       "overall": {
-        "count": 45,
+        "count": 46,
         "of": 486,
-        "share": 0.0926,
+        "share": 0.0947,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 42,
+          "count": 43,
           "of": 280,
-          "share": 0.15,
+          "share": 0.1536,
           "smallSample": false
         },
         "GD": {
@@ -866,9 +866,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 42,
+          "count": 43,
           "of": 198,
-          "share": 0.2121,
+          "share": 0.2172,
           "smallSample": false
         }
       },
@@ -881,9 +881,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 40,
+            "count": 41,
             "of": 125,
-            "share": 0.32,
+            "share": 0.328,
             "smallSample": false
           }
         },
@@ -927,16 +927,16 @@
         "UX"
       ],
       "overall": {
-        "count": 42,
+        "count": 45,
         "of": 486,
-        "share": 0.0864,
+        "share": 0.0926,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 29,
+          "count": 32,
           "of": 280,
-          "share": 0.1036,
+          "share": 0.1143,
           "smallSample": false
         },
         "GD": {
@@ -960,9 +960,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 40,
+          "count": 43,
           "of": 198,
-          "share": 0.202,
+          "share": 0.2172,
           "smallSample": false
         }
       },
@@ -975,9 +975,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 27,
+            "count": 30,
             "of": 125,
-            "share": 0.216,
+            "share": 0.24,
             "smallSample": false
           }
         },
@@ -1021,16 +1021,16 @@
         "UX"
       ],
       "overall": {
-        "count": 40,
+        "count": 45,
         "of": 486,
-        "share": 0.0823,
+        "share": 0.0926,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 25,
+          "count": 30,
           "of": 280,
-          "share": 0.0893,
+          "share": 0.1071,
           "smallSample": false
         },
         "GD": {
@@ -1054,9 +1054,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 39,
+          "count": 44,
           "of": 198,
-          "share": 0.197,
+          "share": 0.2222,
           "smallSample": false
         }
       },
@@ -1069,9 +1069,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 25,
+            "count": 30,
             "of": 125,
-            "share": 0.2,
+            "share": 0.24,
             "smallSample": false
           }
         },
@@ -1113,16 +1113,16 @@
         "ID"
       ],
       "overall": {
-        "count": 32,
+        "count": 33,
         "of": 486,
-        "share": 0.0658,
+        "share": 0.0679,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 32,
+          "count": 33,
           "of": 280,
-          "share": 0.1143,
+          "share": 0.1179,
           "smallSample": false
         },
         "GD": {
@@ -1146,9 +1146,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 25,
+          "count": 26,
           "of": 198,
-          "share": 0.1263,
+          "share": 0.1313,
           "smallSample": false
         }
       },
@@ -1161,9 +1161,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 25,
+            "count": 26,
             "of": 125,
-            "share": 0.2,
+            "share": 0.208,
             "smallSample": false
           }
         },
@@ -1270,6 +1270,98 @@
             "count": 0,
             "of": 51,
             "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "solidworks",
+      "name": "SolidWorks",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 32,
+        "of": 486,
+        "share": 0.0658,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 31,
+          "of": 280,
+          "share": 0.1107,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 1,
+          "of": 138,
+          "share": 0.0072,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 86,
+          "share": 0.0116,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 2,
+          "of": 288,
+          "share": 0.0069,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 30,
+          "of": 198,
+          "share": 0.1515,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 2,
+            "of": 155,
+            "share": 0.0129,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 29,
+            "of": 125,
+            "share": 0.232,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
             "smallSample": false
           }
         },
@@ -1475,11 +1567,12 @@
       }
     },
     {
-      "id": "solidworks",
-      "name": "SolidWorks",
-      "category": "Software",
+      "id": "trend-research",
+      "name": "Trend research",
+      "category": "Research and strategy",
       "programs": [
-        "ID"
+        "ID",
+        "GD"
       ],
       "overall": {
         "count": 31,
@@ -1489,50 +1582,50 @@
       },
       "byProgram": {
         "ID": {
-          "count": 30,
+          "count": 29,
           "of": 280,
-          "share": 0.1071,
+          "share": 0.1036,
           "smallSample": false
         },
         "GD": {
-          "count": 1,
+          "count": 3,
           "of": 138,
-          "share": 0.0072,
+          "share": 0.0217,
           "smallSample": false
         },
         "UX": {
-          "count": 1,
+          "count": 0,
           "of": 86,
-          "share": 0.0116,
+          "share": 0.0,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 2,
+          "count": 0,
           "of": 288,
-          "share": 0.0069,
+          "share": 0.0,
           "smallSample": false
         },
         "2026-11": {
-          "count": 29,
+          "count": 31,
           "of": 198,
-          "share": 0.1465,
+          "share": 0.1566,
           "smallSample": false
         }
       },
       "byProgramMonth": {
         "ID": {
           "2026-10": {
-            "count": 2,
+            "count": 0,
             "of": 155,
-            "share": 0.0129,
+            "share": 0.0,
             "smallSample": false
           },
           "2026-11": {
-            "count": 28,
+            "count": 29,
             "of": 125,
-            "share": 0.224,
+            "share": 0.232,
             "smallSample": false
           }
         },
@@ -1544,9 +1637,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 1,
+            "count": 3,
             "of": 51,
-            "share": 0.0196,
+            "share": 0.0588,
             "smallSample": false
           }
         },
@@ -1558,9 +1651,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 1,
+            "count": 0,
             "of": 29,
-            "share": 0.0345,
+            "share": 0.0,
             "smallSample": false
           }
         }
@@ -1660,6 +1753,98 @@
       }
     },
     {
+      "id": "keyshot",
+      "name": "KeyShot",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 29,
+        "of": 486,
+        "share": 0.0597,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 28,
+          "of": 280,
+          "share": 0.1,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 86,
+          "share": 0.0116,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 1,
+          "of": 288,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 28,
+          "of": 198,
+          "share": 0.1414,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 1,
+            "of": 155,
+            "share": 0.0065,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 27,
+            "of": 125,
+            "share": 0.216,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "print-production",
       "name": "Print production",
       "category": "Engineering and production",
@@ -1752,191 +1937,6 @@
       }
     },
     {
-      "id": "trend-research",
-      "name": "Trend research",
-      "category": "Research and strategy",
-      "programs": [
-        "ID",
-        "GD"
-      ],
-      "overall": {
-        "count": 29,
-        "of": 486,
-        "share": 0.0597,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 27,
-          "of": 280,
-          "share": 0.0964,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 3,
-          "of": 138,
-          "share": 0.0217,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 0,
-          "of": 288,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 29,
-          "of": 198,
-          "share": 0.1465,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 27,
-            "of": 125,
-            "share": 0.216,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 3,
-            "of": 51,
-            "share": 0.0588,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
-            "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "keyshot",
-      "name": "KeyShot",
-      "category": "Software",
-      "programs": [
-        "ID"
-      ],
-      "overall": {
-        "count": 28,
-        "of": 486,
-        "share": 0.0576,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 27,
-          "of": 280,
-          "share": 0.0964,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 1,
-          "of": 86,
-          "share": 0.0116,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 1,
-          "of": 288,
-          "share": 0.0035,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 27,
-          "of": 198,
-          "share": 0.1364,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 1,
-            "of": 155,
-            "share": 0.0065,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 26,
-            "of": 125,
-            "share": 0.208,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 1,
-            "of": 29,
-            "share": 0.0345,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
       "id": "indesign",
       "name": "InDesign",
       "category": "Software",
@@ -1944,16 +1944,16 @@
         "GD"
       ],
       "overall": {
-        "count": 24,
+        "count": 26,
         "of": 486,
-        "share": 0.0494,
+        "share": 0.0535,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 7,
+          "count": 9,
           "of": 280,
-          "share": 0.025,
+          "share": 0.0321,
           "smallSample": false
         },
         "GD": {
@@ -1977,9 +1977,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 24,
+          "count": 26,
           "of": 198,
-          "share": 0.1212,
+          "share": 0.1313,
           "smallSample": false
         }
       },
@@ -1992,9 +1992,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 7,
+            "count": 9,
             "of": 125,
-            "share": 0.056,
+            "share": 0.072,
             "smallSample": false
           }
         },
@@ -2313,9 +2313,9 @@
         "UX"
       ],
       "overall": {
-        "count": 15,
+        "count": 16,
         "of": 486,
-        "share": 0.0309,
+        "share": 0.0329,
         "smallSample": false
       },
       "byProgram": {
@@ -2332,9 +2332,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 6,
+          "count": 7,
           "of": 86,
-          "share": 0.0698,
+          "share": 0.0814,
           "smallSample": false
         }
       },
@@ -2346,9 +2346,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 11,
+          "count": 12,
           "of": 198,
-          "share": 0.0556,
+          "share": 0.0606,
           "smallSample": false
         }
       },
@@ -2389,9 +2389,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 5,
+            "count": 6,
             "of": 29,
-            "share": 0.1724,
+            "share": 0.2069,
             "smallSample": false
           }
         }
@@ -2563,6 +2563,192 @@
             "count": 8,
             "of": 51,
             "share": 0.1569,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "collaboration",
+      "name": "Collaboration/cross-functional",
+      "category": "Business and communication",
+      "programs": [
+        "ID",
+        "GD",
+        "UX"
+      ],
+      "overall": {
+        "count": 13,
+        "of": 486,
+        "share": 0.0267,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 11,
+          "of": 280,
+          "share": 0.0393,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 1,
+          "of": 138,
+          "share": 0.0072,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 86,
+          "share": 0.0116,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 13,
+          "of": 198,
+          "share": 0.0657,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 11,
+            "of": 125,
+            "share": 0.088,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "model-making",
+      "name": "Model making",
+      "category": "Making and craft",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 12,
+        "of": 486,
+        "share": 0.0247,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 12,
+          "of": 280,
+          "share": 0.0429,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 86,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 3,
+          "of": 288,
+          "share": 0.0104,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 9,
+          "of": 198,
+          "share": 0.0455,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 3,
+            "of": 155,
+            "share": 0.0194,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 9,
+            "of": 125,
+            "share": 0.072,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
             "smallSample": false
           }
         },
@@ -2951,23 +3137,23 @@
       }
     },
     {
-      "id": "model-making",
-      "name": "Model making",
-      "category": "Making and craft",
+      "id": "dfm",
+      "name": "Design for manufacturing (DFM)",
+      "category": "Engineering and production",
       "programs": [
         "ID"
       ],
       "overall": {
-        "count": 10,
+        "count": 9,
         "of": 486,
-        "share": 0.0206,
+        "share": 0.0185,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 10,
+          "count": 9,
           "of": 280,
-          "share": 0.0357,
+          "share": 0.0321,
           "smallSample": false
         },
         "GD": {
@@ -2985,30 +3171,30 @@
       },
       "byMonth": {
         "2026-10": {
-          "count": 3,
+          "count": 0,
           "of": 288,
-          "share": 0.0104,
+          "share": 0.0,
           "smallSample": false
         },
         "2026-11": {
-          "count": 7,
+          "count": 9,
           "of": 198,
-          "share": 0.0354,
+          "share": 0.0455,
           "smallSample": false
         }
       },
       "byProgramMonth": {
         "ID": {
           "2026-10": {
-            "count": 3,
+            "count": 0,
             "of": 155,
-            "share": 0.0194,
+            "share": 0.0,
             "smallSample": false
           },
           "2026-11": {
-            "count": 7,
+            "count": 9,
             "of": 125,
-            "share": 0.056,
+            "share": 0.072,
             "smallSample": false
           }
         },
@@ -3023,6 +3209,100 @@
             "count": 0,
             "of": 51,
             "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "microsoft-office",
+      "name": "Microsoft Office/PowerPoint",
+      "category": "Software",
+      "programs": [
+        "ID",
+        "GD",
+        "UX"
+      ],
+      "overall": {
+        "count": 9,
+        "of": 486,
+        "share": 0.0185,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 6,
+          "of": 280,
+          "share": 0.0214,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 3,
+          "of": 138,
+          "share": 0.0217,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 86,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 9,
+          "of": 198,
+          "share": 0.0455,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 6,
+            "of": 125,
+            "share": 0.048,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 51,
+            "share": 0.0588,
             "smallSample": false
           }
         },
@@ -3135,6 +3415,286 @@
       }
     },
     {
+      "id": "client-communication",
+      "name": "Client communication",
+      "category": "Business and communication",
+      "programs": [
+        "ID",
+        "GD",
+        "UX"
+      ],
+      "overall": {
+        "count": 8,
+        "of": 486,
+        "share": 0.0165,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 4,
+          "of": 280,
+          "share": 0.0143,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 3,
+          "of": 138,
+          "share": 0.0217,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 86,
+          "share": 0.0116,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 1,
+          "of": 288,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 7,
+          "of": 198,
+          "share": 0.0354,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 4,
+            "of": 125,
+            "share": 0.032,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 51,
+            "share": 0.0392,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "materials-knowledge",
+      "name": "Materials knowledge",
+      "category": "Engineering and production",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 8,
+        "of": 486,
+        "share": 0.0165,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 8,
+          "of": 280,
+          "share": 0.0286,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 86,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 8,
+          "of": 198,
+          "share": 0.0404,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 8,
+            "of": 125,
+            "share": 0.064,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "storytelling",
+      "name": "Storytelling",
+      "category": "Business and communication",
+      "programs": [
+        "ID",
+        "GD",
+        "UX"
+      ],
+      "overall": {
+        "count": 8,
+        "of": 486,
+        "share": 0.0165,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 5,
+          "of": 280,
+          "share": 0.0179,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 4,
+          "of": 138,
+          "share": 0.029,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 86,
+          "share": 0.0116,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 1,
+          "of": 288,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 7,
+          "of": 198,
+          "share": 0.0354,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 5,
+            "of": 125,
+            "share": 0.04,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 51,
+            "share": 0.0588,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "video-editing",
       "name": "Video editing",
       "category": "Making and craft",
@@ -3227,103 +3787,9 @@
       }
     },
     {
-      "id": "client-communication",
-      "name": "Client communication",
-      "category": "Business and communication",
-      "programs": [
-        "ID",
-        "GD",
-        "UX"
-      ],
-      "overall": {
-        "count": 7,
-        "of": 486,
-        "share": 0.0144,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 3,
-          "of": 280,
-          "share": 0.0107,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 3,
-          "of": 138,
-          "share": 0.0217,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 1,
-          "of": 86,
-          "share": 0.0116,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 1,
-          "of": 288,
-          "share": 0.0035,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 6,
-          "of": 198,
-          "share": 0.0303,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 3,
-            "of": 125,
-            "share": 0.024,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 1,
-            "of": 87,
-            "share": 0.0115,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 2,
-            "of": 51,
-            "share": 0.0392,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 1,
-            "of": 29,
-            "share": 0.0345,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "dfm",
-      "name": "Design for manufacturing (DFM)",
-      "category": "Engineering and production",
+      "id": "3d-printing",
+      "name": "3D printing",
+      "category": "Making and craft",
       "programs": [
         "ID"
       ],
@@ -3355,30 +3821,30 @@
       },
       "byMonth": {
         "2026-10": {
-          "count": 0,
+          "count": 2,
           "of": 288,
-          "share": 0.0,
+          "share": 0.0069,
           "smallSample": false
         },
         "2026-11": {
-          "count": 7,
+          "count": 5,
           "of": 198,
-          "share": 0.0354,
+          "share": 0.0253,
           "smallSample": false
         }
       },
       "byProgramMonth": {
         "ID": {
           "2026-10": {
-            "count": 0,
+            "count": 2,
             "of": 155,
-            "share": 0.0,
+            "share": 0.0129,
             "smallSample": false
           },
           "2026-11": {
-            "count": 7,
+            "count": 5,
             "of": 125,
-            "share": 0.056,
+            "share": 0.04,
             "smallSample": false
           }
         },
@@ -3505,192 +3971,6 @@
       }
     },
     {
-      "id": "3d-printing",
-      "name": "3D printing",
-      "category": "Making and craft",
-      "programs": [
-        "ID"
-      ],
-      "overall": {
-        "count": 6,
-        "of": 486,
-        "share": 0.0123,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 6,
-          "of": 280,
-          "share": 0.0214,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 2,
-          "of": 288,
-          "share": 0.0069,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 4,
-          "of": 198,
-          "share": 0.0202,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 2,
-            "of": 155,
-            "share": 0.0129,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 4,
-            "of": 125,
-            "share": 0.032,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
-            "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "microsoft-office",
-      "name": "Microsoft Office/PowerPoint",
-      "category": "Software",
-      "programs": [
-        "ID",
-        "GD",
-        "UX"
-      ],
-      "overall": {
-        "count": 6,
-        "of": 486,
-        "share": 0.0123,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 3,
-          "of": 280,
-          "share": 0.0107,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 3,
-          "of": 138,
-          "share": 0.0217,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 0,
-          "of": 288,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 6,
-          "of": 198,
-          "share": 0.0303,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 3,
-            "of": 125,
-            "share": 0.024,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 3,
-            "of": 51,
-            "share": 0.0588,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
-            "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
       "id": "autocad",
       "name": "AutoCAD",
       "category": "Software",
@@ -3777,286 +4057,6 @@
             "count": 0,
             "of": 29,
             "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "collaboration",
-      "name": "Collaboration/cross-functional",
-      "category": "Business and communication",
-      "programs": [
-        "ID",
-        "GD",
-        "UX"
-      ],
-      "overall": {
-        "count": 5,
-        "of": 486,
-        "share": 0.0103,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 5,
-          "of": 280,
-          "share": 0.0179,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 0,
-          "of": 288,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 5,
-          "of": 198,
-          "share": 0.0253,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 5,
-            "of": 125,
-            "share": 0.04,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
-            "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "materials-knowledge",
-      "name": "Materials knowledge",
-      "category": "Engineering and production",
-      "programs": [
-        "ID"
-      ],
-      "overall": {
-        "count": 5,
-        "of": 486,
-        "share": 0.0103,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 5,
-          "of": 280,
-          "share": 0.0179,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 0,
-          "of": 288,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 5,
-          "of": 198,
-          "share": 0.0253,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 5,
-            "of": 125,
-            "share": 0.04,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
-            "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "storytelling",
-      "name": "Storytelling",
-      "category": "Business and communication",
-      "programs": [
-        "ID",
-        "GD",
-        "UX"
-      ],
-      "overall": {
-        "count": 5,
-        "of": 486,
-        "share": 0.0103,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 3,
-          "of": 280,
-          "share": 0.0107,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 3,
-          "of": 138,
-          "share": 0.0217,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 1,
-          "of": 86,
-          "share": 0.0116,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 1,
-          "of": 288,
-          "share": 0.0035,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 4,
-          "of": 198,
-          "share": 0.0202,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 3,
-            "of": 125,
-            "share": 0.024,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 1,
-            "of": 87,
-            "share": 0.0115,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 2,
-            "of": 51,
-            "share": 0.0392,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 1,
-            "of": 29,
-            "share": 0.0345,
             "smallSample": false
           }
         }
@@ -4425,6 +4425,98 @@
             "count": 0,
             "of": 29,
             "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "adobe-xd",
+      "name": "Adobe XD",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 3,
+        "of": 486,
+        "share": 0.0062,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 280,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 3,
+          "of": 86,
+          "share": 0.0349,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 3,
+          "of": 198,
+          "share": 0.0152,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 29,
+            "share": 0.1034,
             "smallSample": false
           }
         }
@@ -4965,98 +5057,6 @@
             "count": 1,
             "of": 51,
             "share": 0.0196,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 2,
-            "of": 29,
-            "share": 0.069,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "adobe-xd",
-      "name": "Adobe XD",
-      "category": "Software",
-      "programs": [
-        "UX"
-      ],
-      "overall": {
-        "count": 2,
-        "of": 486,
-        "share": 0.0041,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 0,
-          "of": 280,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 2,
-          "of": 86,
-          "share": 0.0233,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 0,
-          "of": 288,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 2,
-          "of": 198,
-          "share": 0.0101,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 125,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
             "smallSample": false
           }
         },
@@ -5623,6 +5623,98 @@
             "count": 0,
             "of": 29,
             "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "sketch-app",
+      "name": "Sketch (app)",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 2,
+        "of": 486,
+        "share": 0.0041,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 280,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 2,
+          "of": 86,
+          "share": 0.0233,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 2,
+          "of": 198,
+          "share": 0.0101,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 29,
+            "share": 0.069,
             "smallSample": false
           }
         }
@@ -6277,12 +6369,11 @@
       }
     },
     {
-      "id": "project-management",
-      "name": "Project management",
-      "category": "Business and communication",
+      "id": "mural",
+      "name": "Mural",
+      "category": "Software",
       "programs": [
         "ID",
-        "GD",
         "UX"
       ],
       "overall": {
@@ -6371,10 +6462,12 @@
       }
     },
     {
-      "id": "sketch-app",
-      "name": "Sketch (app)",
-      "category": "Software",
+      "id": "project-management",
+      "name": "Project management",
+      "category": "Business and communication",
       "programs": [
+        "ID",
+        "GD",
         "UX"
       ],
       "overall": {
@@ -6385,9 +6478,9 @@
       },
       "byProgram": {
         "ID": {
-          "count": 0,
+          "count": 1,
           "of": 280,
-          "share": 0.0,
+          "share": 0.0036,
           "smallSample": false
         },
         "GD": {
@@ -6397,9 +6490,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 1,
+          "count": 0,
           "of": 86,
-          "share": 0.0116,
+          "share": 0.0,
           "smallSample": false
         }
       },
@@ -6426,9 +6519,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 0,
+            "count": 1,
             "of": 125,
-            "share": 0.0,
+            "share": 0.008,
             "smallSample": false
           }
         },
@@ -6454,9 +6547,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 1,
+            "count": 0,
             "of": 29,
-            "share": 0.0345,
+            "share": 0.0,
             "smallSample": false
           }
         }
@@ -7021,18 +7114,18 @@
   "categories": [
     {
       "name": "Software",
-      "skills": 37,
+      "skills": 38,
       "overall": {
-        "count": 136,
+        "count": 137,
         "of": 486,
-        "share": 0.2798,
+        "share": 0.2819,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 86,
+          "count": 87,
           "of": 280,
-          "share": 0.3071,
+          "share": 0.3107,
           "smallSample": false
         },
         "GD": {
@@ -7056,9 +7149,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 125,
+          "count": 126,
           "of": 198,
-          "share": 0.6313,
+          "share": 0.6364,
           "smallSample": false
         }
       }
@@ -7067,16 +7160,16 @@
       "name": "Making and craft",
       "skills": 15,
       "overall": {
-        "count": 195,
+        "count": 197,
         "of": 486,
-        "share": 0.4012,
+        "share": 0.4053,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 124,
+          "count": 125,
           "of": 280,
-          "share": 0.4429,
+          "share": 0.4464,
           "smallSample": false
         },
         "GD": {
@@ -7086,9 +7179,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 17,
+          "count": 18,
           "of": 86,
-          "share": 0.1977,
+          "share": 0.2093,
           "smallSample": false
         }
       },
@@ -7100,9 +7193,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 144,
+          "count": 146,
           "of": 198,
-          "share": 0.7273,
+          "share": 0.7374,
           "smallSample": false
         }
       }
@@ -7111,16 +7204,16 @@
       "name": "Research and strategy",
       "skills": 8,
       "overall": {
-        "count": 85,
+        "count": 87,
         "of": 486,
-        "share": 0.1749,
+        "share": 0.179,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 63,
+          "count": 65,
           "of": 280,
-          "share": 0.225,
+          "share": 0.2321,
           "smallSample": false
         },
         "GD": {
@@ -7144,9 +7237,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 79,
+          "count": 81,
           "of": 198,
-          "share": 0.399,
+          "share": 0.4091,
           "smallSample": false
         }
       }
@@ -7155,28 +7248,28 @@
       "name": "Business and communication",
       "skills": 6,
       "overall": {
-        "count": 80,
+        "count": 89,
         "of": 486,
-        "share": 0.1646,
+        "share": 0.1831,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 31,
+          "count": 38,
           "of": 280,
-          "share": 0.1107,
+          "share": 0.1357,
           "smallSample": false
         },
         "GD": {
-          "count": 43,
+          "count": 44,
           "of": 138,
-          "share": 0.3116,
+          "share": 0.3188,
           "smallSample": false
         },
         "UX": {
-          "count": 8,
+          "count": 9,
           "of": 86,
-          "share": 0.093,
+          "share": 0.1047,
           "smallSample": false
         }
       },
@@ -7188,9 +7281,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 54,
+          "count": 63,
           "of": 198,
-          "share": 0.2727,
+          "share": 0.3182,
           "smallSample": false
         }
       }
@@ -7199,16 +7292,16 @@
       "name": "Engineering and production",
       "skills": 7,
       "overall": {
-        "count": 57,
+        "count": 60,
         "of": 486,
-        "share": 0.1173,
+        "share": 0.1235,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 28,
+          "count": 31,
           "of": 280,
-          "share": 0.1,
+          "share": 0.1107,
           "smallSample": false
         },
         "GD": {
@@ -7232,15 +7325,23 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 50,
+          "count": 53,
           "of": 198,
-          "share": 0.2525,
+          "share": 0.2677,
           "smallSample": false
         }
       }
     }
   ],
-  "proposedSkills": [],
+  "proposedSkills": [
+    {
+      "name": "FlexPLM",
+      "count": 1,
+      "postings": [
+        "ll-bean-associate-designer-hardgoods"
+      ]
+    }
+  ],
   "noSkillMatched": [
     "3m-undergrad-id-intern-2027",
     "3m-ux-ui-design-intern-sibg-2027",
@@ -7289,7 +7390,6 @@
     "david-yurman-womens-design-projects-intern",
     "deckel-moneypenny-exhibit-design-intern",
     "deeplocal-design-intern-winter-spring-2027",
-    "design-central-product-industrial-designer",
     "dicks-sporting-goods-product-design-ux-intern-summer-2027",
     "dimensional-innovations-design-intern-summer-2027",
     "disney-consumer-products-product-design-toys-intern-spring-2027",
@@ -7574,11 +7674,11 @@
       "count": 1
     },
     {
-      "term": "Mold-Tech",
+      "term": "Mechanical",
       "count": 1
     },
     {
-      "term": "Mural",
+      "term": "Mold-Tech",
       "count": 1
     },
     {

@@ -521,6 +521,14 @@
       "category": "Engineering and production",
       "programs": ["UX"],
       "match": ["accessibility", "wcag"]
+    },
+    {
+      "id": "mural",
+      "name": "Mural",
+      "category": "Software",
+      "programs": ["ID", "UX"],
+      "match": [],
+      "matchCase": ["Mural"]
     }
   ]
 }
