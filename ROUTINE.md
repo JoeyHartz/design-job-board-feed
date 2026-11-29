@@ -10,7 +10,7 @@ Pull `main`. Run these and keep the output; don't open all the files:
 
 - `python3 scripts/list_index.py`: every posting's id, status, programs, company, title, term, deadline, lastVerified and URL, and every watchlist entry. Use it to avoid duplicates.
 - `python3 scripts/list_index.py searches`: the 12 search entries to check today (step 2).
-- `python3 scripts/list_index.py recheck`: the open postings due for a re-check today (step 6). The "fill in" column says which of them still lack written-up requirements or skill tags.
+- `python3 scripts/list_index.py recheck`: the open postings due for a re-check today (step 6), longest since the last attempt first. The "fill in" column says which of them still lack written-up requirements or skill tags.
 - `python3 scripts/list_index.py skills`: the skill ids (with name and category) from `config/skills.json`. These are the only ids allowed in a posting's `skills` list (steps 5 and 6).
 - Read `reports/candidates.md` (step 2) and `reports/links.md` (step 6). The **Daily maintenance** GitHub Action writes both each morning before this run, without Claude. Check the date at the top of each; if it isn't today, the Action didn't run, so fall back to running `fetch_jobs.py` yourself in step 2 and skip the link list in step 6.
 - Note the date of your last run: the newest `logs/YYYY/MM/*_collection.md`.
@@ -78,7 +78,7 @@ Apply the rules below to postings with status "open" and to postings still "pend
   - Still open (the page shows the job and an apply option, with no closed notice): set `lastVerified` to today. Change nothing else unless details changed, except for the fill-in below.
   - **Fill in requirements and skills.** When a still-open posting's "fill in" column lists `requirements` or `skills`, ask for the posting's requirements in the same WebFetch and add what is missing, by the rules in step 5: `facts.requirements` if it is blank, and the `skills` list (with `newSkills`, if any) if the posting has none. Only add what is missing: never rewrite requirements or a `skills` list that is already there, and leave every other field alone. Set `lastUpdated` to today. If the page doesn't show the requirements (a summary page, a login wall), leave both as they are so the posting comes up again on its next re-check. Do the same for a posting you confirm open from the link check. Don't fill in closed, hidden or LinkedIn postings.
   - Gone (closed or "no longer accepting" notice, removed, redirected to a general careers page or search, or a 404): close it as above with `closedReason` "no longer listed (re-checked <today>)".
-  - The fetch failed or the page can't be read (timeout, blocked, login wall): change nothing. Don't close a posting just because the page wouldn't load.
+  - The fetch failed or the page can't be read (timeout, blocked, login wall): set `lastCheckFailed` to today and change nothing else. Leave `lastVerified`, `lastUpdated` and `status` as they are, and don't close a posting just because the page wouldn't load. `lastCheckFailed` only moves the posting to the back of the re-check queue, so tomorrow's list has other postings in its place.
   - Record each one in `verified` in `run/pending.json` with `result` "open", "closed" or "failed", plus a short `note` (or the exact `error` for a failure).
 - Never change a posting whose status is "hidden".
 - Never add, delete or rename watchlist entries, and never change their status.

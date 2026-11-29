@@ -839,6 +839,8 @@ class Build:
                 mismatch.append(f"{v.get('id')} (no such posting)")
             elif res == "open" and d.get("lastVerified") != today:
                 mismatch.append(f"{v.get('id')} (open but lastVerified not today)")
+            elif res == "failed" and d.get("lastCheckFailed") != today:
+                mismatch.append(f"{v.get('id')} (failed but lastCheckFailed not today)")
             elif res == "closed" and d.get("status") != "closed":
                 mismatch.append(f"{v.get('id')} (reported closed but status is {d.get('status')})")
         rows.append(("Re-check results match the files", not mismatch, "; ".join(mismatch) or "all match"))
@@ -878,7 +880,7 @@ class Build:
             if old.get("lastVerified") != d.get("lastVerified"):
                 self.reverified.append(rec)
             for f in sorted(set(old) | set(d)):
-                if f in ("statusHistory", "lastVerified"):
+                if f in ("statusHistory", "lastVerified", "lastCheckFailed"):
                     continue
                 a, c = old.get(f, ""), d.get(f, "")
                 if a != c:
