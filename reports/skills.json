@@ -3,29 +3,29 @@
   "taxonomyVersion": 1,
   "smallSampleBelow": 20,
   "postings": {
-    "counted": 486,
+    "counted": 492,
     "byProgram": {
-      "ID": 280,
+      "ID": 283,
       "GD": 138,
-      "UX": 86
+      "UX": 89
     },
     "byMonth": {
       "2026-10": 288,
-      "2026-11": 198
+      "2026-11": 204
     }
   },
   "coverage": {
     "overall": {
-      "count": 140,
-      "of": 486,
-      "share": 0.2881,
+      "count": 146,
+      "of": 492,
+      "share": 0.2967,
       "smallSample": false
     },
     "byProgram": {
       "ID": {
-        "count": 96,
-        "of": 280,
-        "share": 0.3429,
+        "count": 99,
+        "of": 283,
+        "share": 0.3498,
         "smallSample": false
       },
       "GD": {
@@ -35,9 +35,9 @@
         "smallSample": false
       },
       "UX": {
-        "count": 17,
-        "of": 86,
-        "share": 0.1977,
+        "count": 20,
+        "of": 89,
+        "share": 0.2247,
         "smallSample": false
       }
     },
@@ -49,25 +49,25 @@
         "smallSample": false
       },
       "2026-11": {
-        "count": 140,
-        "of": 198,
-        "share": 0.7071,
+        "count": 146,
+        "of": 204,
+        "share": 0.7157,
         "smallSample": false
       }
     }
   },
   "withAnySkill": {
     "overall": {
-      "count": 250,
-      "of": 486,
-      "share": 0.5144,
+      "count": 256,
+      "of": 492,
+      "share": 0.5203,
       "smallSample": false
     },
     "byProgram": {
       "ID": {
-        "count": 139,
-        "of": 280,
-        "share": 0.4964,
+        "count": 142,
+        "of": 283,
+        "share": 0.5018,
         "smallSample": false
       },
       "GD": {
@@ -77,9 +77,9 @@
         "smallSample": false
       },
       "UX": {
-        "count": 29,
-        "of": 86,
-        "share": 0.3372,
+        "count": 32,
+        "of": 89,
+        "share": 0.3596,
         "smallSample": false
       }
     },
@@ -91,9 +91,9 @@
         "smallSample": false
       },
       "2026-11": {
-        "count": 169,
-        "of": 198,
-        "share": 0.8535,
+        "count": 175,
+        "of": 204,
+        "share": 0.8578,
         "smallSample": false
       }
     }
@@ -101,16 +101,16 @@
   "sources": {
     "skillTags": {
       "overall": {
-        "count": 10,
-        "of": 486,
-        "share": 0.0206,
+        "count": 16,
+        "of": 492,
+        "share": 0.0325,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 8,
-          "of": 280,
-          "share": 0.0286,
+          "count": 11,
+          "of": 283,
+          "share": 0.0389,
           "smallSample": false
         },
         "GD": {
@@ -120,9 +120,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 1,
-          "of": 86,
-          "share": 0.0116,
+          "count": 4,
+          "of": 89,
+          "share": 0.0449,
           "smallSample": false
         }
       },
@@ -134,25 +134,25 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 10,
-          "of": 198,
-          "share": 0.0505,
+          "count": 16,
+          "of": 204,
+          "share": 0.0784,
           "smallSample": false
         }
       }
     },
     "keywordMatch": {
       "overall": {
-        "count": 250,
-        "of": 486,
-        "share": 0.5144,
+        "count": 256,
+        "of": 492,
+        "share": 0.5203,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 139,
-          "of": 280,
-          "share": 0.4964,
+          "count": 142,
+          "of": 283,
+          "share": 0.5018,
           "smallSample": false
         },
         "GD": {
@@ -162,9 +162,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 29,
-          "of": 86,
-          "share": 0.3372,
+          "count": 32,
+          "of": 89,
+          "share": 0.3596,
           "smallSample": false
         }
       },
@@ -176,25 +176,25 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 169,
-          "of": 198,
-          "share": 0.8535,
+          "count": 175,
+          "of": 204,
+          "share": 0.8578,
           "smallSample": false
         }
       }
     },
     "both": {
       "overall": {
-        "count": 10,
-        "of": 486,
-        "share": 0.0206,
+        "count": 16,
+        "of": 492,
+        "share": 0.0325,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 8,
-          "of": 280,
-          "share": 0.0286,
+          "count": 11,
+          "of": 283,
+          "share": 0.0389,
           "smallSample": false
         },
         "GD": {
@@ -204,9 +204,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 1,
-          "of": 86,
-          "share": 0.0116,
+          "count": 4,
+          "of": 89,
+          "share": 0.0449,
           "smallSample": false
         }
       },
@@ -218,9 +218,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 10,
-          "of": 198,
-          "share": 0.0505,
+          "count": 16,
+          "of": 204,
+          "share": 0.0784,
           "smallSample": false
         }
       }
@@ -228,15 +228,15 @@
     "neither": {
       "overall": {
         "count": 236,
-        "of": 486,
-        "share": 0.4856,
+        "of": 492,
+        "share": 0.4797,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 141,
-          "of": 280,
-          "share": 0.5036,
+          "of": 283,
+          "share": 0.4982,
           "smallSample": false
         },
         "GD": {
@@ -247,8 +247,8 @@
         },
         "UX": {
           "count": 57,
-          "of": 86,
-          "share": 0.6628,
+          "of": 89,
+          "share": 0.6404,
           "smallSample": false
         }
       },
@@ -261,8 +261,8 @@
         },
         "2026-11": {
           "count": 29,
-          "of": 198,
-          "share": 0.1465,
+          "of": 204,
+          "share": 0.1422,
           "smallSample": false
         }
       }
@@ -278,16 +278,16 @@
         "ID"
       ],
       "overall": {
-        "count": 70,
-        "of": 486,
-        "share": 0.144,
+        "count": 72,
+        "of": 492,
+        "share": 0.1463,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 67,
-          "of": 280,
-          "share": 0.2393,
+          "count": 69,
+          "of": 283,
+          "share": 0.2438,
           "smallSample": false
         },
         "GD": {
@@ -298,8 +298,8 @@
         },
         "UX": {
           "count": 2,
-          "of": 86,
-          "share": 0.0233,
+          "of": 89,
+          "share": 0.0225,
           "smallSample": false
         }
       },
@@ -311,8 +311,8 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 66,
-          "of": 198,
+          "count": 68,
+          "of": 204,
           "share": 0.3333,
           "smallSample": false
         }
@@ -326,9 +326,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 63,
-            "of": 125,
-            "share": 0.504,
+            "count": 65,
+            "of": 128,
+            "share": 0.5078,
             "smallSample": false
           }
         },
@@ -355,8 +355,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 29,
-            "share": 0.069,
+            "of": 32,
+            "share": 0.0625,
             "smallSample": false
           }
         }
@@ -371,16 +371,16 @@
         "UX"
       ],
       "overall": {
-        "count": 61,
-        "of": 486,
-        "share": 0.1255,
+        "count": 66,
+        "of": 492,
+        "share": 0.1341,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 40,
-          "of": 280,
-          "share": 0.1429,
+          "count": 42,
+          "of": 283,
+          "share": 0.1484,
           "smallSample": false
         },
         "GD": {
@@ -390,9 +390,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 16,
-          "of": 86,
-          "share": 0.186,
+          "count": 19,
+          "of": 89,
+          "share": 0.2135,
           "smallSample": false
         }
       },
@@ -404,9 +404,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 56,
-          "of": 198,
-          "share": 0.2828,
+          "count": 61,
+          "of": 204,
+          "share": 0.299,
           "smallSample": false
         }
       },
@@ -419,9 +419,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 37,
-            "of": 125,
-            "share": 0.296,
+            "count": 39,
+            "of": 128,
+            "share": 0.3047,
             "smallSample": false
           }
         },
@@ -447,9 +447,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 15,
-            "of": 29,
-            "share": 0.5172,
+            "count": 18,
+            "of": 32,
+            "share": 0.5625,
             "smallSample": false
           }
         }
@@ -464,16 +464,16 @@
         "GD"
       ],
       "overall": {
-        "count": 59,
-        "of": 486,
-        "share": 0.1214,
+        "count": 60,
+        "of": 492,
+        "share": 0.122,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 39,
-          "of": 280,
-          "share": 0.1393,
+          "count": 40,
+          "of": 283,
+          "share": 0.1413,
           "smallSample": false
         },
         "GD": {
@@ -484,8 +484,8 @@
         },
         "UX": {
           "count": 2,
-          "of": 86,
-          "share": 0.0233,
+          "of": 89,
+          "share": 0.0225,
           "smallSample": false
         }
       },
@@ -497,9 +497,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 58,
-          "of": 198,
-          "share": 0.2929,
+          "count": 59,
+          "of": 204,
+          "share": 0.2892,
           "smallSample": false
         }
       },
@@ -512,9 +512,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 38,
-            "of": 125,
-            "share": 0.304,
+            "count": 39,
+            "of": 128,
+            "share": 0.3047,
             "smallSample": false
           }
         },
@@ -541,8 +541,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 29,
-            "share": 0.069,
+            "of": 32,
+            "share": 0.0625,
             "smallSample": false
           }
         }
@@ -557,16 +557,16 @@
         "GD"
       ],
       "overall": {
-        "count": 58,
-        "of": 486,
-        "share": 0.1193,
+        "count": 59,
+        "of": 492,
+        "share": 0.1199,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 36,
-          "of": 280,
-          "share": 0.1286,
+          "count": 37,
+          "of": 283,
+          "share": 0.1307,
           "smallSample": false
         },
         "GD": {
@@ -577,8 +577,8 @@
         },
         "UX": {
           "count": 2,
-          "of": 86,
-          "share": 0.0233,
+          "of": 89,
+          "share": 0.0225,
           "smallSample": false
         }
       },
@@ -590,9 +590,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 57,
-          "of": 198,
-          "share": 0.2879,
+          "count": 58,
+          "of": 204,
+          "share": 0.2843,
           "smallSample": false
         }
       },
@@ -605,9 +605,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 36,
-            "of": 125,
-            "share": 0.288,
+            "count": 37,
+            "of": 128,
+            "share": 0.2891,
             "smallSample": false
           }
         },
@@ -634,8 +634,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 29,
-            "share": 0.069,
+            "of": 32,
+            "share": 0.0625,
             "smallSample": false
           }
         }
@@ -649,16 +649,16 @@
         "ID"
       ],
       "overall": {
-        "count": 55,
-        "of": 486,
-        "share": 0.1132,
+        "count": 58,
+        "of": 492,
+        "share": 0.1179,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 53,
-          "of": 280,
-          "share": 0.1893,
+          "count": 56,
+          "of": 283,
+          "share": 0.1979,
           "smallSample": false
         },
         "GD": {
@@ -669,8 +669,8 @@
         },
         "UX": {
           "count": 1,
-          "of": 86,
-          "share": 0.0116,
+          "of": 89,
+          "share": 0.0112,
           "smallSample": false
         }
       },
@@ -682,9 +682,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 52,
-          "of": 198,
-          "share": 0.2626,
+          "count": 55,
+          "of": 204,
+          "share": 0.2696,
           "smallSample": false
         }
       },
@@ -697,9 +697,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 50,
-            "of": 125,
-            "share": 0.4,
+            "count": 53,
+            "of": 128,
+            "share": 0.4141,
             "smallSample": false
           }
         },
@@ -726,8 +726,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 29,
-            "share": 0.0345,
+            "of": 32,
+            "share": 0.0312,
             "smallSample": false
           }
         }
@@ -741,16 +741,16 @@
         "ID"
       ],
       "overall": {
-        "count": 47,
-        "of": 486,
-        "share": 0.0967,
+        "count": 51,
+        "of": 492,
+        "share": 0.1037,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 37,
-          "of": 280,
-          "share": 0.1321,
+          "count": 40,
+          "of": 283,
+          "share": 0.1413,
           "smallSample": false
         },
         "GD": {
@@ -760,9 +760,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 4,
-          "of": 86,
-          "share": 0.0465,
+          "count": 5,
+          "of": 89,
+          "share": 0.0562,
           "smallSample": false
         }
       },
@@ -774,9 +774,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 46,
-          "of": 198,
-          "share": 0.2323,
+          "count": 50,
+          "of": 204,
+          "share": 0.2451,
           "smallSample": false
         }
       },
@@ -789,9 +789,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 36,
-            "of": 125,
-            "share": 0.288,
+            "count": 39,
+            "of": 128,
+            "share": 0.3047,
             "smallSample": false
           }
         },
@@ -817,9 +817,103 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 4,
-            "of": 29,
-            "share": 0.1379,
+            "count": 5,
+            "of": 32,
+            "share": 0.1562,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "adobe-creative-cloud",
+      "name": "Adobe Creative Cloud (general)",
+      "category": "Software",
+      "programs": [
+        "ID",
+        "GD",
+        "UX"
+      ],
+      "overall": {
+        "count": 49,
+        "of": 492,
+        "share": 0.0996,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 33,
+          "of": 283,
+          "share": 0.1166,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 11,
+          "of": 138,
+          "share": 0.0797,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 8,
+          "of": 89,
+          "share": 0.0899,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 2,
+          "of": 288,
+          "share": 0.0069,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 47,
+          "of": 204,
+          "share": 0.2304,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 2,
+            "of": 155,
+            "share": 0.0129,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 31,
+            "of": 128,
+            "share": 0.2422,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 11,
+            "of": 51,
+            "share": 0.2157,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 8,
+            "of": 32,
+            "share": 0.25,
             "smallSample": false
           }
         }
@@ -833,16 +927,16 @@
         "ID"
       ],
       "overall": {
-        "count": 46,
-        "of": 486,
-        "share": 0.0947,
+        "count": 49,
+        "of": 492,
+        "share": 0.0996,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 43,
-          "of": 280,
-          "share": 0.1536,
+          "count": 46,
+          "of": 283,
+          "share": 0.1625,
           "smallSample": false
         },
         "GD": {
@@ -853,7 +947,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -866,9 +960,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 43,
-          "of": 198,
-          "share": 0.2172,
+          "count": 46,
+          "of": 204,
+          "share": 0.2255,
           "smallSample": false
         }
       },
@@ -881,9 +975,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 41,
-            "of": 125,
-            "share": 0.328,
+            "count": 44,
+            "of": 128,
+            "share": 0.3438,
             "smallSample": false
           }
         },
@@ -910,102 +1004,8 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "adobe-creative-cloud",
-      "name": "Adobe Creative Cloud (general)",
-      "category": "Software",
-      "programs": [
-        "ID",
-        "GD",
-        "UX"
-      ],
-      "overall": {
-        "count": 45,
-        "of": 486,
-        "share": 0.0926,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 32,
-          "of": 280,
-          "share": 0.1143,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 11,
-          "of": 138,
-          "share": 0.0797,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 5,
-          "of": 86,
-          "share": 0.0581,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 2,
-          "of": 288,
-          "share": 0.0069,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 43,
-          "of": 198,
-          "share": 0.2172,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 2,
-            "of": 155,
-            "share": 0.0129,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 30,
-            "of": 125,
-            "share": 0.24,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 11,
-            "of": 51,
-            "share": 0.2157,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 5,
-            "of": 29,
-            "share": 0.1724,
             "smallSample": false
           }
         }
@@ -1021,16 +1021,16 @@
         "UX"
       ],
       "overall": {
-        "count": 45,
-        "of": 486,
-        "share": 0.0926,
+        "count": 47,
+        "of": 492,
+        "share": 0.0955,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 30,
-          "of": 280,
-          "share": 0.1071,
+          "count": 31,
+          "of": 283,
+          "share": 0.1095,
           "smallSample": false
         },
         "GD": {
@@ -1040,9 +1040,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 3,
-          "of": 86,
-          "share": 0.0349,
+          "count": 4,
+          "of": 89,
+          "share": 0.0449,
           "smallSample": false
         }
       },
@@ -1054,9 +1054,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 44,
-          "of": 198,
-          "share": 0.2222,
+          "count": 46,
+          "of": 204,
+          "share": 0.2255,
           "smallSample": false
         }
       },
@@ -1069,9 +1069,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 30,
-            "of": 125,
-            "share": 0.24,
+            "count": 31,
+            "of": 128,
+            "share": 0.2422,
             "smallSample": false
           }
         },
@@ -1097,193 +1097,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 3,
-            "of": 29,
-            "share": 0.1034,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "color-cmf",
-      "name": "Color/CMF",
-      "category": "Making and craft",
-      "programs": [
-        "ID"
-      ],
-      "overall": {
-        "count": 33,
-        "of": 486,
-        "share": 0.0679,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 33,
-          "of": 280,
-          "share": 0.1179,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 1,
-          "of": 138,
-          "share": 0.0072,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 7,
-          "of": 288,
-          "share": 0.0243,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 26,
-          "of": 198,
-          "share": 0.1313,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 7,
-            "of": 155,
-            "share": 0.0452,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 26,
-            "of": 125,
-            "share": 0.208,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 1,
-            "of": 87,
-            "share": 0.0115,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
-            "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "rhino",
-      "name": "Rhino",
-      "category": "Software",
-      "programs": [
-        "ID"
-      ],
-      "overall": {
-        "count": 32,
-        "of": 486,
-        "share": 0.0658,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 31,
-          "of": 280,
-          "share": 0.1107,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 1,
-          "of": 86,
-          "share": 0.0116,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 2,
-          "of": 288,
-          "share": 0.0069,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 30,
-          "of": 198,
-          "share": 0.1515,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 2,
-            "of": 155,
-            "share": 0.0129,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 29,
-            "of": 125,
-            "share": 0.232,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 1,
-            "of": 29,
-            "share": 0.0345,
+            "count": 4,
+            "of": 32,
+            "share": 0.125,
             "smallSample": false
           }
         }
@@ -1297,16 +1113,16 @@
         "ID"
       ],
       "overall": {
-        "count": 32,
-        "of": 486,
-        "share": 0.0658,
+        "count": 35,
+        "of": 492,
+        "share": 0.0711,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 31,
-          "of": 280,
-          "share": 0.1107,
+          "count": 34,
+          "of": 283,
+          "share": 0.1201,
           "smallSample": false
         },
         "GD": {
@@ -1317,8 +1133,8 @@
         },
         "UX": {
           "count": 1,
-          "of": 86,
-          "share": 0.0116,
+          "of": 89,
+          "share": 0.0112,
           "smallSample": false
         }
       },
@@ -1330,9 +1146,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 30,
-          "of": 198,
-          "share": 0.1515,
+          "count": 33,
+          "of": 204,
+          "share": 0.1618,
           "smallSample": false
         }
       },
@@ -1345,9 +1161,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 29,
-            "of": 125,
-            "share": 0.232,
+            "count": 32,
+            "of": 128,
+            "share": 0.25,
             "smallSample": false
           }
         },
@@ -1374,8 +1190,470 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 29,
-            "share": 0.0345,
+            "of": 32,
+            "share": 0.0312,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "color-cmf",
+      "name": "Color/CMF",
+      "category": "Making and craft",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 34,
+        "of": 492,
+        "share": 0.0691,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 34,
+          "of": 283,
+          "share": 0.1201,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 1,
+          "of": 138,
+          "share": 0.0072,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 89,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 7,
+          "of": 288,
+          "share": 0.0243,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 27,
+          "of": 204,
+          "share": 0.1324,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 7,
+            "of": 155,
+            "share": 0.0452,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 27,
+            "of": 128,
+            "share": 0.2109,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 32,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "rhino",
+      "name": "Rhino",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 34,
+        "of": 492,
+        "share": 0.0691,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 33,
+          "of": 283,
+          "share": 0.1166,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 89,
+          "share": 0.0112,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 2,
+          "of": 288,
+          "share": 0.0069,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 32,
+          "of": 204,
+          "share": 0.1569,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 2,
+            "of": 155,
+            "share": 0.0129,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 31,
+            "of": 128,
+            "share": 0.2422,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 32,
+            "share": 0.0312,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "trend-research",
+      "name": "Trend research",
+      "category": "Research and strategy",
+      "programs": [
+        "ID",
+        "GD"
+      ],
+      "overall": {
+        "count": 33,
+        "of": 492,
+        "share": 0.0671,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 30,
+          "of": 283,
+          "share": 0.106,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 3,
+          "of": 138,
+          "share": 0.0217,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 89,
+          "share": 0.0112,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 33,
+          "of": 204,
+          "share": 0.1618,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 30,
+            "of": 128,
+            "share": 0.2344,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 51,
+            "share": 0.0588,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 32,
+            "share": 0.0312,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "category": "Software",
+      "programs": [
+        "GD",
+        "UX"
+      ],
+      "overall": {
+        "count": 32,
+        "of": 492,
+        "share": 0.065,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 5,
+          "of": 283,
+          "share": 0.0177,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 7,
+          "of": 138,
+          "share": 0.0507,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 24,
+          "of": 89,
+          "share": 0.2697,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 3,
+          "of": 288,
+          "share": 0.0104,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 29,
+          "of": 204,
+          "share": 0.1422,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 5,
+            "of": 128,
+            "share": 0.0391,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 51,
+            "share": 0.1373,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 3,
+            "of": 57,
+            "share": 0.0526,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 21,
+            "of": 32,
+            "share": 0.6562,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "keyshot",
+      "name": "KeyShot",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 31,
+        "of": 492,
+        "share": 0.063,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 30,
+          "of": 283,
+          "share": 0.106,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 89,
+          "share": 0.0112,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 1,
+          "of": 288,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 30,
+          "of": 204,
+          "share": 0.1471,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 1,
+            "of": 155,
+            "share": 0.0065,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 29,
+            "of": 128,
+            "share": 0.2266,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 32,
+            "share": 0.0312,
             "smallSample": false
           }
         }
@@ -1390,14 +1668,14 @@
       ],
       "overall": {
         "count": 31,
-        "of": 486,
-        "share": 0.0638,
+        "of": 492,
+        "share": 0.063,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -1409,8 +1687,8 @@
         },
         "UX": {
           "count": 4,
-          "of": 86,
-          "share": 0.0465,
+          "of": 89,
+          "share": 0.0449,
           "smallSample": false
         }
       },
@@ -1423,8 +1701,8 @@
         },
         "2026-11": {
           "count": 8,
-          "of": 198,
-          "share": 0.0404,
+          "of": 204,
+          "share": 0.0392,
           "smallSample": false
         }
       },
@@ -1438,7 +1716,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -1466,8 +1744,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 29,
-            "share": 0.0345,
+            "of": 32,
+            "share": 0.0312,
             "smallSample": false
           }
         }
@@ -1483,15 +1761,15 @@
       ],
       "overall": {
         "count": 31,
-        "of": 486,
-        "share": 0.0638,
+        "of": 492,
+        "share": 0.063,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 15,
-          "of": 280,
-          "share": 0.0536,
+          "of": 283,
+          "share": 0.053,
           "smallSample": false
         },
         "GD": {
@@ -1502,7 +1780,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -1516,8 +1794,8 @@
         },
         "2026-11": {
           "count": 17,
-          "of": 198,
-          "share": 0.0859,
+          "of": 204,
+          "share": 0.0833,
           "smallSample": false
         }
       },
@@ -1531,8 +1809,8 @@
           },
           "2026-11": {
             "count": 6,
-            "of": 125,
-            "share": 0.048,
+            "of": 128,
+            "share": 0.0469,
             "smallSample": false
           }
         },
@@ -1559,286 +1837,8 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "trend-research",
-      "name": "Trend research",
-      "category": "Research and strategy",
-      "programs": [
-        "ID",
-        "GD"
-      ],
-      "overall": {
-        "count": 31,
-        "of": 486,
-        "share": 0.0638,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 29,
-          "of": 280,
-          "share": 0.1036,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 3,
-          "of": 138,
-          "share": 0.0217,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 0,
-          "of": 288,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 31,
-          "of": 198,
-          "share": 0.1566,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 29,
-            "of": 125,
-            "share": 0.232,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 3,
-            "of": 51,
-            "share": 0.0588,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
-            "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "figma",
-      "name": "Figma",
-      "category": "Software",
-      "programs": [
-        "GD",
-        "UX"
-      ],
-      "overall": {
-        "count": 29,
-        "of": 486,
-        "share": 0.0597,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 5,
-          "of": 280,
-          "share": 0.0179,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 7,
-          "of": 138,
-          "share": 0.0507,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 21,
-          "of": 86,
-          "share": 0.2442,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 3,
-          "of": 288,
-          "share": 0.0104,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 26,
-          "of": 198,
-          "share": 0.1313,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 5,
-            "of": 125,
-            "share": 0.04,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 7,
-            "of": 51,
-            "share": 0.1373,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 3,
-            "of": 57,
-            "share": 0.0526,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 18,
-            "of": 29,
-            "share": 0.6207,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "keyshot",
-      "name": "KeyShot",
-      "category": "Software",
-      "programs": [
-        "ID"
-      ],
-      "overall": {
-        "count": 29,
-        "of": 486,
-        "share": 0.0597,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 28,
-          "of": 280,
-          "share": 0.1,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 1,
-          "of": 86,
-          "share": 0.0116,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 1,
-          "of": 288,
-          "share": 0.0035,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 28,
-          "of": 198,
-          "share": 0.1414,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 1,
-            "of": 155,
-            "share": 0.0065,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 27,
-            "of": 125,
-            "share": 0.216,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 1,
-            "of": 29,
-            "share": 0.0345,
             "smallSample": false
           }
         }
@@ -1853,15 +1853,15 @@
       ],
       "overall": {
         "count": 29,
-        "of": 486,
-        "share": 0.0597,
+        "of": 492,
+        "share": 0.0589,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 5,
-          "of": 280,
-          "share": 0.0179,
+          "of": 283,
+          "share": 0.0177,
           "smallSample": false
         },
         "GD": {
@@ -1872,7 +1872,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -1886,8 +1886,8 @@
         },
         "2026-11": {
           "count": 22,
-          "of": 198,
-          "share": 0.1111,
+          "of": 204,
+          "share": 0.1078,
           "smallSample": false
         }
       },
@@ -1901,8 +1901,8 @@
           },
           "2026-11": {
             "count": 5,
-            "of": 125,
-            "share": 0.04,
+            "of": 128,
+            "share": 0.0391,
             "smallSample": false
           }
         },
@@ -1929,7 +1929,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -1944,16 +1944,16 @@
         "GD"
       ],
       "overall": {
-        "count": 26,
-        "of": 486,
-        "share": 0.0535,
+        "count": 27,
+        "of": 492,
+        "share": 0.0549,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 9,
-          "of": 280,
-          "share": 0.0321,
+          "count": 10,
+          "of": 283,
+          "share": 0.0353,
           "smallSample": false
         },
         "GD": {
@@ -1964,8 +1964,8 @@
         },
         "UX": {
           "count": 2,
-          "of": 86,
-          "share": 0.0233,
+          "of": 89,
+          "share": 0.0225,
           "smallSample": false
         }
       },
@@ -1977,9 +1977,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 26,
-          "of": 198,
-          "share": 0.1313,
+          "count": 27,
+          "of": 204,
+          "share": 0.1324,
           "smallSample": false
         }
       },
@@ -1992,9 +1992,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 9,
-            "of": 125,
-            "share": 0.072,
+            "count": 10,
+            "of": 128,
+            "share": 0.0781,
             "smallSample": false
           }
         },
@@ -2021,8 +2021,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 29,
-            "share": 0.069,
+            "of": 32,
+            "share": 0.0625,
             "smallSample": false
           }
         }
@@ -2036,16 +2036,16 @@
         "GD"
       ],
       "overall": {
-        "count": 24,
-        "of": 486,
-        "share": 0.0494,
+        "count": 25,
+        "of": 492,
+        "share": 0.0508,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 6,
-          "of": 280,
-          "share": 0.0214,
+          "count": 7,
+          "of": 283,
+          "share": 0.0247,
           "smallSample": false
         },
         "GD": {
@@ -2056,8 +2056,8 @@
         },
         "UX": {
           "count": 5,
-          "of": 86,
-          "share": 0.0581,
+          "of": 89,
+          "share": 0.0562,
           "smallSample": false
         }
       },
@@ -2069,9 +2069,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 14,
-          "of": 198,
-          "share": 0.0707,
+          "count": 15,
+          "of": 204,
+          "share": 0.0735,
           "smallSample": false
         }
       },
@@ -2084,9 +2084,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 5,
-            "of": 125,
-            "share": 0.04,
+            "count": 6,
+            "of": 128,
+            "share": 0.0469,
             "smallSample": false
           }
         },
@@ -2113,8 +2113,193 @@
           },
           "2026-11": {
             "count": 4,
-            "of": 29,
-            "share": 0.1379,
+            "of": 32,
+            "share": 0.125,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "layout",
+      "name": "Layout",
+      "category": "Making and craft",
+      "programs": [
+        "GD"
+      ],
+      "overall": {
+        "count": 18,
+        "of": 492,
+        "share": 0.0366,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 2,
+          "of": 283,
+          "share": 0.0071,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 14,
+          "of": 138,
+          "share": 0.1014,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 2,
+          "of": 89,
+          "share": 0.0225,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 1,
+          "of": 288,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 17,
+          "of": 204,
+          "share": 0.0833,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 128,
+            "share": 0.0156,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 13,
+            "of": 51,
+            "share": 0.2549,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 32,
+            "share": 0.0625,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "user-research",
+      "name": "User research",
+      "category": "Research and strategy",
+      "programs": [
+        "ID",
+        "UX"
+      ],
+      "overall": {
+        "count": 18,
+        "of": 492,
+        "share": 0.0366,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 10,
+          "of": 283,
+          "share": 0.0353,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 8,
+          "of": 89,
+          "share": 0.0899,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 4,
+          "of": 288,
+          "share": 0.0139,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 14,
+          "of": 204,
+          "share": 0.0686,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 3,
+            "of": 155,
+            "share": 0.0194,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 128,
+            "share": 0.0547,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 1,
+            "of": 57,
+            "share": 0.0175,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 32,
+            "share": 0.2188,
             "smallSample": false
           }
         }
@@ -2129,15 +2314,15 @@
       ],
       "overall": {
         "count": 17,
-        "of": 486,
-        "share": 0.035,
+        "of": 492,
+        "share": 0.0346,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 16,
-          "of": 280,
-          "share": 0.0571,
+          "of": 283,
+          "share": 0.0565,
           "smallSample": false
         },
         "GD": {
@@ -2148,7 +2333,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -2162,8 +2347,8 @@
         },
         "2026-11": {
           "count": 17,
-          "of": 198,
-          "share": 0.0859,
+          "of": 204,
+          "share": 0.0833,
           "smallSample": false
         }
       },
@@ -2177,8 +2362,8 @@
           },
           "2026-11": {
             "count": 16,
-            "of": 125,
-            "share": 0.128,
+            "of": 128,
+            "share": 0.125,
             "smallSample": false
           }
         },
@@ -2205,193 +2390,8 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "layout",
-      "name": "Layout",
-      "category": "Making and craft",
-      "programs": [
-        "GD"
-      ],
-      "overall": {
-        "count": 16,
-        "of": 486,
-        "share": 0.0329,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 2,
-          "of": 280,
-          "share": 0.0071,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 14,
-          "of": 138,
-          "share": 0.1014,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 1,
-          "of": 288,
-          "share": 0.0035,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 15,
-          "of": 198,
-          "share": 0.0758,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 2,
-            "of": 125,
-            "share": 0.016,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 1,
-            "of": 87,
-            "share": 0.0115,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 13,
-            "of": 51,
-            "share": 0.2549,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
-            "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "user-research",
-      "name": "User research",
-      "category": "Research and strategy",
-      "programs": [
-        "ID",
-        "UX"
-      ],
-      "overall": {
-        "count": 16,
-        "of": 486,
-        "share": 0.0329,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 9,
-          "of": 280,
-          "share": 0.0321,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 7,
-          "of": 86,
-          "share": 0.0814,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 4,
-          "of": 288,
-          "share": 0.0139,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 12,
-          "of": 198,
-          "share": 0.0606,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 3,
-            "of": 155,
-            "share": 0.0194,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 6,
-            "of": 125,
-            "share": 0.048,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 1,
-            "of": 57,
-            "share": 0.0175,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 6,
-            "of": 29,
-            "share": 0.2069,
             "smallSample": false
           }
         }
@@ -2406,16 +2406,16 @@
         "GD"
       ],
       "overall": {
-        "count": 14,
-        "of": 486,
-        "share": 0.0288,
+        "count": 15,
+        "of": 492,
+        "share": 0.0305,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 12,
-          "of": 280,
-          "share": 0.0429,
+          "count": 13,
+          "of": 283,
+          "share": 0.0459,
           "smallSample": false
         },
         "GD": {
@@ -2426,7 +2426,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -2439,9 +2439,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 14,
-          "of": 198,
-          "share": 0.0707,
+          "count": 15,
+          "of": 204,
+          "share": 0.0735,
           "smallSample": false
         }
       },
@@ -2454,9 +2454,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 12,
-            "of": 125,
-            "share": 0.096,
+            "count": 13,
+            "of": 128,
+            "share": 0.1016,
             "smallSample": false
           }
         },
@@ -2483,8 +2483,102 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "collaboration",
+      "name": "Collaboration/cross-functional",
+      "category": "Business and communication",
+      "programs": [
+        "ID",
+        "GD",
+        "UX"
+      ],
+      "overall": {
+        "count": 15,
+        "of": 492,
+        "share": 0.0305,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 11,
+          "of": 283,
+          "share": 0.0389,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 1,
+          "of": 138,
+          "share": 0.0072,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 3,
+          "of": 89,
+          "share": 0.0337,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 15,
+          "of": 204,
+          "share": 0.0735,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 11,
+            "of": 128,
+            "share": 0.0859,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 32,
+            "share": 0.0938,
             "smallSample": false
           }
         }
@@ -2499,15 +2593,15 @@
       ],
       "overall": {
         "count": 14,
-        "of": 486,
-        "share": 0.0288,
+        "of": 492,
+        "share": 0.0285,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 280,
-          "share": 0.0036,
+          "of": 283,
+          "share": 0.0035,
           "smallSample": false
         },
         "GD": {
@@ -2518,7 +2612,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -2532,8 +2626,8 @@
         },
         "2026-11": {
           "count": 8,
-          "of": 198,
-          "share": 0.0404,
+          "of": 204,
+          "share": 0.0392,
           "smallSample": false
         }
       },
@@ -2547,7 +2641,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -2575,193 +2669,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
-            "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "collaboration",
-      "name": "Collaboration/cross-functional",
-      "category": "Business and communication",
-      "programs": [
-        "ID",
-        "GD",
-        "UX"
-      ],
-      "overall": {
-        "count": 13,
-        "of": 486,
-        "share": 0.0267,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 11,
-          "of": 280,
-          "share": 0.0393,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 1,
-          "of": 138,
-          "share": 0.0072,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 1,
-          "of": 86,
-          "share": 0.0116,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 0,
-          "of": 288,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 13,
-          "of": 198,
-          "share": 0.0657,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 11,
-            "of": 125,
-            "share": 0.088,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 1,
-            "of": 51,
-            "share": 0.0196,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 1,
-            "of": 29,
-            "share": 0.0345,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "model-making",
-      "name": "Model making",
-      "category": "Making and craft",
-      "programs": [
-        "ID"
-      ],
-      "overall": {
-        "count": 12,
-        "of": 486,
-        "share": 0.0247,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 12,
-          "of": 280,
-          "share": 0.0429,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 3,
-          "of": 288,
-          "share": 0.0104,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 9,
-          "of": 198,
-          "share": 0.0455,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 3,
-            "of": 155,
-            "share": 0.0194,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 9,
-            "of": 125,
-            "share": 0.072,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -2776,16 +2684,16 @@
         "UX"
       ],
       "overall": {
-        "count": 12,
-        "of": 486,
-        "share": 0.0247,
+        "count": 14,
+        "of": 492,
+        "share": 0.0285,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 4,
-          "of": 280,
-          "share": 0.0143,
+          "of": 283,
+          "share": 0.0141,
           "smallSample": false
         },
         "GD": {
@@ -2795,9 +2703,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 8,
-          "of": 86,
-          "share": 0.093,
+          "count": 10,
+          "of": 89,
+          "share": 0.1124,
           "smallSample": false
         }
       },
@@ -2809,9 +2717,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 12,
-          "of": 198,
-          "share": 0.0606,
+          "count": 14,
+          "of": 204,
+          "share": 0.0686,
           "smallSample": false
         }
       },
@@ -2825,8 +2733,8 @@
           },
           "2026-11": {
             "count": 4,
-            "of": 125,
-            "share": 0.032,
+            "of": 128,
+            "share": 0.0312,
             "smallSample": false
           }
         },
@@ -2852,9 +2760,101 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 8,
-            "of": 29,
-            "share": 0.2759,
+            "count": 10,
+            "of": 32,
+            "share": 0.3125,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "model-making",
+      "name": "Model making",
+      "category": "Making and craft",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 13,
+        "of": 492,
+        "share": 0.0264,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 13,
+          "of": 283,
+          "share": 0.0459,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 89,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 3,
+          "of": 288,
+          "share": 0.0104,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 10,
+          "of": 204,
+          "share": 0.049,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 3,
+            "of": 155,
+            "share": 0.0194,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 10,
+            "of": 128,
+            "share": 0.0781,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 32,
+            "share": 0.0,
             "smallSample": false
           }
         }
@@ -2869,15 +2869,15 @@
       ],
       "overall": {
         "count": 11,
-        "of": 486,
-        "share": 0.0226,
+        "of": 492,
+        "share": 0.0224,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 11,
-          "of": 280,
-          "share": 0.0393,
+          "of": 283,
+          "share": 0.0389,
           "smallSample": false
         },
         "GD": {
@@ -2888,7 +2888,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -2902,8 +2902,8 @@
         },
         "2026-11": {
           "count": 11,
-          "of": 198,
-          "share": 0.0556,
+          "of": 204,
+          "share": 0.0539,
           "smallSample": false
         }
       },
@@ -2917,8 +2917,8 @@
           },
           "2026-11": {
             "count": 11,
-            "of": 125,
-            "share": 0.088,
+            "of": 128,
+            "share": 0.0859,
             "smallSample": false
           }
         },
@@ -2945,7 +2945,99 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "dfm",
+      "name": "Design for manufacturing (DFM)",
+      "category": "Engineering and production",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 11,
+        "of": 492,
+        "share": 0.0224,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 11,
+          "of": 283,
+          "share": 0.0389,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 89,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 11,
+          "of": 204,
+          "share": 0.0539,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 11,
+            "of": 128,
+            "share": 0.0859,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -2961,15 +3053,15 @@
       ],
       "overall": {
         "count": 11,
-        "of": 486,
-        "share": 0.0226,
+        "of": 492,
+        "share": 0.0224,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 280,
-          "share": 0.0036,
+          "of": 283,
+          "share": 0.0035,
           "smallSample": false
         },
         "GD": {
@@ -2980,8 +3072,8 @@
         },
         "UX": {
           "count": 1,
-          "of": 86,
-          "share": 0.0116,
+          "of": 89,
+          "share": 0.0112,
           "smallSample": false
         }
       },
@@ -2994,8 +3086,8 @@
         },
         "2026-11": {
           "count": 8,
-          "of": 198,
-          "share": 0.0404,
+          "of": 204,
+          "share": 0.0392,
           "smallSample": false
         }
       },
@@ -3009,8 +3101,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 125,
-            "share": 0.008,
+            "of": 128,
+            "share": 0.0078,
             "smallSample": false
           }
         },
@@ -3037,8 +3129,102 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 29,
-            "share": 0.0345,
+            "of": 32,
+            "share": 0.0312,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "microsoft-office",
+      "name": "Microsoft Office/PowerPoint",
+      "category": "Software",
+      "programs": [
+        "ID",
+        "GD",
+        "UX"
+      ],
+      "overall": {
+        "count": 11,
+        "of": 492,
+        "share": 0.0224,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 7,
+          "of": 283,
+          "share": 0.0247,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 3,
+          "of": 138,
+          "share": 0.0217,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 89,
+          "share": 0.0112,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 11,
+          "of": 204,
+          "share": 0.0539,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 128,
+            "share": 0.0547,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 51,
+            "share": 0.0588,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 32,
+            "share": 0.0312,
             "smallSample": false
           }
         }
@@ -3053,15 +3239,15 @@
       ],
       "overall": {
         "count": 10,
-        "of": 486,
-        "share": 0.0206,
+        "of": 492,
+        "share": 0.0203,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 280,
-          "share": 0.0036,
+          "of": 283,
+          "share": 0.0035,
           "smallSample": false
         },
         "GD": {
@@ -3072,8 +3258,8 @@
         },
         "UX": {
           "count": 2,
-          "of": 86,
-          "share": 0.0233,
+          "of": 89,
+          "share": 0.0225,
           "smallSample": false
         }
       },
@@ -3086,8 +3272,8 @@
         },
         "2026-11": {
           "count": 9,
-          "of": 198,
-          "share": 0.0455,
+          "of": 204,
+          "share": 0.0441,
           "smallSample": false
         }
       },
@@ -3101,8 +3287,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 125,
-            "share": 0.008,
+            "of": 128,
+            "share": 0.0078,
             "smallSample": false
           }
         },
@@ -3129,31 +3315,31 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 29,
-            "share": 0.069,
+            "of": 32,
+            "share": 0.0625,
             "smallSample": false
           }
         }
       }
     },
     {
-      "id": "dfm",
-      "name": "Design for manufacturing (DFM)",
+      "id": "materials-knowledge",
+      "name": "Materials knowledge",
       "category": "Engineering and production",
       "programs": [
         "ID"
       ],
       "overall": {
         "count": 9,
-        "of": 486,
-        "share": 0.0185,
+        "of": 492,
+        "share": 0.0183,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 9,
-          "of": 280,
-          "share": 0.0321,
+          "of": 283,
+          "share": 0.0318,
           "smallSample": false
         },
         "GD": {
@@ -3164,7 +3350,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -3178,8 +3364,8 @@
         },
         "2026-11": {
           "count": 9,
-          "of": 198,
-          "share": 0.0455,
+          "of": 204,
+          "share": 0.0441,
           "smallSample": false
         }
       },
@@ -3193,8 +3379,8 @@
           },
           "2026-11": {
             "count": 9,
-            "of": 125,
-            "share": 0.072,
+            "of": 128,
+            "share": 0.0703,
             "smallSample": false
           }
         },
@@ -3221,101 +3407,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
-            "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "microsoft-office",
-      "name": "Microsoft Office/PowerPoint",
-      "category": "Software",
-      "programs": [
-        "ID",
-        "GD",
-        "UX"
-      ],
-      "overall": {
-        "count": 9,
-        "of": 486,
-        "share": 0.0185,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 6,
-          "of": 280,
-          "share": 0.0214,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 3,
-          "of": 138,
-          "share": 0.0217,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 0,
-          "of": 288,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 9,
-          "of": 198,
-          "share": 0.0455,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 6,
-            "of": 125,
-            "share": 0.048,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 3,
-            "of": 51,
-            "share": 0.0588,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -3331,14 +3423,14 @@
       ],
       "overall": {
         "count": 9,
-        "of": 486,
-        "share": 0.0185,
+        "of": 492,
+        "share": 0.0183,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -3350,7 +3442,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -3364,8 +3456,8 @@
         },
         "2026-11": {
           "count": 8,
-          "of": 198,
-          "share": 0.0404,
+          "of": 204,
+          "share": 0.0392,
           "smallSample": false
         }
       },
@@ -3379,7 +3471,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -3407,7 +3499,99 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "3d-printing",
+      "name": "3D printing",
+      "category": "Making and craft",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 8,
+        "of": 492,
+        "share": 0.0163,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 8,
+          "of": 283,
+          "share": 0.0283,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 89,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 2,
+          "of": 288,
+          "share": 0.0069,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 6,
+          "of": 204,
+          "share": 0.0294,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 2,
+            "of": 155,
+            "share": 0.0129,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 6,
+            "of": 128,
+            "share": 0.0469,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -3425,15 +3609,15 @@
       ],
       "overall": {
         "count": 8,
-        "of": 486,
-        "share": 0.0165,
+        "of": 492,
+        "share": 0.0163,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 4,
-          "of": 280,
-          "share": 0.0143,
+          "of": 283,
+          "share": 0.0141,
           "smallSample": false
         },
         "GD": {
@@ -3444,8 +3628,8 @@
         },
         "UX": {
           "count": 1,
-          "of": 86,
-          "share": 0.0116,
+          "of": 89,
+          "share": 0.0112,
           "smallSample": false
         }
       },
@@ -3458,8 +3642,8 @@
         },
         "2026-11": {
           "count": 7,
-          "of": 198,
-          "share": 0.0354,
+          "of": 204,
+          "share": 0.0343,
           "smallSample": false
         }
       },
@@ -3473,8 +3657,8 @@
           },
           "2026-11": {
             "count": 4,
-            "of": 125,
-            "share": 0.032,
+            "of": 128,
+            "share": 0.0312,
             "smallSample": false
           }
         },
@@ -3501,100 +3685,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 29,
-            "share": 0.0345,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "materials-knowledge",
-      "name": "Materials knowledge",
-      "category": "Engineering and production",
-      "programs": [
-        "ID"
-      ],
-      "overall": {
-        "count": 8,
-        "of": 486,
-        "share": 0.0165,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 8,
-          "of": 280,
-          "share": 0.0286,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 0,
-          "of": 288,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 8,
-          "of": 198,
-          "share": 0.0404,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 8,
-            "of": 125,
-            "share": 0.064,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
-            "share": 0.0,
+            "of": 32,
+            "share": 0.0312,
             "smallSample": false
           }
         }
@@ -3611,15 +3703,15 @@
       ],
       "overall": {
         "count": 8,
-        "of": 486,
-        "share": 0.0165,
+        "of": 492,
+        "share": 0.0163,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 5,
-          "of": 280,
-          "share": 0.0179,
+          "of": 283,
+          "share": 0.0177,
           "smallSample": false
         },
         "GD": {
@@ -3630,8 +3722,8 @@
         },
         "UX": {
           "count": 1,
-          "of": 86,
-          "share": 0.0116,
+          "of": 89,
+          "share": 0.0112,
           "smallSample": false
         }
       },
@@ -3644,8 +3736,8 @@
         },
         "2026-11": {
           "count": 7,
-          "of": 198,
-          "share": 0.0354,
+          "of": 204,
+          "share": 0.0343,
           "smallSample": false
         }
       },
@@ -3659,8 +3751,8 @@
           },
           "2026-11": {
             "count": 5,
-            "of": 125,
-            "share": 0.04,
+            "of": 128,
+            "share": 0.0391,
             "smallSample": false
           }
         },
@@ -3687,8 +3779,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 29,
-            "share": 0.0345,
+            "of": 32,
+            "share": 0.0312,
             "smallSample": false
           }
         }
@@ -3703,14 +3795,14 @@
       ],
       "overall": {
         "count": 8,
-        "of": 486,
-        "share": 0.0165,
+        "of": 492,
+        "share": 0.0163,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -3722,8 +3814,8 @@
         },
         "UX": {
           "count": 1,
-          "of": 86,
-          "share": 0.0116,
+          "of": 89,
+          "share": 0.0112,
           "smallSample": false
         }
       },
@@ -3736,8 +3828,8 @@
         },
         "2026-11": {
           "count": 6,
-          "of": 198,
-          "share": 0.0303,
+          "of": 204,
+          "share": 0.0294,
           "smallSample": false
         }
       },
@@ -3751,7 +3843,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -3779,100 +3871,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 29,
-            "share": 0.0345,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "3d-printing",
-      "name": "3D printing",
-      "category": "Making and craft",
-      "programs": [
-        "ID"
-      ],
-      "overall": {
-        "count": 7,
-        "of": 486,
-        "share": 0.0144,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 7,
-          "of": 280,
-          "share": 0.025,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 2,
-          "of": 288,
-          "share": 0.0069,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 5,
-          "of": 198,
-          "share": 0.0253,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 2,
-            "of": 155,
-            "share": 0.0129,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 5,
-            "of": 125,
-            "share": 0.04,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
-            "share": 0.0,
+            "of": 32,
+            "share": 0.0312,
             "smallSample": false
           }
         }
@@ -3887,15 +3887,15 @@
       ],
       "overall": {
         "count": 7,
-        "of": 486,
-        "share": 0.0144,
+        "of": 492,
+        "share": 0.0142,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 280,
-          "share": 0.0107,
+          "of": 283,
+          "share": 0.0106,
           "smallSample": false
         },
         "GD": {
@@ -3906,8 +3906,8 @@
         },
         "UX": {
           "count": 1,
-          "of": 86,
-          "share": 0.0116,
+          "of": 89,
+          "share": 0.0112,
           "smallSample": false
         }
       },
@@ -3920,8 +3920,8 @@
         },
         "2026-11": {
           "count": 7,
-          "of": 198,
-          "share": 0.0354,
+          "of": 204,
+          "share": 0.0343,
           "smallSample": false
         }
       },
@@ -3935,8 +3935,8 @@
           },
           "2026-11": {
             "count": 3,
-            "of": 125,
-            "share": 0.024,
+            "of": 128,
+            "share": 0.0234,
             "smallSample": false
           }
         },
@@ -3963,8 +3963,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 29,
-            "share": 0.0345,
+            "of": 32,
+            "share": 0.0312,
             "smallSample": false
           }
         }
@@ -3979,15 +3979,15 @@
       ],
       "overall": {
         "count": 5,
-        "of": 486,
-        "share": 0.0103,
+        "of": 492,
+        "share": 0.0102,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 5,
-          "of": 280,
-          "share": 0.0179,
+          "of": 283,
+          "share": 0.0177,
           "smallSample": false
         },
         "GD": {
@@ -3998,7 +3998,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -4012,8 +4012,8 @@
         },
         "2026-11": {
           "count": 4,
-          "of": 198,
-          "share": 0.0202,
+          "of": 204,
+          "share": 0.0196,
           "smallSample": false
         }
       },
@@ -4027,8 +4027,8 @@
           },
           "2026-11": {
             "count": 4,
-            "of": 125,
-            "share": 0.032,
+            "of": 128,
+            "share": 0.0312,
             "smallSample": false
           }
         },
@@ -4055,7 +4055,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -4071,14 +4071,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 486,
-        "share": 0.0082,
+        "of": 492,
+        "share": 0.0081,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 280,
+          "of": 283,
           "share": 0.0071,
           "smallSample": false
         },
@@ -4090,7 +4090,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -4104,8 +4104,8 @@
         },
         "2026-11": {
           "count": 3,
-          "of": 198,
-          "share": 0.0152,
+          "of": 204,
+          "share": 0.0147,
           "smallSample": false
         }
       },
@@ -4119,8 +4119,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 125,
-            "share": 0.016,
+            "of": 128,
+            "share": 0.0156,
             "smallSample": false
           }
         },
@@ -4147,7 +4147,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -4163,14 +4163,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 486,
-        "share": 0.0082,
+        "of": 492,
+        "share": 0.0081,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -4182,7 +4182,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -4196,8 +4196,8 @@
         },
         "2026-11": {
           "count": 4,
-          "of": 198,
-          "share": 0.0202,
+          "of": 204,
+          "share": 0.0196,
           "smallSample": false
         }
       },
@@ -4211,7 +4211,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -4239,7 +4239,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -4255,15 +4255,15 @@
       ],
       "overall": {
         "count": 4,
-        "of": 486,
-        "share": 0.0082,
+        "of": 492,
+        "share": 0.0081,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 280,
-          "share": 0.0036,
+          "of": 283,
+          "share": 0.0035,
           "smallSample": false
         },
         "GD": {
@@ -4274,7 +4274,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -4288,8 +4288,8 @@
         },
         "2026-11": {
           "count": 3,
-          "of": 198,
-          "share": 0.0152,
+          "of": 204,
+          "share": 0.0147,
           "smallSample": false
         }
       },
@@ -4303,8 +4303,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 125,
-            "share": 0.008,
+            "of": 128,
+            "share": 0.0078,
             "smallSample": false
           }
         },
@@ -4331,7 +4331,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -4347,14 +4347,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 486,
-        "share": 0.0082,
+        "of": 492,
+        "share": 0.0081,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -4366,7 +4366,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -4380,8 +4380,8 @@
         },
         "2026-11": {
           "count": 4,
-          "of": 198,
-          "share": 0.0202,
+          "of": 204,
+          "share": 0.0196,
           "smallSample": false
         }
       },
@@ -4395,7 +4395,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -4423,7 +4423,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -4439,14 +4439,14 @@
       ],
       "overall": {
         "count": 3,
-        "of": 486,
-        "share": 0.0062,
+        "of": 492,
+        "share": 0.0061,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -4458,8 +4458,8 @@
         },
         "UX": {
           "count": 3,
-          "of": 86,
-          "share": 0.0349,
+          "of": 89,
+          "share": 0.0337,
           "smallSample": false
         }
       },
@@ -4472,8 +4472,8 @@
         },
         "2026-11": {
           "count": 3,
-          "of": 198,
-          "share": 0.0152,
+          "of": 204,
+          "share": 0.0147,
           "smallSample": false
         }
       },
@@ -4487,7 +4487,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -4515,8 +4515,8 @@
           },
           "2026-11": {
             "count": 3,
-            "of": 29,
-            "share": 0.1034,
+            "of": 32,
+            "share": 0.0938,
             "smallSample": false
           }
         }
@@ -4531,15 +4531,15 @@
       ],
       "overall": {
         "count": 3,
-        "of": 486,
-        "share": 0.0062,
+        "of": 492,
+        "share": 0.0061,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 280,
-          "share": 0.0107,
+          "of": 283,
+          "share": 0.0106,
           "smallSample": false
         },
         "GD": {
@@ -4550,7 +4550,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -4564,8 +4564,8 @@
         },
         "2026-11": {
           "count": 3,
-          "of": 198,
-          "share": 0.0152,
+          "of": 204,
+          "share": 0.0147,
           "smallSample": false
         }
       },
@@ -4579,8 +4579,8 @@
           },
           "2026-11": {
             "count": 3,
-            "of": 125,
-            "share": 0.024,
+            "of": 128,
+            "share": 0.0234,
             "smallSample": false
           }
         },
@@ -4607,7 +4607,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -4624,14 +4624,14 @@
       ],
       "overall": {
         "count": 3,
-        "of": 486,
-        "share": 0.0062,
+        "of": 492,
+        "share": 0.0061,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 280,
+          "of": 283,
           "share": 0.0071,
           "smallSample": false
         },
@@ -4643,8 +4643,8 @@
         },
         "UX": {
           "count": 1,
-          "of": 86,
-          "share": 0.0116,
+          "of": 89,
+          "share": 0.0112,
           "smallSample": false
         }
       },
@@ -4657,8 +4657,8 @@
         },
         "2026-11": {
           "count": 2,
-          "of": 198,
-          "share": 0.0101,
+          "of": 204,
+          "share": 0.0098,
           "smallSample": false
         }
       },
@@ -4672,8 +4672,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 125,
-            "share": 0.016,
+            "of": 128,
+            "share": 0.0156,
             "smallSample": false
           }
         },
@@ -4700,7 +4700,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -4716,15 +4716,15 @@
       ],
       "overall": {
         "count": 3,
-        "of": 486,
-        "share": 0.0062,
+        "of": 492,
+        "share": 0.0061,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 280,
-          "share": 0.0036,
+          "of": 283,
+          "share": 0.0035,
           "smallSample": false
         },
         "GD": {
@@ -4735,8 +4735,8 @@
         },
         "UX": {
           "count": 3,
-          "of": 86,
-          "share": 0.0349,
+          "of": 89,
+          "share": 0.0337,
           "smallSample": false
         }
       },
@@ -4749,8 +4749,8 @@
         },
         "2026-11": {
           "count": 3,
-          "of": 198,
-          "share": 0.0152,
+          "of": 204,
+          "share": 0.0147,
           "smallSample": false
         }
       },
@@ -4764,8 +4764,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 125,
-            "share": 0.008,
+            "of": 128,
+            "share": 0.0078,
             "smallSample": false
           }
         },
@@ -4792,8 +4792,8 @@
           },
           "2026-11": {
             "count": 3,
-            "of": 29,
-            "share": 0.1034,
+            "of": 32,
+            "share": 0.0938,
             "smallSample": false
           }
         }
@@ -4809,15 +4809,15 @@
       ],
       "overall": {
         "count": 3,
-        "of": 486,
-        "share": 0.0062,
+        "of": 492,
+        "share": 0.0061,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 280,
-          "share": 0.0107,
+          "of": 283,
+          "share": 0.0106,
           "smallSample": false
         },
         "GD": {
@@ -4828,7 +4828,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -4842,8 +4842,8 @@
         },
         "2026-11": {
           "count": 3,
-          "of": 198,
-          "share": 0.0152,
+          "of": 204,
+          "share": 0.0147,
           "smallSample": false
         }
       },
@@ -4857,8 +4857,8 @@
           },
           "2026-11": {
             "count": 3,
-            "of": 125,
-            "share": 0.024,
+            "of": 128,
+            "share": 0.0234,
             "smallSample": false
           }
         },
@@ -4885,8 +4885,100 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "sketch-app",
+      "name": "Sketch (app)",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 3,
+        "of": 492,
+        "share": 0.0061,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 283,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 3,
+          "of": 89,
+          "share": 0.0337,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 3,
+          "of": 204,
+          "share": 0.0147,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 128,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 32,
+            "share": 0.0938,
             "smallSample": false
           }
         }
@@ -4901,15 +4993,15 @@
       ],
       "overall": {
         "count": 3,
-        "of": 486,
-        "share": 0.0062,
+        "of": 492,
+        "share": 0.0061,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 280,
-          "share": 0.0107,
+          "of": 283,
+          "share": 0.0106,
           "smallSample": false
         },
         "GD": {
@@ -4920,8 +5012,8 @@
         },
         "UX": {
           "count": 1,
-          "of": 86,
-          "share": 0.0116,
+          "of": 89,
+          "share": 0.0112,
           "smallSample": false
         }
       },
@@ -4934,8 +5026,8 @@
         },
         "2026-11": {
           "count": 2,
-          "of": 198,
-          "share": 0.0101,
+          "of": 204,
+          "share": 0.0098,
           "smallSample": false
         }
       },
@@ -4949,8 +5041,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 125,
-            "share": 0.016,
+            "of": 128,
+            "share": 0.0156,
             "smallSample": false
           }
         },
@@ -4977,8 +5069,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 29,
-            "share": 0.0345,
+            "of": 32,
+            "share": 0.0312,
             "smallSample": false
           }
         }
@@ -4993,14 +5085,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 486,
+        "of": 492,
         "share": 0.0041,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -5012,8 +5104,8 @@
         },
         "UX": {
           "count": 2,
-          "of": 86,
-          "share": 0.0233,
+          "of": 89,
+          "share": 0.0225,
           "smallSample": false
         }
       },
@@ -5026,8 +5118,8 @@
         },
         "2026-11": {
           "count": 2,
-          "of": 198,
-          "share": 0.0101,
+          "of": 204,
+          "share": 0.0098,
           "smallSample": false
         }
       },
@@ -5041,7 +5133,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -5069,8 +5161,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 29,
-            "share": 0.069,
+            "of": 32,
+            "share": 0.0625,
             "smallSample": false
           }
         }
@@ -5085,14 +5177,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 486,
+        "of": 492,
         "share": 0.0041,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 280,
+          "of": 283,
           "share": 0.0071,
           "smallSample": false
         },
@@ -5104,7 +5196,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -5118,8 +5210,8 @@
         },
         "2026-11": {
           "count": 2,
-          "of": 198,
-          "share": 0.0101,
+          "of": 204,
+          "share": 0.0098,
           "smallSample": false
         }
       },
@@ -5133,8 +5225,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 125,
-            "share": 0.016,
+            "of": 128,
+            "share": 0.0156,
             "smallSample": false
           }
         },
@@ -5161,7 +5253,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -5177,14 +5269,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 486,
+        "of": 492,
         "share": 0.0041,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -5196,7 +5288,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -5210,8 +5302,8 @@
         },
         "2026-11": {
           "count": 2,
-          "of": 198,
-          "share": 0.0101,
+          "of": 204,
+          "share": 0.0098,
           "smallSample": false
         }
       },
@@ -5225,7 +5317,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -5253,7 +5345,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -5269,14 +5361,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 486,
+        "of": 492,
         "share": 0.0041,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 280,
+          "of": 283,
           "share": 0.0071,
           "smallSample": false
         },
@@ -5288,7 +5380,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -5302,8 +5394,8 @@
         },
         "2026-11": {
           "count": 2,
-          "of": 198,
-          "share": 0.0101,
+          "of": 204,
+          "share": 0.0098,
           "smallSample": false
         }
       },
@@ -5317,8 +5409,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 125,
-            "share": 0.016,
+            "of": 128,
+            "share": 0.0156,
             "smallSample": false
           }
         },
@@ -5345,8 +5437,101 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "mural",
+      "name": "Mural",
+      "category": "Software",
+      "programs": [
+        "ID",
+        "UX"
+      ],
+      "overall": {
+        "count": 2,
+        "of": 492,
+        "share": 0.0041,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 1,
+          "of": 283,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 89,
+          "share": 0.0112,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 2,
+          "of": 204,
+          "share": 0.0098,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 128,
+            "share": 0.0078,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 32,
+            "share": 0.0312,
             "smallSample": false
           }
         }
@@ -5361,14 +5546,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 486,
+        "of": 492,
         "share": 0.0041,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 280,
+          "of": 283,
           "share": 0.0071,
           "smallSample": false
         },
@@ -5380,7 +5565,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -5394,8 +5579,8 @@
         },
         "2026-11": {
           "count": 2,
-          "of": 198,
-          "share": 0.0101,
+          "of": 204,
+          "share": 0.0098,
           "smallSample": false
         }
       },
@@ -5409,8 +5594,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 125,
-            "share": 0.016,
+            "of": 128,
+            "share": 0.0156,
             "smallSample": false
           }
         },
@@ -5437,7 +5622,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -5453,14 +5638,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 486,
+        "of": 492,
         "share": 0.0041,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -5472,7 +5657,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -5486,8 +5671,8 @@
         },
         "2026-11": {
           "count": 1,
-          "of": 198,
-          "share": 0.0051,
+          "of": 204,
+          "share": 0.0049,
           "smallSample": false
         }
       },
@@ -5501,7 +5686,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -5529,7 +5714,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -5545,14 +5730,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 486,
+        "of": 492,
         "share": 0.0041,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 280,
+          "of": 283,
           "share": 0.0071,
           "smallSample": false
         },
@@ -5564,7 +5749,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -5578,8 +5763,8 @@
         },
         "2026-11": {
           "count": 2,
-          "of": 198,
-          "share": 0.0101,
+          "of": 204,
+          "share": 0.0098,
           "smallSample": false
         }
       },
@@ -5593,8 +5778,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 125,
-            "share": 0.016,
+            "of": 128,
+            "share": 0.0156,
             "smallSample": false
           }
         },
@@ -5621,100 +5806,8 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "sketch-app",
-      "name": "Sketch (app)",
-      "category": "Software",
-      "programs": [
-        "UX"
-      ],
-      "overall": {
-        "count": 2,
-        "of": 486,
-        "share": 0.0041,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 0,
-          "of": 280,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 2,
-          "of": 86,
-          "share": 0.0233,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 0,
-          "of": 288,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 2,
-          "of": 198,
-          "share": 0.0101,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 125,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 2,
-            "of": 29,
-            "share": 0.069,
             "smallSample": false
           }
         }
@@ -5730,14 +5823,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 486,
+        "of": 492,
         "share": 0.0041,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -5749,7 +5842,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -5763,8 +5856,8 @@
         },
         "2026-11": {
           "count": 2,
-          "of": 198,
-          "share": 0.0101,
+          "of": 204,
+          "share": 0.0098,
           "smallSample": false
         }
       },
@@ -5778,7 +5871,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -5806,7 +5899,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -5823,15 +5916,15 @@
       ],
       "overall": {
         "count": 2,
-        "of": 486,
+        "of": 492,
         "share": 0.0041,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 280,
-          "share": 0.0036,
+          "of": 283,
+          "share": 0.0035,
           "smallSample": false
         },
         "GD": {
@@ -5842,7 +5935,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -5856,8 +5949,8 @@
         },
         "2026-11": {
           "count": 2,
-          "of": 198,
-          "share": 0.0101,
+          "of": 204,
+          "share": 0.0098,
           "smallSample": false
         }
       },
@@ -5871,8 +5964,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 125,
-            "share": 0.008,
+            "of": 128,
+            "share": 0.0078,
             "smallSample": false
           }
         },
@@ -5899,7 +5992,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -5915,14 +6008,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 486,
+        "of": 492,
         "share": 0.0041,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 280,
+          "of": 283,
           "share": 0.0071,
           "smallSample": false
         },
@@ -5934,7 +6027,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -5948,8 +6041,8 @@
         },
         "2026-11": {
           "count": 2,
-          "of": 198,
-          "share": 0.0101,
+          "of": 204,
+          "share": 0.0098,
           "smallSample": false
         }
       },
@@ -5963,8 +6056,8 @@
           },
           "2026-11": {
             "count": 2,
-            "of": 125,
-            "share": 0.016,
+            "of": 128,
+            "share": 0.0156,
             "smallSample": false
           }
         },
@@ -5991,7 +6084,99 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "flexplm",
+      "name": "FlexPLM",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 1,
+        "of": 492,
+        "share": 0.002,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 1,
+          "of": 283,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 89,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 1,
+          "of": 204,
+          "share": 0.0049,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 128,
+            "share": 0.0078,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -6007,15 +6192,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 486,
-        "share": 0.0021,
+        "of": 492,
+        "share": 0.002,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 280,
-          "share": 0.0036,
+          "of": 283,
+          "share": 0.0035,
           "smallSample": false
         },
         "GD": {
@@ -6026,7 +6211,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -6040,8 +6225,8 @@
         },
         "2026-11": {
           "count": 1,
-          "of": 198,
-          "share": 0.0051,
+          "of": 204,
+          "share": 0.0049,
           "smallSample": false
         }
       },
@@ -6055,8 +6240,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 125,
-            "share": 0.008,
+            "of": 128,
+            "share": 0.0078,
             "smallSample": false
           }
         },
@@ -6083,7 +6268,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -6099,14 +6284,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 486,
-        "share": 0.0021,
+        "of": 492,
+        "share": 0.002,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -6118,8 +6303,8 @@
         },
         "UX": {
           "count": 1,
-          "of": 86,
-          "share": 0.0116,
+          "of": 89,
+          "share": 0.0112,
           "smallSample": false
         }
       },
@@ -6132,8 +6317,8 @@
         },
         "2026-11": {
           "count": 1,
-          "of": 198,
-          "share": 0.0051,
+          "of": 204,
+          "share": 0.0049,
           "smallSample": false
         }
       },
@@ -6147,7 +6332,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -6175,8 +6360,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 29,
-            "share": 0.0345,
+            "of": 32,
+            "share": 0.0312,
             "smallSample": false
           }
         }
@@ -6191,15 +6376,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 486,
-        "share": 0.0021,
+        "of": 492,
+        "share": 0.002,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 280,
-          "share": 0.0036,
+          "of": 283,
+          "share": 0.0035,
           "smallSample": false
         },
         "GD": {
@@ -6210,7 +6395,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -6224,8 +6409,8 @@
         },
         "2026-11": {
           "count": 1,
-          "of": 198,
-          "share": 0.0051,
+          "of": 204,
+          "share": 0.0049,
           "smallSample": false
         }
       },
@@ -6239,8 +6424,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 125,
-            "share": 0.008,
+            "of": 128,
+            "share": 0.0078,
             "smallSample": false
           }
         },
@@ -6267,7 +6452,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -6285,15 +6470,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 486,
-        "share": 0.0021,
+        "of": 492,
+        "share": 0.002,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 280,
-          "share": 0.0036,
+          "of": 283,
+          "share": 0.0035,
           "smallSample": false
         },
         "GD": {
@@ -6304,7 +6489,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -6318,8 +6503,8 @@
         },
         "2026-11": {
           "count": 1,
-          "of": 198,
-          "share": 0.0051,
+          "of": 204,
+          "share": 0.0049,
           "smallSample": false
         }
       },
@@ -6333,8 +6518,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 125,
-            "share": 0.008,
+            "of": 128,
+            "share": 0.0078,
             "smallSample": false
           }
         },
@@ -6361,100 +6546,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
-            "share": 0.0,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "mural",
-      "name": "Mural",
-      "category": "Software",
-      "programs": [
-        "ID",
-        "UX"
-      ],
-      "overall": {
-        "count": 1,
-        "of": 486,
-        "share": 0.0021,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 1,
-          "of": 280,
-          "share": 0.0036,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 138,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 0,
-          "of": 86,
-          "share": 0.0,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 0,
-          "of": 288,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 1,
-          "of": 198,
-          "share": 0.0051,
-          "smallSample": false
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 1,
-            "of": 125,
-            "share": 0.008,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 51,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -6472,15 +6564,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 486,
-        "share": 0.0021,
+        "of": 492,
+        "share": 0.002,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 280,
-          "share": 0.0036,
+          "of": 283,
+          "share": 0.0035,
           "smallSample": false
         },
         "GD": {
@@ -6491,7 +6583,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -6505,8 +6597,8 @@
         },
         "2026-11": {
           "count": 1,
-          "of": 198,
-          "share": 0.0051,
+          "of": 204,
+          "share": 0.0049,
           "smallSample": false
         }
       },
@@ -6520,8 +6612,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 125,
-            "share": 0.008,
+            "of": 128,
+            "share": 0.0078,
             "smallSample": false
           }
         },
@@ -6548,7 +6640,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -6564,15 +6656,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 486,
-        "share": 0.0021,
+        "of": 492,
+        "share": 0.002,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 280,
-          "share": 0.0036,
+          "of": 283,
+          "share": 0.0035,
           "smallSample": false
         },
         "GD": {
@@ -6583,7 +6675,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -6597,8 +6689,8 @@
         },
         "2026-11": {
           "count": 1,
-          "of": 198,
-          "share": 0.0051,
+          "of": 204,
+          "share": 0.0049,
           "smallSample": false
         }
       },
@@ -6612,8 +6704,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 125,
-            "share": 0.008,
+            "of": 128,
+            "share": 0.0078,
             "smallSample": false
           }
         },
@@ -6640,7 +6732,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -6657,14 +6749,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 486,
-        "share": 0.0021,
+        "of": 492,
+        "share": 0.002,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -6676,7 +6768,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -6690,8 +6782,8 @@
         },
         "2026-11": {
           "count": 1,
-          "of": 198,
-          "share": 0.0051,
+          "of": 204,
+          "share": 0.0049,
           "smallSample": false
         }
       },
@@ -6705,7 +6797,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -6733,7 +6825,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -6749,15 +6841,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 486,
-        "share": 0.0021,
+        "of": 492,
+        "share": 0.002,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 280,
-          "share": 0.0036,
+          "of": 283,
+          "share": 0.0035,
           "smallSample": false
         },
         "GD": {
@@ -6768,7 +6860,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -6782,8 +6874,8 @@
         },
         "2026-11": {
           "count": 1,
-          "of": 198,
-          "share": 0.0051,
+          "of": 204,
+          "share": 0.0049,
           "smallSample": false
         }
       },
@@ -6797,8 +6889,8 @@
           },
           "2026-11": {
             "count": 1,
-            "of": 125,
-            "share": 0.008,
+            "of": 128,
+            "share": 0.0078,
             "smallSample": false
           }
         },
@@ -6825,7 +6917,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -6842,14 +6934,14 @@
       ],
       "overall": {
         "count": 0,
-        "of": 486,
+        "of": 492,
         "share": 0.0,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -6861,7 +6953,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -6875,7 +6967,7 @@
         },
         "2026-11": {
           "count": 0,
-          "of": 198,
+          "of": 204,
           "share": 0.0,
           "smallSample": false
         }
@@ -6890,7 +6982,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -6918,7 +7010,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -6934,14 +7026,14 @@
       ],
       "overall": {
         "count": 0,
-        "of": 486,
+        "of": 492,
         "share": 0.0,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -6953,7 +7045,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -6967,7 +7059,7 @@
         },
         "2026-11": {
           "count": 0,
-          "of": 198,
+          "of": 204,
           "share": 0.0,
           "smallSample": false
         }
@@ -6982,7 +7074,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -7010,7 +7102,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -7027,14 +7119,14 @@
       ],
       "overall": {
         "count": 0,
-        "of": 486,
+        "of": 492,
         "share": 0.0,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 280,
+          "of": 283,
           "share": 0.0,
           "smallSample": false
         },
@@ -7046,7 +7138,7 @@
         },
         "UX": {
           "count": 0,
-          "of": 86,
+          "of": 89,
           "share": 0.0,
           "smallSample": false
         }
@@ -7060,7 +7152,7 @@
         },
         "2026-11": {
           "count": 0,
-          "of": 198,
+          "of": 204,
           "share": 0.0,
           "smallSample": false
         }
@@ -7075,7 +7167,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 125,
+            "of": 128,
             "share": 0.0,
             "smallSample": false
           }
@@ -7103,7 +7195,7 @@
           },
           "2026-11": {
             "count": 0,
-            "of": 29,
+            "of": 32,
             "share": 0.0,
             "smallSample": false
           }
@@ -7114,18 +7206,18 @@
   "categories": [
     {
       "name": "Software",
-      "skills": 38,
+      "skills": 39,
       "overall": {
-        "count": 137,
-        "of": 486,
-        "share": 0.2819,
+        "count": 143,
+        "of": 492,
+        "share": 0.2907,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 87,
-          "of": 280,
-          "share": 0.3107,
+          "count": 90,
+          "of": 283,
+          "share": 0.318,
           "smallSample": false
         },
         "GD": {
@@ -7135,9 +7227,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 21,
-          "of": 86,
-          "share": 0.2442,
+          "count": 24,
+          "of": 89,
+          "share": 0.2697,
           "smallSample": false
         }
       },
@@ -7149,9 +7241,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 126,
-          "of": 198,
-          "share": 0.6364,
+          "count": 132,
+          "of": 204,
+          "share": 0.6471,
           "smallSample": false
         }
       }
@@ -7160,16 +7252,16 @@
       "name": "Making and craft",
       "skills": 15,
       "overall": {
-        "count": 197,
-        "of": 486,
-        "share": 0.4053,
+        "count": 203,
+        "of": 492,
+        "share": 0.4126,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 125,
-          "of": 280,
-          "share": 0.4464,
+          "count": 128,
+          "of": 283,
+          "share": 0.4523,
           "smallSample": false
         },
         "GD": {
@@ -7179,9 +7271,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 18,
-          "of": 86,
-          "share": 0.2093,
+          "count": 21,
+          "of": 89,
+          "share": 0.236,
           "smallSample": false
         }
       },
@@ -7193,9 +7285,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 146,
-          "of": 198,
-          "share": 0.7374,
+          "count": 152,
+          "of": 204,
+          "share": 0.7451,
           "smallSample": false
         }
       }
@@ -7204,16 +7296,16 @@
       "name": "Research and strategy",
       "skills": 8,
       "overall": {
-        "count": 87,
-        "of": 486,
-        "share": 0.179,
+        "count": 93,
+        "of": 492,
+        "share": 0.189,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 65,
-          "of": 280,
-          "share": 0.2321,
+          "count": 68,
+          "of": 283,
+          "share": 0.2403,
           "smallSample": false
         },
         "GD": {
@@ -7223,9 +7315,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 15,
-          "of": 86,
-          "share": 0.1744,
+          "count": 18,
+          "of": 89,
+          "share": 0.2022,
           "smallSample": false
         }
       },
@@ -7237,9 +7329,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 81,
-          "of": 198,
-          "share": 0.4091,
+          "count": 87,
+          "of": 204,
+          "share": 0.4265,
           "smallSample": false
         }
       }
@@ -7248,16 +7340,16 @@
       "name": "Business and communication",
       "skills": 6,
       "overall": {
-        "count": 89,
-        "of": 486,
-        "share": 0.1831,
+        "count": 93,
+        "of": 492,
+        "share": 0.189,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 38,
-          "of": 280,
-          "share": 0.1357,
+          "count": 39,
+          "of": 283,
+          "share": 0.1378,
           "smallSample": false
         },
         "GD": {
@@ -7267,9 +7359,9 @@
           "smallSample": false
         },
         "UX": {
-          "count": 9,
-          "of": 86,
-          "share": 0.1047,
+          "count": 12,
+          "of": 89,
+          "share": 0.1348,
           "smallSample": false
         }
       },
@@ -7281,9 +7373,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 63,
-          "of": 198,
-          "share": 0.3182,
+          "count": 67,
+          "of": 204,
+          "share": 0.3284,
           "smallSample": false
         }
       }
@@ -7292,16 +7384,16 @@
       "name": "Engineering and production",
       "skills": 7,
       "overall": {
-        "count": 60,
-        "of": 486,
-        "share": 0.1235,
+        "count": 62,
+        "of": 492,
+        "share": 0.126,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 31,
-          "of": 280,
-          "share": 0.1107,
+          "count": 33,
+          "of": 283,
+          "share": 0.1166,
           "smallSample": false
         },
         "GD": {
@@ -7312,8 +7404,8 @@
         },
         "UX": {
           "count": 3,
-          "of": 86,
-          "share": 0.0349,
+          "of": 89,
+          "share": 0.0337,
           "smallSample": false
         }
       },
@@ -7325,23 +7417,15 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 53,
-          "of": 198,
-          "share": 0.2677,
+          "count": 55,
+          "of": 204,
+          "share": 0.2696,
           "smallSample": false
         }
       }
     }
   ],
-  "proposedSkills": [
-    {
-      "name": "FlexPLM",
-      "count": 1,
-      "postings": [
-        "ll-bean-associate-designer-hardgoods"
-      ]
-    }
-  ],
+  "proposedSkills": [],
   "noSkillMatched": [
     "3m-undergrad-id-intern-2027",
     "3m-ux-ui-design-intern-sibg-2027",
@@ -7586,11 +7670,27 @@
       "count": 5
     },
     {
-      "term": "Actively",
-      "count": 1
+      "term": "Advanced",
+      "count": 2
     },
     {
       "term": "AI",
+      "count": 2
+    },
+    {
+      "term": "Interactive Media",
+      "count": 2
+    },
+    {
+      "term": "IoT",
+      "count": 2
+    },
+    {
+      "term": "Nice",
+      "count": 2
+    },
+    {
+      "term": "Actively",
       "count": 1
     },
     {
@@ -7630,6 +7730,10 @@
       "count": 1
     },
     {
+      "term": "CNC",
+      "count": 1
+    },
+    {
       "term": "Composer",
       "count": 1
     },
@@ -7643,10 +7747,6 @@
     },
     {
       "term": "Finland",
-      "count": 1
-    },
-    {
-      "term": "FlexPLM",
       "count": 1
     },
     {
@@ -7666,10 +7766,6 @@
       "count": 1
     },
     {
-      "term": "Interactive Media",
-      "count": 1
-    },
-    {
       "term": "ITAR",
       "count": 1
     },
@@ -7683,10 +7779,6 @@
     },
     {
       "term": "NCS",
-      "count": 1
-    },
-    {
-      "term": "Nice",
       "count": 1
     },
     {

@@ -529,6 +529,13 @@
       "programs": ["ID", "UX"],
       "match": [],
       "matchCase": ["Mural"]
+    },
+    {
+      "id": "flexplm",
+      "name": "FlexPLM",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["flexplm"]
     }
   ]
 }
