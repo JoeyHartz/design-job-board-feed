@@ -228,6 +228,43 @@ class RetryTests(unittest.TestCase):
                 fetch_jobs.http("https://x")
 
 
+class HttpTextTests(unittest.TestCase):
+    def fetch(self, codes):
+        import io
+        import urllib.error
+        calls = []
+
+        def fake_urlopen(req, timeout=None):
+            calls.append(req.full_url)
+            code = codes[len(calls) - 1]
+            if code != 200:
+                raise urllib.error.HTTPError(req.full_url, code, "nope", {}, None)
+
+            class Resp(io.BytesIO):
+                def __enter__(self):
+                    return self
+
+                def __exit__(self, *a):
+                    return False
+            return Resp(b"<html>ok</html>")
+
+        with mock.patch.object(fetch_jobs.urllib.request, "urlopen", fake_urlopen), \
+                mock.patch.object(fetch_jobs.time, "sleep", lambda s: None):
+            try:
+                return fetch_jobs.http_text("https://example.com/jobs"), len(calls)
+            except urllib.error.HTTPError as exc:
+                return exc.code, len(calls)
+
+    def test_429_is_retried_not_a_crash(self):
+        self.assertEqual(self.fetch([429, 200]), ("<html>ok</html>", 2))
+
+    def test_429_three_times_is_a_fetch_error(self):
+        self.assertEqual(self.fetch([429, 429, 429]), (429, 3))
+
+    def test_404_is_not_retried(self):
+        self.assertEqual(self.fetch([404]), (404, 1))
+
+
 class JustIdJobsTests(unittest.TestCase):
     PAGE = ('<html><script>self.__next_f.push([1,"'
             '{\\"id\\":\\"11111111-1111-1111-1111-111111111111\\",\\"title\\":\\"ID Intern\\",\\"company\\":\\"Acme\\",'

@@ -200,20 +200,13 @@ def workday(url, search="", cap=2000):
 
 
 def http_text(url):
-    """GET a web page as text, with the same retries as http()."""
+    """GET a web page as text. Retries temporary errors, including 429 (too many requests)."""
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
                 return resp.read().decode("utf-8", errors="replace")
         except urllib.error.HTTPError as exc:
-            if exc.code == 429:
-                # Workday's bot screen answers Python's urllib with 429 even on
-                # the first request, while curl gets through from the same
-                # machine. Try curl before waiting and retrying.
-                result = curl_json(url, headers, body)
-                if result is not None:
-                    return result
             if exc.code < 500 and exc.code != 429 or attempt == 2:
                 raise
         except (urllib.error.URLError, TimeoutError, ConnectionError):
