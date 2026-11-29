@@ -1,12 +1,13 @@
-# Link check: 2026-11-28
+# Link check: 2026-11-29
 
-Generated 2026-11-28T13:08-06:00 by the daily maintenance Action. 242 open postings: 215 ok, **16 look gone**, 11 couldn't be checked, 0 skipped (LinkedIn). Nothing is closed automatically: the routine opens each "look gone" posting and closes it only if it's really gone.
+Generated 2026-11-29T13:34-06:00 by the daily maintenance Action. 268 open postings: 237 ok, **18 look gone**, 13 couldn't be checked, 0 skipped (LinkedIn). Nothing is closed automatically: the routine opens each "look gone" posting and closes it only if it's really gone.
 
 ## Look gone (routine: confirm and close)
 
 | Posting | Company | Title | Detail | Link |
 |---|---|---|---|---|
 | athena-summer-2027-designer-intern-creative | Athena Global Advisors | Summer 2027 Intern, Designer, Creative Department | redirected to a general page: https://ats.rippling.com/athena-careers/jobs?rr_message=job_not_found | [link](https://ats.rippling.com/athena-careers/jobs/6caed124-e1e5-45a8-a485-87bd9811c699) |
+| bubbas-la-motion-design-intern-spring-2027 | Bubba's LA | Spring Paid Intern – Motion Design | redirected to a general page: https://www.entertainmentcareers.net/login/?accessdenied=%2F2%2Fjobseeker%2Fjobdetails%2Easp%3Fid%3D535359 | [link](https://www.entertainmentcareers.net/bubba-s-la/spring-paid-intern-motion-design/job/535359/) |
 | chicago-fire-fc-creative-presentation-designer | Chicago Fire FC | Creative Presentation Designer | HTTP 410 | [link](https://www.mediabistro.com/jobs/3542579729-creative-presentation-designer-job-at-chicago-fire-fc-in-chicago) |
 | cotton-citizen-junior-graphic-designer | Cotton Citizen | Junior Graphic Designer | HTTP 410 | [link](https://www.mediabistro.com/jobs/3542756355-junior-graphic-designer) |
 | disney-fx-design-and-vfx-intern-spring-2027 | Disney (FX Networks) | FX Design & VFX Intern, Spring 2027 | HTTP 410 | [link](https://www.mediabistro.com/jobs/3543011965-fx-design-vfx-intern-spring-2027) |
@@ -22,14 +23,17 @@ Generated 2026-11-28T13:08-06:00 by the daily maintenance Action. 242 open posti
 | smurfit-westrock-assoc-designer-california-mo | Smurfit Westrock | Assoc Dsgn, Graphic Design | HTTP 410 | [link](https://www.mediabistro.com/jobs/3539132189-assoc-dsgngraphic-design) |
 | steelcase-industrial-design-intern-summer-2027-grand-rapids | Steelcase | 2027 Summer Industrial Design Intern | HTTP 404 | [link](https://careers.steelcase.com/external/JobDescription?folderId=10686&source=Smart+Recruiter) |
 | stellantis-pdo-cad-design-engineer-internship-2027 | Stellantis | 2027 Product Design Office (PDO) – CAD Design Engineer Internship | HTTP 404 | [link](https://careers.stellantis.com/job/23787234/2027-product-design-office-pdo-cad-design-engineer-internship-auburn-hills-mi/) |
+| gm-id-intern-summer-2027 | General Motors | Summer 2027 Intern – Industrial Design (Brand ID + Product, CMF) | HTTP 404 | [link](https://search-careers.gm.com/en/jobs/jr-202621626/summer-2027-intern-industrial-design/) |
 
 ## Couldn't be checked (no action needed)
 
 | Posting | Company | Title | Detail | Link |
 |---|---|---|---|---|
 | uline-cgi-imaging-internship-summer-2027 | Uline | CGI Imaging Internship - Summer 2027 | HTTP 403, blocked by the site's bot protection | [link](https://www.uline.jobs/JobDetails?culture=en&jobid=R268436) |
+| art-kon-tor-industrial-product-design-internship | ART-KON-TOR | Industrial / Product Design Internship | HTTP 500 | [link](https://product.art-kon-tor.de/karriere/praktikum-industriedesign-produktdesign) |
 | ford-junior-designer-vehicle-design-long-beach | Ford | Junior Designer | URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011) | [link](https://apply.ford.com/en/sites/CX_1/job/70670/apply/email) |
 | henkel-industrial-design-intern-jan-aug-2027 | Henkel | Industrial Design Intern (Jan–Aug 2027) | HTTP 404, blocked by the site's bot protection | [link](https://www.henkel-northamerica.com/careers/jobs-and-application/2239482-2239482) |
+| liganova-retail-design-intern-feb-2027 | LIGANOVA GmbH | Internship Retail Design (Feb/March 2027) | HTTP 410, blocked by the site's bot protection | [link](https://join.com/companies/liganova/16798700-internship-retail-design-all-genders-feb-march-2027) |
 | polaris-cmf-graphics-intern | Polaris | CMF & Graphics Intern - Advanced Digital & Material Focus | HTTP 403, blocked by the site's bot protection | [link](https://www.careerbuilder.com/job-details/cmf-graphics-intern-advanced-digital-material-focus-medina-mn--19a324c4-9ab9-4ece-8427-8b65f51143b4) |
 | priority-designs-spring-semester-2027-industrial-design-co-op | Priority Designs | Spring Semester 2027 Industrial Design Co-op | HTTP 403 | [link](https://www.simplyhired.com/job/s8irLeJ_7UJNunvcZPVKqY_tfCuOTWG2BG-g-ORAv_BF0ITPR8TFfg) |
 | tesla-internship-cmf-design-design-studio-winter-spring-2027 | Tesla | Internship, CMF Design, Design Studio (Winter/Spring 2027) | HTTP 403, blocked by the site's bot protection | [link](https://www.tesla.com/careers/search/job/internship-cmf-design-design-studio-winter-spring-2027-279012) |
