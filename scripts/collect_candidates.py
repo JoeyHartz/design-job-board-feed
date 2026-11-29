@@ -14,6 +14,13 @@ It writes:
 The routine still decides whether each job qualifies. A failed list is recorded
 with its exact error, and the routine checks that entry itself.
 
+Where a job system gives the job's description (greenhouse, lever and ashby in
+the same response; smartrecruiters and bamboohr with one extra call per new
+job), each candidate also gets "suggestedSkills": ids from config/skills.json
+found in the description. The description itself is only ever held in memory:
+it is never written to a file or printed. Just ID Jobs has no descriptions but
+tags jobs with skill names, which are matched the same way.
+
   python3 scripts/collect_candidates.py
 """
 
@@ -21,6 +28,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import json
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -28,9 +36,63 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_jobs  # noqa: E402
+import skills_report  # noqa: E402
 from build_feed import Board, md, md_link  # noqa: E402
 
 DEFAULT_ROOT = Path(__file__).resolve().parent.parent
+DETAIL_CALLS_PER_ENTRY = 15     # extra calls per job list per run, for systems that need one call per job
+
+
+class Tagger:
+    """Turns a job description into skill ids, and nothing else."""
+
+    def __init__(self, root: Path):
+        self.matcher, self.version = None, ""
+        try:
+            path = root / "config" / "skills.json"
+            self.version = hashlib.sha256(path.read_bytes()).hexdigest()[:12]
+            taxonomy = skills_report.load_taxonomy(root)
+            self.order = [s["id"] for s in taxonomy["skills"]]
+            self.matcher = skills_report.Matcher(taxonomy)
+        except (OSError, ValueError, KeyError, TypeError):
+            self.matcher = None      # no taxonomy: candidates are still collected, without suggestions
+
+    def ids(self, text):
+        found = self.matcher.find(text)[0]
+        return [i for i in self.order if i in found]
+
+
+def suggest_skills(entry, rows, tagger, carried, detail=None):
+    """{job url: [skill ids]} for the rows whose description could be read.
+
+    `carried` is {url: ids} from the last report, used only for job systems
+    that need a call per job, so each job is fetched once. A job whose
+    description can't be read is simply left out.
+    """
+    out = {}
+    if tagger is None or tagger.matcher is None:
+        return out
+    method, calls = entry["method"], 0
+    detail = fetch_jobs.DETAIL.get(method) if detail is None else detail.get(method)
+    for r in rows:
+        url = r[3]
+        text = getattr(r, "text", "")
+        if method in fetch_jobs.TEXT_IN_LIST:
+            if text:
+                out[url] = tagger.ids(text)
+        elif detail is not None:
+            if url in carried:
+                out[url] = carried[url]
+            elif calls < DETAIL_CALLS_PER_ENTRY:
+                calls += 1
+                try:
+                    text = detail(entry.get("sourceUrl", ""), url)
+                except fetch_jobs.FETCH_ERRORS:
+                    continue
+                if text:
+                    out[url] = tagger.ids(text)
+        del text
+    return out
 
 
 def entries(root: Path):
@@ -45,7 +107,7 @@ def entries(root: Path):
     return out
 
 
-def check(entry, known, fetcher=None):
+def check(entry, known, fetcher=None, tagger=None, carried=None, detail=None):
     fetcher = fetcher or fetch_jobs.new_jobs
     base = {"id": entry["id"], "company": entry.get("company", ""), "method": entry["method"],
             "sourceUrl": entry.get("sourceUrl", "")}
@@ -54,7 +116,13 @@ def check(entry, known, fetcher=None):
     except fetch_jobs.FETCH_ERRORS as exc:
         return {**base, "status": "failed", "error": f"{type(exc).__name__}: {exc}", "total": 0,
                 "hiddenKnown": 0, "jobs": []}
-    jobs = [{"title": t, "location": loc, "posted": posted, "url": url} for t, loc, posted, url in rows]
+    skills = suggest_skills(entry, rows, tagger, carried or {}, detail)
+    jobs = []
+    for t, loc, posted, url in rows:
+        job = {"title": t, "location": loc, "posted": posted, "url": url}
+        if url in skills:
+            job["suggestedSkills"] = skills[url]
+        jobs.append(job)
     return {**base, "status": "ok", "error": "", "total": total, "hiddenKnown": hidden, "jobs": jobs}
 
 
@@ -79,12 +147,30 @@ def previous_first_listed(root: Path):
     return seen
 
 
-def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=4, known=None):
+def previous_suggestions(root: Path, version):
+    """entry id -> {url: skill ids} from the last candidates.json, if it used the same taxonomy."""
+    try:
+        old = json.loads((root / "reports" / "candidates.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    if not isinstance(old, dict) or not version or old.get("skillsTaxonomy") != version:
+        return {}
+    out = {}
+    for e in old.get("entries", []):
+        for j in e.get("jobs", []):
+            if j.get("url") and isinstance(j.get("suggestedSkills"), list):
+                out.setdefault(e.get("id", ""), {})[j["url"]] = j["suggestedSkills"]
+    return out
+
+
+def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=4, known=None, detail=None):
     known = fetch_jobs.known_keys() if known is None else known
     seen = previous_first_listed(root)
+    tagger = Tagger(root)
+    carried = previous_suggestions(root, tagger.version)
     todo = entries(root)
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        results = list(pool.map(lambda e: check(e, known, fetcher), todo))
+        results = list(pool.map(lambda e: check(e, known, fetcher, tagger, carried.get(e["id"]), detail), todo))
     for e in results:
         dates = seen.get(e["id"], {})
         for j in e["jobs"]:
@@ -92,7 +178,7 @@ def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=
         if e["status"] == "failed" and dates:
             e["carriedFirstListed"] = dates
     return {"date": today.isoformat(), "generated": now.isoformat(timespec="minutes"),
-            "entries": results}
+            "skillsTaxonomy": tagger.version, "entries": results}
 
 
 def to_markdown(report, tz_label="CT"):
@@ -104,7 +190,8 @@ def to_markdown(report, tz_label="CT"):
              f"Generated {report['generated']} by the daily maintenance Action. "
              f"{len(entries_)} job lists checked, {len(failed)} failed, {n_jobs} design-titled jobs "
              f"not yet on the board, **{n_new} first listed today**. Titles are only a first filter: the routine "
-             "qualifies each one, starting with jobs first listed since its last run.", "",
+             "qualifies each one, starting with jobs first listed since its last run. Suggested skills are "
+             "keyword matches from the job's description, for the routine to check, not a final list.", "",
              "| Entry | Company | Result | New jobs | Already on board |", "|---|---|---|---:|---:|"]
     for e in entries_:
         result = "ok" if e["status"] == "ok" else f"failed: {e['error']}"
@@ -114,11 +201,12 @@ def to_markdown(report, tz_label="CT"):
         if not e["jobs"]:
             continue
         lines += [f"## {md(e['company'])} ({md(e['id'])})", "",
-                  "| Title | Location | Posted | First listed | Link |", "|---|---|---|---|---|"]
+                  "| Title | Location | Posted | First listed | Link | Suggested skills |", "|---|---|---|---|---|---|"]
         for j in sorted(e["jobs"], key=lambda j: j.get("firstListed", ""), reverse=True):
             fl = j.get("firstListed", "")
             lines.append(f"| {md(j['title'])} | {md(j['location'])} | {md(j['posted'])} | "
-                         f"{'**' + fl + '**' if fl == report['date'] else md(fl)} | {md_link('link', j['url'])} |")
+                         f"{'**' + fl + '**' if fl == report['date'] else md(fl)} | {md_link('link', j['url'])} | "
+                         f"{md(', '.join(j.get('suggestedSkills', [])))} |")
         lines.append("")
     return "\n".join(lines)
 

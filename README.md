@@ -117,7 +117,7 @@ Program labels in the feed: both ID and GD → "ID + GD" (even if UX is also lis
 `.github/workflows/maintenance.yml` runs every day at 11:40 UTC (5:40 AM CST, 6:40 AM CDT), before the 7:35 routine:
 
 1. **Closes postings whose deadline has passed** (`scripts/close_expired.py`), with `closedReason` "deadline passed (date)". Hidden postings are never touched.
-2. **Collects candidate jobs** (`scripts/collect_candidates.py`): reads every watchlist entry that has a public job list and writes `reports/candidates.md` (and `.json`): design-titled jobs not yet on the board, with the date each was first listed. The routine reviews these instead of fetching the lists itself.
+2. **Collects candidate jobs** (`scripts/collect_candidates.py`): reads every watchlist entry that has a public job list and writes `reports/candidates.md` (and `.json`): design-titled jobs not yet on the board, with the date each was first listed. The routine reviews these instead of fetching the lists itself. Where the job system gives the job's description, each job also gets `suggestedSkills`: ids from `config/skills.json` matched in the description, which the routine checks and copies into the posting's `skills`. The description is read in memory only and never saved. Greenhouse, Lever and Ashby send descriptions with the list; SmartRecruiters and BambooHR need one extra request per job, so each new job is read once, at most 15 per job list per day; Just ID Jobs supplies its own skill tags; Workday jobs get none.
 3. **Checks links** (`scripts/check_links.py`): opens every open posting's link (LinkedIn skipped) and writes `reports/links.md` (and `.json`) listing the ones that look gone. It never closes anything: the routine confirms each one first, because some sites answer scripts differently.
 4. **Rebuilds the feed** and commits.
 
@@ -142,7 +142,7 @@ Two things to keep in mind when reading it:
 
 New tools turn up all the time, so the list in `config/skills.json` needs a look now and then. No script and no routine ever changes that file; you do. This is how new skills reach you:
 
-1. **The routine flags them.** When a posting asks for a skill or tool that has no id, the routine names it in `facts.requirements` and adds it to a `newSkills` list on the posting, e.g. `["Grasshopper"]`.
+1. **The routine flags them.** (Suggested skills from job descriptions only ever use ids already in the list, so they can't surface a new tool; the routine's own reading does.) When a posting asks for a skill or tool that has no id, the routine names it in `facts.requirements` and adds it to a `newSkills` list on the posting, e.g. `["Grasshopper"]`.
 2. **The report collects them.** Every Monday the **Proposed skills** section of `reports/skills.md` lists those names with the number of postings asking for each. Below it, **Unmatched terms** is a second net: frequent capitalized words in the requirements that no skill matches, including ones nobody flagged.
 3. **The weekly digest tells you.** The Monday digest issue has a "Skills report" line with the proposed skills to review, so you don't have to remember to look.
 4. **You add the real ones** to `config/skills.json` (below), or ask Claude to. A good rule: add a skill once two or more postings ask for it. Ignore company and place names.

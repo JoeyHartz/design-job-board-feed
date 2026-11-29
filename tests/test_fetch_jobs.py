@@ -95,6 +95,71 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class DescriptionTests(unittest.TestCase):
+    """Descriptions ride along in memory (row.text) and never in the printed row."""
+
+    HTML = (Path(__file__).resolve().parent / "samples" / "job_description.html").read_text(encoding="utf-8")
+
+    def test_plain_text_unescapes_and_strips_tags(self):
+        text = fetch_jobs.plain_text(self.HTML)
+        self.assertNotIn("<", text)
+        self.assertNotIn("&lt;", text)
+        self.assertIn("Adobe Illustrator & Photoshop; Figma or Sketch a plus.", text)
+        self.assertEqual(fetch_jobs.plain_text(None), "")
+
+    def test_greenhouse_asks_for_content_and_keeps_four_columns(self):
+        seen = []
+        data = {"jobs": [{"title": "Design Intern", "location": {"name": "Chicago"}, "updated_at": "2026-11-01T00:00:00",
+                          "absolute_url": "https://x/1", "content": self.HTML}]}
+        with mock.patch.object(fetch_jobs, "http", side_effect=lambda u, d=None: seen.append(u) or data):
+            rows = list(fetch_jobs.greenhouse("https://boards-api.greenhouse.io/v1/boards/acme/jobs"))
+        self.assertEqual(seen, ["https://boards-api.greenhouse.io/v1/boards/acme/jobs?content=true"])
+        self.assertEqual(tuple(rows[0]), ("Design Intern", "Chicago", "2026-11-01", "https://x/1"))
+        title, where, posted, url = rows[0]                      # still unpacks as four values
+        self.assertIn("Rhino and SolidWorks", rows[0].text)
+        self.assertNotIn("Rhino", repr(rows[0]) + str(rows[0]))
+
+    def test_lever_and_ashby_text(self):
+        lever = [{"text": "Designer", "categories": {"location": "NYC"}, "hostedUrl": "https://l/1",
+                  "descriptionPlain": "Make things.", "lists": [{"text": "Requirements", "content": "<li>Figma</li>"}]}]
+        with mock.patch.object(fetch_jobs, "http", return_value=lever):
+            row = list(fetch_jobs.lever("https://api.lever.co/v0/postings/acme"))[0]
+        self.assertEqual((tuple(row), row.text), (("Designer", "NYC", "", "https://l/1"), "Make things. Requirements: Figma"))
+        ashby = {"jobs": [{"title": "Designer", "location": "Remote", "publishedAt": "2026-11-02T10:00:00",
+                           "jobUrl": "https://a/1", "descriptionHtml": "<p>Uses <b>Blender</b></p>"}]}
+        with mock.patch.object(fetch_jobs, "http", return_value=ashby):
+            row = list(fetch_jobs.ashby("https://api.ashbyhq.com/posting-api/job-board/acme"))[0]
+        self.assertEqual((tuple(row), row.text), (("Designer", "Remote", "2026-11-02", "https://a/1"), "Uses Blender"))
+
+    def test_detail_calls(self):
+        seen = []
+        sr = {"jobAd": {"sections": {"companyDescription": {"text": "<p>About us</p>"},
+                                     "jobDescription": {"text": "<p>Design decks</p>"},
+                                     "qualifications": {"text": "<ul><li>Keynote</li></ul>"}}}}
+        with mock.patch.object(fetch_jobs, "http", side_effect=lambda u, d=None: seen.append(u) or sr):
+            text = fetch_jobs.smartrecruiters_detail("https://api.smartrecruiters.com/v1/companies/Acme/postings?x=1",
+                                                     "https://jobs.smartrecruiters.com/Acme/744000123")
+        self.assertEqual(text, "Design decks Keynote")
+        bb = {"result": {"jobOpening": {"description": "<p>Rhino &amp; KeyShot</p>"}}}
+        with mock.patch.object(fetch_jobs, "http", side_effect=lambda u, d=None: seen.append(u) or bb):
+            text = fetch_jobs.bamboohr_detail("https://acme.bamboohr.com/careers/list", "https://acme.bamboohr.com/careers/42")
+        self.assertEqual(text, "Rhino & KeyShot")
+        self.assertEqual(seen, ["https://api.smartrecruiters.com/v1/companies/Acme/postings/744000123",
+                                "https://acme.bamboohr.com/careers/42/detail"])
+
+    def test_command_line_never_prints_the_description(self):
+        import contextlib
+        import io
+        data = {"jobs": [{"title": "Design Intern", "location": {"name": "Chicago"}, "updated_at": "",
+                          "absolute_url": "https://x/1", "content": self.HTML}]}
+        out = io.StringIO()
+        with mock.patch.object(fetch_jobs, "http", return_value=data), contextlib.redirect_stdout(out):
+            fetch_jobs.main(["--method", "greenhouse", "--url", "https://boards-api.greenhouse.io/v1/boards/acme/jobs", "--all"])
+        self.assertIn("Design Intern\tChicago", out.getvalue())
+        for word in ("Zephyrine", "wobblethorpe", "Rhino", "portfolio"):
+            self.assertNotIn(word, out.getvalue())
+
+
 class RetryTests(unittest.TestCase):
     def test_retries_temporary_errors(self):
         import io
@@ -161,6 +226,43 @@ class RetryTests(unittest.TestCase):
                 mock.patch.object(fetch_jobs.time, "sleep", lambda s: None):
             with self.assertRaises(urllib.error.HTTPError):
                 fetch_jobs.http("https://x")
+
+
+class HttpTextTests(unittest.TestCase):
+    def fetch(self, codes):
+        import io
+        import urllib.error
+        calls = []
+
+        def fake_urlopen(req, timeout=None):
+            calls.append(req.full_url)
+            code = codes[len(calls) - 1]
+            if code != 200:
+                raise urllib.error.HTTPError(req.full_url, code, "nope", {}, None)
+
+            class Resp(io.BytesIO):
+                def __enter__(self):
+                    return self
+
+                def __exit__(self, *a):
+                    return False
+            return Resp(b"<html>ok</html>")
+
+        with mock.patch.object(fetch_jobs.urllib.request, "urlopen", fake_urlopen), \
+                mock.patch.object(fetch_jobs.time, "sleep", lambda s: None):
+            try:
+                return fetch_jobs.http_text("https://example.com/jobs"), len(calls)
+            except urllib.error.HTTPError as exc:
+                return exc.code, len(calls)
+
+    def test_429_is_retried_not_a_crash(self):
+        self.assertEqual(self.fetch([429, 200]), ("<html>ok</html>", 2))
+
+    def test_429_three_times_is_a_fetch_error(self):
+        self.assertEqual(self.fetch([429, 429, 429]), (429, 3))
+
+    def test_404_is_not_retried(self):
+        self.assertEqual(self.fetch([404]), (404, 1))
 
 
 class JustIdJobsTests(unittest.TestCase):
