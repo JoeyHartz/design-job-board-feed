@@ -98,30 +98,6 @@ jobs:
           script: |
             await require('./.github/scripts/approval_issue.js')({ github, context });
 
-      - name: Write weekly digest
-        if: env.DIGEST == 'true'
-        run: |
-          git pull --rebase origin main || true
-          python3 scripts/weekly_digest.py --repo-url "${{ github.server_url }}/${{ github.repository }}" > /dev/null
-
-      - name: Open weekly digest issue
-        if: env.DIGEST == 'true'
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const fs = require('fs');
-            const body = fs.readFileSync('reports/digest.md', 'utf8') +
-              '\n---\n_Opened by the Daily maintenance workflow. Close it when you\'ve read it; next Monday\'s closes it anyway._';
-            const label = 'weekly-digest';
-            try { await github.rest.issues.getLabel({ ...context.repo, name: label }); }
-            catch (e) { await github.rest.issues.createLabel({ ...context.repo, name: label, color: '0e8a16' }); }
-            const old = await github.rest.issues.listForRepo({ ...context.repo, state: 'open', labels: label });
-            for (const issue of old.data) {
-              await github.rest.issues.update({ ...context.repo, issue_number: issue.number, state: 'closed', state_reason: 'completed' });
-            }
-            const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });
-            await github.rest.issues.create({ ...context.repo, title: `Job board weekly digest: ${today}`, labels: [label], body });
-
       - name: Write skills report
         if: env.SKILLS == 'true'
         run: |
@@ -145,6 +121,30 @@ jobs:
           done
           echo "Push failed after 3 tries." >&2
           exit 1
+
+      - name: Write weekly digest
+        if: env.DIGEST == 'true'
+        run: |
+          git pull --rebase origin main || true
+          python3 scripts/weekly_digest.py --repo-url "${{ github.server_url }}/${{ github.repository }}" > /dev/null
+
+      - name: Open weekly digest issue
+        if: env.DIGEST == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('reports/digest.md', 'utf8') +
+              '\n---\n_Opened by the Daily maintenance workflow. Close it when you\'ve read it; next Monday\'s closes it anyway._';
+            const label = 'weekly-digest';
+            try { await github.rest.issues.getLabel({ ...context.repo, name: label }); }
+            catch (e) { await github.rest.issues.createLabel({ ...context.repo, name: label, color: '0e8a16' }); }
+            const old = await github.rest.issues.listForRepo({ ...context.repo, state: 'open', labels: label });
+            for (const issue of old.data) {
+              await github.rest.issues.update({ ...context.repo, issue_number: issue.number, state: 'closed', state_reason: 'completed' });
+            }
+            const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });
+            await github.rest.issues.create({ ...context.repo, title: `Job board weekly digest: ${today}`, labels: [label], body });
 
       - name: Report problems in an issue
         if: failure()

@@ -3,8 +3,10 @@
 
 Standard library only, no AI: the same postings always give the same report.
 Run by the maintenance Action every Monday. It reads every approved posting
-(open and closed, including the archive), matches the words in our own
-write-ups against the taxonomy in config/skills.json, and writes:
+(open and closed, including the archive) and combines two sources per posting:
+the skill tags in its `skills` list, chosen by the routine when it read the
+posting, and keyword matches of config/skills.json against our own write-up
+(title, note and facts). It writes:
 
   reports/skills.json   machine-readable counts
   reports/skills.md     the same as a readable page
@@ -107,6 +109,7 @@ class Matcher:
 
     Per skill, in config/skills.json:
       match         terms, matched as whole words or phrases, ignoring case
+      matchCase     terms that must match with exactly these capitals ("Unity", "NX")
       exclude       phrases that contain a match term but mean something else
       skipTitle     true: don't look for this skill in a posting's title
       softwareList  exact-case names that count only when they sit next to
@@ -119,15 +122,14 @@ class Matcher:
         self.rules = []
         for s in self.skills:
             self.rules.append((s, phrase_regex(s.get("match", [])), phrase_regex(s.get("exclude", [])),
-                               phrase_regex(s.get("softwareList", []), flags=0)))
+                               phrase_regex(s.get("softwareList", []), flags=0),
+                               phrase_regex(s.get("matchCase", []), flags=0)))
 
     def _spans(self, text, rule):
-        _, rx, ex, _ = rule
-        if rx is None:
-            return []
+        _, rx, ex, _, cased = rule
         if ex is not None:
             text = blank(text, [m.span() for m in ex.finditer(text)])
-        return [m.span() for m in rx.finditer(text)]
+        return [m.span() for r in (rx, cased) if r is not None for m in r.finditer(text)]
 
     def find(self, text, is_title=False):
         """Return ({skill id}, text with every match blanked out)."""
@@ -137,7 +139,7 @@ class Matcher:
         starts = {a for a, _ in software}
         ends = {b for _, b in software}
         found, listed = set(), []
-        for s, _, _, sl in rules:
+        for s, _, _, sl, _ in rules:
             if sl is None:
                 continue
             for m in sl.finditer(text):
@@ -155,15 +157,24 @@ class Matcher:
                 used += spans
         return found, blank(text, used)
 
-    def posting_skills(self, d):
-        """Skill ids for one posting: keyword matches plus any valid ids in its `skills` list."""
+    def keyword_skills(self, d):
+        """Skill ids matched in a posting's title, note and facts."""
         facts = d.get("facts") if isinstance(d.get("facts"), dict) else {}
         found = self.find(d.get("title"), is_title=True)[0] | self.find(d.get("note"))[0]
         for key in TEXT_FACTS:
             found |= self.find(facts.get(key))[0]
-        if isinstance(d.get("skills"), list):
-            found |= {s for s in d["skills"] if isinstance(s, str) and s in self.ids}
         return found
+
+    def tagged_skills(self, d):
+        """(valid ids, unknown ids) from a posting's `skills` list; (None, []) when it has no list."""
+        if not isinstance(d.get("skills"), list):
+            return None, []
+        names = [s if isinstance(s, str) else json.dumps(s, ensure_ascii=False) for s in d["skills"]]
+        return {n for n in names if n in self.ids}, sorted({n for n in names if n not in self.ids})
+
+    def posting_skills(self, d):
+        """Skill ids for one posting: its skill tags together with keyword matches."""
+        return self.keyword_skills(d) | (self.tagged_skills(d)[0] or set())
 
 
 # --------------------------------------------------------------------------
@@ -270,6 +281,34 @@ def unmatched_terms(matcher: Matcher, texts, limit=UNMATCHED_LIMIT):
 
 
 # --------------------------------------------------------------------------
+# Proposed skills
+# --------------------------------------------------------------------------
+
+def proposed_skills(matcher: Matcher, posts):
+    """Names from postings' `newSkills` lists that the taxonomy still doesn't cover.
+
+    The routine writes a name there when a posting asks for a skill or tool with
+    no id. Once a person adds it to config/skills.json (as an id or a match
+    term), it drops off this list. Most postings first, then by name.
+    """
+    seen, spellings = {}, {}
+    for d in posts:
+        names = d.get("newSkills") if isinstance(d.get("newSkills"), list) else []
+        for name in sorted({clean(n) for n in names if isinstance(n, str) and clean(n)}):
+            key = name.casefold()
+            if key in matcher.ids or matcher.find(name)[0]:
+                continue
+            seen.setdefault(key, set()).add(str(d["id"]))
+            spellings.setdefault(key, Counter())[name] += 1
+    out = []
+    for key, ids in seen.items():
+        name = sorted(spellings[key].items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+        out.append({"name": name, "count": len(ids), "postings": sorted(ids)})
+    out.sort(key=lambda p: (-p["count"], p["name"].casefold()))
+    return out
+
+
+# --------------------------------------------------------------------------
 # Report
 # --------------------------------------------------------------------------
 
@@ -285,12 +324,16 @@ def build_report(root: Path, today: dt.date):
     posts = load_postings(root, board)
     programs = list(board.program_order)
 
-    rows = []
+    rows, unknown = [], {}
     for d in posts:
+        keywords = matcher.keyword_skills(d)
+        tags, bad = matcher.tagged_skills(d)
+        if bad:
+            unknown[str(d["id"])] = bad
         rows.append({"id": str(d["id"]), "programs": [p for p in programs if p in d["programs"]],
-                     "month": month_of(d), "skills": matcher.posting_skills(d),
+                     "month": month_of(d), "skills": keywords | (tags or set()),
                      "hasRequirements": bool(requirements_text(d)),
-                     "hasSkillsField": isinstance(d.get("skills"), list) and bool(d["skills"])})
+                     "tagged": tags is not None, "keywords": bool(keywords)})
     months = sorted({r["month"] for r in rows})
     groups = {"overall": rows,
               "byProgram": {p: [r for r in rows if p in r["programs"]] for p in programs},
@@ -320,9 +363,14 @@ def build_report(root: Path, today: dt.date):
                      "byMonth": {m: len(g) for m, g in groups["byMonth"].items()}},
         "coverage": breakdown(lambda r: r["hasRequirements"]),
         "withAnySkill": breakdown(lambda r: bool(r["skills"])),
-        "withSkillsField": stat(sum(1 for r in rows if r["hasSkillsField"]), len(rows)),
+        "sources": {"skillTags": breakdown(lambda r: r["tagged"]),
+                    "keywordMatch": breakdown(lambda r: r["keywords"]),
+                    "both": breakdown(lambda r: r["tagged"] and r["keywords"]),
+                    "neither": breakdown(lambda r: not r["tagged"] and not r["keywords"])},
+        "unknownSkillIds": unknown,
         "skills": skills,
         "categories": categories,
+        "proposedSkills": proposed_skills(matcher, posts),
         "noSkillMatched": [r["id"] for r in rows if not r["skills"]],
         "unmatchedTerms": unmatched_terms(matcher, [t for t in map(requirements_text, posts) if t]),
     }
@@ -342,21 +390,30 @@ def to_markdown(report, board: Board):
     months = list(report["postings"]["byMonth"])
     skills = [s for s in report["skills"] if s["overall"]["count"] > 0]
     cov = report["coverage"]
+    src = report["sources"]
     lines = [f"# Skills employers ask for: {report['date']}", "",
              f"Generated by the maintenance Action from {report['postings']['counted']} approved postings "
              f"(open and closed; pending and hidden ones are left out): "
              + ", ".join(f"{report['postings']['byProgram'][p]} {p}" for p in programs)
              + ". A posting open to more than one program counts toward each.", "",
-             f"**Coverage: {show(cov['overall'], 'postings')} have written-up requirements.** "
+             f"**Coverage: {show(cov['overall'], 'postings')} have written-up requirements, and "
+             f"{show(src['skillTags']['overall'], 'postings')} have skill tags** chosen by reading the posting. "
              "This report reflects the requirements we wrote up for each posting, not the full posting text, "
-             "so it undercounts skills wherever requirements weren't recorded. Read the counts as "
+             "so it undercounts skills wherever requirements and tags weren't recorded. Read the counts as "
              "\"at least this many\".", "",
-             "| Program | Postings | With requirements | With at least one skill matched |", "|---|---:|---|---|"]
+             "| Program | Postings | With requirements | With skill tags | With keyword matches | With both "
+             "| With at least one skill |", "|---|---:|---|---|---|---|---|"]
     for p in programs:
         lines.append(f"| {md(board.programs[p]['label'])} ({p}) | {report['postings']['byProgram'][p]} | "
-                     f"{show(cov['byProgram'][p])} | {show(report['withAnySkill']['byProgram'][p])} |")
+                     f"{show(cov['byProgram'][p])} | {show(src['skillTags']['byProgram'][p])} | "
+                     f"{show(src['keywordMatch']['byProgram'][p])} | {show(src['both']['byProgram'][p])} | "
+                     f"{show(report['withAnySkill']['byProgram'][p])} |")
     lines += [f"| All | {report['postings']['counted']} | {show(cov['overall'])} | "
-              f"{show(report['withAnySkill']['overall'])} |", "",
+              f"{show(src['skillTags']['overall'])} | {show(src['keywordMatch']['overall'])} | "
+              f"{show(src['both']['overall'])} | {show(report['withAnySkill']['overall'])} |", "",
+              "A posting's skills are its tags and its keyword matches together; each skill counts once per posting. "
+              "\"With skill tags\" counts postings that were read and tagged, including any where the posting "
+              "named no skills.", "",
               f"Groups with fewer than {report['smallSampleBelow']} postings are marked \"small sample\" "
               "and show no percentage.", ""]
 
@@ -393,6 +450,13 @@ def to_markdown(report, board: Board):
         lines.append(f"| {md(s['name'])} | " + " | ".join(show(s["byMonth"][m]) for m in months) + " |")
     lines.append("")
 
+    lines += ["## Proposed skills", "",
+              "Skills and tools the routine saw a posting ask for that have no entry in `config/skills.json` yet "
+              "(number of postings in brackets). Add the real ones by hand; see \"Adding skills as new ones "
+              "appear\" in `README.md`. A name drops off this list once the taxonomy covers it.", ""]
+    proposed = report["proposedSkills"]
+    lines += [", ".join(f"{md(p['name'])} ({p['count']})" for p in proposed) if proposed else "None.", ""]
+
     lines += ["## Unmatched terms", "",
               "Capitalized words and two-word phrases in the written-up requirements that no skill in "
               "`config/skills.json` matches, most frequent first (number of postings in brackets). "
@@ -403,6 +467,12 @@ def to_markdown(report, board: Board):
     lines += ["## Postings with no skill matched", "",
               f"{len(report['noSkillMatched'])} of {report['postings']['counted']} postings. "
               "Their ids are listed in `reports/skills.json` under `noSkillMatched`.", ""]
+    if report["unknownSkillIds"]:
+        lines += ["## Skill tags not in the taxonomy", "",
+                  "These tags are ignored until the id is fixed in the posting or added to `config/skills.json`.", "",
+                  "| Posting | Unknown ids |", "|---|---|"]
+        lines += [f"| {md(pid)} | {md(', '.join(ids))} |" for pid, ids in sorted(report["unknownSkillIds"].items())]
+        lines.append("")
     return "\n".join(lines)
 
 

@@ -48,7 +48,19 @@
     },
     "facts": {
       "type": "object",
-      "description": "Key details in our own short words (duties, requirements, how to apply). Never pasted posting text."
+      "description": "Key details in our own short words (duties, requirements, how to apply). Never pasted posting text. New postings must include `requirements`: the software, skills and experience the posting asks for."
+    },
+    "skills": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[a-z0-9][a-z0-9\\-]*$"},
+      "description": "Ids from config/skills.json for the skills and tools the posting asks for, chosen by reading it. An empty list means it was read and names none. An unknown id is a build warning, not an error."
+    },
+    "newSkills": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1, "maxLength": 40},
+      "description": "Names of skills or tools the posting asks for that have no id in config/skills.json yet, e.g. [\"Grasshopper\"]. The skills report lists them as proposed skills for a person to add."
     },
     "previousStatus": {"type": "string", "description": "Set by the build when it marks a file as an error; restored on repair."},
     "errorDetail": {"type": "string", "description": "Why the build marked this file as an error."}

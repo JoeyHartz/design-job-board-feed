@@ -108,6 +108,72 @@
       "match": ["zbrush"]
     },
     {
+      "id": "catia",
+      "name": "CATIA",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["catia"]
+    },
+    {
+      "id": "nx",
+      "name": "Siemens NX",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["siemens nx"],
+      "matchCase": ["NX"]
+    },
+    {
+      "id": "inventor",
+      "name": "Inventor",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["inventor", "autodesk inventor"]
+    },
+    {
+      "id": "sketchup",
+      "name": "SketchUp",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["sketchup"]
+    },
+    {
+      "id": "vred",
+      "name": "VRED",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["vred"]
+    },
+    {
+      "id": "clo-3d",
+      "name": "CLO 3D",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["clo 3d", "clo3d"],
+      "matchCase": ["CLO"]
+    },
+    {
+      "id": "unreal-engine",
+      "name": "Unreal Engine",
+      "category": "Software",
+      "programs": ["ID", "GD"],
+      "match": ["unreal", "unreal engine"]
+    },
+    {
+      "id": "unity",
+      "name": "Unity",
+      "category": "Software",
+      "programs": ["GD", "UX"],
+      "match": ["unity 3d", "unity3d", "unity engine"],
+      "matchCase": ["Unity"]
+    },
+    {
+      "id": "wordpress",
+      "name": "WordPress",
+      "category": "Software",
+      "programs": ["GD", "UX"],
+      "match": ["wordpress"]
+    },
+    {
       "id": "illustrator",
       "name": "Illustrator",
       "category": "Software",

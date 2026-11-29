@@ -132,6 +132,21 @@ def digest(root: Path, today: dt.date, repo_url: str = ""):
     except (OSError, ValueError, KeyError):
         lines.append("- Candidate jobs: no report yet.")
 
+    try:
+        sk = json.loads((root / "reports" / "skills.json").read_text(encoding="utf-8"))
+        proposed = sk["proposedSkills"]
+        tags = sk["sources"]["skillTags"]["overall"]
+        line = (f"- Skills report ({sk['date']}): {tags['count']} of {tags['of']} postings have skill tags. "
+                f"[Report]({link('reports/skills.md')})")
+        if proposed:
+            top = ", ".join(f"{md(p['name'])} ({p['count']})" for p in proposed[:10])
+            line += (f". **{len(proposed)} proposed skill{'s' if len(proposed) != 1 else ''} to review:** {top}"
+                     + (", and more" if len(proposed) > 10 else "")
+                     + f". Add the real ones to [config/skills.json]({link('config/skills.json')})")
+        lines.append(line + ".")
+    except (OSError, ValueError, KeyError, TypeError):
+        lines.append("- Skills report: no report yet.")
+
     logs = sorted((root / board.paths["logs"]).rglob("*_collection.md"))
     week_logs = [p for p in logs if (d := parse_date(p.name[:10])) and start < d <= today]
     problems = []

@@ -10,6 +10,7 @@ be spotted.
   python3 scripts/list_index.py watchlist    # watchlist only
   python3 scripts/list_index.py recheck      # open postings due for a re-check today
   python3 scripts/list_index.py searches     # the search entries to check today
+  python3 scripts/list_index.py skills       # the skill ids to tag postings with
 """
 
 import json
@@ -64,10 +65,35 @@ def recheck():
     due.sort(key=lambda x: x[:3])
     n = t.get("recheckPerRun", 25)
     cols = ["id", "lastVerified", "deadline", "company", "title", "url"]
-    print("# RECHECK\t" + "\t".join(cols) + "\tfile")
+    print("# RECHECK\t" + "\t".join(cols) + "\tfill in\tfile")
     for *_, d, rel in due[:n]:
-        print("\t".join(["R"] + [clean(d.get(c)) for c in cols] + [rel]))
+        print("\t".join(["R"] + [clean(d.get(c)) for c in cols] + ["+".join(fill_in(d)), rel]))
     print(f"# {min(n, len(due))} of {len(due)} open non-LinkedIn postings, oldest lastVerified first")
+    todo = sum(1 for *_, d, _rel in due if fill_in(d))
+    print(f"# {todo} of {len(due)} still need requirements or skills filled in")
+
+
+def fill_in(d):
+    """Which skills-report fields a posting still lacks: 'requirements', 'skills' or both."""
+    facts = d.get("facts") if isinstance(d.get("facts"), dict) else {}
+    out = []
+    if not str(facts.get("requirements") or "").strip():
+        out.append("requirements")
+    if not isinstance(d.get("skills"), list):
+        out.append("skills")
+    return out
+
+
+def skills():
+    try:
+        tax = json.loads((ROOT / "config" / "skills.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        print("# SKILLS\t(config/skills.json is missing or unreadable)")
+        return
+    print("# SKILLS\tid\tname\tcategory")
+    for s in tax.get("skills", []):
+        print("\t".join(["K"] + [clean(s.get(c)) for c in ("id", "name", "category")]))
+    print(f"# {len(tax.get('skills', []))} skills; use these ids in a posting's skills list")
 
 
 def searches():
@@ -90,6 +116,9 @@ def main(argv):
         return 0
     if which == "searches":
         searches()
+        return 0
+    if which == "skills":
+        skills()
         return 0
     if which in ("all", "postings"):
         cols = ["id", "status", "programs", "company", "title", "term", "deadline", "lastVerified", "url"]
