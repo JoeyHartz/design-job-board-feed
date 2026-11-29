@@ -23,15 +23,14 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true    # several runs in a row: only the newest needs to publish
 
 jobs:
-  publish:
+  # Two jobs on purpose: when the deploy step ran one second after the upload in
+  # the same job, GitHub sometimes couldn't find the artifact yet and the deploy failed.
+  build:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - name: Check out main
         uses: actions/checkout@v4
@@ -42,13 +41,19 @@ jobs:
         run: |
           mkdir _site
           cp reports/skills.html _site/index.html
-          touch _site/.nojekyll
 
       - name: Upload the site
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deploy
         uses: actions/deploy-pages@v4
