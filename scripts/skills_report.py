@@ -10,6 +10,8 @@ posting, and keyword matches of config/skills.json against our own write-up
 
   reports/skills.json   machine-readable counts
   reports/skills.md     the same as a readable page
+  reports/skills.html   the same as a dashboard with charts (one file, works offline),
+                        built from the template scripts/skills_dashboard.html
 
 It never changes a posting and never changes config/skills.json. The board
 stores no original posting text, so the report reflects only what was written
@@ -33,6 +35,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_feed import Board, dump_json, md, parse_date  # noqa: E402
 
 DEFAULT_ROOT = Path(__file__).resolve().parent.parent
+DASHBOARD_TEMPLATE = Path(__file__).resolve().parent / "skills_dashboard.html"
+DATA_PLACEHOLDER = "__REPORT_JSON__"
 COUNTED_STATUSES = ("open", "closed")     # pending, hidden and error postings are left out
 TEXT_FACTS = ("summary", "duties", "requirements")
 SMALL_SAMPLE = 20                         # below this many postings, no percentage is shown
@@ -344,10 +348,16 @@ def build_report(root: Path, today: dt.date):
                 "byProgram": {p: stat(sum(1 for r in g if hit(r)), len(g)) for p, g in groups["byProgram"].items()},
                 "byMonth": {m: stat(sum(1 for r in g if hit(r)), len(g)) for m, g in groups["byMonth"].items()}}
 
+    def by_program_month(hit):
+        return {p: {m: stat(sum(1 for r in g if r["month"] == m and hit(r)), sum(1 for r in g if r["month"] == m))
+                    for m in months} for p, g in groups["byProgram"].items()}
+
     skills = []
     for s in taxonomy["skills"]:
+        hit = lambda r, i=s["id"]: i in r["skills"]  # noqa: E731
         skills.append({"id": s["id"], "name": s["name"], "category": s["category"],
-                       "programs": s.get("programs", []), **breakdown(lambda r, i=s["id"]: i in r["skills"])})
+                       "programs": s.get("programs", []), **breakdown(hit),
+                       "byProgramMonth": by_program_month(hit)})
     skills.sort(key=lambda s: (-s["overall"]["count"], s["name"].casefold(), s["id"]))
 
     by_cat = {c: {s["id"] for s in taxonomy["skills"] if s["category"] == c} for c in taxonomy["categories"]}
@@ -476,6 +486,28 @@ def to_markdown(report, board: Board):
     return "\n".join(lines)
 
 
+def to_html(report, board: Board, template: str):
+    """The dashboard page: the template with the report's numbers embedded.
+
+    Only counts and names go in. Posting ids and the unmatched-terms list are
+    left out; they are in skills.json and skills.md.
+    """
+    data = {k: report[k] for k in ("date", "smallSampleBelow", "postings", "coverage", "withAnySkill",
+                                   "sources", "categories", "proposedSkills")}
+    data["proposedSkills"] = [{"name": p["name"], "count": p["count"]} for p in report["proposedSkills"]]
+    data["boardName"] = board.cfg.get("name", "job board")
+    data["programLabels"] = {p: board.programs[p]["label"] for p in report["postings"]["byProgram"]}
+    data["skills"] = [{"id": s["id"], "name": s["name"], "category": s["category"], "overall": s["overall"],
+                       "byProgram": s["byProgram"],
+                       "byMonthByProgram": {"all": s["byMonth"], **s["byProgramMonth"]}} for s in report["skills"]]
+    blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    # Safe inside a <script> block whatever a skill or program is called.
+    blob = blob.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+    if template.count(DATA_PLACEHOLDER) != 1:
+        raise ValueError(f"the dashboard template must contain {DATA_PLACEHOLDER} exactly once")
+    return template.replace(DATA_PLACEHOLDER, blob)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--unmatched", action="store_true",
@@ -495,6 +527,8 @@ def main(argv=None):
     out.mkdir(exist_ok=True)
     (out / "skills.json").write_text(dump_json(report), encoding="utf-8")
     (out / "skills.md").write_text(to_markdown(report, board) + "\n", encoding="utf-8")
+    (out / "skills.html").write_text(to_html(report, board, DASHBOARD_TEMPLATE.read_text(encoding="utf-8")),
+                                     encoding="utf-8")
     cov = report["coverage"]["overall"]
     print(f"# {report['postings']['counted']} postings counted, {cov['count']} with requirements, "
           f"{len(report['noSkillMatched'])} with no skill matched")

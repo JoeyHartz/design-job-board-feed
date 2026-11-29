@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills employers ask for</title>
+<!--
+  Template for reports/skills.html. scripts/skills_report.py copies this file and
+  puts the report's numbers where the data placeholder is. Edit the page here,
+  never in reports/skills.html. No outside files or libraries: the page works
+  offline and from GitHub Pages alike.
+-->
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+    --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
+    --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600;
+    --bar: #257de0; --bar-soft: #cce3fd; --wash: rgba(37,125,224,0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+      --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+      --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
+      --bar: #338ced; --bar-soft: #0e3d7e; --wash: rgba(51,140,237,0.12);
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink);
+         font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 24px 16px 56px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  h2 { font-size: 17px; margin: 0 0 2px; }
+  p { margin: 0 0 10px; }
+  .sub, .note, caption { color: var(--ink-2); }
+  .note { font-size: 13px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+          padding: 16px; margin-top: 16px; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 16px; }
+  .tile { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .tile .label { color: var(--ink-2); font-size: 13px; }
+  .tile .value { font-size: 28px; font-weight: 600; line-height: 1.2; }
+  .tile .of { color: var(--ink-2); font-size: 13px; }
+  .meter { height: 6px; border-radius: 3px; background: var(--bar-soft); margin-top: 8px; overflow: hidden; }
+  .meter i { display: block; height: 100%; background: var(--bar); border-radius: 3px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; margin-top: 20px; }
+  .filters label { color: var(--ink-2); font-size: 13px; margin-right: 6px; }
+  .seg { display: inline-flex; border: 1px solid var(--axis); border-radius: 8px; overflow: hidden; }
+  .seg button { font: inherit; color: var(--ink); background: var(--surface); border: 0; padding: 6px 12px; cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--axis); }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+  select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis);
+           border-radius: 8px; padding: 6px 8px; }
+  button:focus-visible, select:focus-visible, .row:focus-visible, input:focus-visible { outline: 2px solid var(--bar); outline-offset: 2px; }
+  .grid2 { display: grid; grid-template-columns: 3fr 2fr; gap: 16px; }
+  @media (max-width: 760px) { .grid2 { grid-template-columns: 1fr; } }
+  .bars { margin-top: 12px; }
+  .row { display: grid; grid-template-columns: minmax(96px, 34%) 1fr; align-items: center; gap: 10px;
+         padding: 3px 4px; border-radius: 6px; }
+  .row:hover, .row:focus-visible { background: var(--wash); }
+  .row .name { text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #cats .row { grid-template-columns: minmax(96px, 46%) 1fr; }
+  #cats .row .name { white-space: normal; line-height: 1.2; }
+  .row .track { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .row .bar { height: 16px; min-width: 2px; background: var(--bar); border-radius: 0 4px 4px 0; flex: none; }
+  .row .val { color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13px; }
+  .row .val span { color: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 10px 0 4px; font-size: 13px; }
+  .legend .key { display: inline-block; width: 16px; height: 0; border-top: 3px solid; border-radius: 2px;
+                 vertical-align: middle; margin-right: 6px; }
+  .picker { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; font-size: 13px; max-height: 132px; overflow: auto; }
+  .picker label { white-space: nowrap; cursor: pointer; }
+  svg { display: block; width: 100%; height: auto; }
+  svg text { fill: var(--ink-2); font-size: 12px; }
+  svg text.end { fill: var(--ink); }
+  #tip { position: fixed; pointer-events: none; background: var(--surface); color: var(--ink);
+         border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 13px;
+         box-shadow: 0 4px 16px rgba(0,0,0,0.16); max-width: 280px; display: none; z-index: 5; }
+  #tip b { font-weight: 600; }
+  #tip .t { color: var(--ink-2); margin-bottom: 2px; }
+  #tip .l { display: flex; gap: 8px; align-items: center; }
+  #tip .l i { width: 12px; border-top: 3px solid; border-radius: 2px; flex: none; }
+  .tablewrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+  th { color: var(--ink-2); font-weight: 600; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  details summary { cursor: pointer; font-weight: 600; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .chips span { border: 1px solid var(--axis); border-radius: 999px; padding: 2px 10px; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Skills employers ask for</h1>
+  <p class="sub" id="subtitle"></p>
+  <p class="note" id="caveat"></p>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="filters">
+    <div><label id="lp">Program</label><span class="seg" id="programs" role="group" aria-labelledby="lp"></span></div>
+    <div><label for="category">Category</label><select id="category"></select></div>
+  </div>
+
+  <div class="grid2">
+    <section class="card">
+      <h2 id="topTitle"></h2>
+      <p class="note" id="topNote"></p>
+      <div class="bars" id="top"></div>
+    </section>
+    <section class="card">
+      <h2>Kinds of skill</h2>
+      <p class="note" id="catNote"></p>
+      <div class="bars" id="cats"></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Month by month</h2>
+    <p class="note" id="trendNote"></p>
+    <div class="legend" id="legend"></div>
+    <div id="trend"></div>
+    <details>
+      <summary class="note">Choose skills to compare (up to 4)</summary>
+      <div class="picker" id="picker"></div>
+    </details>
+  </section>
+
+  <section class="card">
+    <details>
+      <summary id="tableTitle"></summary>
+      <div class="tablewrap"><table id="table"></table></div>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2>Proposed skills</h2>
+    <p class="note">Skills and tools postings asked for that aren't in the skills list yet, with the number of postings. Add the real ones to <code>config/skills.json</code>.</p>
+    <div class="chips" id="proposed"></div>
+  </section>
+</main>
+<div id="tip" role="status"></div>
+
+<script id="report-data" type="application/json">__REPORT_JSON__</script>
+<script>
+(function () {
+  "use strict";
+  var R = JSON.parse(document.getElementById("report-data").textContent);
+  var SMALL = R.smallSampleBelow;
+  var PROGRAMS = Object.keys(R.postings.byProgram);
+  var MONTHS = Object.keys(R.postings.byMonth).filter(function (m) { return /^\d{4}-\d{2}$/.test(m); });
+  var SLOTS = ["--s1", "--s2", "--s3", "--s4"];
+  var state = { program: "all", category: "all", picked: [] };   // picked: [{id, slot}]
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  function pct(st) { return st.smallSample || st.share === null ? null : Math.round(st.share * 100) + "%"; }
+  function stat(s) { return state.program === "all" ? s.overall : s.byProgram[state.program]; }
+  function programName() { return state.program === "all" ? "all programs" : R.programLabels[state.program]; }
+  function monthName(m) {
+    var names = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    return names[parseInt(m.slice(5), 10) - 1] + " " + m.slice(0, 4);
+  }
+  function skillsShown() {
+    return R.skills.filter(function (s) { return state.category === "all" || s.category === state.category; })
+      .filter(function (s) { return stat(s).count > 0; })
+      .sort(function (a, b) { return stat(b).count - stat(a).count || a.name.localeCompare(b.name); });
+  }
+
+  // ---- tooltip -----------------------------------------------------------
+  var tip = $("tip");
+  function showTip(build, x, y) {
+    tip.textContent = "";
+    build(tip);
+    tip.style.display = "block";
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, window.innerWidth - w - 8)) + "px";
+    tip.style.top = Math.max(8, y + 16 + h > window.innerHeight ? y - h - 12 : y + 16) + "px";
+  }
+  function hideTip() { tip.style.display = "none"; }
+
+  // ---- bars --------------------------------------------------------------
+  function bars(host, items) {
+    host.textContent = "";
+    if (!items.length) { host.appendChild(el("p", "note", "Nothing matched for this choice.")); return; }
+    var max = Math.max.apply(null, items.map(function (i) { return i.st.count; })) || 1;
+    items.forEach(function (i) {
+      var row = el("div", "row");
+      row.tabIndex = 0;
+      row.appendChild(el("div", "name", i.name));
+      var track = el("div", "track");
+      var bar = el("div", "bar");
+      bar.style.width = "calc(" + (i.st.count / max * 100) + "% - " + Math.round(i.st.count / max * 92) + "px)";
+      track.appendChild(bar);
+      var val = el("div", "val", String(i.st.count));
+      var p = pct(i.st);
+      val.appendChild(el("span", "", p ? "  " + p : "  small sample"));
+      track.appendChild(val);
+      row.appendChild(track);
+      function tipFor(x, y) {
+        showTip(function (t) {
+          t.appendChild(el("div", "t", i.name + (i.detail ? " · " + i.detail : "")));
+          var line = el("div");
+          line.appendChild(el("b", "", i.st.count + " of " + i.st.of));
+          line.appendChild(document.createTextNode(" postings" + (p ? " (" + p + ")" : " (small sample)")));
+          t.appendChild(line);
+        }, x, y);
+      }
+      row.addEventListener("pointermove", function (e) { tipFor(e.clientX, e.clientY); });
+      row.addEventListener("pointerleave", hideTip);
+      row.addEventListener("focus", function () { var r = row.getBoundingClientRect(); tipFor(r.left + r.width / 2, r.bottom - 8); });
+      row.addEventListener("blur", hideTip);
+      host.appendChild(row);
+    });
+  }
+
+  // ---- trend line chart --------------------------------------------------
+  function monthStat(s, m) { return s.byMonthByProgram[state.program === "all" ? "all" : state.program][m]; }
+  function niceMax(v) {
+    var steps = [4, 8, 12, 20, 40, 60, 80, 100];
+    for (var i = 0; i < steps.length; i++) if (v <= steps[i]) return steps[i];
+    return 100;
+  }
+  function svg(tag, attrs, text) {
+    var e = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  function trend() {
+    var host = $("trend"), legend = $("legend");
+    host.textContent = ""; legend.textContent = "";
+    var months = MONTHS.filter(function (m) {
+      var any = R.skills[0] && monthStat(R.skills[0], m);
+      return any && any.of >= SMALL;
+    });
+    var skipped = MONTHS.length - months.length;
+    $("trendNote").textContent = "Share of " + programName() + " postings first found each month that ask for the skill."
+      + (skipped ? " " + skipped + " month" + (skipped > 1 ? "s" : "") + " with fewer than " + SMALL + " postings left out." : "")
+      + " Requirements were first written up in November 2026, so earlier months undercount: don't read a rise from then as a trend.";
+    var series = state.picked.map(function (p) {
+      var s = R.skills.filter(function (x) { return x.id === p.id; })[0];
+      return { s: s, color: "var(" + SLOTS[p.slot] + ")", pts: months.map(function (m) { var st = monthStat(s, m); return { m: m, st: st, v: st.share * 100 }; }) };
+    });
+    if (!months.length || !series.length) {
+      host.appendChild(el("p", "note", months.length ? "Choose a skill below." : "Not enough postings per month yet for this program."));
+      return;
+    }
+    series.forEach(function (sr) {
+      var item = el("span");
+      var key = el("i", "key"); key.style.borderTopColor = sr.color;
+      item.appendChild(key); item.appendChild(document.createTextNode(sr.s.name));
+      legend.appendChild(item);
+    });
+    var W = 720, H = 300, L = 44, Rm = 150, T = 14, B = 34;
+    var top = niceMax(Math.max.apply(null, series.map(function (sr) { return Math.max.apply(null, sr.pts.map(function (p) { return p.v; })); })) || 1);
+    var x = function (i) { return months.length === 1 ? L + (W - L - Rm) / 2 : L + i * (W - L - Rm) / (months.length - 1); };
+    var y = function (v) { return T + (H - T - B) * (1 - v / top); };
+    var root = svg("svg", { viewBox: "0 0 " + W + " " + H, role: "img",
+                            "aria-label": "Line chart of the chosen skills by month. The table below has the same numbers." });
+    for (var g = 0; g <= 4; g++) {
+      var gv = top * g / 4;
+      root.appendChild(svg("line", { x1: L, x2: W - Rm, y1: y(gv), y2: y(gv), stroke: g ? "var(--grid)" : "var(--axis)", "stroke-width": 1 }));
+      root.appendChild(svg("text", { x: L - 8, y: y(gv) + 4, "text-anchor": "end" }, Math.round(gv) + "%"));
+    }
+    months.forEach(function (m, i) {
+      root.appendChild(svg("text", { x: x(i), y: H - 10, "text-anchor": "middle" }, monthName(m)));
+    });
+    var cross = svg("line", { y1: T, y2: H - B, stroke: "var(--axis)", "stroke-width": 1, visibility: "hidden" });
+    root.appendChild(cross);
+    var ends = [];
+    series.forEach(function (sr) {
+      if (sr.pts.length > 1) {
+        root.appendChild(svg("polyline", { fill: "none", stroke: sr.color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round",
+          points: sr.pts.map(function (p, i) { return x(i) + "," + y(p.v); }).join(" ") }));
+      }
+      sr.pts.forEach(function (p, i) {
+        root.appendChild(svg("circle", { cx: x(i), cy: y(p.v), r: 4.5, fill: sr.color, stroke: "var(--surface)", "stroke-width": 2 }));
+      });
+      var last = sr.pts[sr.pts.length - 1];
+      ends.push({ y: y(last.v), text: sr.s.name + "  " + Math.round(last.v) + "%" });
+    });
+    // End labels: keep them next to their line ends, nudged apart only enough not to overlap.
+    ends.sort(function (a, b) { return a.y - b.y; });
+    for (var i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 15) ends[i].y = ends[i - 1].y + 15;
+    ends.forEach(function (e) {
+      root.appendChild(svg("text", { x: x(months.length - 1) + 12, y: Math.min(e.y, H - B) + 4, "class": "end" },
+        e.text.length > 24 ? e.text.slice(0, 23) + "…" : e.text));
+    });
+    function at(i, cx, cy) {
+      cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("visibility", "visible");
+      showTip(function (t) {
+        t.appendChild(el("div", "t", monthName(months[i]) + " · " + series[0].pts[i].st.of + " postings"));
+        series.slice().sort(function (a, b) { return b.pts[i].v - a.pts[i].v; }).forEach(function (sr) {
+          var line = el("div", "l");
+          var key = el("i"); key.style.borderTopColor = sr.color; line.appendChild(key);
+          line.appendChild(el("b", "", Math.round(sr.pts[i].v) + "%"));
+          line.appendChild(document.createTextNode(sr.s.name + " (" + sr.pts[i].st.count + ")"));
+          t.appendChild(line);
+        });
+      }, cx, cy);
+    }
+    root.addEventListener("pointermove", function (e) {
+      var box = root.getBoundingClientRect();
+      var px = (e.clientX - box.left) / box.width * W, best = 0;
+      months.forEach(function (_, i) { if (Math.abs(x(i) - px) < Math.abs(x(best) - px)) best = i; });
+      at(best, e.clientX, e.clientY);
+    });
+    root.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    host.appendChild(root);
+  }
+
+  // ---- picker ------------------------------------------------------------
+  function defaultPicks() {
+    state.picked = skillsShown().slice(0, 4).map(function (s, i) { return { id: s.id, slot: i }; });
+  }
+  function picker() {
+    var host = $("picker");
+    host.textContent = "";
+    skillsShown().forEach(function (s) {
+      var label = el("label");
+      var box = el("input"); box.type = "checkbox";
+      box.checked = state.picked.some(function (p) { return p.id === s.id; });
+      box.disabled = !box.checked && state.picked.length >= SLOTS.length;
+      box.addEventListener("change", function () {
+        if (box.checked) {
+          var used = state.picked.map(function (p) { return p.slot; });
+          var free = [0, 1, 2, 3].filter(function (n) { return used.indexOf(n) < 0; })[0];
+          state.picked.push({ id: s.id, slot: free });
+        } else {
+          state.picked = state.picked.filter(function (p) { return p.id !== s.id; });
+        }
+        picker(); trend();
+      });
+      label.appendChild(box); label.appendChild(document.createTextNode(" " + s.name));
+      host.appendChild(label);
+    });
+  }
+
+  // ---- table -------------------------------------------------------------
+  function table() {
+    var t = $("table");
+    t.textContent = "";
+    $("tableTitle").textContent = "All the numbers: " + programName();
+    var head = el("tr");
+    [["Skill"], ["Category"], ["Postings", "n"], ["Share", "n"]].concat(MONTHS.map(function (m) { return [monthName(m), "n"]; }))
+      .forEach(function (h) { head.appendChild(el("th", h[1] || "", h[0])); });
+    t.appendChild(head);
+    skillsShown().forEach(function (s) {
+      var st = stat(s), row = el("tr");
+      row.appendChild(el("td", "", s.name));
+      row.appendChild(el("td", "", s.category));
+      row.appendChild(el("td", "n", st.count + " of " + st.of));
+      row.appendChild(el("td", "n", pct(st) || "small sample"));
+      MONTHS.forEach(function (m) { var ms = monthStat(s, m); row.appendChild(el("td", "n", ms.count + " of " + ms.of)); });
+      t.appendChild(row);
+    });
+  }
+
+  // ---- page --------------------------------------------------------------
+  function render() {
+    var n = state.program === "all" ? R.postings.counted : R.postings.byProgram[state.program];
+    var shown = skillsShown();
+    $("topTitle").textContent = "Most asked-for skills: " + programName();
+    $("topNote").textContent = "Postings that ask for each skill, out of " + n + ". A posting counts once per skill."
+      + (n < SMALL ? " Fewer than " + SMALL + " postings: a small sample, so no percentages." : "");
+    bars($("top"), shown.slice(0, 15).map(function (s) { return { name: s.name, detail: s.category, st: stat(s) }; }));
+    $("catNote").textContent = "Postings that ask for at least one skill of each kind, " + programName() + ".";
+    bars($("cats"), R.categories.map(function (c) {
+      return { name: c.name, detail: c.skills + " skills", st: state.program === "all" ? c.overall : c.byProgram[state.program] };
+    }));
+    picker(); trend(); table();
+  }
+  function tiles() {
+    var cov = R.coverage.overall, tags = R.sources.skillTags.overall, any = R.withAnySkill.overall;
+    [["Postings counted", R.postings.counted, "open and closed, since " + monthName(MONTHS[0] || R.date.slice(0, 7)), null],
+     ["With written-up requirements", cov.count, "of " + cov.of, cov],
+     ["With skill tags", tags.count, "of " + tags.of + ", read and tagged by the routine", tags],
+     ["With at least one skill", any.count, "of " + any.of, any]].forEach(function (d) {
+      var tile = el("div", "tile");
+      tile.appendChild(el("div", "label", d[0]));
+      tile.appendChild(el("div", "value", d[3] && pct(d[3]) ? pct(d[3]) : String(d[1])));
+      tile.appendChild(el("div", "of", d[3] && pct(d[3]) ? d[1] + " " + d[2] : d[2]));
+      if (d[3] && d[3].of) { var m = el("div", "meter"), f = el("i"); f.style.width = (d[3].count / d[3].of * 100) + "%"; m.appendChild(f); tile.appendChild(m); }
+      $("tiles").appendChild(tile);
+    });
+  }
+  function controls() {
+    [["all", "All"]].concat(PROGRAMS.map(function (p) { return [p, p]; })).forEach(function (p) {
+      var b = el("button", "", p[1]);
+      b.type = "button";
+      b.title = p[0] === "all" ? "All programs" : R.programLabels[p[0]];
+      b.setAttribute("aria-pressed", String(p[0] === state.program));
+      b.addEventListener("click", function () {
+        state.program = p[0];
+        Array.prototype.forEach.call($("programs").children, function (c) { c.setAttribute("aria-pressed", String(c === b)); });
+        defaultPicks(); render();
+      });
+      $("programs").appendChild(b);
+    });
+    var sel = $("category");
+    [["all", "All kinds"]].concat(R.categories.map(function (c) { return [c.name, c.name]; })).forEach(function (c) {
+      var o = el("option", "", c[1]); o.value = c[0]; sel.appendChild(o);
+    });
+    sel.addEventListener("change", function () { state.category = sel.value; defaultPicks(); render(); });
+  }
+
+  $("subtitle").textContent = "Entry-level, internship and co-op design postings on the " + R.boardName + ". Updated " + R.date + ".";
+  $("caveat").textContent = "These counts come from what was written up or tagged for each posting, not the full posting text, "
+    + "so read them as “at least this many”. A posting open to more than one program counts toward each.";
+  var proposed = $("proposed");
+  if (R.proposedSkills.length) R.proposedSkills.forEach(function (p) { proposed.appendChild(el("span", "", p.name + " (" + p.count + ")")); });
+  else proposed.appendChild(el("p", "note", "None right now."));
+  tiles(); controls(); defaultPicks(); render();
+})();
+</script>
+</body>
+</html>

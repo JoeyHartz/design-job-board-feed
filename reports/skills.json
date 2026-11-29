@@ -316,6 +316,50 @@
           "share": 0.3283,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 4,
+            "of": 155,
+            "share": 0.0258,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 62,
+            "of": 125,
+            "share": 0.496,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 4,
+            "of": 51,
+            "share": 0.0784,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 29,
+            "share": 0.069,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -364,6 +408,50 @@
           "of": 198,
           "share": 0.2879,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 1,
+            "of": 155,
+            "share": 0.0065,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 37,
+            "of": 125,
+            "share": 0.296,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 22,
+            "of": 51,
+            "share": 0.4314,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 29,
+            "share": 0.069,
+            "smallSample": false
+          }
         }
       }
     },
@@ -414,6 +502,50 @@
           "share": 0.2677,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 3,
+            "of": 155,
+            "share": 0.0194,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 35,
+            "of": 125,
+            "share": 0.28,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 51,
+            "share": 0.1373,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 1,
+            "of": 57,
+            "share": 0.0175,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 14,
+            "of": 29,
+            "share": 0.4828,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -463,6 +595,50 @@
           "share": 0.2727,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 33,
+            "of": 125,
+            "share": 0.264,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 22,
+            "of": 51,
+            "share": 0.4314,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 29,
+            "share": 0.069,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -510,6 +686,50 @@
           "of": 198,
           "share": 0.2576,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 3,
+            "of": 155,
+            "share": 0.0194,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 49,
+            "of": 125,
+            "share": 0.392,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 51,
+            "share": 0.0392,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
         }
       }
     },
@@ -559,6 +779,50 @@
           "share": 0.2323,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 1,
+            "of": 155,
+            "share": 0.0065,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 36,
+            "of": 125,
+            "share": 0.288,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 51,
+            "share": 0.1373,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 4,
+            "of": 29,
+            "share": 0.1379,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -606,6 +870,50 @@
           "of": 198,
           "share": 0.2121,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 2,
+            "of": 155,
+            "share": 0.0129,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 40,
+            "of": 125,
+            "share": 0.32,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 51,
+            "share": 0.0392,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -657,6 +965,50 @@
           "share": 0.202,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 2,
+            "of": 155,
+            "share": 0.0129,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 27,
+            "of": 125,
+            "share": 0.216,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 11,
+            "of": 51,
+            "share": 0.2157,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 5,
+            "of": 29,
+            "share": 0.1724,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -707,6 +1059,50 @@
           "share": 0.197,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 25,
+            "of": 125,
+            "share": 0.2,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 13,
+            "of": 51,
+            "share": 0.2549,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 29,
+            "share": 0.1034,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -754,6 +1150,50 @@
           "of": 198,
           "share": 0.1263,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 7,
+            "of": 155,
+            "share": 0.0452,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 25,
+            "of": 125,
+            "share": 0.2,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -803,6 +1243,50 @@
           "share": 0.1515,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 2,
+            "of": 155,
+            "share": 0.0129,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 29,
+            "of": 125,
+            "share": 0.232,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -850,6 +1334,50 @@
           "of": 198,
           "share": 0.0404,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 20,
+            "of": 87,
+            "share": 0.2299,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 51,
+            "share": 0.1373,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 3,
+            "of": 57,
+            "share": 0.0526,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
         }
       }
     },
@@ -900,6 +1428,50 @@
           "share": 0.0859,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 9,
+            "of": 155,
+            "share": 0.0581,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 6,
+            "of": 125,
+            "share": 0.048,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 9,
+            "of": 87,
+            "share": 0.1034,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 12,
+            "of": 51,
+            "share": 0.2353,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -947,6 +1519,50 @@
           "of": 198,
           "share": 0.1465,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 2,
+            "of": 155,
+            "share": 0.0129,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 28,
+            "of": 125,
+            "share": 0.224,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
         }
       }
     },
@@ -997,6 +1613,50 @@
           "share": 0.1313,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 5,
+            "of": 125,
+            "share": 0.04,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 51,
+            "share": 0.1373,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 3,
+            "of": 57,
+            "share": 0.0526,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 18,
+            "of": 29,
+            "share": 0.6207,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -1044,6 +1704,50 @@
           "of": 198,
           "share": 0.1111,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 5,
+            "of": 125,
+            "share": 0.04,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 7,
+            "of": 87,
+            "share": 0.0805,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 18,
+            "of": 51,
+            "share": 0.3529,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -1094,6 +1798,50 @@
           "share": 0.1465,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 27,
+            "of": 125,
+            "share": 0.216,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 51,
+            "share": 0.0588,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -1141,6 +1889,50 @@
           "of": 198,
           "share": 0.1364,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 1,
+            "of": 155,
+            "share": 0.0065,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 26,
+            "of": 125,
+            "share": 0.208,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
         }
       }
     },
@@ -1190,6 +1982,50 @@
           "share": 0.1212,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 125,
+            "share": 0.056,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 17,
+            "of": 51,
+            "share": 0.3333,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 29,
+            "share": 0.069,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -1237,6 +2073,50 @@
           "of": 198,
           "share": 0.0707,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 1,
+            "of": 155,
+            "share": 0.0065,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 5,
+            "of": 125,
+            "share": 0.04,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 8,
+            "of": 87,
+            "share": 0.092,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 9,
+            "of": 51,
+            "share": 0.1765,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 1,
+            "of": 57,
+            "share": 0.0175,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 4,
+            "of": 29,
+            "share": 0.1379,
+            "smallSample": false
+          }
         }
       }
     },
@@ -1286,6 +2166,50 @@
           "share": 0.0859,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 16,
+            "of": 125,
+            "share": 0.128,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -1333,6 +2257,50 @@
           "of": 198,
           "share": 0.0758,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 125,
+            "share": 0.016,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 13,
+            "of": 51,
+            "share": 0.2549,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -1383,6 +2351,50 @@
           "share": 0.0556,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 3,
+            "of": 155,
+            "share": 0.0194,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 6,
+            "of": 125,
+            "share": 0.048,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 1,
+            "of": 57,
+            "share": 0.0175,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 5,
+            "of": 29,
+            "share": 0.1724,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -1432,6 +2444,50 @@
           "share": 0.0707,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 12,
+            "of": 125,
+            "share": 0.096,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 51,
+            "share": 0.0588,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -1479,6 +2535,50 @@
           "of": 198,
           "share": 0.0404,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 1,
+            "of": 155,
+            "share": 0.0065,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 5,
+            "of": 87,
+            "share": 0.0575,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 8,
+            "of": 51,
+            "share": 0.1569,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -1528,6 +2628,50 @@
           "share": 0.0606,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 4,
+            "of": 125,
+            "share": 0.032,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 8,
+            "of": 29,
+            "share": 0.2759,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -1575,6 +2719,50 @@
           "of": 198,
           "share": 0.0556,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 11,
+            "of": 125,
+            "share": 0.088,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -1624,6 +2812,50 @@
           "share": 0.0404,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 125,
+            "share": 0.008,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 3,
+            "of": 87,
+            "share": 0.0345,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 8,
+            "of": 51,
+            "share": 0.1569,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -1671,6 +2903,50 @@
           "of": 198,
           "share": 0.0455,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 125,
+            "share": 0.008,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 8,
+            "of": 51,
+            "share": 0.1569,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 29,
+            "share": 0.069,
+            "smallSample": false
+          }
         }
       }
     },
@@ -1720,6 +2996,50 @@
           "share": 0.0354,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 3,
+            "of": 155,
+            "share": 0.0194,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 125,
+            "share": 0.056,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -1768,6 +3088,50 @@
           "share": 0.0404,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 8,
+            "of": 51,
+            "share": 0.1569,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -1815,6 +3179,50 @@
           "of": 198,
           "share": 0.0303,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 2,
+            "of": 87,
+            "share": 0.023,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 5,
+            "of": 51,
+            "share": 0.098,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
         }
       }
     },
@@ -1866,6 +3274,50 @@
           "share": 0.0303,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 125,
+            "share": 0.024,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 51,
+            "share": 0.0392,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -1913,6 +3365,50 @@
           "of": 198,
           "share": 0.0354,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 125,
+            "share": 0.056,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -1962,6 +3458,50 @@
           "share": 0.0354,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 125,
+            "share": 0.024,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 51,
+            "share": 0.0588,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -2009,6 +3549,50 @@
           "of": 198,
           "share": 0.0202,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 2,
+            "of": 155,
+            "share": 0.0129,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 4,
+            "of": 125,
+            "share": 0.032,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -2060,6 +3644,50 @@
           "share": 0.0303,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 125,
+            "share": 0.024,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 51,
+            "share": 0.0588,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -2107,6 +3735,50 @@
           "of": 198,
           "share": 0.0202,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 1,
+            "of": 155,
+            "share": 0.0065,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 4,
+            "of": 125,
+            "share": 0.032,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -2158,6 +3830,50 @@
           "share": 0.0253,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 5,
+            "of": 125,
+            "share": 0.04,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -2205,6 +3921,50 @@
           "of": 198,
           "share": 0.0253,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 5,
+            "of": 125,
+            "share": 0.04,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -2256,6 +4016,50 @@
           "share": 0.0202,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 125,
+            "share": 0.024,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 51,
+            "share": 0.0392,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -2303,6 +4107,50 @@
           "of": 198,
           "share": 0.0152,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 125,
+            "share": 0.016,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 51,
+            "share": 0.0392,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -2352,6 +4200,50 @@
           "share": 0.0202,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 4,
+            "of": 51,
+            "share": 0.0784,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -2399,6 +4291,50 @@
           "of": 198,
           "share": 0.0152,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 125,
+            "share": 0.008,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 51,
+            "share": 0.0392,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -2448,6 +4384,50 @@
           "share": 0.0202,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 4,
+            "of": 51,
+            "share": 0.0784,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -2495,6 +4475,50 @@
           "of": 198,
           "share": 0.0152,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 125,
+            "share": 0.024,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -2545,6 +4569,50 @@
           "share": 0.0101,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 125,
+            "share": 0.016,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 1,
+            "of": 57,
+            "share": 0.0175,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -2592,6 +4660,50 @@
           "of": 198,
           "share": 0.0152,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 125,
+            "share": 0.008,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 29,
+            "share": 0.1034,
+            "smallSample": false
+          }
         }
       }
     },
@@ -2642,6 +4754,50 @@
           "share": 0.0152,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 125,
+            "share": 0.024,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -2689,6 +4845,50 @@
           "of": 198,
           "share": 0.0101,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 1,
+            "of": 155,
+            "share": 0.0065,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 125,
+            "share": 0.016,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
         }
       }
     },
@@ -2738,6 +4938,50 @@
           "share": 0.0101,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 29,
+            "share": 0.069,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -2785,6 +5029,50 @@
           "of": 198,
           "share": 0.0101,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 29,
+            "share": 0.069,
+            "smallSample": false
+          }
         }
       }
     },
@@ -2834,6 +5122,50 @@
           "share": 0.0101,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 125,
+            "share": 0.016,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -2881,6 +5213,50 @@
           "of": 198,
           "share": 0.0101,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 51,
+            "share": 0.0392,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -2930,6 +5306,50 @@
           "share": 0.0101,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 125,
+            "share": 0.016,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -2977,6 +5397,50 @@
           "of": 198,
           "share": 0.0101,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 125,
+            "share": 0.016,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -3026,6 +5490,50 @@
           "share": 0.0051,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -3073,6 +5581,50 @@
           "of": 198,
           "share": 0.0101,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 125,
+            "share": 0.016,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -3123,6 +5675,50 @@
           "share": 0.0101,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 51,
+            "share": 0.0392,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -3172,6 +5768,50 @@
           "share": 0.0101,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 125,
+            "share": 0.008,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -3219,6 +5859,50 @@
           "of": 198,
           "share": 0.0101,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 125,
+            "share": 0.016,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -3268,6 +5952,50 @@
           "share": 0.0051,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 125,
+            "share": 0.008,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -3316,6 +6044,50 @@
           "share": 0.0051,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -3363,6 +6135,50 @@
           "of": 198,
           "share": 0.0051,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 125,
+            "share": 0.008,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -3414,6 +6230,50 @@
           "share": 0.0051,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 125,
+            "share": 0.008,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -3464,6 +6324,50 @@
           "share": 0.0051,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 125,
+            "share": 0.008,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -3512,6 +6416,50 @@
           "share": 0.0051,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 29,
+            "share": 0.0345,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -3559,6 +6507,50 @@
           "of": 198,
           "share": 0.0051,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 125,
+            "share": 0.008,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -3609,6 +6601,50 @@
           "share": 0.0051,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -3656,6 +6692,50 @@
           "of": 198,
           "share": 0.0051,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 125,
+            "share": 0.008,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -3706,6 +6786,50 @@
           "share": 0.0,
           "smallSample": false
         }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
       }
     },
     {
@@ -3753,6 +6877,50 @@
           "of": 198,
           "share": 0.0,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     },
@@ -3802,6 +6970,50 @@
           "of": 198,
           "share": 0.0,
           "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 125,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 29,
+            "share": 0.0,
+            "smallSample": false
+          }
         }
       }
     }

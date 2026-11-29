@@ -22,7 +22,7 @@ This repo is the only source of data. Every posting and every watchlist entry is
 | `watchlist/<program>/`, `watchlist/multi-program/` | Companies and job boards the daily routine checks |
 | `watchlist/_inactive/<program>/` | Watchlist entries that are switched off |
 | `watchlist/_errors/` | Watchlist entries the build couldn't use |
-| `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary), `skills.md` (the weekly skills report) |
+| `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary), `skills.md` (the weekly skills report) and `skills.html` (the same as a dashboard with charts) |
 | `logs/YYYY/MM/` | One Markdown log per build that changed something, and one per daily run |
 | `config/board.json` | Programs, allowed values, feed columns, time zone and thresholds |
 | `config/criteria.md` | What counts as a qualifying job |
@@ -132,6 +132,18 @@ You can run it by hand from the **Actions** tab: **Daily maintenance** → **Run
 **[`reports/skills.md`](reports/skills.md)** shows which skills and tools employers ask for in the board's postings: the top skills overall, the top ten for each program (ID, GD, UX), totals for each category, and a month-by-month table. `reports/skills.json` has the same counts as data. It's meant for faculty and curriculum committees.
 
 `scripts/skills_report.py` writes it every Monday in the Daily maintenance Action (or run the Action by hand with task `skills`). A posting's skills come from two places, counted together: its **skill tags** (the `skills` list, which the daily routine fills in by reading the posting) and **keyword matches** (the words listed in `config/skills.json`, looked for in the posting's title, note and `facts`). The report itself uses no AI, so the same posting files always give the same report, and its top table shows how many postings have tags, keyword matches or both. It counts open and closed postings, leaves out pending and hidden ones, counts a skill once per posting, and counts a posting open to two programs toward both. It never changes a posting.
+
+#### The dashboard
+
+`reports/skills.html` is the same report as a page with charts: coverage at the top, the most asked-for skills (for all programs or one, and for all kinds of skill or one), the kinds of skill, a month-by-month line chart for up to four skills you choose, a table of every number, and the proposed skills. Hover or tab over a bar or the line chart for exact counts. It follows your computer's light or dark setting.
+
+It is a single file with the numbers built in and nothing loaded from outside, so it works three ways:
+
+- **GitHub Pages (best for sharing with faculty).** In the repo, go to **Settings → Pages**, set **Source** to "Deploy from a branch", choose `main` and `/ (root)`, and save. A minute later the dashboard is at `https://<owner>.github.io/<repo>/reports/skills.html`, and it updates itself every Monday. Everything in a public repo is already public, so this exposes nothing new.
+- **Download it.** Open `reports/skills.html` on GitHub, click the download button, and open the file in a browser.
+- **Email it.** The file can be attached to an email as is.
+
+The Monday Action rewrites it from the template `scripts/skills_dashboard.html`. To change how the page looks, edit the template, never `reports/skills.html`.
 
 Two things to keep in mind when reading it:
 
