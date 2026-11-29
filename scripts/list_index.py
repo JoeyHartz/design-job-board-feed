@@ -61,16 +61,25 @@ def recheck():
         h = host(d.get("url"))
         if any(h == s or h.endswith("." + s) for s in skip):
             continue
-        due.append(((d.get("lastVerified") or d.get("firstSeen") or ""), d.get("firstSeen") or "", d.get("id", ""), d, rel))
+        due.append((last_attempt(d), d.get("firstSeen") or "", d.get("id", ""), d, rel))
     due.sort(key=lambda x: x[:3])
     n = t.get("recheckPerRun", 25)
-    cols = ["id", "lastVerified", "deadline", "company", "title", "url"]
+    cols = ["id", "lastVerified", "lastCheckFailed", "deadline", "company", "title", "url"]
     print("# RECHECK\t" + "\t".join(cols) + "\tfill in\tfile")
     for *_, d, rel in due[:n]:
         print("\t".join(["R"] + [clean(d.get(c)) for c in cols] + ["+".join(fill_in(d)), rel]))
-    print(f"# {min(n, len(due))} of {len(due)} open non-LinkedIn postings, oldest lastVerified first")
+    print(f"# {min(n, len(due))} of {len(due)} open non-LinkedIn postings, longest since the last attempt first")
+    blocked = sum(1 for *_, d, _rel in due if str(d.get("lastCheckFailed") or "") > str(d.get("lastVerified") or ""))
+    print(f"# {blocked} of {len(due)} couldn't be read on their last attempt")
     todo = sum(1 for *_, d, _rel in due if fill_in(d))
     print(f"# {todo} of {len(due)} still need requirements or skills filled in")
+
+
+def last_attempt(d):
+    """Date of the last re-check attempt: the later of lastVerified (page read) and
+    lastCheckFailed (page couldn't be read). A posting whose page can't be read
+    therefore moves to the back of the queue instead of being tried every day."""
+    return max(str(d.get("lastVerified") or d.get("firstSeen") or ""), str(d.get("lastCheckFailed") or ""))
 
 
 def fill_in(d):

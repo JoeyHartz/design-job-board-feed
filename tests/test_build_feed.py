@@ -525,6 +525,56 @@ class RoutineCheckTests(BoardTest):
         self.assertEqual(b.result["routineCheckProblems"], 8)
 
 
+class FailedRecheckTests(RoutineCheckTests):
+    def test_failed_recheck_must_record_the_date(self):
+        for w in ("feedco", "s0", "s1"):
+            self.set_watch(w, lastChecked="2026-11-05")
+        self.set_post("v0", lastVerified="2026-11-05")
+        self.set_post("v1", lastCheckFailed="2026-11-05")
+        pending = self.good_pending()
+        pending["verified"] = [{"id": "v0", "result": "open"}, {"id": "v1", "result": "failed", "error": "HTTP 403"},
+                               {"id": "v2", "result": "failed", "error": "HTTP 403"}]     # v2: date not recorded
+        checks, b = self.run_checks(pending)
+        ok, detail = checks["Re-check results match the files"]
+        self.assertFalse(ok)
+        self.assertEqual(detail, "v2 (failed but lastCheckFailed not today)")
+        self.set_post("v2", lastCheckFailed="2026-11-05")
+        checks, b = self.run_checks(pending)
+        self.assertEqual(checks["Re-check results match the files"], (True, "all match"))
+        self.assertEqual(b.changes, [])                           # the date alone isn't listed as a change
+        self.assertEqual(self.read("postings/industrial-design/v1.json")["lastVerified"], "2026-10-20")
+
+
+class RecheckQueueTests(BoardTest):
+    def queue(self):
+        import contextlib
+        import io
+        from unittest import mock
+        import list_index
+        out = io.StringIO()
+        with mock.patch.object(list_index, "ROOT", self.tmp), contextlib.redirect_stdout(out):
+            list_index.recheck()
+        lines = out.getvalue().splitlines()
+        return [l.split("\t")[1] for l in lines if l.startswith("R\t")], lines
+
+    def test_unreadable_postings_move_to_the_back(self):
+        self.posting(id="blocked", url="https://e.com/jobs/1", title="A", lastVerified="2026-10-01",
+                     lastCheckFailed="2026-11-04")
+        self.posting(id="oldest", url="https://e.com/jobs/2", title="B", lastVerified="2026-10-10")
+        self.posting(id="recent", url="https://e.com/jobs/3", title="C", lastVerified="2026-11-03")
+        self.posting(id="read-since", url="https://e.com/jobs/4", title="D", lastVerified="2026-11-02",
+                     lastCheckFailed="2026-10-15")
+        order, lines = self.queue()
+        self.assertEqual(order, ["oldest", "read-since", "recent", "blocked"])
+        self.assertIn("# 1 of 4 couldn't be read on their last attempt", lines)
+        self.assertIn("lastCheckFailed", lines[0])
+
+    def test_without_failures_the_order_is_oldest_verified_first(self):
+        self.posting(id="b", url="https://e.com/jobs/1", title="A", lastVerified="2026-10-05")
+        self.posting(id="a", url="https://e.com/jobs/2", title="B", lastVerified="2026-10-01")
+        self.assertEqual(self.queue()[0], ["a", "b"])
+
+
 class BlockedHostTests(BoardTest):
     def test_open_linkedin_posting_is_an_error(self):
         self.posting(id="li-open", url="https://www.linkedin.com/jobs/view/123/")
