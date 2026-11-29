@@ -1,0 +1,54 @@
+name: Publish skills dashboard
+
+# Publishes reports/skills.html as the repo's GitHub Pages site, and nothing else
+# from the repo. Needs one setting, made once by a person:
+#   Settings -> Pages -> Build and deployment -> Source: "GitHub Actions"
+# Until that is set, this workflow fails at the deploy step and changes nothing.
+
+on:
+  workflow_run:
+    workflows: ["Daily maintenance"]   # the Monday run rewrites the dashboard
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - reports/skills.html
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Build the site folder
+        run: |
+          mkdir _site
+          cp reports/skills.html _site/index.html
+          touch _site/.nojekyll
+
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
