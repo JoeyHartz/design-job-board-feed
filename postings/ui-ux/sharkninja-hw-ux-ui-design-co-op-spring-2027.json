@@ -15,7 +15,7 @@
   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006",
   "source": "Web search",
   "note": "On-device UI and interaction design for Shark and Ninja hardware; full-time on-site co-op, no relocation or housing help.",
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-11-29",
   "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-29",
@@ -26,6 +26,11 @@
       "date": "2026-11-29",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

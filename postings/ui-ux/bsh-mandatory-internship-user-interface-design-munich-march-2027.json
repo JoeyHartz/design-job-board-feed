@@ -15,7 +15,7 @@
   "url": "https://jobs.bsh-group.de/46203-mandatory-internship-user-interface-design-m-f-d/en/job.html",
   "source": "BSH careers site",
   "note": "UI/UX for home appliances in the Siemens Design Studio; a mandatory internship for students past their 3rd semester, 35 hours a week; very good English and/or German.",
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-11-29",
   "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-29",
@@ -26,6 +26,11 @@
       "date": "2026-11-29",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {
