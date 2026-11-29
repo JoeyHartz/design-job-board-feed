@@ -543,6 +543,28 @@
       "category": "Making and craft",
       "programs": ["UX"],
       "match": ["design systems"]
+    },
+    {
+      "id": "axure",
+      "name": "Axure",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": [],
+      "matchCase": ["Axure"]
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["claude code"]
+    },
+    {
+      "id": "embroidery",
+      "name": "Embroidery",
+      "category": "Making and craft",
+      "programs": ["GD"],
+      "match": ["embroidery"]
     }
   ]
 }
