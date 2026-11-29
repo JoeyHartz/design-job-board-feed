@@ -166,6 +166,105 @@ class CollectTests(Repo):
         self.assertNotIn("carriedFirstListed", rep["entries"][0])
 
 
+class SuggestedSkillsTests(Repo):
+    """Skill ids from job descriptions, and proof that no description text is ever written out."""
+
+    HTML = (SAMPLES / "job_description.html").read_text(encoding="utf-8")
+    EXPECTED = ["rhino", "solidworks", "keyshot", "illustrator", "photoshop", "figma", "sketch-app",
+                "hand-sketching", "rendering", "cad-general", "concept-development", "presentation-skills", "dfm"]
+
+    def rows(self, *urls):
+        import fetch_jobs
+        return [fetch_jobs.row("Design Intern", "Chicago", "", u, fetch_jobs.plain_text(self.HTML)) for u in urls]
+
+    def phrases(self):
+        """Every run of four words in the sample description, plus its made-up words."""
+        import fetch_jobs
+        words = fetch_jobs.plain_text(self.HTML).split()
+        return {" ".join(words[i:i + 4]) for i in range(len(words) - 3)} | {
+            "Zephyrine", "Quillfeather", "wobblethorpe", "marmalade", "quibbleton", "snorkelwhack"}
+
+    def test_ids_only_in_the_report(self):
+        self.watch(id="gh", company="GH Co", method="greenhouse", sourceUrl="https://boards-api.greenhouse.io/v1/boards/gh/jobs")
+        self.watch(id="wd", company="WD Co", method="workday", sourceUrl="https://wd.wd1.myworkdayjobs.com/x")
+        rep = collect_candidates.collect(self.tmp, TODAY, NOW, workers=1, known=set(),
+                                         fetcher=lambda m, u, k: (self.rows(f"https://x/{m}"), 1, 0))
+        jobs = {e["id"]: e["jobs"][0] for e in rep["entries"]}
+        self.assertEqual(jobs["gh"]["suggestedSkills"], self.EXPECTED)
+        self.assertEqual(sorted(jobs["gh"]), ["firstListed", "location", "posted", "suggestedSkills", "title", "url"])
+        self.assertNotIn("suggestedSkills", jobs["wd"])          # workday: no descriptions read
+        self.assertEqual(len(rep["skillsTaxonomy"]), 12)
+        self.assertIn("rhino, solidworks, keyshot", collect_candidates.to_markdown(rep))
+
+    def test_no_description_text_reaches_any_file_or_log(self):
+        import contextlib
+        import io
+        from unittest import mock
+        import fetch_jobs
+        self.watch(id="gh", company="GH Co", method="greenhouse", sourceUrl="https://boards-api.greenhouse.io/v1/boards/gh/jobs")
+        self.watch(id="sr", company="SR Co", method="smartrecruiters",
+                   sourceUrl="https://api.smartrecruiters.com/v1/companies/SR/postings")
+        out, err = io.StringIO(), io.StringIO()
+        plain = fetch_jobs.plain_text(self.HTML)
+        with mock.patch.object(fetch_jobs, "new_jobs", lambda m, u, k=None: (self.rows(f"https://x/{m}/1"), 1, 0)), \
+                mock.patch.object(fetch_jobs, "known_keys", lambda: set()), \
+                mock.patch.dict(fetch_jobs.DETAIL, {"smartrecruiters": lambda s, u: plain}), \
+                contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+            self.assertEqual(collect_candidates.main(["--root", str(self.tmp)]), 0)
+        report = json.loads((self.tmp / "reports" / "candidates.json").read_text(encoding="utf-8"))
+        self.assertEqual([e["jobs"][0]["suggestedSkills"] for e in report["entries"]], [self.EXPECTED, self.EXPECTED])
+        written = [p for p in self.tmp.rglob("*") if p.is_file() and "config" not in p.relative_to(self.tmp).parts
+                   and "watchlist" not in p.relative_to(self.tmp).parts]
+        self.assertEqual(sorted(p.name for p in written), ["candidates.json", "candidates.md"])
+        texts = [p.read_text(encoding="utf-8") for p in written] + [out.getvalue(), err.getvalue()]
+        for phrase in self.phrases():
+            for text in texts:
+                self.assertNotIn(phrase, text)
+
+    def test_one_call_per_job_systems_fetch_each_job_once(self):
+        self.watch(id="sr", company="SR Co", method="smartrecruiters",
+                   sourceUrl="https://api.smartrecruiters.com/v1/companies/SR/postings")
+        urls = [f"https://jobs.smartrecruiters.com/SR/{i}" for i in range(20)]
+        fetcher = lambda m, u, k: ([("Design Intern", "", "", x) for x in urls], 20, 0)  # noqa: E731
+        calls = []
+
+        def detail(source, url):
+            calls.append(url)
+            if url.endswith("/3"):
+                raise urllib.error.URLError("boom")
+            return "Figma and Keynote"
+
+        run = lambda: collect_candidates.collect(self.tmp, TODAY, NOW, fetcher=fetcher, workers=1, known=set(),  # noqa: E731
+                                                 detail={"smartrecruiters": detail})
+        rep = run()
+        self.assertEqual(len(calls), collect_candidates.DETAIL_CALLS_PER_ENTRY)      # capped per run
+        jobs = rep["entries"][0]["jobs"]
+        self.assertEqual(rep["entries"][0]["status"], "ok")                          # a failed detail call isn't a failed list
+        self.assertEqual(jobs[0]["suggestedSkills"], ["figma", "keynote"])
+        self.assertNotIn("suggestedSkills", jobs[3])
+        self.assertEqual(sum("suggestedSkills" in j for j in jobs), 14)
+        (self.tmp / "reports").mkdir()
+        (self.tmp / "reports" / "candidates.json").write_text(json.dumps(rep), encoding="utf-8")
+        calls.clear()
+        rep = run()                                                                  # next day: only the rest
+        self.assertEqual(sorted(calls), sorted(urls[15:] + [urls[3]]))
+        self.assertEqual(sum("suggestedSkills" in j for j in rep["entries"][0]["jobs"]), 19)
+        (self.tmp / "reports" / "candidates.json").write_text(json.dumps(rep), encoding="utf-8")
+        tax = self.tmp / "config" / "skills.json"                                    # taxonomy edited: start over
+        tax.write_text(tax.read_text(encoding="utf-8") + "\n", encoding="utf-8")
+        calls.clear()
+        run()
+        self.assertEqual(len(calls), collect_candidates.DETAIL_CALLS_PER_ENTRY)
+
+    def test_missing_taxonomy_still_collects(self):
+        (self.tmp / "config" / "skills.json").unlink()
+        self.watch(id="gh", company="GH Co", method="greenhouse", sourceUrl="https://boards-api.greenhouse.io/v1/boards/gh/jobs")
+        rep = collect_candidates.collect(self.tmp, TODAY, NOW, workers=1, known=set(),
+                                         fetcher=lambda m, u, k: (self.rows("https://x/1"), 1, 0))
+        self.assertEqual(rep["entries"][0]["status"], "ok")
+        self.assertNotIn("suggestedSkills", rep["entries"][0]["jobs"][0])
+
+
 class DigestTests(Repo):
     def test_counts_and_sections(self):
         self.posting(id="new1", firstSeen="2026-11-04", title="A", url="https://e.com/1")

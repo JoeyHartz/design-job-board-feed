@@ -35,6 +35,7 @@ sourceUrl formats:
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import shutil
@@ -95,10 +96,38 @@ def curl_json(url, headers, body=None):
         return None
 
 
+class Row(tuple):
+    """One job: (title, location, posted, url), exactly as before.
+
+    `text` carries the job's description when the job system sends it in the
+    same response. It lives in memory only, for collect_candidates.py to pull
+    skill ids from: it is not part of the tuple, so it is never printed, and
+    it must never be written to a file or a log.
+    """
+    text = ""
+
+
+def row(title, location, posted, url, text=""):
+    r = Row((title, location, posted, url))
+    r.text = text if isinstance(text, str) else ""
+    return r
+
+
+def plain_text(value):
+    """Text from a description that may be HTML, or HTML that was escaped once more."""
+    text = html.unescape(value if isinstance(value, str) else "")
+    text = re.sub(r"<[^>]+>", " ", text)
+    return " ".join(html.unescape(text).split())
+
+
 def greenhouse(url):
+    # content=true adds each job's description ("content") to the same response.
+    if "content=" not in url:
+        url += ("&" if "?" in url else "?") + "content=true"
     d = http(url)
     for j in d.get("jobs", []):
-        yield j.get("title", ""), (j.get("location") or {}).get("name", ""), (j.get("updated_at") or "")[:10], j.get("absolute_url", "")
+        yield row(j.get("title", ""), (j.get("location") or {}).get("name", ""), (j.get("updated_at") or "")[:10],
+                  j.get("absolute_url", ""), plain_text(j.get("content")))
 
 
 def lever(url):
@@ -106,13 +135,17 @@ def lever(url):
         url += ("&" if "?" in url else "?") + "mode=json"
     for j in http(url):
         cats = j.get("categories") or {}
-        yield j.get("text", ""), cats.get("location", ""), "", j.get("hostedUrl", "")
+        lists = [x for x in (j.get("lists") or []) if isinstance(x, dict)]
+        text = " ".join([plain_text(j.get("descriptionPlain") or j.get("description"))]
+                        + [plain_text(f"{x.get('text', '')}: {x.get('content', '')}") for x in lists])
+        yield row(j.get("text", ""), cats.get("location", ""), "", j.get("hostedUrl", ""), text)
 
 
 def ashby(url):
     d = http(url)
     for j in d.get("jobs", []):
-        yield j.get("title", ""), j.get("location", ""), (j.get("publishedAt") or "")[:10], j.get("jobUrl", "")
+        yield row(j.get("title", ""), j.get("location", ""), (j.get("publishedAt") or "")[:10], j.get("jobUrl", ""),
+                  plain_text(j.get("descriptionPlain") or j.get("descriptionHtml")))
 
 
 def bamboohr(url):
@@ -214,8 +247,31 @@ def justidjobs(url):
         if levels and j.get("level") not in levels:
             continue
         link = j.get("apply_url") or f"{base}/jobs/{j['id']}"
-        yield (j.get("title", ""), j.get("location") or j.get("place") or "",
-               (j.get("date_posted") or j.get("created_at") or "")[:10], link)
+        # The board tags each job with its own short skill names (not posting text).
+        tags = [s for s in (j.get("skills") or []) if isinstance(s, str)]
+        yield row(j.get("title", ""), j.get("location") or j.get("place") or "",
+                  (j.get("date_posted") or j.get("created_at") or "")[:10], link, "; ".join(tags))
+
+
+def smartrecruiters_detail(source_url, job_url):
+    """One extra call: the job's description and qualifications sections."""
+    job_id = urlsplit(job_url).path.rstrip("/").rsplit("/", 1)[-1]
+    d = http(f"{source_url.split('?')[0].rstrip('/')}/{job_id}")
+    sections = ((d.get("jobAd") or {}).get("sections") or {})
+    return " ".join(plain_text((sections.get(k) or {}).get("text")) for k in ("jobDescription", "qualifications"))
+
+
+def bamboohr_detail(source_url, job_url):
+    """One extra call: the job's description."""
+    d = http(job_url.rstrip("/") + "/detail")
+    return plain_text((((d.get("result") or {}).get("jobOpening")) or {}).get("description"))
+
+
+# Job systems that send descriptions with the list (no extra call), and those
+# that need one extra call per job. Workday is in neither: one call per job
+# against a site that already rate-limits scripts is too many.
+TEXT_IN_LIST = ("greenhouse", "lever", "ashby", "justidjobs")
+DETAIL = {"smartrecruiters": smartrecruiters_detail, "bamboohr": bamboohr_detail}
 
 
 METHODS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "bamboohr": bamboohr, "justidjobs": justidjobs,
