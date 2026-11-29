@@ -609,6 +609,28 @@
       "programs": ["UX"],
       "match": [],
       "matchCase": ["UXPin"]
+    },
+    {
+      "id": "generative-ai-tools",
+      "name": "Generative AI tools",
+      "category": "Software",
+      "programs": ["ID", "GD", "UX"],
+      "match": ["generative ai tools"]
+    },
+    {
+      "id": "rive",
+      "name": "Rive",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": [],
+      "matchCase": ["Rive"]
+    },
+    {
+      "id": "silversmithing",
+      "name": "Silversmithing",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["silversmithing"]
     }
   ]
 }

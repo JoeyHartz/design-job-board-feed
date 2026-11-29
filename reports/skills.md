@@ -115,13 +115,13 @@ By the month each posting was first found. With only a few months of data, treat
 
 Skills and tools the routine saw a posting ask for that have no entry in `config/skills.json` yet (number of postings in brackets). Add or reject them by ticking boxes in the "Skills to review" GitHub issue; see "Adding skills as new ones appear" in `README.md`. A name drops off this list once it is added or rejected.
 
-Generative AI tools (3), Rive (1), Silversmithing (1)
+None.
 
 ## Unmatched terms
 
 Capitalized words and two-word phrases in the written-up requirements that no skill in `config/skills.json` matches, most frequent first (number of postings in brackets). Review these and add any real skills or tools to `config/skills.json` by hand.
 
-AI (5), Crown (5), Needs (5), Advanced (2), Interactive Media (2), IoT (2), Nice (2), Actively (1), AI-assisted (1), Arduino (1), Ashlar Vellum (1), Austin (1), B2B (1), Baltimore (1), Bay Area (1), Beverly Hills (1), BID (1), CADs (1), CNC (1), Composer (1), Disney (1), Entry-level (1), Excel (1), Eyewear (1), Finland (1), Gen-Z (1), Glendale (1), Google Analytics (1), Hotjar (1), IA (1), ITAR (1), Mechanical (1), MIS (1), Mold-Tech (1), NCS (1), New York (1), Pantone (1), PLM (1), Rising (1), Rive (1)
+AI (5), Crown (5), Needs (5), Advanced (2), Interactive Media (2), IoT (2), Nice (2), Actively (1), AI-assisted (1), Arduino (1), Ashlar Vellum (1), Austin (1), B2B (1), Baltimore (1), Bay Area (1), Beverly Hills (1), BID (1), CADs (1), CNC (1), Composer (1), Disney (1), Entry-level (1), Excel (1), Eyewear (1), Finland (1), Gen-Z (1), Glendale (1), Google Analytics (1), Hotjar (1), IA (1), ITAR (1), Mechanical (1), MIS (1), Mold-Tech (1), NCS (1), New York (1), Pantone (1), PLM (1), Rising (1), San Diego (1)
 
 ## Postings with no skill matched
 
