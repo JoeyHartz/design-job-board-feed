@@ -17,7 +17,7 @@
   "note": "For current students or recent grads in scientific illustration, fine arts, graphic design or similar.",
   "status": "closed",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-11-24",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-11",
   "closedAt": "2026-11-24",
   "closedReason": "deadline passed (2026-11-23)",
@@ -33,7 +33,13 @@
       "reason": "deadline passed (2026-11-23)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Current student or recent bachelor's graduate in scientific illustration, fine arts, graphic design or a similar field. Scientifically accurate illustration in any medium, drawing from life and from photos, subject research, time and project management; portfolio of 5-10 nature illustrations."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "illustration",
+    "project-management"
+  ]
 }

@@ -17,7 +17,7 @@
   "note": "Graphic design is a preferred major. Graduating Winter 2027–Spring 2028; portfolio required.",
   "status": "closed",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-11-11",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-23",
   "closedAt": "2026-11-11",
   "closedReason": "no longer listed (re-checked 2026-11-11)",
@@ -33,7 +33,20 @@
       "reason": "no longer listed (re-checked 2026-11-11)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Undergrads graduating Winter 2027 to Spring 2028 with a portfolio and US work authorization without sponsorship. Figma and Adobe CC project experience strongly desired; exposure to design systems, accessibility and UX research; AI design tools and AI prototyping a plus."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "figma",
+    "adobe-creative-cloud",
+    "accessibility",
+    "user-research",
+    "prototyping"
+  ],
+  "newSkills": [
+    "Design systems",
+    "Generative AI tools"
+  ]
 }

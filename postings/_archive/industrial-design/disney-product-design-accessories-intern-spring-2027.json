@@ -17,7 +17,7 @@
   "note": "",
   "status": "closed",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-11-02",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-22",
   "closedAt": "2026-11-02",
   "closedReason": "imported from artifact",
@@ -28,7 +28,23 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Enrolled student (senior preferred) in graphic, fashion or product design, 18+, unrestricted work authorization. Needs softlines materials knowledge, sketching and 3D/CAD product design, presenting, Photoshop, Illustrator, Keynote, Microsoft Office. Jewelry design, silversmithing, trend boards a plus."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "photoshop",
+    "illustrator",
+    "keynote",
+    "microsoft-office",
+    "presentation-skills",
+    "hand-sketching",
+    "cad-general",
+    "materials-knowledge",
+    "trend-research"
+  ],
+  "newSkills": [
+    "Silversmithing"
+  ]
 }

@@ -17,7 +17,7 @@
   "note": "Wayfinding and environmental graphics. Bachelor's in Graphic Design, Architecture or related field required by hire date.",
   "status": "closed",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-11-06",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-22",
   "closedAt": "2026-11-06",
   "closedReason": "no longer listed (re-checked 2026-11-06)",
@@ -33,7 +33,18 @@
       "reason": "no longer listed (re-checked 2026-11-06)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Bachelor's in Graphic Design, Architecture or a related field by hire date. Needs Adobe Illustrator, Photoshop and InDesign on Mac, solid typography, and interest in 3D design, wayfinding and exhibition design; AutoCAD and SketchUp a plus. Prior internship valued; teamwork and communication."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "indesign",
+    "autocad",
+    "sketchup",
+    "typography",
+    "collaboration"
+  ]
 }

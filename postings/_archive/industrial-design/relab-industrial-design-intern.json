@@ -17,7 +17,7 @@
   "note": "Transportation and mobility design (sketching, 3D, interior/exterior styling, HMI visuals); academic transportation or automotive design projects expected.",
   "status": "closed",
   "firstSeen": "2026-10-30",
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-30",
   "closedAt": "2026-11-20",
   "closedReason": "no longer listed (re-checked 2026-11-20)",
@@ -33,7 +33,24 @@
       "reason": "no longer listed (re-checked 2026-11-20)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Academic transportation or automotive design projects with concept development and 3D visualization; strong freehand drawing. Photoshop or Illustrator, 3D modeling in Blender, Alias or Rhino, digital sketching and rendering, basic UI design and familiarity with Figma."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "photoshop",
+    "illustrator",
+    "blender",
+    "alias",
+    "rhino",
+    "figma",
+    "hand-sketching",
+    "rendering",
+    "cad-general",
+    "concept-development"
+  ],
+  "newSkills": [
+    "Digital sketching"
+  ]
 }

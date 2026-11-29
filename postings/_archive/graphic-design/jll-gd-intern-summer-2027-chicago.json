@@ -17,7 +17,7 @@
   "note": "Rolling applications until filled.",
   "status": "closed",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-22",
   "closedAt": "2026-11-09",
   "closedReason": "no longer listed (re-checked 2026-11-09)",
@@ -33,7 +33,19 @@
       "reason": "no longer listed (re-checked 2026-11-09)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Pursuing or holding a bachelor's in graphic design or visual communications, with a portfolio and permanent US work authorization (no sponsorship). Needs Adobe Creative Suite including InDesign, Miro and Office 365/PowerPoint; brand-standards awareness and fast concept sketches and mockups preferred."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "adobe-creative-cloud",
+    "indesign",
+    "microsoft-office",
+    "branding-identity",
+    "hand-sketching"
+  ],
+  "newSkills": [
+    "Miro"
+  ]
 }

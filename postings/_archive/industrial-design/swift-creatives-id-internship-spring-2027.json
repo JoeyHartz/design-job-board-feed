@@ -17,7 +17,7 @@
   "note": "Design consultancy; for ID students with at least two years of study; apply by emailing CV and PDF portfolio to the address on the leManoosh posting.",
   "status": "closed",
   "firstSeen": "2026-10-27",
-  "lastUpdated": "2026-11-11",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-27",
   "closedAt": "2026-11-11",
   "closedReason": "deadline passed (2026-11-10)",
@@ -33,7 +33,19 @@
       "reason": "deadline passed (2026-11-10)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Industrial design student with at least two years of study and a strong portfolio. Needs sketching and mockup skills, Adobe CC, 3D modelling (Rhino preferred) and rendering (KeyShot or similar), plus good English; Figma knowledge is a plus."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "hand-sketching",
+    "model-making",
+    "adobe-creative-cloud",
+    "rhino",
+    "keyshot",
+    "rendering",
+    "cad-general",
+    "figma"
+  ]
 }

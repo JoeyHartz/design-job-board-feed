@@ -17,7 +17,7 @@
   "note": "Baby and toddler products, concept through production; junior role asking for 1–3 years.",
   "status": "closed",
   "firstSeen": "2026-11-05",
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-05",
   "closedAt": "2026-11-20",
   "closedReason": "no longer listed (re-checked 2026-11-20)",
@@ -33,7 +33,21 @@
       "reason": "no longer listed (re-checked 2026-11-20)"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Bachelor's in industrial or product design preferred, with 1-3 years' experience. SolidWorks, KeyShot, Illustrator and Photoshop are required; knowledge of hard goods, soft goods and electronics, trend research, and manufacturing such as injection molding and blow molding; team player."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "solidworks",
+    "keyshot",
+    "illustrator",
+    "photoshop",
+    "trend-research",
+    "dfm",
+    "collaboration"
+  ],
+  "newSkills": [
+    "Injection molding"
+  ]
 }

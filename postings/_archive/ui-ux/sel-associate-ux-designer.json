@@ -17,7 +17,7 @@
   "note": "Graphic and visual communication design degrees are named as qualifying.",
   "status": "closed",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-11-13",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-10-23",
   "closedAt": "2026-11-13",
   "closedReason": "no longer listed (re-checked 2026-11-13)",
@@ -33,7 +33,12 @@
       "reason": "no longer listed (re-checked 2026-11-13): Built In says job was removed on Oct 26, 2026"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "BA/BS in interaction, graphic or visual communication design, HCI or similar (master's a plus). Basic experience in UX design methods, interaction design and graphic design, a basic grasp of UX research, and strong writing, documentation and speaking; B2B or complex-domain UX a plus."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "user-research"
+  ]
 }
