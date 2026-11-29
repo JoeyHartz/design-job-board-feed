@@ -300,7 +300,7 @@ class DigestTests(Repo):
         text = weekly_digest.digest(self.tmp, TODAY, "https://github.com/o/r")
         self.assertIn("Skills report (2026-11-06): 2 of 2 postings have skill tags.", text)
         self.assertIn("**2 proposed skills to review:** Grasshopper (2), Houdini (1).", text)
-        self.assertIn("https://github.com/o/r/blob/main/config/skills.json", text)
+        self.assertIn("[Skills to review issue](https://github.com/o/r/issues?q=is%3Aissue+is%3Aopen+label%3Askills-to-review)", text)
 
 
 if __name__ == "__main__":

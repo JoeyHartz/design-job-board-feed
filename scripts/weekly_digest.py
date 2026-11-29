@@ -142,7 +142,10 @@ def digest(root: Path, today: dt.date, repo_url: str = ""):
             top = ", ".join(f"{md(p['name'])} ({p['count']})" for p in proposed[:10])
             line += (f". **{len(proposed)} proposed skill{'s' if len(proposed) != 1 else ''} to review:** {top}"
                      + (", and more" if len(proposed) > 10 else "")
-                     + f". Add the real ones to [config/skills.json]({link('config/skills.json')})")
+                     + ". Tick boxes in the "
+                     + (f"[Skills to review issue]({repo_url}/issues?q=is%3Aissue+is%3Aopen+label%3A"
+                        f"{board.cfg.get('skillApproval', {}).get('issueLabel', 'skills-to-review')})"
+                        if repo_url else "Skills to review issue") + " to add or reject them")
         lines.append(line + ".")
     except (OSError, ValueError, KeyError, TypeError):
         lines.append("- Skills report: no report yet.")

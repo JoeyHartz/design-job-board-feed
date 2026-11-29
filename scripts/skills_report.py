@@ -13,7 +13,8 @@ posting, and keyword matches of config/skills.json against our own write-up
   reports/skills.html   the same as a dashboard with charts (one file, works offline),
                         built from the template scripts/skills_dashboard.html
 
-It never changes a posting and never changes config/skills.json. The board
+It never changes a posting and never changes config/skills.json (only
+skill_approvals.py does, when a person ticks a box in the "Skills to review" issue). The board
 stores no original posting text, so the report reflects only what was written
 up in each posting's title, note and facts.
 
@@ -185,7 +186,7 @@ class Matcher:
 # Postings
 # --------------------------------------------------------------------------
 
-def load_postings(root: Path, board: Board):
+def load_postings(root: Path, board: Board, statuses=COUNTED_STATUSES):
     """Approved postings (open or closed), sorted by id. Skips _errors and unreadable files."""
     base = root / board.paths["postings"]
     out = []
@@ -196,7 +197,7 @@ def load_postings(root: Path, board: Board):
             d = json.loads(p.read_text(encoding="utf-8"))
         except (ValueError, UnicodeDecodeError):
             continue
-        if not isinstance(d, dict) or d.get("status") not in COUNTED_STATUSES:
+        if not isinstance(d, dict) or d.get("status") not in statuses:
             continue
         if not isinstance(d.get("programs"), list):
             continue
@@ -288,19 +289,29 @@ def unmatched_terms(matcher: Matcher, texts, limit=UNMATCHED_LIMIT):
 # Proposed skills
 # --------------------------------------------------------------------------
 
-def proposed_skills(matcher: Matcher, posts):
+def ignored_names(root: Path):
+    """Lowercase names a person rejected in the "Skills to review" issue (config/skills-ignored.json)."""
+    try:
+        data = json.loads((root / "config" / "skills-ignored.json").read_text(encoding="utf-8"))
+        return {clean(e["name"]).casefold() for e in data.get("ignored", [])
+                if isinstance(e, dict) and isinstance(e.get("name"), str)}
+    except (OSError, ValueError, AttributeError):
+        return set()
+
+
+def proposed_skills(matcher: Matcher, posts, ignored=frozenset()):
     """Names from postings' `newSkills` lists that the taxonomy still doesn't cover.
 
     The routine writes a name there when a posting asks for a skill or tool with
     no id. Once a person adds it to config/skills.json (as an id or a match
-    term), it drops off this list. Most postings first, then by name.
+    term) or rejects it, it drops off this list. Most postings first, then by name.
     """
     seen, spellings = {}, {}
     for d in posts:
         names = d.get("newSkills") if isinstance(d.get("newSkills"), list) else []
         for name in sorted({clean(n) for n in names if isinstance(n, str) and clean(n)}):
             key = name.casefold()
-            if key in matcher.ids or matcher.find(name)[0]:
+            if key in ignored or key in matcher.ids or matcher.find(name)[0]:
                 continue
             seen.setdefault(key, set()).add(str(d["id"]))
             spellings.setdefault(key, Counter())[name] += 1
@@ -380,7 +391,7 @@ def build_report(root: Path, today: dt.date):
         "unknownSkillIds": unknown,
         "skills": skills,
         "categories": categories,
-        "proposedSkills": proposed_skills(matcher, posts),
+        "proposedSkills": proposed_skills(matcher, posts, ignored_names(root)),
         "noSkillMatched": [r["id"] for r in rows if not r["skills"]],
         "unmatchedTerms": unmatched_terms(matcher, [t for t in map(requirements_text, posts) if t]),
     }
@@ -462,8 +473,9 @@ def to_markdown(report, board: Board):
 
     lines += ["## Proposed skills", "",
               "Skills and tools the routine saw a posting ask for that have no entry in `config/skills.json` yet "
-              "(number of postings in brackets). Add the real ones by hand; see \"Adding skills as new ones "
-              "appear\" in `README.md`. A name drops off this list once the taxonomy covers it.", ""]
+              "(number of postings in brackets). Add or reject them by ticking boxes in the \"Skills to review\" "
+              "GitHub issue; see \"Adding skills as new ones appear\" in `README.md`. A name drops off this "
+              "list once it is added or rejected.", ""]
     proposed = report["proposedSkills"]
     lines += [", ".join(f"{md(p['name'])} ({p['count']})" for p in proposed) if proposed else "None.", ""]
 

@@ -113,7 +113,7 @@ By the month each posting was first found. With only a few months of data, treat
 
 ## Proposed skills
 
-Skills and tools the routine saw a posting ask for that have no entry in `config/skills.json` yet (number of postings in brackets). Add the real ones by hand; see "Adding skills as new ones appear" in `README.md`. A name drops off this list once the taxonomy covers it.
+Skills and tools the routine saw a posting ask for that have no entry in `config/skills.json` yet (number of postings in brackets). Add or reject them by ticking boxes in the "Skills to review" GitHub issue; see "Adding skills as new ones appear" in `README.md`. A name drops off this list once it is added or rejected.
 
 None.
 
