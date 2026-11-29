@@ -536,6 +536,13 @@
       "category": "Software",
       "programs": ["ID"],
       "match": ["flexplm"]
+    },
+    {
+      "id": "design-systems",
+      "name": "Design systems",
+      "category": "Making and craft",
+      "programs": ["UX"],
+      "match": ["design systems"]
     }
   ]
 }

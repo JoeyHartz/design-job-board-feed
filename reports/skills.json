@@ -4155,6 +4155,98 @@
       }
     },
     {
+      "id": "design-systems",
+      "name": "Design systems",
+      "category": "Making and craft",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 6,
+        "of": 492,
+        "share": 0.0122,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 283,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 1,
+          "of": 138,
+          "share": 0.0072,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 6,
+          "of": 89,
+          "share": 0.0674,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 3,
+          "of": 288,
+          "share": 0.0104,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 3,
+          "of": 204,
+          "share": 0.0147,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 128,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 51,
+            "share": 0.0196,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 3,
+            "of": 57,
+            "share": 0.0526,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 32,
+            "share": 0.0938,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "acrobat",
       "name": "Acrobat",
       "category": "Software",
@@ -7250,11 +7342,11 @@
     },
     {
       "name": "Making and craft",
-      "skills": 15,
+      "skills": 16,
       "overall": {
-        "count": 215,
+        "count": 216,
         "of": 492,
-        "share": 0.437,
+        "share": 0.439,
         "smallSample": false
       },
       "byProgram": {
@@ -7271,17 +7363,17 @@
           "smallSample": false
         },
         "UX": {
-          "count": 24,
+          "count": 25,
           "of": 89,
-          "share": 0.2697,
+          "share": 0.2809,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 63,
+          "count": 64,
           "of": 288,
-          "share": 0.2188,
+          "share": 0.2222,
           "smallSample": false
         },
         "2026-11": {
@@ -7426,15 +7518,6 @@
     }
   ],
   "proposedSkills": [
-    {
-      "name": "Design systems",
-      "count": 3,
-      "postings": [
-        "captech-ux-product-design-intern-summer-2027",
-        "texas-instruments-web-marketing-intern-ux-design",
-        "tuniform-ui-ux-designer"
-      ]
-    },
     {
       "name": "Generative AI tools",
       "count": 3,

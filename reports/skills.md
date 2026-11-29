@@ -76,11 +76,11 @@ Groups with fewer than 20 postings are marked "small sample" and show no percent
 | 3 | User research | 11 of 89 UX postings (12%) |
 | 4 | Adobe Creative Cloud (general) | 10 of 89 UX postings (11%) |
 | 5 | Usability testing | 10 of 89 UX postings (11%) |
-| 6 | Concept development | 5 of 89 UX postings (6%) |
-| 7 | Motion design | 5 of 89 UX postings (6%) |
-| 8 | Marketing | 4 of 89 UX postings (4%) |
-| 9 | Presentation skills | 4 of 89 UX postings (4%) |
-| 10 | Sketch (app) | 4 of 89 UX postings (4%) |
+| 6 | Design systems | 6 of 89 UX postings (7%) |
+| 7 | Concept development | 5 of 89 UX postings (6%) |
+| 8 | Motion design | 5 of 89 UX postings (6%) |
+| 9 | Marketing | 4 of 89 UX postings (4%) |
+| 10 | Presentation skills | 4 of 89 UX postings (4%) |
 
 ## Categories
 
@@ -89,7 +89,7 @@ Postings that mention at least one skill in the category.
 | Category | Overall | ID | GD | UX |
 |---|---|---|---|---|
 | Software | 162 of 492 (33%) | 97 of 283 (34%) | 44 of 138 (32%) | 28 of 89 (31%) |
-| Making and craft | 215 of 492 (44%) | 131 of 283 (46%) | 70 of 138 (51%) | 24 of 89 (27%) |
+| Making and craft | 216 of 492 (44%) | 131 of 283 (46%) | 70 of 138 (51%) | 25 of 89 (28%) |
 | Research and strategy | 101 of 492 (21%) | 72 of 283 (25%) | 12 of 138 (9%) | 21 of 89 (24%) |
 | Business and communication | 102 of 492 (21%) | 43 of 283 (15%) | 49 of 138 (36%) | 12 of 89 (13%) |
 | Engineering and production | 67 of 492 (14%) | 35 of 283 (12%) | 29 of 138 (21%) | 5 of 89 (6%) |
@@ -115,7 +115,7 @@ By the month each posting was first found. With only a few months of data, treat
 
 Skills and tools the routine saw a posting ask for that have no entry in `config/skills.json` yet (number of postings in brackets). Add or reject them by ticking boxes in the "Skills to review" GitHub issue; see "Adding skills as new ones appear" in `README.md`. A name drops off this list once it is added or rejected.
 
-Design systems (3), Generative AI tools (3), Axure (1), Claude Code (1), Embroidery (1), Injection molding (1), JavaScript (1), Miro (1), Radix UI (1), Responsive design (1), Rive (1), Silversmithing (1), UXPin (1)
+Generative AI tools (3), Axure (1), Claude Code (1), Embroidery (1), Injection molding (1), JavaScript (1), Miro (1), Radix UI (1), Responsive design (1), Rive (1), Silversmithing (1), UXPin (1)
 
 ## Unmatched terms
 
