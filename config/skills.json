@@ -601,6 +601,14 @@
       "category": "Making and craft",
       "programs": ["UX"],
       "match": ["responsive design"]
+    },
+    {
+      "id": "uxpin",
+      "name": "UXPin",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": [],
+      "matchCase": ["UXPin"]
     }
   ]
 }

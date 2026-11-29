@@ -7568,6 +7568,98 @@
       }
     },
     {
+      "id": "uxpin",
+      "name": "UXPin",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 1,
+        "of": 492,
+        "share": 0.002,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 283,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 89,
+          "share": 0.0112,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 1,
+          "of": 288,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 0,
+          "of": 204,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 128,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 51,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 1,
+            "of": 57,
+            "share": 0.0175,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 32,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "vred",
       "name": "VRED",
       "category": "Software",
@@ -8034,7 +8126,7 @@
   "categories": [
     {
       "name": "Software",
-      "skills": 44,
+      "skills": 45,
       "overall": {
         "count": 162,
         "of": 492,
@@ -8275,13 +8367,6 @@
       "count": 1,
       "postings": [
         "disney-product-design-accessories-intern-spring-2027"
-      ]
-    },
-    {
-      "name": "UXPin",
-      "count": 1,
-      "postings": [
-        "texas-instruments-web-marketing-intern-ux-design"
       ]
     }
   ],
