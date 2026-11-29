@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "pending-gd",
+  "title": "Design Intern",
+  "company": "Sample Co",
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "url": "https://example.com/jobs/pending-gd",
+  "note": "",
+  "status": "pending",
+  "firstSeen": "2026-11-02",
+  "facts": {
+    "requirements": "Figma and InDesign."
+  }
+}

@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "categories": ["Software", "Making and craft", "Research and strategy", "Business and communication", "Engineering and production"],
+  "skills": [
+    {
+      "id": "rhino",
+      "name": "Rhino",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["rhino", "rhinoceros", "rhino 3d", "rhino3d"]
+    },
+    {
+      "id": "solidworks",
+      "name": "SolidWorks",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["solidworks", "solid works"]
+    },
+    {
+      "id": "creo",
+      "name": "Creo",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["creo"]
+    },
+    {
+      "id": "fusion-360",
+      "name": "Fusion 360",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["fusion 360", "fusion360", "autodesk fusion"]
+    },
+    {
+      "id": "onshape",
+      "name": "Onshape",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["onshape"]
+    },
+    {
+      "id": "alias",
+      "name": "Alias",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["alias", "autodesk alias"]
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "category": "Software",
+      "programs": ["ID", "GD"],
+      "match": ["blender"]
+    },
+    {
+      "id": "keyshot",
+      "name": "KeyShot",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["keyshot", "key shot"]
+    },
+    {
+      "id": "v-ray",
+      "name": "V-Ray",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["v-ray", "vray"]
+    },
+    {
+      "id": "cinema-4d",
+      "name": "Cinema 4D",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["cinema 4d", "cinema4d", "c4d"]
+    },
+    {
+      "id": "gravity-sketch",
+      "name": "Gravity Sketch",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["gravity sketch"]
+    },
+    {
+      "id": "autocad",
+      "name": "AutoCAD",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["autocad", "auto cad"]
+    },
+    {
+      "id": "maya",
+      "name": "Maya",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["maya", "autodesk maya"]
+    },
+    {
+      "id": "3ds-max",
+      "name": "3ds Max",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["3ds max", "3dsmax"]
+    },
+    {
+      "id": "zbrush",
+      "name": "ZBrush",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["zbrush"]
+    },
+    {
+      "id": "illustrator",
+      "name": "Illustrator",
+      "category": "Software",
+      "programs": ["ID", "GD"],
+      "match": ["illustrator", "adobe illustrator"],
+      "skipTitle": true
+    },
+    {
+      "id": "photoshop",
+      "name": "Photoshop",
+      "category": "Software",
+      "programs": ["ID", "GD"],
+      "match": ["photoshop", "adobe photoshop"]
+    },
+    {
+      "id": "indesign",
+      "name": "InDesign",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["indesign", "adobe indesign"]
+    },
+    {
+      "id": "after-effects",
+      "name": "After Effects",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["after effects", "aftereffects"]
+    },
+    {
+      "id": "premiere-pro",
+      "name": "Premiere Pro",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["premiere", "premiere pro"]
+    },
+    {
+      "id": "adobe-creative-cloud",
+      "name": "Adobe Creative Cloud (general)",
+      "category": "Software",
+      "programs": ["ID", "GD", "UX"],
+      "match": ["adobe", "adobe creative cloud", "adobe creative suite", "adobe cc", "adobe suite", "creative cloud", "creative suite"],
+      "exclude": ["adobe illustrator", "adobe photoshop", "adobe indesign", "adobe xd", "adobe after effects", "adobe premiere", "adobe acrobat", "adobe firefly", "adobe express"]
+    },
+    {
+      "id": "acrobat",
+      "name": "Acrobat",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["acrobat", "adobe acrobat"]
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "category": "Software",
+      "programs": ["GD", "UX"],
+      "match": ["figma"]
+    },
+    {
+      "id": "sketch-app",
+      "name": "Sketch (app)",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["sketch app"],
+      "softwareList": ["Sketch"]
+    },
+    {
+      "id": "adobe-xd",
+      "name": "Adobe XD",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["adobe xd"],
+      "softwareList": ["XD"]
+    },
+    {
+      "id": "procreate",
+      "name": "Procreate",
+      "category": "Software",
+      "programs": ["ID", "GD"],
+      "match": ["procreate"]
+    },
+    {
+      "id": "microsoft-office",
+      "name": "Microsoft Office/PowerPoint",
+      "category": "Software",
+      "programs": ["ID", "GD", "UX"],
+      "match": ["microsoft office", "ms office", "office suite", "office skills", "office 365", "microsoft 365", "powerpoint", "power point"]
+    },
+    {
+      "id": "keynote",
+      "name": "Keynote",
+      "category": "Software",
+      "programs": ["ID", "GD", "UX"],
+      "match": ["keynote"]
+    },
+    {
+      "id": "hand-sketching",
+      "name": "Hand sketching",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["sketching", "hand sketching", "hand sketch", "hand sketches", "sketch", "sketches", "drawing", "hand drawing"],
+      "exclude": ["gravity sketch", "sketch app", "technical drawing", "sketch-to-concept"]
+    },
+    {
+      "id": "rendering",
+      "name": "Rendering",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["rendering", "renderings", "render", "renders"]
+    },
+    {
+      "id": "prototyping",
+      "name": "Prototyping",
+      "category": "Making and craft",
+      "programs": ["ID", "UX"],
+      "match": ["prototyping", "prototype", "prototypes", "mock-ups", "mockups", "mock ups"]
+    },
+    {
+      "id": "model-making",
+      "name": "Model making",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["model making", "model maker", "model shop", "craft modelling", "craft modeling", "physical models"]
+    },
+    {
+      "id": "3d-printing",
+      "name": "3D printing",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["3d printing", "3d print", "3d printed", "3d printer", "3d printers"]
+    },
+    {
+      "id": "cad-general",
+      "name": "CAD (general)",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["cad", "3d modeling", "3d modelling", "3d models", "surface modeling", "digital modeling"]
+    },
+    {
+      "id": "typography",
+      "name": "Typography",
+      "category": "Making and craft",
+      "programs": ["GD"],
+      "match": ["typography", "type design", "typesetting"]
+    },
+    {
+      "id": "layout",
+      "name": "Layout",
+      "category": "Making and craft",
+      "programs": ["GD"],
+      "match": ["layout", "layouts"]
+    },
+    {
+      "id": "illustration",
+      "name": "Illustration",
+      "category": "Making and craft",
+      "programs": ["GD"],
+      "match": ["illustration", "illustrations"]
+    },
+    {
+      "id": "motion-design",
+      "name": "Motion design",
+      "category": "Making and craft",
+      "programs": ["GD"],
+      "match": ["motion design", "motion graphics", "motion", "animation", "animations"]
+    },
+    {
+      "id": "photography",
+      "name": "Photography",
+      "category": "Making and craft",
+      "programs": ["GD"],
+      "match": ["photography", "photo shoots", "photo retouching", "retouching"]
+    },
+    {
+      "id": "video-editing",
+      "name": "Video editing",
+      "category": "Making and craft",
+      "programs": ["GD"],
+      "match": ["video editing", "video production", "video"]
+    },
+    {
+      "id": "branding-identity",
+      "name": "Branding/identity",
+      "category": "Making and craft",
+      "programs": ["GD"],
+      "match": ["branding", "brand identity", "visual identity", "identity design", "brand design"]
+    },
+    {
+      "id": "packaging",
+      "name": "Packaging",
+      "category": "Making and craft",
+      "programs": ["ID", "GD"],
+      "match": ["packaging", "dielines"]
+    },
+    {
+      "id": "color-cmf",
+      "name": "Color/CMF",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["cmf", "color and material", "color, material", "color/material", "colour/material", "color and materials", "color theory"]
+    },
+    {
+      "id": "user-research",
+      "name": "User research",
+      "category": "Research and strategy",
+      "programs": ["ID", "UX"],
+      "match": ["user research", "ux research", "design research", "user interviews"]
+    },
+    {
+      "id": "usability-testing",
+      "name": "Usability testing",
+      "category": "Research and strategy",
+      "programs": ["UX"],
+      "match": ["usability testing", "usability tests", "usability test", "user testing", "usability"]
+    },
+    {
+      "id": "design-thinking",
+      "name": "Design thinking",
+      "category": "Research and strategy",
+      "programs": ["ID", "UX"],
+      "match": ["design thinking", "human-centered design", "human-centred design"]
+    },
+    {
+      "id": "concept-development",
+      "name": "Concept development",
+      "category": "Research and strategy",
+      "programs": ["ID"],
+      "match": ["concept development", "concept generation", "ideation", "concepts"]
+    },
+    {
+      "id": "trend-research",
+      "name": "Trend research",
+      "category": "Research and strategy",
+      "programs": ["ID", "GD"],
+      "match": ["trend research", "trend", "trends"]
+    },
+    {
+      "id": "ethnography",
+      "name": "Ethnography",
+      "category": "Research and strategy",
+      "programs": ["ID", "UX"],
+      "match": ["ethnography", "ethnographic"]
+    },
+    {
+      "id": "journey-mapping",
+      "name": "Journey mapping",
+      "category": "Research and strategy",
+      "programs": ["UX"],
+      "match": ["journey mapping", "journey map", "journey maps"]
+    },
+    {
+      "id": "problem-framing",
+      "name": "Problem framing",
+      "category": "Research and strategy",
+      "programs": ["ID", "UX"],
+      "match": ["problem framing", "problem definition"]
+    },
+    {
+      "id": "presentation-skills",
+      "name": "Presentation skills",
+      "category": "Business and communication",
+      "programs": ["ID", "GD", "UX"],
+      "match": ["presentation", "presentations", "presentation skills", "present", "decks"]
+    },
+    {
+      "id": "client-communication",
+      "name": "Client communication",
+      "category": "Business and communication",
+      "programs": ["ID", "GD", "UX"],
+      "match": ["client communication", "client-facing", "client work", "clients"]
+    },
+    {
+      "id": "project-management",
+      "name": "Project management",
+      "category": "Business and communication",
+      "programs": ["ID", "GD", "UX"],
+      "match": ["project management", "manage projects", "managing own projects"]
+    },
+    {
+      "id": "collaboration",
+      "name": "Collaboration/cross-functional",
+      "category": "Business and communication",
+      "programs": ["ID", "GD", "UX"],
+      "match": ["collaboration", "collaborate", "cross-functional", "cross functional", "teamwork"]
+    },
+    {
+      "id": "storytelling",
+      "name": "Storytelling",
+      "category": "Business and communication",
+      "programs": ["ID", "GD", "UX"],
+      "match": ["storytelling", "visual storytelling"]
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "category": "Business and communication",
+      "programs": ["GD"],
+      "match": ["marketing"]
+    },
+    {
+      "id": "dfm",
+      "name": "Design for manufacturing (DFM)",
+      "category": "Engineering and production",
+      "programs": ["ID"],
+      "match": ["design for manufacturing", "design for manufacture", "dfm", "manufacturing"]
+    },
+    {
+      "id": "materials-knowledge",
+      "name": "Materials knowledge",
+      "category": "Engineering and production",
+      "programs": ["ID"],
+      "match": ["materials knowledge", "material knowledge", "knowledge of materials", "materials and processes", "materials and manufacturing", "materials/manufacturing", "leather materials", "material science"]
+    },
+    {
+      "id": "production-prepress",
+      "name": "Production/prepress",
+      "category": "Engineering and production",
+      "programs": ["GD"],
+      "match": ["prepress", "pre-press", "production art", "production artist", "production files", "print-ready", "preflight"]
+    },
+    {
+      "id": "print-production",
+      "name": "Print production",
+      "category": "Engineering and production",
+      "programs": ["GD"],
+      "match": ["print production", "print files", "print design", "printing", "print"],
+      "exclude": ["3d printing", "3d print", "3d printed", "3d printer", "3d printers"]
+    },
+    {
+      "id": "technical-drawings",
+      "name": "Tolerances and technical drawings",
+      "category": "Engineering and production",
+      "programs": ["ID"],
+      "match": ["technical drawing", "technical drawings", "tolerances", "tolerancing", "gd&t", "tech packs", "tech pack", "spec sheets"]
+    },
+    {
+      "id": "html-css",
+      "name": "HTML/CSS",
+      "category": "Engineering and production",
+      "programs": ["UX"],
+      "match": ["html", "css", "html/css"]
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "category": "Engineering and production",
+      "programs": ["UX"],
+      "match": ["accessibility", "wcag"]
+    }
+  ]
+}

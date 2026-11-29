@@ -22,10 +22,11 @@ This repo is the only source of data. Every posting and every watchlist entry is
 | `watchlist/<program>/`, `watchlist/multi-program/` | Companies and job boards the daily routine checks |
 | `watchlist/_inactive/<program>/` | Watchlist entries that are switched off |
 | `watchlist/_errors/` | Watchlist entries the build couldn't use |
-| `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary) |
+| `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary), `skills.md` (the weekly skills report) |
 | `logs/YYYY/MM/` | One Markdown log per build that changed something, and one per daily run |
 | `config/board.json` | Programs, allowed values, feed columns, time zone and thresholds |
 | `config/criteria.md` | What counts as a qualifying job |
+| `config/skills.json` | The list of skills and tools the skills report looks for |
 | `ROUTINE.md` | Steps for the daily collection run |
 | `schema/` | The file formats, as JSON Schema |
 | `scripts/` | `build_feed.py` (the build) and `list_index.py` (a one-line-per-file index) |
@@ -122,7 +123,33 @@ Program labels in the feed: both ID and GD → "ID + GD" (even if UX is also lis
 
 Every Monday it also opens a **weekly digest** issue (label `weekly-digest`; GitHub emails you when it opens, if you watch the repo): jobs added by program, jobs closed, jobs closing in the next 14 days, the latest link check and candidate counts, and any daily runs whose routine checks failed. Last week's digest issue is closed automatically.
 
-You can run it by hand from the **Actions** tab: **Daily maintenance** → **Run workflow**, choosing `daily`, `digest` or `both`. If it fails, it opens or comments on the `build-problem` issue.
+Every Monday it also updates the **skills report** (see below).
+
+You can run it by hand from the **Actions** tab: **Daily maintenance** → **Run workflow**, choosing `daily`, `digest`, `both` (daily and digest), `skills` or `all`. If it fails, it opens or comments on the `build-problem` issue.
+
+### Skills report
+
+**[`reports/skills.md`](reports/skills.md)** shows which skills and tools employers ask for in the board's postings: the top skills overall, the top ten for each program (ID, GD, UX), totals for each category, and a month-by-month table. `reports/skills.json` has the same counts as data. It's meant for faculty and curriculum committees.
+
+`scripts/skills_report.py` writes it every Monday in the Daily maintenance Action (or run the Action by hand with task `skills`). It uses no AI: it looks for the words listed in `config/skills.json` in each posting's title, note and `facts`, so the same postings always give the same report. It counts open and closed postings, leaves out pending and hidden ones, counts a skill once per posting, and counts a posting open to two programs toward both. It never changes a posting.
+
+Two things to keep in mind when reading it:
+
+- **Coverage.** The board never stores original posting text, so the report can only see what was written up. The top of the report shows how many postings have written-up requirements. Skills are undercounted wherever they weren't recorded.
+- **Small samples.** A group with fewer than 20 postings is marked "small sample" and shows a count but no percentage.
+
+**To add a skill,** edit `config/skills.json` by hand; no script ever changes it. The **Unmatched terms** section at the end of the report lists frequent capitalized words in the requirements that no skill matches yet, which is the best place to look for gaps. Copy an existing entry and fill in:
+
+- `id`: lowercase words with hyphens, used nowhere else in the file.
+- `name`: how it appears in the report.
+- `category`: one of the five names in `categories` at the top of the file.
+- `programs`: the programs it mostly applies to (for reference; it doesn't change the counts).
+- `match`: the words or phrases that count, in lowercase. They match whole words only and ignore capitals, so `"figma"` matches "Figma" but not a longer word that contains it. A space also matches a hyphen.
+- `exclude` (optional): phrases that contain a match word but mean something else, e.g. "technical drawing" for hand sketching.
+- `skipTitle` (optional): `true` when the word is also a job title ("Illustrator").
+- `softwareList` (optional): a name that only counts next to another software name in a list. This is how "Figma or Sketch" counts as the Sketch app while "sketch concepts" counts as hand sketching.
+
+Then run the tests and `python3 scripts/skills_report.py` (or the Action with task `skills`) to see the result. `python3 scripts/skills_report.py --unmatched` prints just the unmatched terms.
 
 ### Run it yourself
 

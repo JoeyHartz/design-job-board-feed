@@ -5,18 +5,18 @@ name: Daily maintenance
 #   2. collect new design-titled jobs from every watchlist job list -> reports/candidates.*
 #   3. check every open posting's link -> reports/links.* (flags only; nothing is closed)
 #   4. rebuild the feed
-# Mondays: also open a weekly digest issue.
+# Mondays: also open a weekly digest issue and update the skills report (reports/skills.*).
 
 on:
   schedule:
     - cron: "40 11 * * *"   # daily, 5:40 AM CST / 6:40 AM CDT
-    - cron: "17 13 * * 1"   # Mondays, 7:17 AM CST / 8:17 AM CDT: weekly digest
+    - cron: "17 13 * * 1"   # Mondays, 7:17 AM CST / 8:17 AM CDT: weekly digest and skills report
   workflow_dispatch:
     inputs:
       task:
         description: "What to run"
         type: choice
-        options: [daily, digest, both]
+        options: [daily, digest, both, skills, all]   # both = daily + digest; all = daily + digest + skills
         default: daily
 
 permissions:
@@ -31,8 +31,9 @@ jobs:
   maintain:
     runs-on: ubuntu-latest
     env:
-      DAILY: ${{ github.event.schedule == '40 11 * * *' || inputs.task == 'daily' || inputs.task == 'both' }}
-      DIGEST: ${{ github.event.schedule == '17 13 * * 1' || inputs.task == 'digest' || inputs.task == 'both' }}
+      DAILY: ${{ github.event.schedule == '40 11 * * *' || inputs.task == 'daily' || inputs.task == 'both' || inputs.task == 'all' }}
+      DIGEST: ${{ github.event.schedule == '17 13 * * 1' || inputs.task == 'digest' || inputs.task == 'both' || inputs.task == 'all' }}
+      SKILLS: ${{ github.event.schedule == '17 13 * * 1' || inputs.task == 'skills' || inputs.task == 'all' }}
     steps:
       - name: Check out
         uses: actions/checkout@v4
@@ -120,6 +121,30 @@ jobs:
             }
             const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Chicago' });
             await github.rest.issues.create({ ...context.repo, title: `Job board weekly digest: ${today}`, labels: [label], body });
+
+      - name: Write skills report
+        if: env.SKILLS == 'true'
+        run: |
+          git pull --rebase origin main || true
+          python3 scripts/skills_report.py
+
+      - name: Commit skills report
+        if: env.SKILLS == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898237+github-actions[bot]@users.noreply.github.com"
+          git add reports/skills.json reports/skills.md
+          if git diff --cached --quiet; then
+            echo "Skills report unchanged."
+            exit 0
+          fi
+          git commit -m "Skills report updated ($(TZ=America/Chicago date +%F)) [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo "Push failed after 3 tries." >&2
+          exit 1
 
       - name: Report problems in an issue
         if: failure()

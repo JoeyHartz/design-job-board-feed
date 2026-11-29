@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "open-bare",
+  "title": "Junior Designer",
+  "company": "Sample Co",
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "url": "https://example.com/jobs/open-bare",
+  "note": "",
+  "status": "open",
+  "firstSeen": "2026-11-02",
+  "facts": {}
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "closed-multi",
+  "title": "Design Intern",
+  "company": "Sample Co",
+  "programs": [
+    "ID",
+    "GD"
+  ],
+  "level": "Internship",
+  "url": "https://example.com/jobs/closed-multi",
+  "note": "",
+  "status": "closed",
+  "firstSeen": "2026-11-02",
+  "facts": {
+    "requirements": "Illustrator, Photoshop; Pantone knowledge."
+  }
+}

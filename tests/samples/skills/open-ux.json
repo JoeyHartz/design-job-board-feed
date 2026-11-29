@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "open-ux",
+  "title": "UX Design Intern",
+  "company": "Sample Co",
+  "programs": [
+    "UX"
+  ],
+  "level": "Internship",
+  "url": "https://example.com/jobs/open-ux",
+  "note": "",
+  "status": "open",
+  "firstSeen": "2026-11-02",
+  "facts": {
+    "requirements": "Familiar with Figma or Sketch; Pantone is a plus."
+  }
+}
