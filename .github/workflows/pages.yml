@@ -23,7 +23,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true    # several runs in a row: only the newest needs to publish
+  cancel-in-progress: false   # never cancel a deploy that is under way
 
 jobs:
   # Two jobs on purpose: when the deploy step ran one second after the upload in
