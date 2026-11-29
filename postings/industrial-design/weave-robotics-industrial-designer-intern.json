@@ -15,9 +15,9 @@
   "url": "https://www.weaverobotics.com/careers/90fb3e3b-f11e-4089-8627-f7cee876ae51",
   "source": "Watchlist · Just ID Jobs",
   "note": "Home robotics startup; open to current Industrial Design students and recent grads.",
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-11-20",
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-20",
   "closedAt": "",
   "closedReason": "",
@@ -26,6 +26,11 @@
       "date": "2026-11-20",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

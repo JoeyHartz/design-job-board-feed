@@ -15,9 +15,9 @@
   "url": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93",
   "source": "Web search",
   "note": "Robotaxi rider-experience internship open to interaction, industrial, visual and motion design majors graduating Fall 2027 to Summer 2028.",
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-11-20",
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-20",
   "closedAt": "",
   "closedReason": "",
@@ -26,6 +26,11 @@
       "date": "2026-11-20",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

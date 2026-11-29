@@ -15,9 +15,9 @@
   "url": "https://job-boards.greenhouse.io/scoutmotors/jobs/5287121007",
   "source": "Web search",
   "note": "Vehicle design studio internship open to industrial, transportation and UX design majors; no housing, relocation or visa sponsorship, and the form asks about living in the local market.",
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-11-20",
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-20",
   "closedAt": "",
   "closedReason": "",
@@ -26,6 +26,11 @@
       "date": "2026-11-20",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

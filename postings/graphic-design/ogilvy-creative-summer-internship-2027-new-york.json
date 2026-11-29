@@ -15,9 +15,9 @@
   "url": "https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005",
   "source": "Watchlist · Ogilvy",
   "note": "New York version of the creative-craft internship, with art director and designer tracks (plus copywriter); portfolio link required and US work authorization needed.",
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-11-23",
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-23",
   "closedAt": "",
   "closedReason": "",
@@ -26,6 +26,11 @@
       "date": "2026-11-23",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

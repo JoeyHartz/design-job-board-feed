@@ -15,9 +15,9 @@
   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904",
   "source": "Watchlist · Just ID Jobs",
   "note": "Themed-entertainment design for live theme park events; Industrial Design is a named major, and applicants must be enrolled students (sophomore or above) authorized to work in the US without sponsorship.",
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-11-25",
-  "lastUpdated": "2026-11-25",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-25",
   "closedAt": "",
   "closedReason": "",
@@ -26,6 +26,11 @@
       "date": "2026-11-25",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

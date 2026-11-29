@@ -15,9 +15,9 @@
   "url": "https://jobs.mcdonalds.com/job/Chicago-UX-Intern-IL-60607/1453120800/",
   "source": "Watchlist · McDonald's",
   "note": "Experience design internship in McDonald's Global Technology program for rising college seniors; Visual/Graphic Design majors are named and a portfolio is required.",
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-11-24",
-  "lastUpdated": "2026-11-24",
+  "lastUpdated": "2026-11-29",
   "lastVerified": "2026-11-24",
   "closedAt": "",
   "closedReason": "",
@@ -26,6 +26,11 @@
       "date": "2026-11-24",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-29",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {
