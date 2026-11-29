@@ -109,6 +109,7 @@ class Matcher:
 
     Per skill, in config/skills.json:
       match         terms, matched as whole words or phrases, ignoring case
+      matchCase     terms that must match with exactly these capitals ("Unity", "NX")
       exclude       phrases that contain a match term but mean something else
       skipTitle     true: don't look for this skill in a posting's title
       softwareList  exact-case names that count only when they sit next to
@@ -121,15 +122,14 @@ class Matcher:
         self.rules = []
         for s in self.skills:
             self.rules.append((s, phrase_regex(s.get("match", [])), phrase_regex(s.get("exclude", [])),
-                               phrase_regex(s.get("softwareList", []), flags=0)))
+                               phrase_regex(s.get("softwareList", []), flags=0),
+                               phrase_regex(s.get("matchCase", []), flags=0)))
 
     def _spans(self, text, rule):
-        _, rx, ex, _ = rule
-        if rx is None:
-            return []
+        _, rx, ex, _, cased = rule
         if ex is not None:
             text = blank(text, [m.span() for m in ex.finditer(text)])
-        return [m.span() for m in rx.finditer(text)]
+        return [m.span() for r in (rx, cased) if r is not None for m in r.finditer(text)]
 
     def find(self, text, is_title=False):
         """Return ({skill id}, text with every match blanked out)."""
@@ -139,7 +139,7 @@ class Matcher:
         starts = {a for a, _ in software}
         ends = {b for _, b in software}
         found, listed = set(), []
-        for s, _, _, sl in rules:
+        for s, _, _, sl, _ in rules:
             if sl is None:
                 continue
             for m in sl.finditer(text):
@@ -281,6 +281,34 @@ def unmatched_terms(matcher: Matcher, texts, limit=UNMATCHED_LIMIT):
 
 
 # --------------------------------------------------------------------------
+# Proposed skills
+# --------------------------------------------------------------------------
+
+def proposed_skills(matcher: Matcher, posts):
+    """Names from postings' `newSkills` lists that the taxonomy still doesn't cover.
+
+    The routine writes a name there when a posting asks for a skill or tool with
+    no id. Once a person adds it to config/skills.json (as an id or a match
+    term), it drops off this list. Most postings first, then by name.
+    """
+    seen, spellings = {}, {}
+    for d in posts:
+        names = d.get("newSkills") if isinstance(d.get("newSkills"), list) else []
+        for name in sorted({clean(n) for n in names if isinstance(n, str) and clean(n)}):
+            key = name.casefold()
+            if key in matcher.ids or matcher.find(name)[0]:
+                continue
+            seen.setdefault(key, set()).add(str(d["id"]))
+            spellings.setdefault(key, Counter())[name] += 1
+    out = []
+    for key, ids in seen.items():
+        name = sorted(spellings[key].items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+        out.append({"name": name, "count": len(ids), "postings": sorted(ids)})
+    out.sort(key=lambda p: (-p["count"], p["name"].casefold()))
+    return out
+
+
+# --------------------------------------------------------------------------
 # Report
 # --------------------------------------------------------------------------
 
@@ -342,6 +370,7 @@ def build_report(root: Path, today: dt.date):
         "unknownSkillIds": unknown,
         "skills": skills,
         "categories": categories,
+        "proposedSkills": proposed_skills(matcher, posts),
         "noSkillMatched": [r["id"] for r in rows if not r["skills"]],
         "unmatchedTerms": unmatched_terms(matcher, [t for t in map(requirements_text, posts) if t]),
     }
@@ -420,6 +449,13 @@ def to_markdown(report, board: Board):
     for s in skills[:10]:
         lines.append(f"| {md(s['name'])} | " + " | ".join(show(s["byMonth"][m]) for m in months) + " |")
     lines.append("")
+
+    lines += ["## Proposed skills", "",
+              "Skills and tools the routine saw a posting ask for that have no entry in `config/skills.json` yet "
+              "(number of postings in brackets). Add the real ones by hand; see \"Adding skills as new ones "
+              "appear\" in `README.md`. A name drops off this list once the taxonomy covers it.", ""]
+    proposed = report["proposedSkills"]
+    lines += [", ".join(f"{md(p['name'])} ({p['count']})" for p in proposed) if proposed else "None.", ""]
 
     lines += ["## Unmatched terms", "",
               "Capitalized words and two-word phrases in the written-up requirements that no skill in "

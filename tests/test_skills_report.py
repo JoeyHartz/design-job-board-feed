@@ -88,6 +88,13 @@ class MatchingTests(unittest.TestCase):
         self.assertIn("premiere-pro", self.find("Premiere Pro"))
         self.assertNotIn("premiere-pro", self.find("the premier studio; it premiered in May"))
 
+    def test_exact_case_names(self):
+        self.assertIn("unity", self.find("basic Unity familiarity"))
+        self.assertNotIn("unity", self.find("brand unity across channels"))
+        self.assertIn("nx", self.find("NX/Rhino/SolidWorks"))
+        self.assertIn("clo-3d", self.find("CLO or similar 3D tools"))
+        self.assertNotIn("clo-3d", self.find("close to campus"))
+
     def test_creo_and_keynote(self):
         self.assertEqual(self.find("Creo; Keynote"), {"creo", "keynote"})
 
@@ -180,10 +187,31 @@ class ReportTests(Repo):
         self.assertIn("3 of 7 postings (small sample) have skill tags", text)
         self.assertIn("| tagged | not-a-skill |", text)
 
+    def test_proposed_skills_from_new_skills_lists(self):
+        self.posting("p1", newSkills=["Grasshopper", "Substance Painter", "Figma"])
+        self.posting("p2", newSkills=["grasshopper", "Grasshopper", " ", 7], programs=["ID"])
+        self.posting("p3", newSkills=["Grasshopper", "rhino"])
+        self.posting("p4", newSkills="Houdini")
+        self.posting("p5", folder="graphic-design", status="pending", newSkills=["Houdini"])
+        r = self.report()
+        self.assertEqual(r["proposedSkills"], [
+            {"name": "Grasshopper", "count": 3, "postings": ["p1", "p2", "p3"]},
+            {"name": "Substance Painter", "count": 1, "postings": ["p1"]}])   # Figma and rhino are already covered
+        text = skills_report.to_markdown(r, Board(self.tmp))
+        self.assertIn("Grasshopper (3), Substance Painter (1)", text)
+        # once a person adds the skill, it drops off the list
+        path = self.tmp / "config" / "skills.json"
+        tax = json.loads(path.read_text(encoding="utf-8"))
+        tax["skills"].append({"id": "grasshopper", "name": "Grasshopper", "category": "Software",
+                              "programs": ["ID"], "match": ["grasshopper"]})
+        path.write_text(json.dumps(tax), encoding="utf-8")
+        self.assertEqual([p["name"] for p in self.report()["proposedSkills"]], ["Substance Painter"])
+
     def test_no_tags_yet(self):
         r = self.report()
         self.assertEqual(r["sources"]["skillTags"]["overall"]["count"], 0)
         self.assertEqual(r["unknownSkillIds"], {})
+        self.assertEqual(r["proposedSkills"], [])
         self.assertNotIn("Skill tags not in the taxonomy", skills_report.to_markdown(r, Board(self.tmp)))
 
     def test_small_sample_rule(self):

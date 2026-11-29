@@ -111,11 +111,17 @@ By the month each posting was first found. With only a few months of data, treat
 | Presentation skills | 1 of 288 (0%) | 39 of 198 (20%) |
 | Color/CMF | 7 of 288 (2%) | 25 of 198 (13%) |
 
+## Proposed skills
+
+Skills and tools the routine saw a posting ask for that have no entry in `config/skills.json` yet (number of postings in brackets). Add the real ones by hand; see "Adding skills as new ones appear" in `README.md`. A name drops off this list once the taxonomy covers it.
+
+None.
+
 ## Unmatched terms
 
 Capitalized words and two-word phrases in the written-up requirements that no skill in `config/skills.json` matches, most frequent first (number of postings in brackets). Review these and add any real skills or tools to `config/skills.json` by hand.
 
-Crown (5), CLO (3), CATIA (2), NX (2), SketchUp (2), Unity (2), Unreal (2), Actively (1), AI (1), AI-assisted (1), Arduino (1), Ashlar Vellum (1), Austin (1), Baltimore (1), Bay Area (1), Beverly Hills (1), BID (1), CADs (1), CATIA V5 (1), Composer (1), Disney (1), Eyewear (1), Finland (1), FlexPLM (1), Glendale (1), Google Analytics (1), Hotjar (1), IA (1), Interactive Media (1), Inventor (1), ITAR (1), Mold-Tech (1), Mural (1), NCS (1), Nice (1), Pantone (1), PLM (1), Rising (1), San Diego (1), SF (1)
+Crown (5), Actively (1), AI (1), AI-assisted (1), Arduino (1), Ashlar Vellum (1), Austin (1), Baltimore (1), Bay Area (1), Beverly Hills (1), BID (1), CADs (1), Composer (1), Disney (1), Eyewear (1), Finland (1), FlexPLM (1), Glendale (1), Google Analytics (1), Hotjar (1), IA (1), Interactive Media (1), ITAR (1), Mold-Tech (1), Mural (1), NCS (1), Nice (1), Pantone (1), PLM (1), Rising (1), San Diego (1), SF (1), SPI (1), Sub-D (1), SubD (1), V5 (1), Vizcom (1)
 
 ## Postings with no skill matched
 

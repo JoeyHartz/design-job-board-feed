@@ -366,6 +366,10 @@ def validate(board: Board, rec: Record):
 
 def skill_warnings(board: Board, d):
     """Problems with a posting's optional `skills` list. Warnings only, never errors."""
+    if "newSkills" in d and not (isinstance(d["newSkills"], list)
+                                 and all(isinstance(s, str) for s in d["newSkills"])):
+        return [("newSkills is not a list of names", 'make it a list of short names, e.g. ["Grasshopper"]')] \
+            + skill_warnings(board, {k: v for k, v in d.items() if k != "newSkills"})
     if "skills" not in d:
         return []
     skills = d["skills"]

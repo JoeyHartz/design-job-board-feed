@@ -40,4 +40,5 @@ Roles anywhere in the world are fine. Skip unpaid roles if the posting says unpa
 - **`facts`:** key details of the posting in your own short words (duties, requirements, how to apply). Never paste the posting's text.
 - **`facts.requirements`:** required on every new posting. One or two sentences in your own words listing the software, skills and experience the posting asks for (required and preferred), plus eligibility. Name tools the way the posting does. "None stated in the posting." if it names none.
 - **`skills`:** required on every new posting. A list of ids from `config/skills.json` (`python3 scripts/list_index.py skills` prints them) for each skill or tool the posting asks for, chosen by reading the posting. Use only ids from that file. A skill with no id stays out of the list and is named in `facts.requirements` instead. `[]` if the posting asks for nothing on the list.
+- **`newSkills`:** optional. Short names of skills or tools the posting asks for that have no id yet, e.g. `["Grasshopper"]`. Real, nameable skills and tools only. Leave it out when there are none.
 - **`source`:** where you found it, e.g. "Built In Chicago" or "Watchlist · <name>".

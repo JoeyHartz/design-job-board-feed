@@ -138,13 +138,24 @@ Two things to keep in mind when reading it:
 - **Coverage.** The board never stores original posting text, so the report can only see what was written up or tagged. The top of the report shows how many postings have written-up requirements and how many have skill tags. Skills are undercounted wherever they weren't recorded. New postings get both; older open postings get them as they're re-checked; closed and LinkedIn postings stay as they are.
 - **Small samples.** A group with fewer than 20 postings is marked "small sample" and shows a count but no percentage.
 
-**To add a skill,** edit `config/skills.json` by hand; no script ever changes it. The **Unmatched terms** section at the end of the report lists frequent capitalized words in the requirements that no skill matches yet, which is the best place to look for gaps. Copy an existing entry and fill in:
+#### Adding skills as new ones appear
+
+New tools turn up all the time, so the list in `config/skills.json` needs a look now and then. No script and no routine ever changes that file; you do. This is how new skills reach you:
+
+1. **The routine flags them.** When a posting asks for a skill or tool that has no id, the routine names it in `facts.requirements` and adds it to a `newSkills` list on the posting, e.g. `["Grasshopper"]`.
+2. **The report collects them.** Every Monday the **Proposed skills** section of `reports/skills.md` lists those names with the number of postings asking for each. Below it, **Unmatched terms** is a second net: frequent capitalized words in the requirements that no skill matches, including ones nobody flagged.
+3. **The weekly digest tells you.** The Monday digest issue has a "Skills report" line with the proposed skills to review, so you don't have to remember to look.
+4. **You add the real ones** to `config/skills.json` (below), or ask Claude to. A good rule: add a skill once two or more postings ask for it. Ignore company and place names.
+5. **Old postings catch up on their own.** Because the tool is named in each posting's requirements, the next report counts every earlier posting that mentions it, with no posting edited. The name then drops off the proposed list, and the routine tags new postings with the new id.
+
+**To add a skill,** edit `config/skills.json` by hand. Copy an existing entry and fill in:
 
 - `id`: lowercase words with hyphens, used nowhere else in the file. Don't rename or remove an id once postings are tagged with it; the build would warn that those tags are unknown.
 - `name`: how it appears in the report.
 - `category`: one of the five names in `categories` at the top of the file.
 - `programs`: the programs it mostly applies to (for reference; it doesn't change the counts).
 - `match`: the words or phrases that count, in lowercase. They match whole words only and ignore capitals, so `"figma"` matches "Figma" but not a longer word that contains it. A space also matches a hyphen.
+- `matchCase` (optional): words that only count with exactly these capitals, for names that are also ordinary words ("Unity", "NX").
 - `exclude` (optional): phrases that contain a match word but mean something else, e.g. "technical drawing" for hand sketching.
 - `skipTitle` (optional): `true` when the word is also a job title ("Illustrator").
 - `softwareList` (optional): a name that only counts next to another software name in a list. This is how "Figma or Sketch" counts as the Sketch app while "sketch concepts" counts as hand sketching.

@@ -2451,6 +2451,54 @@
       }
     },
     {
+      "id": "clo-3d",
+      "name": "CLO 3D",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 3,
+        "of": 486,
+        "share": 0.0062,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 3,
+          "of": 280,
+          "share": 0.0107,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 86,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 3,
+          "of": 198,
+          "share": 0.0152,
+          "smallSample": false
+        }
+      }
+    },
+    {
       "id": "design-thinking",
       "name": "Design thinking",
       "category": "Research and strategy",
@@ -2597,6 +2645,54 @@
       }
     },
     {
+      "id": "sketchup",
+      "name": "SketchUp",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 3,
+        "of": 486,
+        "share": 0.0062,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 3,
+          "of": 280,
+          "share": 0.0107,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 1,
+          "of": 138,
+          "share": 0.0072,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 86,
+          "share": 0.0116,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 1,
+          "of": 288,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 2,
+          "of": 198,
+          "share": 0.0101,
+          "smallSample": false
+        }
+      }
+    },
+    {
       "id": "accessibility",
       "name": "Accessibility",
       "category": "Engineering and production",
@@ -2674,6 +2770,54 @@
           "count": 2,
           "of": 86,
           "share": 0.0233,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 2,
+          "of": 198,
+          "share": 0.0101,
+          "smallSample": false
+        }
+      }
+    },
+    {
+      "id": "catia",
+      "name": "CATIA",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 2,
+        "of": 486,
+        "share": 0.0041,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 2,
+          "of": 280,
+          "share": 0.0071,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 86,
+          "share": 0.0,
           "smallSample": false
         }
       },
@@ -2885,6 +3029,152 @@
       }
     },
     {
+      "id": "nx",
+      "name": "Siemens NX",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 2,
+        "of": 486,
+        "share": 0.0041,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 2,
+          "of": 280,
+          "share": 0.0071,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 86,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 2,
+          "of": 198,
+          "share": 0.0101,
+          "smallSample": false
+        }
+      }
+    },
+    {
+      "id": "unity",
+      "name": "Unity",
+      "category": "Software",
+      "programs": [
+        "GD",
+        "UX"
+      ],
+      "overall": {
+        "count": 2,
+        "of": 486,
+        "share": 0.0041,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 280,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 2,
+          "of": 138,
+          "share": 0.0145,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 86,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 2,
+          "of": 198,
+          "share": 0.0101,
+          "smallSample": false
+        }
+      }
+    },
+    {
+      "id": "unreal-engine",
+      "name": "Unreal Engine",
+      "category": "Software",
+      "programs": [
+        "ID",
+        "GD"
+      ],
+      "overall": {
+        "count": 2,
+        "of": 486,
+        "share": 0.0041,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 1,
+          "of": 280,
+          "share": 0.0036,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 1,
+          "of": 138,
+          "share": 0.0072,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 86,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 2,
+          "of": 198,
+          "share": 0.0101,
+          "smallSample": false
+        }
+      }
+    },
+    {
       "id": "v-ray",
       "name": "V-Ray",
       "category": "Software",
@@ -3010,6 +3300,54 @@
           "count": 1,
           "of": 86,
           "share": 0.0116,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 1,
+          "of": 198,
+          "share": 0.0051,
+          "smallSample": false
+        }
+      }
+    },
+    {
+      "id": "inventor",
+      "name": "Inventor",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 1,
+        "of": 486,
+        "share": 0.0021,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 1,
+          "of": 280,
+          "share": 0.0036,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 1,
+          "of": 138,
+          "share": 0.0072,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 86,
+          "share": 0.0,
           "smallSample": false
         }
       },
@@ -3158,6 +3496,103 @@
           "count": 1,
           "of": 86,
           "share": 0.0116,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 1,
+          "of": 198,
+          "share": 0.0051,
+          "smallSample": false
+        }
+      }
+    },
+    {
+      "id": "vred",
+      "name": "VRED",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 1,
+        "of": 486,
+        "share": 0.0021,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 1,
+          "of": 280,
+          "share": 0.0036,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 138,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 86,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 1,
+          "of": 198,
+          "share": 0.0051,
+          "smallSample": false
+        }
+      }
+    },
+    {
+      "id": "wordpress",
+      "name": "WordPress",
+      "category": "Software",
+      "programs": [
+        "GD",
+        "UX"
+      ],
+      "overall": {
+        "count": 1,
+        "of": 486,
+        "share": 0.0021,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 280,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 1,
+          "of": 138,
+          "share": 0.0072,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 86,
+          "share": 0.0,
           "smallSample": false
         }
       },
@@ -3374,7 +3809,7 @@
   "categories": [
     {
       "name": "Software",
-      "skills": 28,
+      "skills": 37,
       "overall": {
         "count": 136,
         "of": 486,
@@ -3593,6 +4028,7 @@
       }
     }
   ],
+  "proposedSkills": [],
   "noSkillMatched": [
     "3m-undergrad-id-intern-2027",
     "3m-ux-ui-design-intern-sibg-2027",
@@ -3838,30 +4274,6 @@
       "count": 5
     },
     {
-      "term": "CLO",
-      "count": 3
-    },
-    {
-      "term": "CATIA",
-      "count": 2
-    },
-    {
-      "term": "NX",
-      "count": 2
-    },
-    {
-      "term": "SketchUp",
-      "count": 2
-    },
-    {
-      "term": "Unity",
-      "count": 2
-    },
-    {
-      "term": "Unreal",
-      "count": 2
-    },
-    {
       "term": "Actively",
       "count": 1
     },
@@ -3906,10 +4318,6 @@
       "count": 1
     },
     {
-      "term": "CATIA V5",
-      "count": 1
-    },
-    {
       "term": "Composer",
       "count": 1
     },
@@ -3950,10 +4358,6 @@
       "count": 1
     },
     {
-      "term": "Inventor",
-      "count": 1
-    },
-    {
       "term": "ITAR",
       "count": 1
     },
@@ -3991,6 +4395,26 @@
     },
     {
       "term": "SF",
+      "count": 1
+    },
+    {
+      "term": "SPI",
+      "count": 1
+    },
+    {
+      "term": "Sub-D",
+      "count": 1
+    },
+    {
+      "term": "SubD",
+      "count": 1
+    },
+    {
+      "term": "V5",
+      "count": 1
+    },
+    {
+      "term": "Vizcom",
       "count": 1
     }
   ]

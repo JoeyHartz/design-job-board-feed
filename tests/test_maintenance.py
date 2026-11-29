@@ -191,6 +191,18 @@ class DigestTests(Repo):
         self.assertIn("| Waiting for your approval | 1 |", text)
         self.assertIn("for more than 7 days", text)
 
+    def test_skills_line_lists_proposed_skills(self):
+        import skills_report
+        (self.tmp / "postings.json").write_text("[]", encoding="utf-8")
+        self.assertIn("Skills report: no report yet", weekly_digest.digest(self.tmp, TODAY))
+        self.posting(id="a", newSkills=["Grasshopper"], url="https://e.com/1", title="A")
+        self.posting(id="b", newSkills=["Grasshopper", "Houdini"], url="https://e.com/2", title="B")
+        skills_report.main(["--root", str(self.tmp), "--today", TODAY.isoformat()])
+        text = weekly_digest.digest(self.tmp, TODAY, "https://github.com/o/r")
+        self.assertIn("Skills report (2026-11-06): 2 of 2 postings have skill tags.", text)
+        self.assertIn("**2 proposed skills to review:** Grasshopper (2), Houdini (1).", text)
+        self.assertIn("https://github.com/o/r/blob/main/config/skills.json", text)
+
 
 if __name__ == "__main__":
     unittest.main()

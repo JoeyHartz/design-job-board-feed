@@ -631,6 +631,15 @@ class SkillsFieldTests(BoardTest):
         missing = {p[1].split("/")[-1]: p[2] for p in b.problems() if p[2].startswith("no ")}
         self.assertEqual(missing, {"new-thin.json": "no facts.requirements or skills", "new-no-tags.json": "no skills"})
 
+    def test_bad_new_skills_is_a_warning(self):
+        self.posting(id="ok-new", newSkills=["Grasshopper"], url="https://e.com/jobs/1", title="A")
+        self.posting(id="bad-new", newSkills="Grasshopper", skills=["nope"], url="https://e.com/jobs/2", title="B")
+        b, code = self.build()
+        self.assertEqual((code, len(self.feed())), (0, 2))
+        probs = [(p[0], p[1].split("/")[-1], p[2]) for p in b.problems() if "kill" in p[2]]
+        self.assertEqual(probs, [("Warning", "bad-new.json", "newSkills is not a list of names"),
+                                 ("Warning", "bad-new.json", "unknown skill id: nope")])
+
     def test_schema_describes_skills(self):
         schema = json.loads((REPO / "schema" / "posting.schema.json").read_text(encoding="utf-8"))
         field = schema["properties"]["skills"]
