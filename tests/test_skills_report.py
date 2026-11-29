@@ -255,9 +255,10 @@ class RunTests(Repo):
         before = self.posting_hashes()
         taxonomy = (self.tmp / "config" / "skills.json").read_bytes()
         self.assertEqual(self.run_main(), 0)
-        first = [(self.tmp / "reports" / n).read_bytes() for n in ("skills.json", "skills.md")]
+        names = ("skills.json", "skills.md", "skills.html")
+        first = [(self.tmp / "reports" / n).read_bytes() for n in names]
         self.assertEqual(self.run_main(), 0)
-        second = [(self.tmp / "reports" / n).read_bytes() for n in ("skills.json", "skills.md")]
+        second = [(self.tmp / "reports" / n).read_bytes() for n in names]
         self.assertEqual(first, second)
         self.assertEqual(self.posting_hashes(), before)
         self.assertEqual((self.tmp / "config" / "skills.json").read_bytes(), taxonomy)
@@ -269,6 +270,53 @@ class RunTests(Repo):
             self.assertIn(heading, md)
         self.assertIn("3 of 4 postings (small sample) have written-up requirements", md)
         self.assertIn("not the full posting text", md)
+
+    def dashboard(self):
+        self.assertEqual(self.run_main(), 0)
+        return (self.tmp / "reports" / "skills.html").read_text(encoding="utf-8")
+
+    def embedded(self, page):
+        import re
+        blob = re.search(r'<script id="report-data" type="application/json">(.*?)</script>', page, re.S).group(1)
+        return json.loads(blob)
+
+    def test_dashboard_embeds_the_same_numbers(self):
+        page = self.dashboard()
+        data = self.embedded(page)
+        report = json.loads((self.tmp / "reports" / "skills.json").read_text(encoding="utf-8"))
+        self.assertNotIn(skills_report.DATA_PLACEHOLDER, page)
+        self.assertEqual(data["date"], "2026-11-29")
+        self.assertEqual(data["postings"], report["postings"])
+        self.assertEqual(data["coverage"], report["coverage"])
+        self.assertEqual(data["programLabels"]["UX"], "UI/UX & Digital Product")
+        rhino = next(s for s in data["skills"] if s["id"] == "rhino")
+        full = next(s for s in report["skills"] if s["id"] == "rhino")
+        self.assertEqual(rhino["overall"], full["overall"])
+        self.assertEqual(rhino["byMonthByProgram"]["all"], full["byMonth"])
+        self.assertEqual(rhino["byMonthByProgram"]["ID"]["2026-10"], {"count": 1, "of": 1, "share": None, "smallSample": True})
+        self.assertEqual(rhino["byMonthByProgram"]["GD"]["2026-10"]["of"], 0)
+
+    def test_dashboard_is_one_offline_file_without_posting_ids(self):
+        page = self.dashboard()
+        for outside in ("http://", "https://", "//cdn", "<link", "src="):
+            self.assertNotIn(outside, page.replace("http://www.w3.org/2000/svg", ""))
+        for pid in ("open-id", "closed-multi", "open-bare"):       # ids stay in skills.json
+            self.assertNotIn(pid, page)
+
+    def test_dashboard_data_cannot_break_out_of_its_script_block(self):
+        path = self.tmp / "config" / "skills.json"
+        tax = json.loads(path.read_text(encoding="utf-8"))
+        tax["skills"].append({"id": "odd", "name": "</script><b>R&D", "category": "Software",
+                              "programs": ["ID"], "match": ["oddtool"]})
+        path.write_text(json.dumps(tax), encoding="utf-8")
+        page = self.dashboard()
+        self.assertEqual(page.count("</script>"), 2)
+        self.assertEqual(next(s for s in self.embedded(page)["skills"] if s["id"] == "odd")["name"], "</script><b>R&D")
+
+    def test_template_needs_exactly_one_placeholder(self):
+        report = skills_report.build_report(self.tmp, TODAY)
+        with self.assertRaises(ValueError):
+            skills_report.to_html(report, Board(self.tmp), "<html>no data here</html>")
 
     def test_unmatched_flag_writes_nothing(self):
         self.assertEqual(self.run_main("--unmatched"), 0)
