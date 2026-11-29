@@ -17,8 +17,8 @@
   "note": "Running footwear design; temporary role that may convert.",
   "status": "open",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
-  "lastVerified": "2026-11-10",
+  "lastUpdated": "2026-11-29",
+  "lastVerified": "2026-11-29",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -39,6 +39,16 @@
     "requirements": "Footwear, industrial or product design degree, a portfolio, Illustrator and Photoshop.",
     "apply": "Apply online through PUMA's Workday with a portfolio."
   },
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "hand-sketching",
+    "rendering",
+    "color-cmf",
+    "trend-research",
+    "materials-knowledge",
+    "collaboration"
+  ],
   "previousStatus": "",
   "errorDetail": ""
 }

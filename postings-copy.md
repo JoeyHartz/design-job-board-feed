@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**262 open jobs** · updated Nov 29, 2026 · [readable version](postings.md)
+**260 open jobs** · updated Nov 29, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (15) · [Industrial Design](#industrial-design) (167) · [Graphic Design](#graphic-design) (45) · [UI/UX & Digital Product](#uiux--digital-product) (41) · [ID + GD](#id--gd) (9)
+Jump to: [New this week](#new-this-week) (15) · [Industrial Design](#industrial-design) (166) · [Graphic Design](#graphic-design) (44) · [UI/UX & Digital Product](#uiux--digital-product) (41) · [ID + GD](#id--gd) (9)
 
 ## New this week
 
@@ -602,13 +602,6 @@ Arc'teryx
 Colour Designer 1, Footwear
 Portland, OR (on-site)
 https://jobs.lever.co/arcteryx.com/d13eb8f4-c1a1-42a5-b27c-6326ac92a8a5
-````
-
-````text
-David Yurman
-3D Design Intern
-New York, NY (hybrid)
-https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/XMLNAME-3D-Design-Intern_R-101152-1
 ````
 
 ````text
@@ -1518,13 +1511,6 @@ Bubba's LA
 Spring Paid Intern – Motion Design
 Burbank, CA (on-site)
 https://www.entertainmentcareers.net/bubba-s-la/spring-paid-intern-motion-design/job/535359/
-````
-
-````text
-Glantz
-Junior Graphic Designer
-Evanston, IL (remote, with local teamwork in the Chicago area)
-https://apply.workable.com/glantz/j/7E0B4DECED/
 ````
 
 ````text

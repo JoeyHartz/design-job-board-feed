@@ -17,8 +17,8 @@
   "note": "Outdoor hard goods; asks for 1–3 years of experience and relocation to Maine.",
   "status": "open",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
-  "lastVerified": "2026-11-10",
+  "lastUpdated": "2026-11-29",
+  "lastVerified": "2026-11-29",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -39,6 +39,24 @@
     "requirements": "BA/BS, 1–3 years of hardgoods experience, Adobe Suite, and FlexPLM, CLO and Mural.",
     "apply": "Apply through L.L.Bean Workday."
   },
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "indesign",
+    "microsoft-office",
+    "clo-3d",
+    "hand-sketching",
+    "rendering",
+    "prototyping",
+    "color-cmf",
+    "trend-research",
+    "presentation-skills",
+    "collaboration"
+  ],
+  "newSkills": [
+    "FlexPLM",
+    "Mural"
+  ],
   "previousStatus": "",
   "errorDetail": ""
 }

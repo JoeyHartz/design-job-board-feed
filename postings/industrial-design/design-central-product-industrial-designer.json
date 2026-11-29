@@ -17,8 +17,8 @@
   "note": "Product design consultancy; 0–4 years of experience, apply by email with a portfolio.",
   "status": "open",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
-  "lastVerified": "2026-11-10",
+  "lastUpdated": "2026-11-29",
+  "lastVerified": "2026-11-29",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -34,8 +34,22 @@
     }
   ],
   "facts": {
-    "apply": "Send resume and portfolio by email (no separate job page; the listing anchor is a placeholder)"
+    "apply": "Send resume and portfolio by email (no separate job page; the listing anchor is a placeholder)",
+    "requirements": "Bachelor's in product or industrial design and 0–4 years of experience; 3D CAD (SolidWorks preferred), Adobe Creative Suite and MS Office; concept sketching, rendering, physical prototyping, client presentations and a portfolio showing manufacturing understanding. Mechanical aptitude, graphic sensitivity and UI experience are a plus."
   },
+  "skills": [
+    "solidworks",
+    "adobe-creative-cloud",
+    "microsoft-office",
+    "hand-sketching",
+    "rendering",
+    "prototyping",
+    "cad-general",
+    "presentation-skills",
+    "client-communication",
+    "collaboration",
+    "dfm"
+  ],
   "previousStatus": "",
   "errorDetail": ""
 }

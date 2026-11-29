@@ -17,8 +17,8 @@
   "note": "Home comfort appliances (fans, heaters); 0–2 years of experience.",
   "status": "open",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
-  "lastVerified": "2026-11-10",
+  "lastUpdated": "2026-11-29",
+  "lastVerified": "2026-11-29",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -39,6 +39,25 @@
     "requirements": "Industrial or product design bachelor's, SolidWorks, KeyShot, Adobe CC, a portfolio.",
     "apply": "Apply via Greenhouse with a portfolio."
   },
+  "skills": [
+    "solidworks",
+    "cad-general",
+    "keyshot",
+    "rendering",
+    "illustrator",
+    "photoshop",
+    "indesign",
+    "microsoft-office",
+    "hand-sketching",
+    "concept-development",
+    "prototyping",
+    "model-making",
+    "3d-printing",
+    "presentation-skills",
+    "collaboration",
+    "materials-knowledge",
+    "dfm"
+  ],
   "previousStatus": "",
   "errorDetail": ""
 }

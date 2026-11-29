@@ -17,8 +17,8 @@
   "note": "2D/3D animation and visualization in the Polaris design studio; must be a U.S. person.",
   "status": "open",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
-  "lastVerified": "2026-11-10",
+  "lastUpdated": "2026-11-29",
+  "lastVerified": "2026-11-29",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -39,6 +39,16 @@
     "requirements": "Portfolio of animation or visualization work, plus Blender, Maya, C4D, After Effects or Unreal. ID and transportation design students are welcome.",
     "apply": "Apply through Polaris Workday. A portfolio is required."
   },
+  "skills": [
+    "blender",
+    "maya",
+    "cinema-4d",
+    "after-effects",
+    "unreal-engine",
+    "motion-design",
+    "storytelling",
+    "collaboration"
+  ],
   "previousStatus": "",
   "errorDetail": ""
 }

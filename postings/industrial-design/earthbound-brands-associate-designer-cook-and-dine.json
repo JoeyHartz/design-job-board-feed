@@ -17,8 +17,8 @@
   "note": "Housewares design for retail private-label brands; 1–2 years of experience.",
   "status": "open",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
-  "lastVerified": "2026-11-10",
+  "lastUpdated": "2026-11-29",
+  "lastVerified": "2026-11-29",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -39,6 +39,16 @@
     "requirements": "1–2 years of experience, Illustrator, Photoshop and PowerPoint, plus a portfolio. Rhino, SolidWorks and KeyShot are a plus.",
     "apply": "Apply through Earthbound's BambooHR careers page (posted 2026-11-02)."
   },
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "microsoft-office",
+    "rhino",
+    "solidworks",
+    "keyshot",
+    "hand-sketching",
+    "trend-research"
+  ],
   "previousStatus": "",
   "errorDetail": ""
 }

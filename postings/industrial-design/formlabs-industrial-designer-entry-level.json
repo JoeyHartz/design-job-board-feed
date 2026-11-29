@@ -17,8 +17,8 @@
   "note": "3D printer hardware; needs an ID degree and a portfolio.",
   "status": "open",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
-  "lastVerified": "2026-11-10",
+  "lastUpdated": "2026-11-29",
+  "lastVerified": "2026-11-29",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -39,6 +39,16 @@
     "requirements": "ID degree, strong sketching, 3D CAD, KeyShot and Adobe CC skills, and some feel for manufacturing constraints.",
     "apply": "Apply on Formlabs' Greenhouse page and include a portfolio."
   },
+  "skills": [
+    "cad-general",
+    "keyshot",
+    "adobe-creative-cloud",
+    "hand-sketching",
+    "prototyping",
+    "presentation-skills",
+    "storytelling",
+    "dfm"
+  ],
   "previousStatus": "",
   "errorDetail": ""
 }

@@ -17,8 +17,8 @@
   "note": "Cycling helmets and gear; 0–2 years of experience.",
   "status": "open",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
-  "lastVerified": "2026-11-10",
+  "lastUpdated": "2026-11-29",
+  "lastVerified": "2026-11-29",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -39,6 +39,22 @@
     "requirements": "ID bachelor's, Rhino/SolidWorks/Blender, Illustrator, knowledge of manufacturing.",
     "apply": "Apply on Revelyst's Workday."
   },
+  "skills": [
+    "rhino",
+    "solidworks",
+    "blender",
+    "cad-general",
+    "keyshot",
+    "rendering",
+    "illustrator",
+    "adobe-creative-cloud",
+    "hand-sketching",
+    "concept-development",
+    "prototyping",
+    "model-making",
+    "dfm",
+    "collaboration"
+  ],
   "previousStatus": "",
   "errorDetail": ""
 }

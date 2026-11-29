@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for Industrial Design, Graphic Design and UI/UX students in the School of Art & Design at the University of Illinois Urbana-Champaign.
 
-**262 open jobs** · updated Nov 29, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**260 open jobs** · updated Nov 29, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -10,8 +10,8 @@ Open internships, co-ops and entry-level jobs for Industrial Design, Graphic Des
 
 - [Closing soon](#closing-soon) (12)
 - [New this week](#new-this-week) (15)
-- **[Industrial Design](#industrial-design)** (167): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (40) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (80) · [International](#industrial-design--international) (41)
-- **[Graphic Design](#graphic-design)** (45): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (3)
+- **[Industrial Design](#industrial-design)** (166): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (40) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (79) · [International](#industrial-design--international) (41)
+- **[Graphic Design](#graphic-design)** (44): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (41): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (22) · [International](#uiux--digital-product--international) (2)
 - **[ID + GD](#id--gd)** (9): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (6) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
@@ -120,7 +120,7 @@ _Associate-level industrial design role on bicycles, components and equipment; i
 
 ## Industrial Design
 
-167 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (40) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (80) · [International](#industrial-design--international) (41)
+166 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (40) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (79) · [International](#industrial-design--international) (41)
 
 ### Industrial Design · Chicago area
 
@@ -531,11 +531,6 @@ _Grill and outdoor-cooking product design at Char-Broil's parent company; asks f
 Arc'teryx · Entry-level · Full-time  
 Portland, OR (on-site) · Pay: $70,000–$92,000 a year · Found Nov 10  
 _Footwear color and materials (CMF) for outdoor footwear._
-
-**[3D Design Intern](https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/XMLNAME-3D-Design-Intern_R-101152-1)**  
-David Yurman · Internship · Summer 2027 (June 7 – August 6)  
-New York, NY (hybrid) · Pay: $25/hour · Found Nov 10  
-_3D modeling for jewelry design._
 
 **[Associate Designer, Cook & Dine](https://earthbound.bamboohr.com/careers/281)**  
 Earthbound Brands · Entry-level · Full-time  
@@ -972,7 +967,7 @@ _Power tools and outdoor equipment; posting is in German._
 
 ## Graphic Design
 
-45 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (3)
+44 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
 
@@ -1088,11 +1083,6 @@ _Construction company; for undergrads in graphic design (junior standing preferr
 Riot Games · Internship · Summer 2027, 12 weeks full-time  
 Remote (US); listed under Los Angeles, CA · Pay: $36.49/hr · **Apply by Jan 4, 2027** · Found Nov 19  
 _For art or design students graduating in 2028; must be authorized to work in the US (no sponsorship)._
-
-**[Junior Graphic Designer](https://apply.workable.com/glantz/j/7E0B4DECED/)**  
-Glantz · Entry-level · Full-time  
-Evanston, IL (remote, with local teamwork in the Chicago area) · Pay: not listed · Found Nov 5  
-_Production design, logos and brand concepts; bachelor's required, 1–3 years including internships and freelance. Posted July 21._
 
 **[Assistant Graphic Designer, Creative Marketing – A&F Co. (Remote)](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Assistant-Graphic-Designer--Creative-Marketing---A-F-Co--Remote-_JR103385)**  
 Abercrombie & Fitch Co. · Entry-level · Full-time  
