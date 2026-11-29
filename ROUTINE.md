@@ -10,7 +10,8 @@ Pull `main`. Run these and keep the output; don't open all the files:
 
 - `python3 scripts/list_index.py`: every posting's id, status, programs, company, title, term, deadline, lastVerified and URL, and every watchlist entry. Use it to avoid duplicates.
 - `python3 scripts/list_index.py searches`: the 12 search entries to check today (step 2).
-- `python3 scripts/list_index.py recheck`: the open postings due for a re-check today (step 6).
+- `python3 scripts/list_index.py recheck`: the open postings due for a re-check today (step 6). The "fill in" column says which of them still lack written-up requirements or skill tags.
+- `python3 scripts/list_index.py skills`: the skill ids (with name and category) from `config/skills.json`. These are the only ids allowed in a posting's `skills` list (steps 5 and 6).
 - Read `reports/candidates.md` (step 2) and `reports/links.md` (step 6). The **Daily maintenance** GitHub Action writes both each morning before this run, without Claude. Check the date at the top of each; if it isn't today, the Action didn't run, so fall back to running `fetch_jobs.py` yourself in step 2 and skip the link list in step 6.
 - Note the date of your last run: the newest `logs/YYYY/MM/*_collection.md`.
 
@@ -56,6 +57,13 @@ Qualify each job using `config/criteria.md`. Record every rejected candidate wit
 
 Write one file per new posting in its program folder (`postings/industrial-design/`, `graphic-design/`, `ui-ux/`, or `multi-program/` for two or more programs), named `<id>.json`. Use the format in `README.md` and `schema/posting.schema.json`: 2-space indent, UTF-8, non-ASCII characters kept as is. The id is lowercase words joined by hyphens, e.g. `steelcase-id-intern-summer-2027`, and must not match an existing id. Set `firstSeen`, `lastUpdated` and `lastVerified` to today, set `"status": "pending"` (never "open": a person approves every new posting before it's published; see `config/board.json` `approval`), and add the first `statusHistory` entry: `{"date": "<today>", "status": "pending", "reason": "added, waiting for approval"}`. Write `facts` in your own short words; never paste the posting's text.
 
+**Every new posting must record what it asks for.** While you have the posting open:
+
+- **`facts.requirements`:** one or two sentences, in your own words, listing the software, skills and experience the posting asks for (required and preferred), plus eligibility such as class standing or work authorization. Name tools the way the posting does ("Rhino", "Figma", "After Effects"). If the posting names no requirements, write "None stated in the posting."
+- **`skills`:** a list of ids from `python3 scripts/list_index.py skills` for every skill or tool the posting asks for, required or preferred, e.g. `["rhino", "keyshot", "hand-sketching"]`. Choose by reading the posting, not by matching words: tag `sketch-app` only for the Sketch software and `hand-sketching` for drawing by hand; tag `illustrator` only for the Adobe app; tag `marketing` only when marketing knowledge is asked for, not because the job sits in a marketing team. Use only ids on the list, never a made-up one. If the posting asks for a skill or tool that has no id, leave it out of `skills` and make sure it is named in `facts.requirements`, so it shows up in the skills report's "Unmatched terms" for a person to add. If the posting asks for nothing on the list, write `"skills": []`.
+
+Never edit `config/skills.json`; only a person does.
+
 ## 6. Tidy
 
 Apply the rules below to postings with status "open" and to postings still "pending" approval (a pending job can close or change before it's approved). Never approve a posting yourself: only a person does that, by ticking it in the "Jobs waiting for approval" GitHub issue.
@@ -65,7 +73,8 @@ Apply the rules below to postings with status "open" and to postings still "pend
 - If its details changed, update them and `lastUpdated`.
 - **Confirm the link check.** Open every posting listed under "Look gone" in today's `reports/links.md`. If it really is gone, close it as above with `closedReason` "no longer listed (link check <date>, confirmed <today>)". If the page is fine (some sites answer scripts differently), set `lastVerified` to today. If it won't load, change nothing. Record each in `verified` like the re-checks below; these count toward the re-check total.
 - **Re-check old postings.** Open every posting `list_index.py recheck` printed in step 1 (about 25: the open postings with the oldest `lastVerified`, LinkedIn links skipped), except any you already opened for the link check. WebFetch each `url` once:
-  - Still open (the page shows the job and an apply option, with no closed notice): set `lastVerified` to today. Change nothing else unless details changed.
+  - Still open (the page shows the job and an apply option, with no closed notice): set `lastVerified` to today. Change nothing else unless details changed, except for the fill-in below.
+  - **Fill in requirements and skills.** When a still-open posting's "fill in" column lists `requirements` or `skills`, ask for the posting's requirements in the same WebFetch and add what is missing, by the rules in step 5: `facts.requirements` if it is blank, and the `skills` list if the posting has none. Only add what is missing: never rewrite requirements or a `skills` list that is already there, and leave every other field alone. Set `lastUpdated` to today. If the page doesn't show the requirements (a summary page, a login wall), leave both as they are so the posting comes up again on its next re-check. Do the same for a posting you confirm open from the link check. Don't fill in closed, hidden or LinkedIn postings.
   - Gone (closed or "no longer accepting" notice, removed, redirected to a general careers page or search, or a 404): close it as above with `closedReason` "no longer listed (re-checked <today>)".
   - The fetch failed or the page can't be read (timeout, blocked, login wall): change nothing. Don't close a posting just because the page wouldn't load.
   - Record each one in `verified` in `run/pending.json` with `result` "open", "closed" or "failed", plus a short `note` (or the exact `error` for a failure).
@@ -100,7 +109,7 @@ Write `run/pending.json` (it is git-ignored):
 }
 ```
 
-Before building, check `run/pending.json`: every active watchlist entry with method greenhouse, lever, ashby, bamboohr, smartrecruiters, workday, page or board, plus the 12 search entries, appears in `watchlist`; `searches` has 14–18 general queries for today's weekday; every new posting's `source` follows the rule in step 2; and `verified` lists every posting from `list_index.py recheck`.
+Before building, check `run/pending.json`: every active watchlist entry with method greenhouse, lever, ashby, bamboohr, smartrecruiters, workday, page or board, plus the 12 search entries, appears in `watchlist`; `searches` has 14–18 general queries for today's weekday; every new posting's `source` follows the rule in step 2; every new posting has `facts.requirements` and a `skills` list; and `verified` lists every posting from `list_index.py recheck`.
 
 The build repeats these checks and prints them under **Routine checks** in section 4 of the log. If any says FAIL, fix the cause if you can (for example, add a missing entry to `run/pending.json` or undo a `lastChecked` you changed without checking) and build again. Report any that still fail.
 
@@ -108,4 +117,4 @@ Run `python3 scripts/build_feed.py --kind collection`, then commit everything to
 
 ## 8. Reply
 
-Reply with a short summary: added (all waiting for approval) by program with company and title, marking watchlist and international roles; how many closed (and how many of those from re-checks); how many re-checked; errors; any possible off-scope flags on new postings; watchlist failures; any routine checks that failed; and the log path.
+Reply with a short summary: added (all waiting for approval) by program with company and title, marking watchlist and international roles; how many closed (and how many of those from re-checks); how many re-checked; errors; how many older postings had requirements or skills filled in; any possible off-scope flags on new postings; any unknown skill id warnings; watchlist failures; any routine checks that failed; and the log path.

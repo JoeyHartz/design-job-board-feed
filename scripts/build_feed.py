@@ -123,6 +123,16 @@ class Board:
         self.multi_folder = c["multiProgramFolder"]
         self.paths = c["paths"]
         self.thresholds = c["thresholds"]
+        self.skill_ids = self._skill_ids()
+
+    def _skill_ids(self):
+        """Ids in config/skills.json, or None when the file is missing or unreadable
+        (then skills are not checked: a bad taxonomy must never block the feed)."""
+        try:
+            with open(self.root / "config" / "skills.json", encoding="utf-8") as fh:
+                return {s["id"] for s in json.load(fh)["skills"]}
+        except (OSError, ValueError, KeyError, TypeError):
+            return None
 
     def program_label(self, programs):
         for combo in self.cfg.get("comboLabels", []):
@@ -354,6 +364,36 @@ def validate(board: Board, rec: Record):
             errs.append(f"previousStatus not allowed: {prev!r}")
 
 
+def skill_warnings(board: Board, d):
+    """Problems with a posting's optional `skills` list. Warnings only, never errors."""
+    if "skills" not in d:
+        return []
+    skills = d["skills"]
+    if not isinstance(skills, list):
+        return [("skills is not a list", 'make it a list of ids from config/skills.json, e.g. ["rhino", "figma"]')]
+    out = []
+    names = [s if isinstance(s, str) else json.dumps(s, ensure_ascii=False) for s in skills]
+    if len(set(names)) != len(names):
+        out.append(("skills lists the same id twice", "remove the repeat"))
+    if board.skill_ids is not None:
+        unknown = sorted({n for s, n in zip(skills, names) if not isinstance(s, str) or s not in board.skill_ids})
+        if unknown:
+            out.append((f"unknown skill id: {', '.join(unknown)}",
+                        "use an id from config/skills.json, or add the skill there; the skills report ignores it until then"))
+    return out
+
+
+def missing_skill_fields(d):
+    """Which of the write-up fields the skills report relies on are missing."""
+    facts = d.get("facts") if isinstance(d.get("facts"), dict) else {}
+    missing = []
+    if blank(facts.get("requirements")):
+        missing.append("facts.requirements")
+    if "skills" not in d:        # a wrong value is reported by skill_warnings instead
+        missing.append("skills")
+    return missing
+
+
 def plan_record(board: Board, rec: Record):
     """Decide edits and the target path for one record (nothing is written)."""
     err_dir = board.errors_dir(rec.kind)
@@ -536,6 +576,7 @@ class Build:
                                      "left open; kept out of the feed"))
             if rec.data["status"] in ("open", "pending"):
                 rec.blank = [f for f in ("pay", "term") if blank(rec.data.get(f))]
+                rec.warnings += skill_warnings(b, rec.data)
 
         # Feed candidates, with duplicates merged.
         eligible = [r for r in valid_posts if self.feed_state(r.data) == "in feed"]
@@ -594,6 +635,10 @@ class Build:
             if getattr(rec, "blank", None):
                 rec.warnings.append((f"blank {' and '.join(rec.blank)}", "fill in if the posting states it"))
             if rec.data["status"] in ("open", "pending"):
+                missing = missing_skill_fields(rec.data)
+                if missing:
+                    rec.warnings.append((f"no {' or '.join(missing)}",
+                                         "write up what the posting asks for and tag its skills (ROUTINE.md step 5)"))
                 for flag in self.scope_flags(rec.data):
                     rec.warnings.append((f"possible off-scope: {flag}",
                                          'check by hand; set status to "hidden" if it doesn\'t qualify'))

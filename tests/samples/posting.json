@@ -20,7 +20,12 @@
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [{"date": "2026-11-01", "status": "open", "reason": "added"}],
-  "facts": {},
+  "facts": {
+    "duties": "Sketch concepts, build CAD models and help with prototypes.",
+    "requirements": "Junior or senior in industrial design; Rhino or SolidWorks; strong sketching; portfolio.",
+    "apply": "Apply on the company site with a portfolio link."
+  },
+  "skills": ["rhino", "solidworks", "hand-sketching"],
   "previousStatus": "",
   "errorDetail": ""
 }

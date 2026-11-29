@@ -553,3 +553,99 @@ class PendingTests(BoardTest):
         self.posting(id="li-pending", status="pending", url="https://www.linkedin.com/jobs/view/9/")
         self.build()
         self.assertTrue((self.tmp / "postings/_errors/li-pending.json").exists())
+
+
+class SkillsFieldTests(BoardTest):
+    """The optional `skills` list: problems are warnings and never keep a job out of the feed."""
+
+    def skill_problems(self, b):
+        return [p for p in b.problems() if "skill" in p[2] or "requirements" in p[2]]
+
+    def test_valid_skills_list_passes_without_warnings(self):
+        self.posting(skills=["rhino", "figma", "hand-sketching"])
+        b, code = self.build()
+        self.assertEqual(code, 0)
+        self.assertEqual(len(self.feed()), 1)
+        self.assertEqual(self.skill_problems(b), [])
+
+    def test_empty_skills_list_is_fine(self):
+        self.posting(skills=[])
+        b, code = self.build()
+        self.assertEqual((code, len(self.feed()), self.skill_problems(b)), (0, 1, []))
+
+    def test_unknown_id_is_a_warning_not_an_error(self):
+        self.posting(id="odd-skill", skills=["rhino", "not-a-skill", "also-new"])
+        b, code = self.build()
+        self.assertEqual(code, 0)
+        self.assertEqual([r["id"] for r in self.feed()], ["odd-skill"])
+        self.assertFalse((self.tmp / "postings" / "_errors").exists())
+        self.assertEqual(self.read("postings/industrial-design/odd-skill.json")["status"], "open")
+        probs = self.skill_problems(b)
+        self.assertEqual([p[0] for p in probs], ["Warning"])
+        self.assertIn("unknown skill id: also-new, not-a-skill", probs[0][2])
+
+    def test_bad_skills_values_never_block_the_feed(self):
+        self.posting(id="a-string", skills="rhino", url="https://e.com/jobs/1", title="A")
+        self.posting(id="a-number", skills=[7, "rhino"], url="https://e.com/jobs/2", title="B")
+        self.posting(id="a-repeat", skills=["rhino", "rhino"], url="https://e.com/jobs/3", title="C")
+        self.posting(id="a-null", skills=None, url="https://e.com/jobs/4", title="D")
+        b, code = self.build()
+        self.assertEqual(code, 0)
+        self.assertEqual(sorted(r["id"] for r in self.feed()), ["a-null", "a-number", "a-repeat", "a-string"])
+        probs = {p[1].split("/")[-1]: p for p in self.skill_problems(b)}
+        self.assertTrue(all(p[0] == "Warning" for p in probs.values()))
+        self.assertIn("skills is not a list", probs["a-string.json"][2])
+        self.assertIn("unknown skill id: 7", probs["a-number.json"][2])
+        self.assertIn("same id twice", probs["a-repeat.json"][2])
+        self.assertIn("a-null.json", probs)
+
+    def test_missing_or_broken_taxonomy_skips_the_check(self):
+        for content in (None, "{not json"):
+            path = self.tmp / "config" / "skills.json"
+            path.unlink()
+            if content is not None:
+                path.write_text(content, encoding="utf-8")
+            self.posting(skills=["anything"])
+            b, code = self.build()
+            self.assertEqual((code, len(self.feed())), (0, 1))
+            self.assertEqual(self.skill_problems(b), [])
+            path.write_text("{}", encoding="utf-8")
+
+    def test_new_posting_without_requirements_or_skills_is_warned(self):
+        self.git("init", "-q")
+        d = sample_posting(id="old-thin", facts={}, url="https://e.com/jobs/1", title="A")
+        del d["skills"]
+        self.put("postings/industrial-design/old-thin.json", d)
+        self.git("add", "-A")
+        self.git("commit", "-q", "-m", "x")
+        d = sample_posting(id="new-thin", facts={"duties": "Design things."}, url="https://e.com/jobs/2", title="B")
+        del d["skills"]
+        self.put("postings/industrial-design/new-thin.json", d)
+        d = sample_posting(id="new-no-tags", url="https://e.com/jobs/3", title="C")
+        del d["skills"]
+        self.put("postings/industrial-design/new-no-tags.json", d)
+        self.posting(id="new-full", url="https://e.com/jobs/4", title="D")
+        b, code = self.build()
+        self.assertEqual(code, 0)
+        self.assertEqual(len(self.feed()), 4)
+        missing = {p[1].split("/")[-1]: p[2] for p in b.problems() if p[2].startswith("no ")}
+        self.assertEqual(missing, {"new-thin.json": "no facts.requirements or skills", "new-no-tags.json": "no skills"})
+
+    def test_schema_describes_skills(self):
+        schema = json.loads((REPO / "schema" / "posting.schema.json").read_text(encoding="utf-8"))
+        field = schema["properties"]["skills"]
+        self.assertEqual((field["type"], field["uniqueItems"]), ("array", True))
+        self.assertNotIn("skills", schema["required"])
+        import re
+        ids = {s["id"] for s in json.loads((REPO / "config" / "skills.json").read_text(encoding="utf-8"))["skills"]}
+        self.assertTrue(all(re.match(field["items"]["pattern"], i) for i in ids))
+        self.assertTrue(set(sample_posting()["skills"]) <= ids)
+
+
+class ListIndexTests(unittest.TestCase):
+    def test_fill_in_names_what_a_posting_lacks(self):
+        import list_index
+        self.assertEqual(list_index.fill_in({"facts": {}}), ["requirements", "skills"])
+        self.assertEqual(list_index.fill_in({"facts": {"requirements": " "}, "skills": []}), ["requirements"])
+        self.assertEqual(list_index.fill_in({"facts": {"requirements": "Rhino."}}), ["skills"])
+        self.assertEqual(list_index.fill_in(sample_posting()), [])

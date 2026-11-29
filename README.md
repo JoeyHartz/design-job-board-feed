@@ -71,7 +71,7 @@ Change the field, set `lastUpdated` to today, and commit. Allowed values:
 
 ### Add a job by hand
 
-Copy `tests/samples/posting.json` into `postings/`, rename it to a new id (lowercase words with hyphens, e.g. `acme-graphic-design-intern-summer-2027.json`), and fill in every field. Set `id` to the same name without `.json`. Set `firstSeen`, `lastUpdated` and `lastVerified` to today. Write `facts` in your own words, never pasted posting text.
+Copy `tests/samples/posting.json` into `postings/`, rename it to a new id (lowercase words with hyphens, e.g. `acme-graphic-design-intern-summer-2027.json`), and fill in every field. Set `id` to the same name without `.json`. Set `firstSeen`, `lastUpdated` and `lastVerified` to today. Write `facts` in your own words, never pasted posting text, and include `facts.requirements`: the software, skills and experience the job asks for. Set `skills` to the matching ids from `config/skills.json`, e.g. `["rhino", "figma"]`, or `[]` if none apply.
 
 ### Fix an error
 
@@ -93,7 +93,7 @@ The daily routine never adds, removes, renames or changes the status of watchlis
 
 `scripts/build_feed.py` uses the Python standard library only. It runs in this order:
 
-1. **Validate** every file. Errors go to `_errors/` (see above). Warnings are logged but still published: possible duplicates, stale postings, a filename that doesn't match `id` (fixed automatically), and, for new postings only, blank pay or term and **possible off-scope** hints. Blank pay or term on older postings is shown as one count, not a row each.
+1. **Validate** every file. Errors go to `_errors/` (see above). Warnings are logged but still published: possible duplicates, stale postings, a filename that doesn't match `id` (fixed automatically), a `skills` id that isn't in `config/skills.json`, and, for new postings only, blank pay or term, missing `facts.requirements` or `skills`, and **possible off-scope** hints. A problem with `skills` is only ever a warning: it can't keep a job out of the feed. Blank pay or term on older postings is shown as one count, not a row each.
 2. **Sort** files into the folder their fields call for, using `git mv` so history is kept.
 3. **Find duplicates:** same id, same job URL, or same company + title + term. A shared general careers page only counts when the titles also match. Duplicates are merged into one feed entry with the programs combined; the most recently committed file wins, and fields that disagree are logged. No file is edited or deleted.
 4. **Build the feed:** postings with status `open`, whose deadline is empty or today or later, and that aren't stale. Dates use Chicago time. Newest `firstSeen` first, then company. A posting is **stale** when its link is on linkedin.com, it has no deadline, and more than 60 days have passed since the later of `firstSeen` and `lastUpdated`. It stays open in its folder but leaves the feed.
@@ -104,7 +104,7 @@ The daily routine never adds, removes, renames or changes the status of watchlis
 
 **Routine checks.** On a daily collection run, the build compares what the routine reported in `run/pending.json` with the files and lists each check as pass or FAIL in section 4 of the log: every feed, page and board entry and the day's 12 search entries were reported; `lastChecked` changed only on entries reported as checked; 14–18 general searches ran; the weekday matches the Chicago date; new postings use the exact "Watchlist · <name>" source label; and at least 20 old postings were re-checked, with results that match the files.
 
-**Re-checks.** Each run the routine re-opens about 25 open postings with the oldest `lastVerified` (LinkedIn links are skipped, since they can't be read), closes the ones that are gone and updates `lastVerified` on the rest. That covers the board about every two to three weeks. Section 3 of the log lists them. Postings closed this way count toward the safety stop, so a bad run can't empty the feed.
+**Re-checks.** Each run the routine re-opens about 25 open postings with the oldest `lastVerified` (LinkedIn links are skipped, since they can't be read), closes the ones that are gone and updates `lastVerified` on the rest. While it has a posting open, it also fills in `facts.requirements` and `skills` if they're missing, so older postings gain skill tags over a few weeks. It never rewrites ones that are already there. That covers the board about every two to three weeks. Section 3 of the log lists them. Postings closed this way count toward the safety stop, so a bad run can't empty the feed.
 
 Program labels in the feed: both ID and GD → "ID + GD" (even if UX is also listed); one program → "Industrial Design", "Graphic Design" or "UI/UX & Digital Product"; ID + UX or GD + UX → the label of the first program listed.
 
@@ -131,16 +131,16 @@ You can run it by hand from the **Actions** tab: **Daily maintenance** → **Run
 
 **[`reports/skills.md`](reports/skills.md)** shows which skills and tools employers ask for in the board's postings: the top skills overall, the top ten for each program (ID, GD, UX), totals for each category, and a month-by-month table. `reports/skills.json` has the same counts as data. It's meant for faculty and curriculum committees.
 
-`scripts/skills_report.py` writes it every Monday in the Daily maintenance Action (or run the Action by hand with task `skills`). It uses no AI: it looks for the words listed in `config/skills.json` in each posting's title, note and `facts`, so the same postings always give the same report. It counts open and closed postings, leaves out pending and hidden ones, counts a skill once per posting, and counts a posting open to two programs toward both. It never changes a posting.
+`scripts/skills_report.py` writes it every Monday in the Daily maintenance Action (or run the Action by hand with task `skills`). A posting's skills come from two places, counted together: its **skill tags** (the `skills` list, which the daily routine fills in by reading the posting) and **keyword matches** (the words listed in `config/skills.json`, looked for in the posting's title, note and `facts`). The report itself uses no AI, so the same posting files always give the same report, and its top table shows how many postings have tags, keyword matches or both. It counts open and closed postings, leaves out pending and hidden ones, counts a skill once per posting, and counts a posting open to two programs toward both. It never changes a posting.
 
 Two things to keep in mind when reading it:
 
-- **Coverage.** The board never stores original posting text, so the report can only see what was written up. The top of the report shows how many postings have written-up requirements. Skills are undercounted wherever they weren't recorded.
+- **Coverage.** The board never stores original posting text, so the report can only see what was written up or tagged. The top of the report shows how many postings have written-up requirements and how many have skill tags. Skills are undercounted wherever they weren't recorded. New postings get both; older open postings get them as they're re-checked; closed and LinkedIn postings stay as they are.
 - **Small samples.** A group with fewer than 20 postings is marked "small sample" and shows a count but no percentage.
 
 **To add a skill,** edit `config/skills.json` by hand; no script ever changes it. The **Unmatched terms** section at the end of the report lists frequent capitalized words in the requirements that no skill matches yet, which is the best place to look for gaps. Copy an existing entry and fill in:
 
-- `id`: lowercase words with hyphens, used nowhere else in the file.
+- `id`: lowercase words with hyphens, used nowhere else in the file. Don't rename or remove an id once postings are tagged with it; the build would warn that those tags are unknown.
 - `name`: how it appears in the report.
 - `category`: one of the five names in `categories` at the top of the file.
 - `programs`: the programs it mostly applies to (for reference; it doesn't change the counts).
@@ -167,7 +167,7 @@ python3 scripts/list_index.py
 
 `python3 scripts/fetch_jobs.py <watchlist id>` prints the design-titled jobs in that entry's job list (`--all` for every job).
 
-`list_index.py` also takes `postings`, `watchlist`, `searches` (the 12 search entries due today) or `recheck` (the postings due for a re-check today).
+`list_index.py` also takes `postings`, `watchlist`, `searches` (the 12 search entries due today), `recheck` (the postings due for a re-check today, and which still need requirements or skills filled in) or `skills` (the skill ids).
 
 ## Reading a log
 
