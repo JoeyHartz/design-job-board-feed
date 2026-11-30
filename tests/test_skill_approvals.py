@@ -50,8 +50,49 @@ class SkillApprovalTests(unittest.TestCase):
         self.assertIn(f"- [ ] {line}", body)
         return body.replace(f"- [ ] {line}", f"- [x] {line}")
 
-    def apply(self, body):
+    def apply(self, body, go=True):
+        if go:                                                   # the person ticks "Apply my choices" last
+            body = body.replace("- [ ] **Apply my choices**", "- [x] **Apply my choices**")
         return skill_approvals.apply(self.tmp, body, TODAY, "JoeyHartz")
+
+    def test_nothing_is_applied_until_apply_is_ticked(self):
+        before = (self.tmp / "config" / "skills.json").read_text(encoding="utf-8")
+        body = self.tick(self.tick(self.body(), "Add `grasshopper` as Software"), "Reject `houdini`")
+        self.assertIn("- [ ] **Apply my choices**", body)
+        done = self.apply(body, go=False)
+        self.assertTrue(done["waiting"])
+        self.assertEqual((done["added"], done["rejected"]), ([], []))
+        self.assertEqual((self.tmp / "config" / "skills.json").read_text(encoding="utf-8"), before)
+        self.assertFalse((self.tmp / "config" / "skills-ignored.json").exists())
+        done = self.apply(body)                                  # then everything ticked goes in together
+        self.assertEqual((done["added"], done["rejected"]), (["grasshopper"], ["houdini"]))
+        self.assertNotIn("waiting", done)
+
+    def test_a_list_without_the_apply_box_is_applied_as_before(self):
+        body = self.tick(self.body(), "Add `grasshopper` as Software").replace("- [ ] **Apply my choices**\n", "")
+        self.assertEqual(self.apply(body, go=False)["added"], ["grasshopper"])
+
+    def test_suggested_category_comes_first_and_the_rest_fold_away(self):
+        self.posting(id="a", newSkills=["Grasshopper", "Houdini"], newSkillCategories={"Grasshopper": "Software", "Houdini": "Nonsense"})
+        self.posting(id="b", newSkills=["grasshopper", "Zed"], programs=["ID", "GD"],
+                     newSkillCategories={"grasshopper": "Software", "Zed": ["Software"]})
+        self.posting(id="c", newSkills=["Grasshopper"], status="pending", newSkillCategories={"Grasshopper": "Making and craft"})
+        body = self.body()
+        block = body[body.index("### Grasshopper"):body.index("### Houdini")]
+        self.assertLess(block.index("- [ ] Add `grasshopper` as Software (suggested)"), block.index("- [ ] Reject `grasshopper`"))
+        self.assertLess(block.index("- [ ] Reject `grasshopper`"), block.index("<details>"))
+        self.assertLess(block.index("<details>"), block.index("- [ ] Add `grasshopper` as Making and craft"))
+        self.assertEqual(block.count("- [ ] Add `grasshopper` as "), 5)             # every category still offered once
+        self.assertNotIn("(suggested)", body[body.index("### Houdini"):])           # unknown or odd suggestions are ignored
+        done = self.apply(self.tick(body, "Add `grasshopper` as Software (suggested)"))
+        self.assertEqual(done["added"], ["grasshopper"])
+        self.assertEqual(self.taxonomy()["skills"][-1]["category"], "Software")
+
+    def test_a_folded_category_can_be_chosen_over_the_suggestion(self):
+        self.posting(id="a", newSkills=["Grasshopper", "Houdini"], newSkillCategories={"Grasshopper": "Software"})
+        done = self.apply(self.tick(self.body(), "Add `grasshopper` as Making and craft"))
+        self.assertEqual(done["added"], ["grasshopper"])
+        self.assertEqual(self.taxonomy()["skills"][-1]["category"], "Making and craft")
 
     def taxonomy(self):
         return json.loads((self.tmp / "config" / "skills.json").read_text(encoding="utf-8"))

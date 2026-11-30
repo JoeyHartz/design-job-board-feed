@@ -9,10 +9,13 @@ It is the only script that changes config/skills.json, and only on a tick.
   python3 scripts/skill_approvals.py render
       Writes reports/skill-approvals.md: the body of the "Skills to review"
       issue. Each proposed skill gets one "Add ... as <category>" checkbox per
-      category and a Reject checkbox. Prints the number proposed.
+      category and a Reject checkbox. When postings carry a suggested category
+      for the name (`newSkillCategories`), that box comes first and the other
+      categories are folded away. Prints the number proposed.
 
   python3 scripts/skill_approvals.py apply <issue-body-file>
-      Reads the ticked boxes from the edited issue body:
+      Does nothing until the "Apply my choices" box at the top is ticked, so
+      any number of skills can be decided in one go. Then reads the ticked boxes:
       Add as <category> -> a new entry at the end of config/skills.json
       Reject            -> the name goes into config/skills-ignored.json and
                            is never proposed again
@@ -37,6 +40,9 @@ DEFAULT_ROOT = Path(__file__).resolve().parent.parent
 MARKER = "<!-- skill-approvals:v1 -->"
 PROPOSING_STATUSES = ("open", "closed", "pending")
 SHORT_NAME = 5      # a one-word name this short or shorter is matched with exact capitals only
+SUGGESTED = " (suggested)"
+APPLY_TEXT = "**Apply my choices**"     # the Skill approvals workflow looks for this text, ticked, before it runs
+APPLY_RE = re.compile(r"^\s*[-*]\s+\[([ xX])\]\s+" + re.escape(APPLY_TEXT), re.M)
 ADD_RE = re.compile(r"^\s*[-*]\s+\[([ xX])\]\s+Add\s+`([a-z0-9][a-z0-9\-]*)`\s+as\s+(.+?)\s*$", re.M)
 REJECT_RE = re.compile(r"^\s*[-*]\s+\[([ xX])\]\s+Reject\s+`([a-z0-9][a-z0-9\-]*)`", re.M)
 LIST_END_RE = re.compile(r"\}(\s*)\](\s*)\}(\s*)$")
@@ -62,7 +68,9 @@ def load_ignored(root: Path):
 def proposals(root: Path):
     """Proposed skills still waiting for a decision, most postings first.
 
-    Each is {"key", "name", "count", "postings", "programs", "exactCase"}. Names
+    Each is {"key", "name", "count", "postings", "programs", "exactCase", "suggested"}.
+    "suggested" is the category most postings gave the name in `newSkillCategories`
+    (a tie goes to the category listed first), or None. Names
     already covered by config/skills.json or rejected before are left out, and
     names that differ only in spelling or punctuation share one entry.
     """
@@ -86,8 +94,15 @@ def proposals(root: Path):
         ids = sorted(m["postings"])
         progs = [p for p in board.program_order if any(p in by_id[i]["programs"] for i in ids)]
         name = m["name"]
+        votes = {}
+        for i in ids:
+            given = by_id[i].get("newSkillCategories")
+            for n, c in (given.items() if isinstance(given, dict) else ()):
+                if isinstance(n, str) and slug(n) == m["key"] and c in taxonomy["categories"]:
+                    votes[c] = votes.get(c, 0) + 1
+        suggested = max(taxonomy["categories"], key=lambda c: votes.get(c, 0)) if votes else None
         out.append({"key": m["key"], "name": name, "count": len(ids), "postings": ids, "programs": progs,
-                    "exactCase": " " not in name and len(name) <= SHORT_NAME})
+                    "exactCase": " " not in name and len(name) <= SHORT_NAME, "suggested": suggested})
     out.sort(key=lambda p: (-p["count"], p["name"].casefold()))
     return out, taxonomy, by_id
 
@@ -102,11 +117,13 @@ def render(root: Path, repo_url: str = ""):
              f"**{len(items)} proposed skill{'s' if len(items) != 1 else ''} to review.** "
              "These are skills and tools that postings asked for and that aren't in `config/skills.json` yet. "
              "To add one, tick the box for the kind of skill it is. Tick **Reject** to stop it being proposed. "
-             "Changes apply about a minute after you tick; this list then refreshes. "
-             "Skills you leave unticked stay here. Tick one box per skill.", ""]
+             "Tick one box per skill, for as many skills as you like; nothing happens yet. "
+             "When you're done, tick **Apply my choices** below. Everything you ticked is applied together "
+             "about a minute later and this list refreshes. Skills you leave unticked stay here.", ""]
     if not items:
         lines.append("Nothing to review right now.")
         return "\n".join(lines) + "\n", 0
+    lines += [f"- [ ] {APPLY_TEXT}", ""]
     link = (lambda path: f"{repo_url}/blob/main/{path}") if repo_url else None
     for p in items:
         n = p["count"]
@@ -123,9 +140,16 @@ def render(root: Path, repo_url: str = ""):
         if p["exactCase"]:
             lines += [f"> Short name: it will only match written exactly as \"{md(p['name'])}\", capitals included, "
                       "so it can't match inside ordinary text.", ""]
-        lines += [f"- [ ] Add `{p['key']}` as {c}" for c in taxonomy["categories"]]
-        lines += [f"- [ ] Reject `{p['key']}`", ""]
-    lines += ["---",
+        if p["suggested"]:
+            lines += [f"- [ ] Add `{p['key']}` as {p['suggested']}{SUGGESTED}",
+                      f"- [ ] Reject `{p['key']}`", "",
+                      "<details><summary>Add it as another kind of skill</summary>", ""]
+            lines += [f"- [ ] Add `{p['key']}` as {c}" for c in taxonomy["categories"] if c != p["suggested"]]
+            lines += ["", "</details>", ""]
+        else:
+            lines += [f"- [ ] Add `{p['key']}` as {c}" for c in taxonomy["categories"]]
+            lines += [f"- [ ] Reject `{p['key']}`", ""]
+    lines += [f"- [ ] {APPLY_TEXT}", "", "---",
               "Adding a skill writes a simple entry that matches its name as a whole word. To give it other "
               "spellings or exclusions afterwards, edit "
               + (f"[config/skills.json]({link('config/skills.json')})" if link else "`config/skills.json`") + " by hand."]
@@ -137,11 +161,21 @@ def parse(body: str):
     add, reject = {}, set()
     for mark, key, category in ADD_RE.findall(body or ""):
         if mark.lower() == "x":
-            add.setdefault(key, []).append(category.strip())
+            category = category.strip()
+            add.setdefault(key, []).append(category[:-len(SUGGESTED)].strip() if category.endswith(SUGGESTED) else category)
     for mark, key in REJECT_RE.findall(body or ""):
         if mark.lower() == "x":
             reject.add(key)
     return add, reject
+
+
+def waiting(body: str):
+    """True when the list has an "Apply my choices" box and it isn't ticked yet.
+
+    A list from before that box existed has none, and is applied as it is.
+    """
+    marks = APPLY_RE.findall(body or "")
+    return bool(marks) and not any(m.lower() == "x" for m in marks)
 
 
 def entry_text(entry):
@@ -172,6 +206,8 @@ def apply(root: Path, body: str, today: dt.date, approver: str = "a person"):
     items, taxonomy, _ = proposals(root)
     by_key = {p["key"]: p for p in items}
     done = {"added": [], "rejected": [], "conflicts": [], "notProposed": [], "badCategory": []}
+    if waiting(body):
+        return dict(done, waiting=True)
     entries, rejected = [], []
     for key in sorted(set(add) | reject):
         cats = add.get(key, [])

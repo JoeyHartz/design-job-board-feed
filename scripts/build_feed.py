@@ -407,6 +407,12 @@ def detail_warnings(board: Board, d):
 
 def skill_warnings(board: Board, d):
     """Problems with a posting's optional `skills` list. Warnings only, never errors."""
+    given = d.get("newSkillCategories")
+    if "newSkillCategories" in d and not (isinstance(given, dict)
+                                          and all(isinstance(v, str) for v in given.values())):
+        return [("newSkillCategories is not a set of name and category pairs",
+                 'write it like {"Grasshopper": "Software"}, or remove it')] \
+            + skill_warnings(board, {k: v for k, v in d.items() if k != "newSkillCategories"})
     if "newSkills" in d and not (isinstance(d["newSkills"], list)
                                  and all(isinstance(s, str) for s in d["newSkills"])):
         return [("newSkills is not a list of names", 'make it a list of short names, e.g. ["Grasshopper"]')] \
