@@ -1,6 +1,6 @@
-# ID + GD Job Board
+# Design Job Board
 
-Open internships, co-ops and entry-level jobs for Industrial Design, Graphic Design and UI/UX students in the School of Art & Design at the University of Illinois Urbana-Champaign.
+Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
 **262 open jobs** · updated Nov 30, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
@@ -33,7 +33,7 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 | Dec 4 | [NBC News Creative & Digital Design Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161096049) | NBCUniversal (NBC News) | Graphic Design |
 | Dec 7 | [Product Design Internship](https://lemanoosh.com/jobs/product-design-internship-f-m-d-near-cologne/) | Noto | Industrial Design |
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ## New this week
 
@@ -109,7 +109,7 @@ McDonald's · UI/UX & Digital Product · Internship · Summer 2027 (June to Augu
 Chicago, IL (hybrid) · Pay: $32/hour (expected) · Found Nov 24  
 _Experience design internship in McDonald's Global Technology program for rising college seniors; Visual/Graphic Design majors are named and a portfolio is required._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ## Industrial Design
 
@@ -142,7 +142,7 @@ Shure · Internship · Summer 2027, 12 weeks
 Niles, IL · hybrid · Pay: $23–$43/hr depending on job function; housing stipend if relocating · Found Oct 22  
 _Audio products; undergrad and grad students, portfolio required._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### Industrial Design · Midwest
 
@@ -337,7 +337,7 @@ Stellantis · Internship · May – Aug 2027
 Auburn Hills, MI · Pay: Paid · Found Oct 22  
 _For Automotive, Product or Industrial Design majors; relocation help may be available._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### Industrial Design · Remote
 
@@ -346,7 +346,7 @@ Hatch Duo · Entry-level · Full-time (contract with path to permanent)
 United States · remote/hybrid (primarily remote) · Pay: not listed · Found Nov 12  
 _Open to recent grads with internship experience (or 1-3 years); apply by email with portfolio, cover letter and resume; US work authorization required._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### Industrial Design · Elsewhere in US
 
@@ -737,7 +737,7 @@ Trig · Internship · 14–16 weeks; at least 10 hrs/week
 Raleigh–Durham, NC · some travel · Pay: not listed · Found Oct 22  
 _Second-year coursework completed; apply by email with resume and portfolio._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### Industrial Design · International
 
@@ -961,7 +961,7 @@ STIHL · Internship · From March 2027
 Waiblingen, Germany · Pay: €2,223/month · Found Oct 22  
 _Power tools and outdoor equipment; posting is in German._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ## Graphic Design
 
@@ -1004,7 +1004,7 @@ Trope Publishing Co. · Entry-level · Full-time
 Chicago, IL · Pay: $60,000–65,000/year · Found Nov 4  
 _Book publisher marketing and print design; ideally 1–2 years of experience. Listed about five months ago, so confirm it's still open._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### Graphic Design · Midwest
 
@@ -1073,7 +1073,7 @@ Mortenson · Internship · Summer 2027 (May–Aug)
 Minnesota (HQ) · Pay: From $18/hr · Found Oct 23  
 _Construction company; for undergrads in graphic design (junior standing preferred); no visa sponsorship._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### Graphic Design · Remote
 
@@ -1087,7 +1087,7 @@ Abercrombie & Fitch Co. · Entry-level · Full-time
 Remote (US) · Pay: not listed · Found Oct 28  
 _Fashion retail marketing design; asks for 1–2 years in a fast-paced creative environment._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### Graphic Design · Elsewhere in US
 
@@ -1186,7 +1186,7 @@ HUSH · Internship · 3 months minimum, full-time
 Brooklyn, NY · Pay: $20/hr · Found Oct 23  
 _Experiential design studio. Recent graduates only; current students aren't eligible._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### Graphic Design · International
 
@@ -1200,7 +1200,7 @@ MOO · Entry-level · Full-time
 Cape Town, South Africa (hybrid) · Pay: not listed · Found Oct 23  
 _Print and stationery company. Entry level; design degree expected._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ## UI/UX & Digital Product
 
@@ -1218,7 +1218,7 @@ Shure · Internship · Summer 2027
 Niles, IL (remote, onsite or hybrid) · Pay: $23–$43/hr (varies by job function and school year) · Found Oct 23  
 _12-week program designing software for Shure audio products; undergrad and grad students; housing stipend if relocating._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### UI/UX & Digital Product · Midwest
 
@@ -1282,7 +1282,7 @@ Stryker · Internship · Summer 2027
 Portage, MI (on-site) · Pay: $20–35/hr + sign-on bonus · Found Oct 23  
 _Medical devices: product and interface design for acute care. Industrial design majors fit too; housing provided or stipend._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### UI/UX & Digital Product · Remote
 
@@ -1301,7 +1301,7 @@ Accuknox · Entry-level
 Remote (US) · Pay: not listed · Found Nov 2  
 _Cybersecurity platform; open to freshers with 0–1 year of experience and a strong portfolio._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### UI/UX & Digital Product · Elsewhere in US
 
@@ -1425,7 +1425,7 @@ Patreon · Internship · 12 weeks, Summer 2027
 San Francisco or New York (hybrid) · Pay: not listed · Found Oct 23  
 _Graduating Dec 2027–Jun 2028; product, interaction or UI/UX design students._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### UI/UX & Digital Product · International
 
@@ -1444,7 +1444,7 @@ TEAMS Design · Internship
 Amsterdam, Netherlands · on-site · Pay: not listed · Found Nov 11  
 _UI/interaction internship for students currently enrolled full-time in an industrial or product design program; fluent English required, Dutch a plus; apply by email._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ## ID + GD
 
@@ -1457,7 +1457,7 @@ Wilson · Internship · Summer 2027, about 12 weeks
 Chicago, IL (hybrid) · Pay: $23–$24/hr · Found Nov 19  
 _Product artwork templates for footballs, basketballs, volleyballs and soccer balls; open to graphic, industrial and product design majors._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### ID + GD · Midwest
 
@@ -1486,7 +1486,7 @@ Target · Internship · Summer 2027
 Minneapolis, MN · Pay: $27/hr · Found Oct 23  
 _Product, graphics, prints and colorways for Home and Apparel. Open to ID, GD and fashion majors graduating by summer 2028._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### ID + GD · Elsewhere in US
 
@@ -1495,7 +1495,7 @@ NBCUniversal · Internship · Summer 2027 (Jun 7 – Aug 13, 2027)
 Universal City, CA · on-site · Pay: $19.00/hour · **Apply by Dec 4, 2026** · Found Nov 12  
 _Tracks include Franchise Creative (character illustration), Toys & Hardlines (toy and plush design) and Toys Packaging; applications open Nov 9 – Dec 4 and may close early._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ### ID + GD · International
 
@@ -1504,14 +1504,16 @@ DS Smith · Internship · 1–6 months
 Brussels, Belgium · Pay: not listed · Found Oct 23  
 _Structural and graphic packaging design; open to industrial/product/packaging and graphic/digital design grads._
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
 
 ## About this list
 
 This list is updated every weekday. Jobs are found on company career sites and design job boards, checked against the board's criteria (design is the main job; internship, co-op or 0–2 years of experience), and approved by a person before they appear. Jobs are removed when their deadline passes or the posting closes.
 
-Questions or a job to suggest? Contact the School of Art & Design professional preparation office.
+Questions or a job to suggest? Open an issue at https://github.com/JoeyHartz/design-job-board-feed/issues.
+
+The board is curated with a Chicago and Midwest emphasis. It is maintained by Joey Hartz and is not an official publication of any institution.
 
 Regions: Chicago area, Midwest, Remote, Elsewhere in US, International. "Midwest" means Illinois outside Chicagoland and nearby states; "International" includes Canada.
 
-[Back to top](#id--gd-job-board)
+[Back to top](#design-job-board)
