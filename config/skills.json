@@ -645,6 +645,13 @@
       "category": "Software",
       "programs": ["UX"],
       "match": ["google workspace"]
+    },
+    {
+      "id": "cnc-fabrication",
+      "name": "CNC fabrication",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["cnc fabrication"]
     }
   ]
 }

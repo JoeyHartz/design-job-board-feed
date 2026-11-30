@@ -14782,6 +14782,184 @@
       }
     },
     {
+      "id": "cnc-fabrication",
+      "name": "CNC fabrication",
+      "category": "Making and craft",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 1,
+        "of": 507,
+        "share": 0.002,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 1,
+          "of": 286,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 142,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 97,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 1,
+          "of": 288,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 0,
+          "of": 219,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 0,
+          "of": 41,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 0,
+          "of": 20,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 56,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 0,
+          "of": 53,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 1,
+          "of": 70,
+          "share": 0.0143,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 0,
+          "of": 50,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 1,
+            "of": 155,
+            "share": 0.0065,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 55,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 40,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "flexplm",
       "name": "FlexPLM",
       "category": "Software",
@@ -17054,7 +17232,7 @@
     },
     {
       "name": "Making and craft",
-      "skills": 20,
+      "skills": 21,
       "overall": {
         "count": 240,
         "of": 507,
@@ -17575,13 +17753,6 @@
   ],
   "proposedSkills": [
     {
-      "name": "CNC fabrication",
-      "count": 1,
-      "postings": [
-        "dimensional-innovations-innovation-lab-intern-summer-2027"
-      ]
-    },
-    {
       "name": "CNC milling",
       "count": 1,
       "postings": [
@@ -17920,10 +18091,6 @@
       "count": 2
     },
     {
-      "term": "CNC",
-      "count": 2
-    },
-    {
       "term": "Entry-level",
       "count": 2
     },
@@ -18025,6 +18192,10 @@
     },
     {
       "term": "ChatGPT",
+      "count": 1
+    },
+    {
+      "term": "CNC",
       "count": 1
     },
     {

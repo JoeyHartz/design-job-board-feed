@@ -136,13 +136,13 @@ By the month each posting was first found. With only a few months of data, treat
 
 Skills and tools the routine saw a posting ask for that have no entry in `config/skills.json` yet (number of postings in brackets). Add or reject them by ticking boxes in the "Skills to review" GitHub issue; see "Adding skills as new ones appear" in `README.md`. A name drops off this list once it is added or rejected.
 
-CNC fabrication (1), CNC milling (1), FigJam (1), Gouache (1), Iterable (1), Mold making (1), PLM software (1), Python (1), React (1), Service blueprints (1), Sketchbook (1), SQL (1), Vizcom (1), Woodworking (1)
+CNC milling (1), FigJam (1), Gouache (1), Iterable (1), Mold making (1), PLM software (1), Python (1), React (1), Service blueprints (1), Sketchbook (1), SQL (1), Vizcom (1), Woodworking (1)
 
 ## Unmatched terms
 
 Capitalized words and two-word phrases in the written-up requirements that no skill in `config/skills.json` matches, most frequent first (number of postings in brackets). Review these and add any real skills or tools to `config/skills.json` by hand.
 
-AI (9), Crown (5), Needs (5), ITAR (3), Advanced (2), Austin (2), Bay Area (2), CNC (2), Entry-level (2), Excel (2), Google (2), HCD (2), Interactive Media (2), IoT (2), Louisville (2), New York (2), Nice (2), PLM (2), Python (2), Requires (2), Rising (2), Actively (1), Adobe Firefly (1), AI-assisted (1), AI-enabled (1), Arduino (1), Ashlar Vellum (1), B2B (1), Baltimore (1), Beverly Hills (1), BID (1), CADs (1), CAM (1), ChatGPT (1), Composer (1), Computer Science (1), Disney (1), Expects (1), Expert (1), Eyewear (1)
+AI (9), Crown (5), Needs (5), ITAR (3), Advanced (2), Austin (2), Bay Area (2), Entry-level (2), Excel (2), Google (2), HCD (2), Interactive Media (2), IoT (2), Louisville (2), New York (2), Nice (2), PLM (2), Python (2), Requires (2), Rising (2), Actively (1), Adobe Firefly (1), AI-assisted (1), AI-enabled (1), Arduino (1), Ashlar Vellum (1), B2B (1), Baltimore (1), Beverly Hills (1), BID (1), CADs (1), CAM (1), ChatGPT (1), CNC (1), Composer (1), Computer Science (1), Disney (1), Expects (1), Expert (1), Eyewear (1)
 
 ## Postings with no skill matched
 
