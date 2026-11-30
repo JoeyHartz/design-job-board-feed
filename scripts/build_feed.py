@@ -777,6 +777,18 @@ class Build:
         except (json.JSONDecodeError, ValueError) as exc:
             self.pending_error = f"{self.board.paths['pending']} could not be read: {exc}"
 
+    def helpers_line(self):
+        """One line for the log on whether the routine used helper agents (ROUTINE.md, "Helpers")."""
+        h = (self.pending or {}).get("helpers")
+        if not isinstance(h, dict):
+            return "Helpers: not reported."
+        note = f" Note: {md(h['note'])}" if h.get("note") else ""
+        if not h.get("used"):
+            return "Helpers: not used; the routine did every check itself." + note
+        n = lambda k: h.get(k) if isinstance(h.get(k), int) else 0  # noqa: E731
+        return (f"Helpers: used. {n('searchBatches')} search batches and {n('recheckBatches')} re-check batches; "
+                f"{n('redoneByYou')} redone by the routine itself.") + note
+
     # -- scope flags -----------------------------------------------------------
     def scope_flags(self, d):
         """Heuristic hints that a posting may not qualify. Never removes anything."""
@@ -1116,6 +1128,7 @@ class Build:
             for name, ok, detail in self.checks:
                 lines.append(f"| {md(name)} | {'pass' if ok else '**FAIL**'} | {md(detail)} |")
             lines.append("")
+            lines += [self.helpers_line(), ""]
         if problems or self.merges or self.pending_error:
             lines += ["| Type | File | Problem | Fix |", "|---|---|---|---|"]
             order = {"Error": 0, "Moved": 1, "Warning": 2}
