@@ -124,6 +124,7 @@ class Board:
         self.paths = c["paths"]
         self.thresholds = c["thresholds"]
         self.skill_ids = self._skill_ids()
+        self.industry_ids = self._industry_ids()
 
     def _skill_ids(self):
         """Ids in config/skills.json, or None when the file is missing or unreadable
@@ -131,6 +132,14 @@ class Board:
         try:
             with open(self.root / "config" / "skills.json", encoding="utf-8") as fh:
                 return {s["id"] for s in json.load(fh)["skills"]}
+        except (OSError, ValueError, KeyError, TypeError):
+            return None
+
+    def _industry_ids(self):
+        """Ids in config/industries.json, or None when the file is missing or unreadable (then not checked)."""
+        try:
+            with open(self.root / "config" / "industries.json", encoding="utf-8") as fh:
+                return {i["id"] for i in json.load(fh)["industries"]}
         except (OSError, ValueError, KeyError, TypeError):
             return None
 
@@ -364,6 +373,16 @@ def validate(board: Board, rec: Record):
             errs.append(f"previousStatus not allowed: {prev!r}")
 
 
+def industry_warnings(board: Board, d):
+    """Problems with a posting's optional `industry`. Warnings only, never errors."""
+    if "industry" not in d or board.industry_ids is None:
+        return []
+    if not isinstance(d["industry"], str) or d["industry"] not in board.industry_ids:
+        shown = d["industry"] if isinstance(d["industry"], str) else json.dumps(d["industry"], ensure_ascii=False)
+        return [(f"unknown industry: {shown}", "use one id from config/industries.json")]
+    return []
+
+
 def skill_warnings(board: Board, d):
     """Problems with a posting's optional `skills` list. Warnings only, never errors."""
     if "newSkills" in d and not (isinstance(d["newSkills"], list)
@@ -395,6 +414,8 @@ def missing_skill_fields(d):
         missing.append("facts.requirements")
     if "skills" not in d:        # a wrong value is reported by skill_warnings instead
         missing.append("skills")
+    if "industry" not in d:      # likewise, by industry_warnings
+        missing.append("industry")
     return missing
 
 
@@ -581,6 +602,7 @@ class Build:
             if rec.data["status"] in ("open", "pending"):
                 rec.blank = [f for f in ("pay", "term") if blank(rec.data.get(f))]
                 rec.warnings += skill_warnings(b, rec.data)
+                rec.warnings += industry_warnings(b, rec.data)
 
         # Feed candidates, with duplicates merged.
         eligible = [r for r in valid_posts if self.feed_state(r.data) == "in feed"]
@@ -642,7 +664,8 @@ class Build:
                 missing = missing_skill_fields(rec.data)
                 if missing:
                     rec.warnings.append((f"no {' or '.join(missing)}",
-                                         "write up what the posting asks for and tag its skills (ROUTINE.md step 5)"))
+                                         "write up what the posting asks for, tag its skills and set its industry "
+                                         "(ROUTINE.md step 5)"))
                 for flag in self.scope_flags(rec.data):
                     rec.warnings.append((f"possible off-scope: {flag}",
                                          'check by hand; set status to "hidden" if it doesn\'t qualify'))

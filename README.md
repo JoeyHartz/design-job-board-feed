@@ -27,6 +27,7 @@ This repo is the only source of data. Every posting and every watchlist entry is
 | `config/board.json` | Programs, allowed values, feed columns, time zone and thresholds |
 | `config/criteria.md` | What counts as a qualifying job |
 | `config/skills.json` | The list of skills and tools the skills report looks for |
+| `config/industries.json` | The industries a posting can be filed under, and the rules for choosing one |
 | `config/skills-ignored.json` | Proposed skill names you rejected, so they aren't proposed again (created on the first rejection) |
 | `ROUTINE.md` | Steps for the daily collection run |
 | `schema/` | The file formats, as JSON Schema |
@@ -72,7 +73,7 @@ Change the field, set `lastUpdated` to today, and commit. Allowed values:
 
 ### Add a job by hand
 
-Copy `tests/samples/posting.json` into `postings/`, rename it to a new id (lowercase words with hyphens, e.g. `acme-graphic-design-intern-summer-2027.json`), and fill in every field. Set `id` to the same name without `.json`. Set `firstSeen`, `lastUpdated` and `lastVerified` to today. Write `facts` in your own words, never pasted posting text, and include `facts.requirements`: the software, skills and experience the job asks for. Set `skills` to the matching ids from `config/skills.json`, e.g. `["rhino", "figma"]`, or `[]` if none apply.
+Copy `tests/samples/posting.json` into `postings/`, rename it to a new id (lowercase words with hyphens, e.g. `acme-graphic-design-intern-summer-2027.json`), and fill in every field. Set `id` to the same name without `.json`. Set `firstSeen`, `lastUpdated` and `lastVerified` to today. Set `industry` to one id from `config/industries.json`. Write `facts` in your own words, never pasted posting text, and include `facts.requirements`: the software, skills and experience the job asks for. Set `skills` to the matching ids from `config/skills.json`, e.g. `["rhino", "figma"]`, or `[]` if none apply.
 
 ### Fix an error
 
@@ -94,7 +95,7 @@ The daily routine never adds, removes, renames or changes the status of watchlis
 
 `scripts/build_feed.py` uses the Python standard library only. It runs in this order:
 
-1. **Validate** every file. Errors go to `_errors/` (see above). Warnings are logged but still published: possible duplicates, stale postings, a filename that doesn't match `id` (fixed automatically), a `skills` id that isn't in `config/skills.json`, and, for new postings only, blank pay or term, missing `facts.requirements` or `skills`, and **possible off-scope** hints. A problem with `skills` is only ever a warning: it can't keep a job out of the feed. Blank pay or term on older postings is shown as one count, not a row each.
+1. **Validate** every file. Errors go to `_errors/` (see above). Warnings are logged but still published: possible duplicates, stale postings, a filename that doesn't match `id` (fixed automatically), a `skills` id that isn't in `config/skills.json`, and, for new postings only, blank pay or term, missing `facts.requirements`, `skills` or `industry`, and **possible off-scope** hints. A problem with `skills` is only ever a warning: it can't keep a job out of the feed. Blank pay or term on older postings is shown as one count, not a row each.
 2. **Sort** files into the folder their fields call for, using `git mv` so history is kept.
 3. **Find duplicates:** same id, same job URL, or same company + title + term. A shared general careers page only counts when the titles also match. Duplicates are merged into one feed entry with the programs combined; the most recently committed file wins, and fields that disagree are logged. No file is edited or deleted.
 4. **Build the feed:** postings with status `open`, whose deadline is empty or today or later, and that aren't stale. Dates use Chicago time. Newest `firstSeen` first, then company. A posting is **stale** when its link is on linkedin.com, it has no deadline, and more than 60 days have passed since the later of `firstSeen` and `lastUpdated`. It stays open in its folder but leaves the feed.
@@ -134,9 +135,22 @@ You can run it by hand from the **Actions** tab: **Daily maintenance** → **Run
 
 `scripts/skills_report.py` writes it every Monday in the Daily maintenance Action (or run the Action by hand with task `skills`). A posting's skills come from two places, counted together: its **skill tags** (the `skills` list, which the daily routine fills in by reading the posting) and **keyword matches** (the words listed in `config/skills.json`, looked for in the posting's title, note and `facts`). The report itself uses no AI, so the same posting files always give the same report, and its top table shows how many postings have tags, keyword matches or both. It counts open and closed postings, leaves out pending and hidden ones, counts a skill once per posting, and counts a posting open to two programs toward both. It never changes a posting.
 
+#### Industries
+
+Every posting has an `industry`: one id from `config/industries.json`, such as `transportation` or `design-studios-agencies`. The routine sets it for each new job, and the build warns (never blocks) if it is missing on a new posting or isn't on the list. The report has a **By industry** table, and the dashboard has an **Industry** filter beside Program.
+
+Two rules decide the close calls, and they are in the config file for the routine to follow:
+
+- **Go by what the job designs, when that's clear**, otherwise by what the employer makes or does. A furniture designer at a home retailer is furniture; a marketing designer there is retail. A UX designer working on a company's website is software and digital.
+- **A job at a design consultancy or agency is always "Design studios and agencies"**, whatever its clients make.
+
+To change a posting's industry, edit the `industry` line in its file. `python3 scripts/list_index.py postings` lists every posting with its industry, and `python3 scripts/list_index.py industries` prints the ids. To add, rename or merge industries, edit `config/industries.json` and then update the postings that used the old id; an id that is no longer on the list counts as "no industry" in the report until it is fixed.
+
+Most industries have fewer than 20 postings with written-up requirements, so for now they show counts without percentages.
+
 #### The dashboard
 
-`reports/skills.html` is the same report as a page with charts: coverage at the top, the most asked-for skills (for all programs or one, and for all kinds of skill or one), the kinds of skill, a month-by-month line chart for up to four skills you choose, a table of every number, and the proposed skills. Hover or tab over a bar or the line chart for exact counts. It follows your computer's light or dark setting.
+`reports/skills.html` is the same report as a page with charts: coverage at the top, the most asked-for skills (for all programs or one, all industries or one, and all kinds of skill or one), the kinds of skill, a month-by-month line chart for up to four skills you choose, a table of every number, and the proposed skills. Hover or tab over a bar or the line chart for exact counts. It follows your computer's light or dark setting.
 
 It is a single file with the numbers built in and nothing loaded from outside, so it works three ways:
 

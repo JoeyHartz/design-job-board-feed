@@ -11,6 +11,7 @@ be spotted.
   python3 scripts/list_index.py recheck      # open postings due for a re-check today
   python3 scripts/list_index.py searches     # the search entries to check today
   python3 scripts/list_index.py skills       # the skill ids to tag postings with
+  python3 scripts/list_index.py industries   # the industry ids, and the rules for choosing one
 """
 
 import json
@@ -90,6 +91,8 @@ def fill_in(d):
         out.append("requirements")
     if not isinstance(d.get("skills"), list):
         out.append("skills")
+    if not d.get("industry"):
+        out.append("industry")
     return out
 
 
@@ -125,6 +128,19 @@ def searches():
     print(f"# {min(n, len(entries))} of {len(entries)} active search entries, oldest lastChecked first")
 
 
+def industries():
+    try:
+        cfg = json.loads((ROOT / "config" / "industries.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        print("# INDUSTRIES\t(config/industries.json is missing or unreadable)")
+        return
+    print("# INDUSTRIES\tid\tname\tincludes")
+    for i in cfg.get("industries", []):
+        print("\t".join(["I"] + [clean(i.get(c)) for c in ("id", "name", "includes")]))
+    for rule in cfg.get("rules", []):
+        print(f"# RULE\t{clean(rule)}")
+
+
 def main(argv):
     which = argv[1] if len(argv) > 1 else "all"
     if which == "recheck":
@@ -136,8 +152,11 @@ def main(argv):
     if which == "skills":
         skills()
         return 0
+    if which == "industries":
+        industries()
+        return 0
     if which in ("all", "postings"):
-        cols = ["id", "status", "programs", "company", "title", "term", "deadline", "lastVerified", "url"]
+        cols = ["id", "status", "programs", "industry", "company", "title", "term", "deadline", "lastVerified", "url"]
         print("# POSTINGS\t" + "\t".join(cols) + "\tfile")
         n = 0
         for rel, d in rows("postings"):

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "rules": [
+    "Go by what the job designs, when that is clear; otherwise by what the employer makes or does.",
+    "A job at a design consultancy or agency is always design-studios-agencies, whatever its clients make.",
+    "One industry per posting. Use other only when none fits or it can't be told."
+  ],
+  "industries": [
+    {"id": "consumer-products", "name": "Consumer products", "includes": "Housewares, home goods, kitchen and bath, appliances, personal care, pet, general consumer goods"},
+    {"id": "consumer-electronics", "name": "Consumer electronics", "includes": "Audio, wearables, phones, computers and accessories, smart home hardware, cameras"},
+    {"id": "transportation", "name": "Transportation", "includes": "Automotive, vehicle interiors, aviation, marine, powersports, bicycles, mobility"},
+    {"id": "fashion-footwear-accessories", "name": "Fashion, footwear and accessories", "includes": "Footwear, apparel, bags, soft goods, jewelry, eyewear, watches, fashion brands"},
+    {"id": "furniture-lighting-interiors", "name": "Furniture, lighting and interiors", "includes": "Furniture, lighting, home furnishings, workplace products, interiors"},
+    {"id": "toys-sports-outdoor", "name": "Toys, sports and outdoor", "includes": "Toys, juvenile products, sporting goods, fitness equipment, outdoor gear"},
+    {"id": "medical-industrial-building", "name": "Medical, industrial and building products", "includes": "Medical devices, lab and safety equipment, power tools, machinery, commercial equipment, building hardware and products"},
+    {"id": "design-studios-agencies", "name": "Design studios and agencies", "includes": "Design consultancies, branding and advertising agencies, creative studios, experiential design firms that work for clients"},
+    {"id": "software-digital", "name": "Software and digital", "includes": "Software, apps, internet platforms, fintech, digital products"},
+    {"id": "media-entertainment-hospitality", "name": "Media, entertainment and hospitality", "includes": "News, publishing, film and TV, sports teams, video games, museums, theme parks, hotels, resorts and casinos"},
+    {"id": "retail-consumer-brands", "name": "Retail and consumer brands", "includes": "In-house brand and marketing design at retailers, restaurants, food and beverage, packaged goods and beauty brands"},
+    {"id": "packaging-print-signage", "name": "Packaging, print and signage", "includes": "Packaging makers, printers, promotional products, signage, displays and fixtures, trade show and exhibit builders"},
+    {"id": "corporate-institutions", "name": "Corporate and institutions", "includes": "In-house design at banks, insurers, healthcare providers, utilities, real estate, universities, nonprofits and government"},
+    {"id": "other", "name": "Other", "includes": "Fits none of the above, or can't be told"}
+  ]
+}

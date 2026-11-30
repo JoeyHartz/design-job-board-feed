@@ -102,6 +102,7 @@
 
   <div class="filters">
     <div><label id="lp">Program</label><span class="seg" id="programs" role="group" aria-labelledby="lp"></span></div>
+    <div><label for="industry">Industry</label><select id="industry"></select></div>
     <div><label for="category">Category</label><select id="category"></select></div>
   </div>
 
@@ -150,10 +151,40 @@
   "use strict";
   var R = JSON.parse(document.getElementById("report-data").textContent);
   var SMALL = R.smallSampleBelow;
-  var PROGRAMS = Object.keys(R.postings.byProgram);
-  var MONTHS = Object.keys(R.postings.byMonth).filter(function (m) { return /^\d{4}-\d{2}$/.test(m); });
+  var PROGRAMS = R.programs.map(function (p) { return p.id; });
+  var MONTHS = R.months.filter(function (m) { return /^\d{4}-\d{2}$/.test(m); });
   var SLOTS = ["--s1", "--s2", "--s3", "--s4"];
-  var state = { program: "all", category: "all", picked: [] };   // picked: [{id, slot}]
+  var state = { program: "all", industry: "all", category: "all", picked: [] };   // picked: [{id, slot}]
+  R.skills.forEach(function (s, i) { s.i = i; });
+
+  // One row per posting, no names or ids: [program bits, month index, industry index or -1,
+  // flags (1 = has requirements, 2 = has skill tags), [skill indexes]]. Every number on the
+  // page is counted from the rows that match the Program and Industry filters.
+  var C = null;
+  function mk(count, of) {
+    var small = of < SMALL;
+    return { count: count, of: of, share: small || !of ? null : count / of, smallSample: small };
+  }
+  function recount() {
+    var pi = PROGRAMS.indexOf(state.program), ii = -1;
+    R.industries.forEach(function (x, i) { if (x.id === state.industry) ii = i; });
+    var rows = R.rows.filter(function (r) {
+      return (state.program === "all" || (r[0] >> pi) & 1) && (state.industry === "all" || r[2] === ii);
+    });
+    var c = { n: rows.length, req: 0, tagged: 0, any: 0, skill: [], month: R.months.map(function () { return 0; }), skillMonth: [], cat: {} };
+    R.skills.forEach(function () { c.skill.push(0); c.skillMonth.push(R.months.map(function () { return 0; })); });
+    R.categories.forEach(function (k) { c.cat[k] = 0; });
+    rows.forEach(function (r) {
+      c.month[r[1]]++;
+      if (r[3] & 1) c.req++;
+      if (r[3] & 2) c.tagged++;
+      if (r[4].length) c.any++;
+      var cats = {};
+      r[4].forEach(function (si) { c.skill[si]++; c.skillMonth[si][r[1]]++; cats[R.skills[si].category] = 1; });
+      Object.keys(cats).forEach(function (k) { c.cat[k]++; });
+    });
+    C = c;
+  }
 
   function $(id) { return document.getElementById(id); }
   function el(tag, cls, text) {
@@ -163,8 +194,12 @@
     return e;
   }
   function pct(st) { return st.smallSample || st.share === null ? null : Math.round(st.share * 100) + "%"; }
-  function stat(s) { return state.program === "all" ? s.overall : s.byProgram[state.program]; }
-  function programName() { return state.program === "all" ? "all programs" : R.programLabels[state.program]; }
+  function stat(s) { return mk(C.skill[s.i], C.n); }
+  function programName() {
+    var prog = state.program === "all" ? "all programs" : R.programs[PROGRAMS.indexOf(state.program)].label;
+    var ind = R.industries.filter(function (x) { return x.id === state.industry; })[0];
+    return ind ? prog + ", " + ind.name : prog;
+  }
   function monthName(m) {
     var names = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
     return names[parseInt(m.slice(5), 10) - 1] + " " + m.slice(0, 4);
@@ -223,7 +258,7 @@
   }
 
   // ---- trend line chart --------------------------------------------------
-  function monthStat(s, m) { return s.byMonthByProgram[state.program === "all" ? "all" : state.program][m]; }
+  function monthStat(s, m) { var mi = R.months.indexOf(m); return mk(C.skillMonth[s.i][mi], C.month[mi]); }
   function niceMax(v) {
     var steps = [4, 8, 12, 20, 40, 60, 80, 100];
     for (var i = 0; i < steps.length; i++) if (v <= steps[i]) return steps[i];
@@ -238,10 +273,7 @@
   function trend() {
     var host = $("trend"), legend = $("legend");
     host.textContent = ""; legend.textContent = "";
-    var months = MONTHS.filter(function (m) {
-      var any = R.skills[0] && monthStat(R.skills[0], m);
-      return any && any.of >= SMALL;
-    });
+    var months = MONTHS.filter(function (m) { return C.month[R.months.indexOf(m)] >= SMALL; });
     var skipped = MONTHS.length - months.length;
     $("trendNote").textContent = "Share of " + programName() + " postings first found each month that ask for the skill."
       + (skipped ? " " + skipped + " month" + (skipped > 1 ? "s" : "") + " with fewer than " + SMALL + " postings left out." : "")
@@ -367,21 +399,25 @@
 
   // ---- page --------------------------------------------------------------
   function render() {
-    var n = state.program === "all" ? R.postings.counted : R.postings.byProgram[state.program];
+    recount();
+    var n = C.n;
     var shown = skillsShown();
+    tiles();
     $("topTitle").textContent = "Most asked-for skills: " + programName();
     $("topNote").textContent = "Postings that ask for each skill, out of " + n + ". A posting counts once per skill."
       + (n < SMALL ? " Fewer than " + SMALL + " postings: a small sample, so no percentages." : "");
     bars($("top"), shown.slice(0, 15).map(function (s) { return { name: s.name, detail: s.category, st: stat(s) }; }));
     $("catNote").textContent = "Postings that ask for at least one skill of each kind, " + programName() + ".";
-    bars($("cats"), R.categories.map(function (c) {
-      return { name: c.name, detail: c.skills + " skills", st: state.program === "all" ? c.overall : c.byProgram[state.program] };
+    bars($("cats"), R.categories.map(function (k) {
+      var count = R.skills.filter(function (s) { return s.category === k; }).length;
+      return { name: k, detail: count + " skills", st: mk(C.cat[k], C.n) };
     }));
     picker(); trend(); table();
   }
   function tiles() {
-    var cov = R.coverage.overall, tags = R.sources.skillTags.overall, any = R.withAnySkill.overall;
-    [["Postings counted", R.postings.counted, "open and closed, since " + monthName(MONTHS[0] || R.date.slice(0, 7)), null],
+    var cov = mk(C.req, C.n), tags = mk(C.tagged, C.n), any = mk(C.any, C.n);
+    $("tiles").textContent = "";
+    [["Postings counted", C.n, "open and closed, since " + monthName(MONTHS[0] || R.date.slice(0, 7)), null],
      ["With written-up requirements", cov.count, "of " + cov.of, cov],
      ["With skill tags", tags.count, "of " + tags.of + ", read and tagged by the routine", tags],
      ["With at least one skill", any.count, "of " + any.of, any]].forEach(function (d) {
@@ -397,17 +433,22 @@
     [["all", "All"]].concat(PROGRAMS.map(function (p) { return [p, p]; })).forEach(function (p) {
       var b = el("button", "", p[1]);
       b.type = "button";
-      b.title = p[0] === "all" ? "All programs" : R.programLabels[p[0]];
+      b.title = p[0] === "all" ? "All programs" : R.programs[PROGRAMS.indexOf(p[0])].label;
       b.setAttribute("aria-pressed", String(p[0] === state.program));
       b.addEventListener("click", function () {
         state.program = p[0];
         Array.prototype.forEach.call($("programs").children, function (c) { c.setAttribute("aria-pressed", String(c === b)); });
-        defaultPicks(); render();
+        recount(); defaultPicks(); render();
       });
       $("programs").appendChild(b);
     });
+    var ind = $("industry");
+    [["all", "All industries"]].concat(R.industries.map(function (x) { return [x.id, x.name]; })).forEach(function (x) {
+      var o = el("option", "", x[1]); o.value = x[0]; ind.appendChild(o);
+    });
+    ind.addEventListener("change", function () { state.industry = ind.value; recount(); defaultPicks(); render(); });
     var sel = $("category");
-    [["all", "All kinds"]].concat(R.categories.map(function (c) { return [c.name, c.name]; })).forEach(function (c) {
+    [["all", "All kinds"]].concat(R.categories.map(function (c) { return [c, c]; })).forEach(function (c) {
       var o = el("option", "", c[1]); o.value = c[0]; sel.appendChild(o);
     });
     sel.addEventListener("change", function () { state.category = sel.value; defaultPicks(); render(); });
@@ -415,11 +456,12 @@
 
   $("subtitle").textContent = "Entry-level, internship and co-op design postings on the " + R.boardName + ". Updated " + R.date + ".";
   $("caveat").textContent = "These counts come from what was written up or tagged for each posting, not the full posting text, "
-    + "so read them as “at least this many”. A posting open to more than one program counts toward each.";
+    + "so read them as “at least this many”. A posting open to more than one program counts toward each. "
+    + "The tiles and charts follow the Program and Industry filters; a group under " + R.smallSampleBelow + " postings shows counts without percentages.";
   var proposed = $("proposed");
   if (R.proposedSkills.length) R.proposedSkills.forEach(function (p) { proposed.appendChild(el("span", "", p.name + " (" + p.count + ")")); });
   else proposed.appendChild(el("p", "note", "None right now."));
-  tiles(); controls(); defaultPicks(); render();
+  controls(); recount(); defaultPicks(); render();
 })();
 </script>
 </body>

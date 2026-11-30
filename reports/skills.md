@@ -94,6 +94,27 @@ Postings that mention at least one skill in the category.
 | Business and communication | 102 of 492 (21%) | 43 of 283 (15%) | 49 of 138 (36%) | 12 of 89 (13%) |
 | Engineering and production | 67 of 492 (14%) | 35 of 283 (12%) | 29 of 138 (21%) | 5 of 89 (6%) |
 
+## By industry
+
+492 of 492 postings (100%) have an industry. The top skills are counts of postings in that industry that ask for the skill; most industries are small samples for now, so compare the counts with the "With requirements" column before reading much into them.
+
+| Industry | Postings | With requirements | Top 5 skills |
+|---|---:|---|---|
+| Consumer products | 39 | 17 of 39 (44%) | Prototyping (12), Hand sketching (10), Adobe Creative Cloud (general) (9), Concept development (8), Presentation skills (8) |
+| Consumer electronics | 18 | 7 of 18 (small sample) | Prototyping (6), CAD (general) (5), SolidWorks (5), Hand sketching (4), Rendering (4) |
+| Transportation | 55 | 16 of 55 (29%) | Rendering (10), Concept development (8), Hand sketching (8), CAD (general) (7), Color/CMF (7) |
+| Fashion, footwear and accessories | 62 | 32 of 62 (52%) | Illustrator (27), Hand sketching (22), Photoshop (20), Trend research (18), Presentation skills (12) |
+| Furniture, lighting and interiors | 24 | 11 of 24 (46%) | SolidWorks (7), Adobe Creative Cloud (general) (6), CAD (general) (6), AutoCAD (4), Rhino (4) |
+| Toys, sports and outdoor | 22 | 9 of 22 (41%) | Illustrator (9), Photoshop (5), Color/CMF (4), Hand sketching (4), SolidWorks (4) |
+| Medical, industrial and building products | 52 | 19 of 52 (37%) | CAD (general) (12), Prototyping (11), Hand sketching (9), Adobe Creative Cloud (general) (8), User research (7) |
+| Design studios and agencies | 67 | 24 of 67 (36%) | Hand sketching (14), Rhino (12), Photoshop (11), KeyShot (10), CAD (general) (9) |
+| Software and digital | 47 | 8 of 47 (17%) | Figma (9), Prototyping (6), Adobe Creative Cloud (general) (4), Concept development (3), Design systems (3) |
+| Media, entertainment and hospitality | 35 | 14 of 35 (40%) | Photoshop (9), Illustrator (7), Marketing (7), Illustration (5), Motion design (5) |
+| Retail and consumer brands | 23 | 4 of 23 (17%) | Packaging (8), Figma (4), Branding/identity (3), Concept development (3), Prototyping (3) |
+| Packaging, print and signage | 23 | 7 of 23 (30%) | Packaging (13), Print production (11), Photoshop (5), Production/prepress (5), Illustrator (4) |
+| Corporate and institutions | 23 | 2 of 23 (9%) | Marketing (6), Motion design (3), Microsoft Office/PowerPoint (2), Adobe Creative Cloud (general) (1), After Effects (1) |
+| Other | 2 | 0 of 2 (small sample) | Motion design (1) |
+
 ## Month by month: top 10 skills
 
 By the month each posting was first found. With only a few months of data, treat these as snapshots rather than trends.
