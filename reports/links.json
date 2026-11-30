@@ -1,6 +1,6 @@
 {
- "date": "2026-11-29",
- "generated": "2026-11-29T13:34-06:00",
+ "date": "2026-11-30",
+ "generated": "2026-11-30T11:41-06:00",
  "postings": [
   {
    "id": "3m-brand-design-intern-sibg-2027",
@@ -63,7 +63,8 @@
    "url": "https://ats.rippling.com/athena-careers/jobs/6caed124-e1e5-45a8-a485-87bd9811c699",
    "lastVerified": "2026-11-11",
    "result": "gone",
-   "detail": "redirected to a general page: https://ats.rippling.com/athena-careers/jobs?rr_message=job_not_found"
+   "detail": "redirected to a general page: https://ats.rippling.com/athena-careers/jobs?rr_message=job_not_found",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "bubbas-la-motion-design-intern-spring-2027",
@@ -72,7 +73,8 @@
    "url": "https://www.entertainmentcareers.net/bubba-s-la/spring-paid-intern-motion-design/job/535359/",
    "lastVerified": "2026-11-23",
    "result": "gone",
-   "detail": "redirected to a general page: https://www.entertainmentcareers.net/login/?accessdenied=%2F2%2Fjobseeker%2Fjobdetails%2Easp%3Fid%3D535359"
+   "detail": "redirected to a general page: https://www.entertainmentcareers.net/login/?accessdenied=%2F2%2Fjobseeker%2Fjobdetails%2Easp%3Fid%3D535359",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "champro-sports-creative-graphic-designer",
@@ -90,7 +92,8 @@
    "url": "https://www.mediabistro.com/jobs/3542579729-creative-presentation-designer-job-at-chicago-fire-fc-in-chicago",
    "lastVerified": "2026-11-17",
    "result": "gone",
-   "detail": "HTTP 410"
+   "detail": "HTTP 410",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "cotton-citizen-junior-graphic-designer",
@@ -99,7 +102,8 @@
    "url": "https://www.mediabistro.com/jobs/3542756355-junior-graphic-designer",
    "lastVerified": "2026-11-19",
    "result": "gone",
-   "detail": "HTTP 410"
+   "detail": "HTTP 410",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "crown-equipment-graphic-digital-design-coop-summer-2027",
@@ -117,7 +121,8 @@
    "url": "https://www.mediabistro.com/jobs/3543011965-fx-design-vfx-intern-spring-2027",
    "lastVerified": "2026-11-17",
    "result": "gone",
-   "detail": "HTTP 410"
+   "detail": "HTTP 410",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "disney-graphic-design-communications-intern-spring-2027",
@@ -136,15 +141,6 @@
    "lastVerified": "2026-11-19",
    "result": "ok",
    "detail": "HTTP 200"
-  },
-  {
-   "id": "fiskars-vita-brands-junior-designer-espoo",
-   "company": "Fiskars Group (Vita Brands)",
-   "title": "Junior Designer",
-   "url": "https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Espoo/Junior-Designer_JR-009581",
-   "lastVerified": "2026-11-17",
-   "result": "ok",
-   "detail": "Workday lists this job"
   },
   {
    "id": "fossil-graphic-design-intern-summer-2027",
@@ -234,7 +230,8 @@
    "url": "https://www.mortenson.com/careers/hq-business-support/graphic-design-intern-23351",
    "lastVerified": "2026-11-12",
    "result": "gone",
-   "detail": "HTTP 404"
+   "detail": "HTTP 404",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "nbc-news-creative-digital-design-intern-summer-2027",
@@ -349,7 +346,7 @@
    "company": "Rogue Fitness",
    "title": "Junior Graphic Designer",
    "url": "https://roguefitness.wd1.myworkdayjobs.com/RogueFitness_External_Careers/job/Columbus-Ohio/Junior-Graphic-Designer_R-102974",
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-11-30",
    "result": "ok",
    "detail": "Workday lists this job"
   },
@@ -378,7 +375,8 @@
    "url": "https://www.mediabistro.com/jobs/3539867741-trope-publishing-co-is-hiring-entry-level-graphic-designer-marketing-print",
    "lastVerified": "2026-11-20",
    "result": "gone",
-   "detail": "HTTP 410"
+   "detail": "HTTP 410",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "uline-cgi-imaging-internship-summer-2027",
@@ -467,8 +465,8 @@
    "title": "Industrial / Product Design Internship",
    "url": "https://product.art-kon-tor.de/karriere/praktikum-industriedesign-produktdesign",
    "lastVerified": "2026-11-23",
-   "result": "unreachable",
-   "detail": "HTTP 500"
+   "result": "ok",
+   "detail": "HTTP 200"
   },
   {
    "id": "arteriors-junior-product-designer-2",
@@ -549,7 +547,8 @@
    "url": "https://careers-centricbrands.icims.com/jobs/23641/assistant%2c-designer---jewelry/job",
    "lastVerified": "2026-11-11",
    "result": "gone",
-   "detail": "HTTP 410"
+   "detail": "HTTP 410",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "chanel-assistant-jewelry-designer-intern-stage-designer-bijoux",
@@ -639,7 +638,7 @@
    "url": "https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Men-s-Design-Intern-_R-101171",
    "lastVerified": "2026-11-19",
    "result": "ok",
-   "detail": "Workday lists this job"
+   "detail": "HTTP 200"
   },
   {
    "id": "david-yurman-womens-design-high-jewelry-intern",
@@ -648,7 +647,7 @@
    "url": "https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Women-s-Design-Intern--High-Jewelry_R-101128",
    "lastVerified": "2026-11-19",
    "result": "ok",
-   "detail": "Workday lists this job"
+   "detail": "HTTP 200"
   },
   {
    "id": "david-yurman-womens-design-projects-intern",
@@ -673,7 +672,7 @@
    "company": "Dimensional Innovations",
    "title": "Design Intern (Summer 2027)",
    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/51FD92324C8B2195D32BD3DB9EACCD81/jobs/222476",
-   "lastVerified": "2026-11-11",
+   "lastVerified": "2026-11-30",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -682,7 +681,7 @@
    "company": "Dimensional Innovations",
    "title": "Innovation Lab Intern (Summer 2027)",
    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/51FD92324C8B2195D32BD3DB9EACCD81/jobs/223201",
-   "lastVerified": "2026-11-11",
+   "lastVerified": "2026-11-30",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -701,8 +700,9 @@
    "title": "Product Design (Accessories) Intern, Spring 2027",
    "url": "https://www.disneycareers.com/en/job/glendale/product-design-accessories-intern-spring-2027/391/101275223024",
    "lastVerified": "2026-11-27",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "gone",
+   "detail": "HTTP 404",
+   "goneSince": "2026-11-30"
   },
   {
    "id": "ditch-witch-industrial-designer-i",
@@ -738,7 +738,7 @@
    "url": "https://electrolux.wd3.myworkdayjobs.com/ElectroluxCareerSite/job/Curitiba/Jr-Industrial-Designer_JR82494",
    "lastVerified": "2026-11-18",
    "result": "ok",
-   "detail": "Workday lists this job"
+   "detail": "HTTP 200"
   },
   {
    "id": "foco-junior-footwear-product-designer",
@@ -747,7 +747,8 @@
    "url": "https://www.mediabistro.com/jobs/3539638799-junior-footwear-product-designer-licensed-sports-gear",
    "lastVerified": "2026-11-20",
    "result": "gone",
-   "detail": "HTTP 410"
+   "detail": "HTTP 410",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "ford-industrial-designer-components-2",
@@ -804,31 +805,13 @@
    "detail": "HTTP 200"
   },
   {
-   "id": "garmin-industrial-designer-1-olathe",
-   "company": "Garmin",
-   "title": "Industrial Designer 1",
-   "url": "https://careers.garmin.com/jobs/18646?lang=en-us",
-   "lastVerified": "2026-11-10",
-   "result": "gone",
-   "detail": "HTTP 404"
-  },
-  {
-   "id": "garmin-industrial-designer-1-portland",
-   "company": "Garmin",
-   "title": "Industrial Designer 1",
-   "url": "https://careers.garmin.com/jobs/18738?lang=en-us",
-   "lastVerified": "2026-11-10",
-   "result": "gone",
-   "detail": "HTTP 404"
-  },
-  {
    "id": "general-motors-2027-summer-intern-clay-sculpting",
    "company": "General Motors",
    "title": "2027 Summer Intern – Clay Sculpting",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Clay-Sculpting_JR-202619287",
    "lastVerified": "2026-11-24",
    "result": "ok",
-   "detail": "Workday lists this job"
+   "detail": "HTTP 200"
   },
   {
    "id": "general-motors-2027-summer-intern-creative-design-interior-exterior",
@@ -846,7 +829,7 @@
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Sculpting_JR-202619286",
    "lastVerified": "2026-11-24",
    "result": "ok",
-   "detail": "Workday lists this job"
+   "detail": "HTTP 200"
   },
   {
    "id": "general-motors-summer-2027-intern-computational-design",
@@ -855,7 +838,7 @@
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Summer-2027-Intern---Computational-Design-Intern_JR-202621454",
    "lastVerified": "2026-11-24",
    "result": "ok",
-   "detail": "Workday lists this job"
+   "detail": "HTTP 200"
   },
   {
    "id": "groupe-seb-product-designer-intern-rumilly",
@@ -963,7 +946,8 @@
    "url": "https://job-boards.greenhouse.io/keenfootwear/jobs/4751551005",
    "lastVerified": "2026-11-27",
    "result": "gone",
-   "detail": "redirected to a general page: https://www.keenfootwear.com/pages/careers-listings?4751551005&gh_jid=4751551005"
+   "detail": "redirected to a general page: https://www.keenfootwear.com/pages/careers-listings?4751551005&gh_jid=4751551005",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "key-tech-industrial-design-intern-spring-2027",
@@ -1296,7 +1280,8 @@
    "url": "https://lemanoosh.com/jobs/junior-industrial-designer-16/",
    "lastVerified": "2026-11-13",
    "result": "gone",
-   "detail": "redirected to a general page: https://lemanoosh.com/jobs/?query=Junior%20Industrial%20Designer"
+   "detail": "redirected to a general page: https://lemanoosh.com/jobs/?query=Junior%20Industrial%20Designer",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "oshkosh-id-intern",
@@ -1449,7 +1434,8 @@
    "url": "https://www.coroflot.com/design-jobs/Design-Specialist-Ravenhill-Studio-Los-Angeles-CA-682101",
    "lastVerified": "2026-10-23",
    "result": "gone",
-   "detail": "HTTP 404"
+   "detail": "HTTP 404",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "rawlings-industrial-design-co-op-jan-aug-2027",
@@ -1519,7 +1505,7 @@
    "company": "SharkNinja",
    "title": "Spring 2027: CMF Industrial Design Co-op (January through June)",
    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4722306006",
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-11-30",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -1546,7 +1532,7 @@
    "company": "SharkNinja",
    "title": "Summer 2027: Industrial Design Intern (May through August)",
    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720355006",
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-11-30",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -1575,7 +1561,8 @@
    "url": "https://www.mediabistro.com/jobs/3539132189-assoc-dsgngraphic-design",
    "lastVerified": "2026-11-17",
    "result": "gone",
-   "detail": "HTTP 410"
+   "detail": "HTTP 410",
+   "goneSince": "2026-11-29"
   },
   {
    "id": "spacex-industrial-designer-starlink",
@@ -1600,7 +1587,7 @@
    "company": "Stanley Black & Decker",
    "title": "Industrial Design Engineering Intern – Summer 2027",
    "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern---Summer-2027_REQ-1000052666",
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-11-30",
    "result": "ok",
    "detail": "Workday lists this job"
   },
@@ -1611,16 +1598,7 @@
    "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Valley-City-OH-United-States/Summer-Intern-2027---Industrial-Design-3D-Surfacing_REQ-1000052790",
    "lastVerified": "2026-11-27",
    "result": "ok",
-   "detail": "Workday lists this job"
-  },
-  {
-   "id": "steelcase-industrial-design-intern-summer-2027-grand-rapids",
-   "company": "Steelcase",
-   "title": "2027 Summer Industrial Design Intern",
-   "url": "https://careers.steelcase.com/external/JobDescription?folderId=10686&source=Smart+Recruiter",
-   "lastVerified": "2026-11-10",
-   "result": "gone",
-   "detail": "HTTP 404"
+   "detail": "HTTP 200"
   },
   {
    "id": "stellantis-2027-product-design-office-pdo-auto-design-internship",
@@ -1628,8 +1606,8 @@
    "title": "2027 Product Design Office (PDO) – Auto Design Internship",
    "url": "https://careers.stellantis.com/job/23787233/2027-product-design-office-pdo-auto-design-internship-auburn-hills-mi/",
    "lastVerified": "2026-11-27",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 403"
   },
   {
    "id": "stellantis-pdo-cad-design-engineer-internship-2027",
@@ -1637,8 +1615,8 @@
    "title": "2027 Product Design Office (PDO) – CAD Design Engineer Internship",
    "url": "https://careers.stellantis.com/job/23787234/2027-product-design-office-pdo-cad-design-engineer-internship-auburn-hills-mi/",
    "lastVerified": "2026-11-16",
-   "result": "gone",
-   "detail": "HTTP 404"
+   "result": "unreachable",
+   "detail": "HTTP 403"
   },
   {
    "id": "steve-madden-assistant-handbag-designer-nyc",
@@ -1735,7 +1713,7 @@
    "company": "Tecovas",
    "title": "Junior Designer, Men's Footwear",
    "url": "https://job-boards.greenhouse.io/tecovas/jobs/8756968002",
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-11-30",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -1816,7 +1794,7 @@
    "company": "Under Armour",
    "title": "2027 Summer Internship, Design (Apparel and Footwear)",
    "url": "https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Design-%28Apparel-and-Footwear%29-MD-21230/1434389000/",
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-11-30",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -1825,7 +1803,7 @@
    "company": "Under Armour",
    "title": "Footwear Designer I, Basketball",
    "url": "https://careers.underarmour.com/job/Baltimore-Footwear-Designer-I%2C-Basketball-MD-21230/1420795700/",
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-11-30",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -1870,7 +1848,7 @@
    "company": "Warrior Sports",
    "title": "Associate Industrial Designer - Lacrosse",
    "url": "https://newbalance.wd1.myworkdayjobs.com/Warrior_Careers/job/Shelby-Township-MI---Warrior-Headquarters/Associate-Industrial-Designer--Lacrosse_R41397",
-   "lastVerified": "2026-11-10",
+   "lastVerified": "2026-11-30",
    "result": "ok",
    "detail": "Workday lists this job"
   },
@@ -1956,15 +1934,6 @@
    "detail": "Workday lists this job"
   },
   {
-   "id": "gm-id-intern-summer-2027",
-   "company": "General Motors",
-   "title": "Summer 2027 Intern – Industrial Design (Brand ID + Product, CMF)",
-   "url": "https://search-careers.gm.com/en/jobs/jr-202621626/summer-2027-intern-industrial-design/",
-   "lastVerified": "2026-11-24",
-   "result": "gone",
-   "detail": "HTTP 404"
-  },
-  {
    "id": "haworth-technical-graphic-design-intern-summer-2027",
    "company": "Haworth",
    "title": "Technical Graphic Design Intern",
@@ -2006,8 +1975,8 @@
    "title": "2027 Product Design Office (PDO) – Design Visual Communication Internship",
    "url": "https://careers.stellantis.com/job/23787236/2027-product-design-office-pdo-design-visual-communication-internship",
    "lastVerified": "2026-11-13",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 403"
   },
   {
    "id": "target-designer-intern-owned-brands-2027",
