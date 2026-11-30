@@ -696,8 +696,8 @@ class SkillsFieldTests(BoardTest):
         self.assertEqual(missing, {"new-thin.json": "no facts.requirements or skills", "new-no-tags.json": "no skills"})
 
     def test_bad_new_skills_is_a_warning(self):
-        self.posting(id="ok-new", newSkills=["Grasshopper"], url="https://e.com/jobs/1", title="A")
-        self.posting(id="bad-new", newSkills="Grasshopper", skills=["nope"], url="https://e.com/jobs/2", title="B")
+        self.posting(id="ok-new", newSkills=["Quillfish"], url="https://e.com/jobs/1", title="A")
+        self.posting(id="bad-new", newSkills="Quillfish", skills=["nope"], url="https://e.com/jobs/2", title="B")
         b, code = self.build()
         self.assertEqual((code, len(self.feed())), (0, 2))
         probs = [(p[0], p[1].split("/")[-1], p[2]) for p in b.problems() if "kill" in p[2]]
@@ -705,9 +705,9 @@ class SkillsFieldTests(BoardTest):
                                  ("Warning", "bad-new.json", "unknown skill id: nope")])
 
     def test_bad_new_skill_categories_is_a_warning(self):
-        self.posting(id="ok-kind", newSkills=["Grasshopper"], newSkillCategories={"Grasshopper": "Software"},
+        self.posting(id="ok-kind", newSkills=["Quillfish"], newSkillCategories={"Quillfish": "Software"},
                      url="https://e.com/jobs/1", title="A")
-        self.posting(id="bad-kind", newSkills=["Grasshopper"], newSkillCategories=["Software"], url="https://e.com/jobs/2", title="B")
+        self.posting(id="bad-kind", newSkills=["Quillfish"], newSkillCategories=["Software"], url="https://e.com/jobs/2", title="B")
         b, code = self.build()
         self.assertEqual((code, len(self.feed())), (0, 2))
         probs = [(p[0], p[1].split("/")[-1], p[2]) for p in b.problems() if "kill" in p[2]]
