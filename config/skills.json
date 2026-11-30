@@ -724,6 +724,13 @@
       "category": "Software",
       "programs": ["GD"],
       "match": ["iterable"]
+    },
+    {
+      "id": "lightroom",
+      "name": "Lightroom",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["lightroom"]
     }
   ]
 }
