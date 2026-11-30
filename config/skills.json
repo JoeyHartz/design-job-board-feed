@@ -638,6 +638,13 @@
       "category": "Software",
       "programs": ["UX"],
       "match": ["angular"]
+    },
+    {
+      "id": "google-workspace",
+      "name": "Google Workspace",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["google workspace"]
     }
   ]
 }
