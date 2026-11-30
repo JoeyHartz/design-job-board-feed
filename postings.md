@@ -2,17 +2,17 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**250 open jobs** · updated Nov 30, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**265 open jobs** · updated Nov 30, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (10)
-- [New this week](#new-this-week) (13)
-- **[Industrial Design](#industrial-design)** (162): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (38) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (75) · [International](#industrial-design--international) (43)
-- **[Graphic Design](#graphic-design)** (37): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (12) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (16) · [International](#graphic-design--international) (2)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (43): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (24) · [International](#uiux--digital-product--international) (3)
+- [New this week](#new-this-week) (28)
+- **[Industrial Design](#industrial-design)** (165): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (38) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (77) · [International](#industrial-design--international) (44)
+- **[Graphic Design](#graphic-design)** (41): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (2)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (51): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (28) · [International](#uiux--digital-product--international) (6)
 - **[ID + GD](#id--gd)** (8): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -38,6 +38,81 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 ## New this week
 
 Added in the last 7 days, newest first.
+
+**[UX Design Internship](https://above.teamtailor.com/jobs/7468027-ux-design-internship)**  
+Above · UI/UX & Digital Product · Internship · At least six months from February/March 2027  
+Stockholm or Malmö, Sweden (on-site) · Pay: Paid (rate not listed) · Found Nov 30  
+_Paid UX internship at a Swedish innovation studio, with visa and work-permit support for international candidates; a portfolio is required._
+
+**[UX Design Intern](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/Carmel-IN/UX-Design-Intern_R-011093)**  
+Allied Solutions · UI/UX & Digital Product · Internship · Summer 2027 (May 17 – Aug 6, 2027, 12 weeks)  
+Carmel, IN (on-site) · Pay: not listed · Found Nov 30  
+_Full-time summer internship in the company's UXLab near Indianapolis for rising juniors and seniors; bring a portfolio to interviews._
+
+**[Junior Production Designer](https://jobs.lever.co/alpinestars/7240c493-a92e-4628-a0d2-af2eba3aba33)**  
+Alpinestars · Graphic Design · Entry-level · Full-time  
+Torrance, CA (on-site) · Pay: $28–$33/hour · Found Nov 30  
+_Apparel graphics and tech-pack role for off-road, mountain bike and casual clothing; open to applicants with internship experience only._
+
+**[2027 Early Career Associate Product Designer](https://job-boards.greenhouse.io/andurilindustries/jobs/5265088007)**  
+Anduril Industries · UI/UX & Digital Product · Entry-level · Full-time (2027 start)  
+Costa Mesa, CA · Pay: $86,000–$114,000/year · Found Nov 30  
+_New-graduate software product design role at a defense technology company; applicants must be US Persons._
+
+**[2027 Product Designer Intern](https://job-boards.greenhouse.io/andurilindustries/jobs/5265097007)**  
+Anduril Industries · UI/UX & Digital Product · Internship · Summer 2027 (12 weeks, in person)  
+Costa Mesa, CA (on-site) · Pay: $34–$42/hour · Found Nov 30  
+_Software product design internship at a defense technology company; applicants must be US Persons and return to school afterwards._
+
+**[Product Design Intern](https://lemanoosh.com/jobs/product-design-intern-11/)**  
+ARTEFAKT Design · Industrial Design · Internship · From April 2027  
+Darmstadt, Germany · Pay: not listed · Found Nov 30  
+_Design studio working for bicycle, bathroom and furniture clients; the internship must be a required part of your degree. Apply by email with a PDF portfolio or link (address on the listing)._
+
+**[Praktikum im Bereich User Experience – UX-Design oder User Research (UX Internship)](https://jobs.smartrecruiters.com/BoschGroup/744000164321632)**  
+Bosch Digital (Robert Bosch GmbH) · UI/UX & Digital Product · Internship · Six months from March 2027  
+Stuttgart, Germany (hybrid) · Pay: not listed · Found Nov 30  
+_Posting is in German and asks for fluent German and very good English; choose a UX design or a user research seat when applying._
+
+**[Digital Design Intern – AI + Automation – Summer 2027](https://jobs.smartrecruiters.com/BoschGroup/744000164349935)**  
+Diablo Tools · Graphic Design · Internship · Summer 2027 (June 1 – July 29, 2027, full-time)  
+Atlanta, GA (on-site) · Pay: not listed · Found Nov 30  
+_In-house digital design internship at a Bosch power-tool accessories brand, with a focus on AI-assisted creative work; no visa sponsorship._
+
+**[Industrial Design Internship (Year-Long)](https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Industrial-Design-Internship--Year-Long-_REQ-27421)**  
+GE Appliances · Industrial Design · Internship · Year-long  
+Louisville, KY (on-site) · Pay: not listed · Found Nov 30  
+_Year-long home appliance design internship with relocation and housing help; needs a 3.0 GPA and US work authorization without sponsorship._
+
+**[Interaction Design Internship (Year-Long)](https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422)**  
+GE Appliances · UI/UX & Digital Product · Internship · Year-long  
+Louisville, KY (on-site) · Pay: not listed · Found Nov 30  
+_Year-long interaction design internship on home appliances with relocation and housing help; needs a 3.0 GPA and US work authorization without sponsorship._
+
+**[UX Intern](https://kiska.com/job/ux-intern)**  
+KISKA · UI/UX & Digital Product · Internship · Six months  
+Salzburg, Austria · Pay: not listed · Found Nov 30  
+_Six-month UX internship at a design agency in Salzburg, open to students and recent graduates; fluent English needed._
+
+**[Graphic Designer – Beauty](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Graphic-Designer---Beauty_R000154182)**  
+Procter & Gamble · Graphic Design · Entry-level · Full-time  
+Cincinnati, OH · Pay: $92,000–$116,500/year · Found Nov 30  
+_Packaging, in-store and digital design for beauty brands in P&G's BeautyHouse studio; entry level to three years of experience, no immigration sponsorship._
+
+**[CMF Designer – Color, Material, and Finish (Starlink)](https://boards.greenhouse.io/spacex/jobs/8570197002)**  
+SpaceX · Industrial Design · Entry-level · Full-time  
+Bastrop, TX (on-site) · Pay: not listed · Found Nov 30  
+_Colour, material and finish role on Starlink consumer hardware; asks for 1+ year of professional CMF experience and US-person status under export rules._
+
+**[Graphic Designer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8570230002)**  
+SpaceX · Graphic Design · Entry-level · Full-time  
+Bastrop, TX (on-site) · Pay: not listed · Found Nov 30  
+_Packaging and print graphics for Starlink hardware; asks for 1+ year of professional design experience and US-person status under export rules._
+
+**[Service Designer Intern \[Summer 2027\]](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a)**  
+Zoox · UI/UX & Digital Product · Internship · Summer 2027 (12 weeks, May/June start)  
+Foster City, CA (hybrid) · Pay: $5,500–$7,500/month · Found Nov 30  
+_Service design internship on robotaxi operations; open to service, interaction, HCI and industrial design students graduating Fall 2027 to Summer 2028._
 
 **[Industrial Design Internship](https://above.teamtailor.com/jobs/5040076-industrial-design-internship)**  
 Above · Industrial Design · Internship · 5–6 months; next intakes around February/March and August/September  
@@ -108,7 +183,7 @@ _Experience design internship in McDonald's Global Technology program for rising
 
 ## Industrial Design
 
-162 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (38) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (75) · [International](#industrial-design--international) (43)
+165 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (38) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (77) · [International](#industrial-design--international) (44)
 
 ### Industrial Design · Chicago area
 
@@ -339,6 +414,16 @@ _Open to recent grads with internship experience (or 1-3 years); apply by email 
 [Back to top](#design-job-board)
 
 ### Industrial Design · Elsewhere in US
+
+**[Industrial Design Internship (Year-Long)](https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Industrial-Design-Internship--Year-Long-_REQ-27421)**  
+GE Appliances · Internship · Year-long  
+Louisville, KY (on-site) · Pay: not listed · Found Nov 30  
+_Year-long home appliance design internship with relocation and housing help; needs a 3.0 GPA and US work authorization without sponsorship._
+
+**[CMF Designer – Color, Material, and Finish (Starlink)](https://boards.greenhouse.io/spacex/jobs/8570197002)**  
+SpaceX · Entry-level · Full-time  
+Bastrop, TX (on-site) · Pay: not listed · Found Nov 30  
+_Colour, material and finish role on Starlink consumer hardware; asks for 1+ year of professional CMF experience and US-person status under export rules._
 
 **[Industrial Design Co-op – Summer 2027 (Kinston, NC)](https://us-careers.crown.com/job/Kinston-Industrial-Design-Co-op-Summer-2027-NC-28504/1453150700/)**  
 Crown Equipment · Co-op · Summer 2027  
@@ -716,6 +801,11 @@ _Second-year coursework completed; apply by email with resume and portfolio._
 
 ### Industrial Design · International
 
+**[Product Design Intern](https://lemanoosh.com/jobs/product-design-intern-11/)**  
+ARTEFAKT Design · Internship · From April 2027  
+Darmstadt, Germany · Pay: not listed · Found Nov 30  
+_Design studio working for bicycle, bathroom and furniture clients; the internship must be a required part of your degree. Apply by email with a PDF portfolio or link (address on the listing)._
+
 **[Industrial Design Internship](https://above.teamtailor.com/jobs/5040076-industrial-design-internship)**  
 Above · Internship · 5–6 months; next intakes around February/March and August/September  
 Malmö or Stockholm, Sweden · on-site · Pay: Paid (rate not listed) · Found Nov 29  
@@ -935,7 +1025,7 @@ _Power tools and outdoor equipment; posting is in German._
 
 ## Graphic Design
 
-37 jobs: [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (12) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (16) · [International](#graphic-design--international) (2)
+41 jobs: [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (2)
 
 ### Graphic Design · Chicago area
 
@@ -967,6 +1057,11 @@ _Sports uniforms and equipment graphics; asks for 2+ years of experience._
 [Back to top](#design-job-board)
 
 ### Graphic Design · Midwest
+
+**[Graphic Designer – Beauty](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Graphic-Designer---Beauty_R000154182)**  
+Procter & Gamble · Entry-level · Full-time  
+Cincinnati, OH · Pay: $92,000–$116,500/year · Found Nov 30  
+_Packaging, in-store and digital design for beauty brands in P&G's BeautyHouse studio; entry level to three years of experience, no immigration sponsorship._
 
 **[Spring Design Co-op – Beauty House](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Design-Co-op-Spring-2027_R000156511)**  
 Procter & Gamble · Co-op · Spring 2027 (about January–April), full-time  
@@ -1045,6 +1140,21 @@ _Fashion retail marketing design; asks for 1–2 years in a fast-paced creative 
 [Back to top](#design-job-board)
 
 ### Graphic Design · Elsewhere in US
+
+**[Junior Production Designer](https://jobs.lever.co/alpinestars/7240c493-a92e-4628-a0d2-af2eba3aba33)**  
+Alpinestars · Entry-level · Full-time  
+Torrance, CA (on-site) · Pay: $28–$33/hour · Found Nov 30  
+_Apparel graphics and tech-pack role for off-road, mountain bike and casual clothing; open to applicants with internship experience only._
+
+**[Digital Design Intern – AI + Automation – Summer 2027](https://jobs.smartrecruiters.com/BoschGroup/744000164349935)**  
+Diablo Tools · Internship · Summer 2027 (June 1 – July 29, 2027, full-time)  
+Atlanta, GA (on-site) · Pay: not listed · Found Nov 30  
+_In-house digital design internship at a Bosch power-tool accessories brand, with a focus on AI-assisted creative work; no visa sponsorship._
+
+**[Graphic Designer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8570230002)**  
+SpaceX · Entry-level · Full-time  
+Bastrop, TX (on-site) · Pay: not listed · Found Nov 30  
+_Packaging and print graphics for Starlink hardware; asks for 1+ year of professional design experience and US-person status under export rules._
 
 **[2027 Ogilvy Creative Summer Internship (New York)](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005)**  
 Ogilvy · Internship · Summer 2027 (10 weeks, June–August)  
@@ -1144,7 +1254,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-43 jobs: [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (24) · [International](#uiux--digital-product--international) (3)
+51 jobs: [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (28) · [International](#uiux--digital-product--international) (6)
 
 ### UI/UX & Digital Product · Chicago area
 
@@ -1161,6 +1271,11 @@ _12-week program designing software for Shure audio products; undergrad and grad
 [Back to top](#design-job-board)
 
 ### UI/UX & Digital Product · Midwest
+
+**[UX Design Intern](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/Carmel-IN/UX-Design-Intern_R-011093)**  
+Allied Solutions · Internship · Summer 2027 (May 17 – Aug 6, 2027, 12 weeks)  
+Carmel, IN (on-site) · Pay: not listed · Found Nov 30  
+_Full-time summer internship in the company's UXLab near Indianapolis for rising juniors and seniors; bring a portfolio to interviews._
 
 **[UX Design Internship - Summer 2027](https://www.uline.jobs/JobDetails?culture=en&jobid=R268775)**  
 Uline · Internship · Summer 2027, 12 weeks full-time  
@@ -1239,6 +1354,26 @@ _Cybersecurity platform; open to freshers with 0–1 year of experience and a st
 [Back to top](#design-job-board)
 
 ### UI/UX & Digital Product · Elsewhere in US
+
+**[2027 Early Career Associate Product Designer](https://job-boards.greenhouse.io/andurilindustries/jobs/5265088007)**  
+Anduril Industries · Entry-level · Full-time (2027 start)  
+Costa Mesa, CA · Pay: $86,000–$114,000/year · Found Nov 30  
+_New-graduate software product design role at a defense technology company; applicants must be US Persons._
+
+**[2027 Product Designer Intern](https://job-boards.greenhouse.io/andurilindustries/jobs/5265097007)**  
+Anduril Industries · Internship · Summer 2027 (12 weeks, in person)  
+Costa Mesa, CA (on-site) · Pay: $34–$42/hour · Found Nov 30  
+_Software product design internship at a defense technology company; applicants must be US Persons and return to school afterwards._
+
+**[Interaction Design Internship (Year-Long)](https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422)**  
+GE Appliances · Internship · Year-long  
+Louisville, KY (on-site) · Pay: not listed · Found Nov 30  
+_Year-long interaction design internship on home appliances with relocation and housing help; needs a 3.0 GPA and US work authorization without sponsorship._
+
+**[Service Designer Intern \[Summer 2027\]](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a)**  
+Zoox · Internship · Summer 2027 (12 weeks, May/June start)  
+Foster City, CA (hybrid) · Pay: $5,500–$7,500/month · Found Nov 30  
+_Service design internship on robotaxi operations; open to service, interaction, HCI and industrial design students graduating Fall 2027 to Summer 2028._
 
 **[Spring 2027: HW UX/UI Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006)**  
 SharkNinja · Co-op · January–June 2027  
@@ -1363,6 +1498,21 @@ _Graduating Dec 2027–Jun 2028; product, interaction or UI/UX design students._
 [Back to top](#design-job-board)
 
 ### UI/UX & Digital Product · International
+
+**[UX Design Internship](https://above.teamtailor.com/jobs/7468027-ux-design-internship)**  
+Above · Internship · At least six months from February/March 2027  
+Stockholm or Malmö, Sweden (on-site) · Pay: Paid (rate not listed) · Found Nov 30  
+_Paid UX internship at a Swedish innovation studio, with visa and work-permit support for international candidates; a portfolio is required._
+
+**[Praktikum im Bereich User Experience – UX-Design oder User Research (UX Internship)](https://jobs.smartrecruiters.com/BoschGroup/744000164321632)**  
+Bosch Digital (Robert Bosch GmbH) · Internship · Six months from March 2027  
+Stuttgart, Germany (hybrid) · Pay: not listed · Found Nov 30  
+_Posting is in German and asks for fluent German and very good English; choose a UX design or a user research seat when applying._
+
+**[UX Intern](https://kiska.com/job/ux-intern)**  
+KISKA · Internship · Six months  
+Salzburg, Austria · Pay: not listed · Found Nov 30  
+_Six-month UX internship at a design agency in Salzburg, open to students and recent graduates; fluent English needed._
 
 **[Mandatory Internship User Interface Design (m/f/d)](https://jobs.bsh-group.de/46203-mandatory-internship-user-interface-design-m-f-d/en/job.html)**  
 BSH Home Appliances Group · Internship · From March 2027  

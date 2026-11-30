@@ -1,14 +1,119 @@
 # Copy-and-paste job list
 
-**250 open jobs** · updated Nov 30, 2026 · [readable version](postings.md)
+**265 open jobs** · updated Nov 30, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (13) · [Industrial Design](#industrial-design) (162) · [Graphic Design](#graphic-design) (37) · [UI/UX & Digital Product](#uiux--digital-product) (43) · [ID + GD](#id--gd) (8)
+Jump to: [New this week](#new-this-week) (28) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (41) · [UI/UX & Digital Product](#uiux--digital-product) (51) · [ID + GD](#id--gd) (8)
 
 ## New this week
 
 Added in the last 7 days, newest first.
+
+````text
+Above
+UX Design Internship
+Stockholm or Malmö, Sweden (on-site)
+https://above.teamtailor.com/jobs/7468027-ux-design-internship
+````
+
+````text
+Allied Solutions
+UX Design Intern
+Carmel, IN (on-site)
+https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/Carmel-IN/UX-Design-Intern_R-011093
+````
+
+````text
+Alpinestars
+Junior Production Designer
+Torrance, CA (on-site)
+https://jobs.lever.co/alpinestars/7240c493-a92e-4628-a0d2-af2eba3aba33
+````
+
+````text
+Anduril Industries
+2027 Early Career Associate Product Designer
+Costa Mesa, CA
+https://job-boards.greenhouse.io/andurilindustries/jobs/5265088007
+````
+
+````text
+Anduril Industries
+2027 Product Designer Intern
+Costa Mesa, CA (on-site)
+https://job-boards.greenhouse.io/andurilindustries/jobs/5265097007
+````
+
+````text
+ARTEFAKT Design
+Product Design Intern
+Darmstadt, Germany
+https://lemanoosh.com/jobs/product-design-intern-11/
+````
+
+````text
+Bosch Digital (Robert Bosch GmbH)
+Praktikum im Bereich User Experience – UX-Design oder User Research (UX Internship)
+Stuttgart, Germany (hybrid)
+https://jobs.smartrecruiters.com/BoschGroup/744000164321632
+````
+
+````text
+Diablo Tools
+Digital Design Intern – AI + Automation – Summer 2027
+Atlanta, GA (on-site)
+https://jobs.smartrecruiters.com/BoschGroup/744000164349935
+````
+
+````text
+GE Appliances
+Industrial Design Internship (Year-Long)
+Louisville, KY (on-site)
+https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Industrial-Design-Internship--Year-Long-_REQ-27421
+````
+
+````text
+GE Appliances
+Interaction Design Internship (Year-Long)
+Louisville, KY (on-site)
+https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422
+````
+
+````text
+KISKA
+UX Intern
+Salzburg, Austria
+https://kiska.com/job/ux-intern
+````
+
+````text
+Procter & Gamble
+Graphic Designer – Beauty
+Cincinnati, OH
+https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Graphic-Designer---Beauty_R000154182
+````
+
+````text
+SpaceX
+CMF Designer – Color, Material, and Finish (Starlink)
+Bastrop, TX (on-site)
+https://boards.greenhouse.io/spacex/jobs/8570197002
+````
+
+````text
+SpaceX
+Graphic Designer (Starlink)
+Bastrop, TX (on-site)
+https://boards.greenhouse.io/spacex/jobs/8570230002
+````
+
+````text
+Zoox
+Service Designer Intern [Summer 2027]
+Foster City, CA (hybrid)
+https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a
+````
 
 ````text
 Above
@@ -106,6 +211,27 @@ https://jobs.mcdonalds.com/job/Chicago-UX-Intern-IL-60607/1453120800/
 ## Industrial Design
 
 Newest first.
+
+````text
+ARTEFAKT Design
+Product Design Intern
+Darmstadt, Germany
+https://lemanoosh.com/jobs/product-design-intern-11/
+````
+
+````text
+GE Appliances
+Industrial Design Internship (Year-Long)
+Louisville, KY (on-site)
+https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Industrial-Design-Internship--Year-Long-_REQ-27421
+````
+
+````text
+SpaceX
+CMF Designer – Color, Material, and Finish (Starlink)
+Bastrop, TX (on-site)
+https://boards.greenhouse.io/spacex/jobs/8570197002
+````
 
 ````text
 Above
@@ -1248,6 +1374,34 @@ https://www.trig.com/careers/industrial-design-internship-design-development-tea
 Newest first.
 
 ````text
+Alpinestars
+Junior Production Designer
+Torrance, CA (on-site)
+https://jobs.lever.co/alpinestars/7240c493-a92e-4628-a0d2-af2eba3aba33
+````
+
+````text
+Diablo Tools
+Digital Design Intern – AI + Automation – Summer 2027
+Atlanta, GA (on-site)
+https://jobs.smartrecruiters.com/BoschGroup/744000164349935
+````
+
+````text
+Procter & Gamble
+Graphic Designer – Beauty
+Cincinnati, OH
+https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Graphic-Designer---Beauty_R000154182
+````
+
+````text
+SpaceX
+Graphic Designer (Starlink)
+Bastrop, TX (on-site)
+https://boards.greenhouse.io/spacex/jobs/8570230002
+````
+
+````text
 Ogilvy
 2027 Ogilvy Creative Summer Internship (Chicago)
 Chicago, IL (hybrid, 3–4 days in office)
@@ -1511,6 +1665,62 @@ https://jobs.lever.co/moo/f4614e24-4e9b-4c76-9373-39bbe2c9b34a
 ## UI/UX & Digital Product
 
 Newest first.
+
+````text
+Above
+UX Design Internship
+Stockholm or Malmö, Sweden (on-site)
+https://above.teamtailor.com/jobs/7468027-ux-design-internship
+````
+
+````text
+Allied Solutions
+UX Design Intern
+Carmel, IN (on-site)
+https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/Carmel-IN/UX-Design-Intern_R-011093
+````
+
+````text
+Anduril Industries
+2027 Early Career Associate Product Designer
+Costa Mesa, CA
+https://job-boards.greenhouse.io/andurilindustries/jobs/5265088007
+````
+
+````text
+Anduril Industries
+2027 Product Designer Intern
+Costa Mesa, CA (on-site)
+https://job-boards.greenhouse.io/andurilindustries/jobs/5265097007
+````
+
+````text
+Bosch Digital (Robert Bosch GmbH)
+Praktikum im Bereich User Experience – UX-Design oder User Research (UX Internship)
+Stuttgart, Germany (hybrid)
+https://jobs.smartrecruiters.com/BoschGroup/744000164321632
+````
+
+````text
+GE Appliances
+Interaction Design Internship (Year-Long)
+Louisville, KY (on-site)
+https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422
+````
+
+````text
+KISKA
+UX Intern
+Salzburg, Austria
+https://kiska.com/job/ux-intern
+````
+
+````text
+Zoox
+Service Designer Intern [Summer 2027]
+Foster City, CA (hybrid)
+https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a
+````
 
 ````text
 BSH Home Appliances Group
