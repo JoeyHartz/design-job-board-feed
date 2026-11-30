@@ -13,15 +13,20 @@
   "location": "Columbus, OH; Boston, MA; or College Park, MD (hybrid)",
   "region": "Midwest",
   "pay": "$25–30/hr",
-  "payDetail": {"low": 25, "high": 30, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 25,
+    "high": 30,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://jobs.lever.co/immuta/682fa987-3f52-4d95-8239-8e145ce04ed3",
   "source": "Lever",
   "note": "Data security software. Portfolio strong in visual design, research or front-end.",
   "status": "open",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
-  "lastVerified": "2026-11-11",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -31,7 +36,28 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Asks for a portfolio of design work, prototypes, research or product thinking and real strength in at least one of visual design, user research or front-end development, along with communication, collaboration and openness to feedback. Tools you may work with, none mandatory, include Figma and similar design tools, wireframing and interactive prototyping, storyboarding, journey mapping and user interviews, HTML and CSS, front-end frameworks such as Angular or React, responsive and mobile design, and AI-enabled tools; class year, enrollment and work authorization are not stated."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "figma",
+    "prototyping",
+    "journey-mapping",
+    "user-research",
+    "html-css",
+    "responsive-design",
+    "generative-ai-tools",
+    "collaboration"
+  ],
+  "newSkills": [
+    "Angular",
+    "React"
+  ],
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  }
 }

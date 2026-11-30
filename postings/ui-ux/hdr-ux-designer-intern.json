@@ -18,8 +18,8 @@
   "note": "Engineering and architecture firm. Local candidates preferred.",
   "status": "open",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
-  "lastVerified": "2026-11-11",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -29,7 +29,21 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Requires current enrollment in an undergraduate or graduate program, basic Microsoft Office skills, attention to detail, and problem-solving and communication skills. Prefers a degree path in UX/Interaction Design, Graphic Design, HCI, Psychology, Computer Science or similar, familiarity with Figma or similar design and prototyping tools, and a basic understanding of user-centered design, usability and accessibility; class year and work authorization are not stated."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "figma",
+    "microsoft-office",
+    "prototyping",
+    "accessibility",
+    "collaboration"
+  ],
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  }
 }

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "anduril-2027-early-career-associate-product-designer",
+  "title": "2027 Early Career Associate Product Designer",
+  "company": "Anduril Industries",
+  "industry": "software-digital",
+  "programs": [
+    "UX"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time (2027 start)",
+  "cycle": "Full-time",
+  "location": "Costa Mesa, CA",
+  "region": "Elsewhere in US",
+  "pay": "$86,000–$114,000/year",
+  "payDetail": {
+    "low": 86000,
+    "high": 114000,
+    "period": "year",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5265088007",
+  "source": "Watchlist · Anduril Industries",
+  "note": "New-graduate software product design role at a defense technology company; applicants must be US Persons.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "either"
+  },
+  "postedAt": "2026-10-13",
+  "firstSeen": "2026-11-30",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Define software experiences from product, customer and user needs, own a feature end to end with engineers, and present designs to cross-functional partners while building visual and interaction design skills.",
+    "requirements": "Pursuing or recently finished a bachelor's or master's in design (HCD, interaction, visual) or a related field and able to start full time in 2027; must be a US Person under export-control rules. Figma design and prototyping and 3D visualization experience are preferred.",
+    "apply": "Apply on the Greenhouse posting."
+  },
+  "skills": [
+    "figma",
+    "prototyping",
+    "typography",
+    "layout",
+    "presentation-skills",
+    "collaboration"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

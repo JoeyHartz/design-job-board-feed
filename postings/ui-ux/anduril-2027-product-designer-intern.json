@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "anduril-2027-product-designer-intern",
+  "title": "2027 Product Designer Intern",
+  "company": "Anduril Industries",
+  "industry": "software-digital",
+  "programs": [
+    "UX"
+  ],
+  "level": "Internship",
+  "term": "Summer 2027 (12 weeks, in person)",
+  "cycle": "Summer 2027",
+  "location": "Costa Mesa, CA (on-site)",
+  "region": "Elsewhere in US",
+  "pay": "$34–$42/hour",
+  "payDetail": {
+    "low": 34,
+    "high": 42,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5265097007",
+  "source": "Watchlist · Anduril Industries",
+  "note": "Software product design internship at a defense technology company; applicants must be US Persons and return to school afterwards.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "postedAt": "2026-10-13",
+  "firstSeen": "2026-11-30",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Own a feature or workflow from discovery through design, prototyping and build with engineers, while developing interaction and visual design skills on command-and-control software.",
+    "requirements": "Pursuing a bachelor's or master's in design (HCD, interaction, visual) or a related field and returning to school for at least one term after the internship; must be a US Person under export-control rules. Figma and 3D visualization experience are preferred.",
+    "apply": "Apply on the Greenhouse posting."
+  },
+  "skills": [
+    "figma",
+    "prototyping"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

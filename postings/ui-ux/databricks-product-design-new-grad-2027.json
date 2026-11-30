@@ -13,15 +13,20 @@
   "location": "San Francisco, CA or Seattle, WA",
   "region": "Elsewhere in US",
   "pay": "$128,000–140,000",
-  "payDetail": {"low": 128000, "high": 140000, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 128000,
+    "high": 140000,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://www.databricks.com/company/careers/university-recruiting---product/product-design-new-grad-2027-start-8843577002",
   "source": "Databricks Careers",
   "note": "Graduating Fall 2026 or Spring 2027. Asks for some SQL or Python.",
   "status": "open",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
-  "lastVerified": "2026-11-11",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -31,7 +36,24 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Asks for a bachelor's or master's in HCI or a related design field with graduation in Fall 2026 or Spring 2027, strong judgment in visual hierarchy, layout and information architecture, use of AI tooling in the design process, data-driven decision making (product usage analysis, UX research), clear written and verbal communication, and some first-hand SQL and/or Python. Work authorization is not stated."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "layout",
+    "generative-ai-tools",
+    "user-research",
+    "collaboration"
+  ],
+  "newSkills": [
+    "SQL",
+    "Python"
+  ],
+  "eligibility": {
+    "classStanding": "senior",
+    "workAuthorization": "not-stated",
+    "enrollment": "either"
+  }
 }

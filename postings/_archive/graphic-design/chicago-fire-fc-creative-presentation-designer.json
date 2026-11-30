@@ -13,18 +13,27 @@
   "location": "Chicago, IL",
   "region": "Chicago area",
   "pay": "$65,000/year",
-  "payDetail": {"low": 65000, "high": 65000, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 65000,
+    "high": 65000,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://www.mediabistro.com/jobs/3542579729-creative-presentation-designer-job-at-chicago-fire-fc-in-chicago",
   "source": "Mediabistro",
   "note": "Pitch-deck and sponsorship design for the club's Corporate Partnerships team; asks for about 2 years of design experience.",
-  "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-11-17",
-  "lastUpdated": "2026-11-17",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-17",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-11-29",
+  "closedReason": "no longer listed (link check 2026-11-30, link gone since 2026-11-29, confirmed 2026-11-30)",
   "statusHistory": [
     {
       "date": "2026-11-17",
@@ -35,6 +44,11 @@
       "date": "2026-11-17",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "closed",
+      "reason": "no longer listed (link check 2026-11-30, link gone since 2026-11-29, confirmed 2026-11-30)"
     }
   ],
   "facts": {

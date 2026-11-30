@@ -13,22 +13,32 @@
   "location": "California, MO",
   "region": "Midwest",
   "pay": "$52,500–$87,500/yr",
-  "payDetail": {"low": 52500, "high": 87500, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 52500,
+    "high": 87500,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://www.mediabistro.com/jobs/3539132189-assoc-dsgngraphic-design",
   "source": "Mediabistro",
   "note": "Structural point-of-purchase display and packaging design, ideal for recent industrial or packaging design grads; listed about five months ago.",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-02",
-  "lastUpdated": "2026-11-02",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-17",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-11-29",
+  "closedReason": "no longer listed (link check 2026-11-30, link gone since 2026-11-29, confirmed 2026-11-30)",
   "statusHistory": [
     {
       "date": "2026-11-05",
       "status": "open",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "closed",
+      "reason": "no longer listed (link check 2026-11-30, link gone since 2026-11-29, confirmed 2026-11-30)"
     }
   ],
   "facts": {},

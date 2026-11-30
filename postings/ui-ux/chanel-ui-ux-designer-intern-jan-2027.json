@@ -18,7 +18,11 @@
   "source": "Watchlist · Chanel",
   "note": "Posting is in French; intern joins the Fashion division's digital design team in Paris and needs fluent French and English.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-11",
   "lastUpdated": "2026-11-11",
   "lastVerified": "2026-11-11",
@@ -43,5 +47,6 @@
     "apply": "Apply online through Chanel's careers site; phone screen, then manager and HR interviews."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-11-30"
 }

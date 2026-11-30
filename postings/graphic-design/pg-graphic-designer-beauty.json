@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "pg-graphic-designer-beauty",
+  "title": "Graphic Designer – Beauty",
+  "company": "Procter & Gamble",
+  "industry": "retail-consumer-brands",
+  "programs": [
+    "GD"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Cincinnati, OH",
+  "region": "Midwest",
+  "pay": "$92,000–$116,500/year",
+  "payDetail": {
+    "low": 92000,
+    "high": 116500,
+    "period": "year",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Graphic-Designer---Beauty_R000154182",
+  "source": "Watchlist · Procter & Gamble",
+  "note": "Packaging, in-store and digital design for beauty brands in P&G's BeautyHouse studio; entry level to three years of experience, no immigration sponsorship.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "graduate"
+  },
+  "postedAt": "2026-10-28",
+  "firstSeen": "2026-11-30",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Build concepts and finished executions of brand visuals across 2D packaging, promotional and in-store material, e-commerce and social, keeping to brand guidelines and explaining design choices to partner teams.",
+    "requirements": "BA/BS in graphic design or similar and entry level to three years of full-time design work, with a portfolio showing design principles and brand identity; experience across digital, packaging and in-store displays with a basic grasp of print feasibility. Expects Adobe CS (Photoshop, Illustrator, InDesign, Acrobat) and Microsoft tools such as PowerPoint; immigration sponsorship is not available.",
+    "apply": "Apply on P&G's Workday posting with a portfolio."
+  },
+  "skills": [
+    "packaging",
+    "branding-identity",
+    "photoshop",
+    "illustrator",
+    "indesign",
+    "acrobat",
+    "adobe-creative-cloud",
+    "microsoft-office",
+    "print-production",
+    "project-management",
+    "collaboration"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

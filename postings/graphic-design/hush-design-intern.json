@@ -12,15 +12,20 @@
   "location": "Brooklyn, NY",
   "region": "Elsewhere in US",
   "pay": "$20/hr",
-  "payDetail": {"low": 20, "high": 20, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 20,
+    "high": 20,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://jobs.lever.co/hush/6ca815d9-3477-4f62-82ab-6d2831b1bf0f",
   "source": "Lever",
   "note": "Experiential design studio. Recent graduates only; current students aren't eligible.",
   "status": "open",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
-  "lastVerified": "2026-11-11",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -30,7 +35,18 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Requires fluency with Adobe Creative Suite, a portfolio showing design across several media beyond print, the ability to explain your design process, take direction, manage time and communicate well; animation, 3D and coding experience are ideal. Open to post-graduates only, and applicants must be legally eligible to work in the USA and commit to the full three months."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "adobe-creative-cloud",
+    "motion-design"
+  ],
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  }
 }

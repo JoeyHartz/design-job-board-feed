@@ -13,18 +13,27 @@
   "location": "New York, NY",
   "region": "Elsewhere in US",
   "pay": "$60,000–$65,000/year",
-  "payDetail": {"low": 60000, "high": 65000, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 60000,
+    "high": 65000,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://careers-centricbrands.icims.com/jobs/23641/assistant%2c-designer---jewelry/job",
   "source": "Watchlist · Just ID Jobs",
   "note": "Supports fine and fashion jewelry design; asks for 1–2 years of jewelry design experience.",
-  "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-11",
-  "lastUpdated": "2026-11-11",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-11",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-11-29",
+  "closedReason": "no longer listed (link check 2026-11-30, link gone since 2026-11-29, confirmed 2026-11-30)",
   "statusHistory": [
     {
       "date": "2026-11-11",
@@ -35,6 +44,11 @@
       "date": "2026-11-11",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "closed",
+      "reason": "no longer listed (link check 2026-11-30, link gone since 2026-11-29, confirmed 2026-11-30)"
     }
   ],
   "facts": {

@@ -13,7 +13,12 @@
   "location": "Portland, OR (on-site)",
   "region": "Elsewhere in US",
   "pay": "$22 per hour",
-  "payDetail": {"low": 22, "high": 22, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 22,
+    "high": 22,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://job-boards.greenhouse.io/keenfootwear/jobs/4751551005",
   "source": "Watchlist · leManoosh",
@@ -21,7 +26,7 @@
   "status": "open",
   "firstSeen": "2026-11-09",
   "lastUpdated": "2026-11-09",
-  "lastVerified": "2026-11-27",
+  "lastVerified": "2026-11-30",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

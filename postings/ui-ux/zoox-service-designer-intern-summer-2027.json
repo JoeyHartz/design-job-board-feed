@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "zoox-service-designer-intern-summer-2027",
+  "title": "Service Designer Intern [Summer 2027]",
+  "company": "Zoox",
+  "industry": "transportation",
+  "programs": [
+    "UX"
+  ],
+  "level": "Internship",
+  "term": "Summer 2027 (12 weeks, May/June start)",
+  "cycle": "Summer 2027",
+  "location": "Foster City, CA (hybrid)",
+  "region": "Elsewhere in US",
+  "pay": "$5,500–$7,500/month",
+  "payDetail": {
+    "low": 5500,
+    "high": 7500,
+    "period": "month",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "url": "https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a",
+  "source": "Watchlist · Zoox",
+  "note": "Service design internship on robotaxi operations; open to service, interaction, HCI and industrial design students graduating Fall 2027 to Summer 2028.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "postedAt": "2026-11-12",
+  "firstSeen": "2026-11-30",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Own one operations problem from discovery to a design ready to build: map current workflows and handoffs, run observation and interviews with operations teams, make service blueprints and journey maps, and prototype and test new workflows.",
+    "requirements": "BS, MS or PhD student in service design, interaction design, HCI, industrial design or similar, graduating Fall 2027–Summer 2028, with a portfolio showing end-to-end process, working knowledge of journey maps, service blueprints and stakeholder maps, and Figma or FigJam plus habitual use of generative AI tools. Workshop facilitation and prototyping with code are bonuses; must be able to relocate to the Bay Area.",
+    "apply": "Apply on the Lever posting with portfolio."
+  },
+  "skills": [
+    "journey-mapping",
+    "user-research",
+    "figma",
+    "generative-ai-tools",
+    "prototyping",
+    "presentation-skills",
+    "problem-framing"
+  ],
+  "newSkills": [
+    "FigJam",
+    "Service blueprints"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

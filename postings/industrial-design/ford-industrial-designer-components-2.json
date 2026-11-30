@@ -13,16 +13,25 @@
   "location": "Dearborn, MI · hybrid",
   "region": "Midwest",
   "pay": "$74,300–$166,200 per year (salary grade 6–8)",
-  "payDetail": {"low": 74300, "high": 166200, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 74300,
+    "high": 166200,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://www.careers.ford.com/en/job/dearborn/industrial-designer-components/48560/95066978448",
   "source": "Watchlist · Ford",
   "note": "Vehicle interior and component design in Ford's Dearborn studios. Asks for 1+ year of design experience and a PDF portfolio.",
   "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-11",
-  "lastUpdated": "2026-11-11",
-  "lastVerified": "2026-11-11",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -44,5 +53,12 @@
     "apply": "Apply on Ford careers site; PDF portfolio required."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "hand-sketching",
+    "rendering",
+    "materials-knowledge",
+    "trend-research",
+    "collaboration"
+  ]
 }

@@ -17,7 +17,11 @@
   "source": "Watchlist · leManoosh",
   "note": "Six-month internship in Italdesign's Industrial Design Department for new graduates; fluent Italian and English (B2+) required.",
   "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-11",
   "lastUpdated": "2026-11-11",
   "lastVerified": "2026-11-11",
@@ -42,5 +46,6 @@
     "apply": "Apply on Italdesign's inRecruiting page."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-11-30"
 }

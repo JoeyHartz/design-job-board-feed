@@ -14,18 +14,27 @@
   "location": "Glendale, CA · in office Monday–Thursday, remote Fridays",
   "region": "Elsewhere in US",
   "pay": "$23.00/hour",
-  "payDetail": {"low": 23, "high": 23, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 23,
+    "high": 23,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://www.disneycareers.com/en/job/glendale/product-design-accessories-intern-spring-2027/391/101275223024",
   "source": "Watchlist · Disney",
   "note": "Softlines accessories (bags, headwear, jewelry, eyewear) internship; seniors preferred, portfolio link required on the résumé. Reposted on Nov 23, 2026 after an earlier listing closed.",
-  "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-27",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-27",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-11-30",
+  "closedReason": "no longer listed (link check 2026-11-30, link gone since 2026-11-30, confirmed 2026-11-30)",
   "statusHistory": [
     {
       "date": "2026-11-27",
@@ -36,6 +45,11 @@
       "date": "2026-11-29",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "closed",
+      "reason": "no longer listed (link check 2026-11-30, link gone since 2026-11-30, confirmed 2026-11-30)"
     }
   ],
   "facts": {

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "spacex-cmf-designer-starlink",
+  "title": "CMF Designer – Color, Material, and Finish (Starlink)",
+  "company": "SpaceX",
+  "industry": "consumer-electronics",
+  "programs": [
+    "ID"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Bastrop, TX (on-site)",
+  "region": "Elsewhere in US",
+  "pay": "",
+  "deadline": "",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8570197002",
+  "source": "Watchlist · SpaceX",
+  "note": "Colour, material and finish role on Starlink consumer hardware; asks for 1+ year of professional CMF experience and US-person status under export rules.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
+  "postedAt": "2026-05-28",
+  "firstSeen": "2026-11-30",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Review and approve colours, materials and finishes across projects, keep a materials library, develop and present CMF proposals, and carry them from prototypes to production with engineering, manufacturing and suppliers.",
+    "requirements": "Bachelor's in a design discipline (industrial, transportation, product or architecture) and at least one year of professional CMF experience, with a portfolio. Preferred: knowledge of mass-production processes and materials, strong colour acuity, and 2D/3D visualization in Photoshop, Illustrator, Blender and KeyShot; applicants must meet US export-control (ITAR) person rules and work on-site.",
+    "apply": "Apply on the Greenhouse posting with a portfolio."
+  },
+  "skills": [
+    "color-cmf",
+    "materials-knowledge",
+    "dfm",
+    "photoshop",
+    "illustrator",
+    "blender",
+    "keyshot",
+    "rendering",
+    "presentation-skills",
+    "collaboration"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

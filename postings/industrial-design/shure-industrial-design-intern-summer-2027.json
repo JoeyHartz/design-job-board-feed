@@ -13,7 +13,12 @@
   "location": "Niles, IL · hybrid",
   "region": "Chicago area",
   "pay": "$23–$43/hr depending on job function; housing stipend if relocating",
-  "payDetail": {"low": 23, "high": 43, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 23,
+    "high": 43,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://careersus-shure.icims.com/jobs/4991/industrial-design-intern/job",
   "source": "Watchlist · Shure",
@@ -33,5 +38,6 @@
   ],
   "facts": {},
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-11-30"
 }

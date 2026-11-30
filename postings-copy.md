@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**262 open jobs** · updated Nov 30, 2026 · [readable version](postings.md)
+**250 open jobs** · updated Nov 30, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (14) · [Industrial Design](#industrial-design) (167) · [Graphic Design](#graphic-design) (43) · [UI/UX & Digital Product](#uiux--digital-product) (44) · [ID + GD](#id--gd) (8)
+Jump to: [New this week](#new-this-week) (13) · [Industrial Design](#industrial-design) (162) · [Graphic Design](#graphic-design) (37) · [UI/UX & Digital Product](#uiux--digital-product) (43) · [ID + GD](#id--gd) (8)
 
 ## New this week
 
@@ -57,13 +57,6 @@ Crown Equipment
 Industrial Design Co-op – Summer 2027 (Kinston, NC)
 Kinston, NC
 https://us-careers.crown.com/job/Kinston-Industrial-Design-Co-op-Summer-2027-NC-28504/1453150700/
-````
-
-````text
-Disney Consumer Products
-Product Design (Accessories) Intern, Spring 2027
-Glendale, CA · in office Monday–Thursday, remote Fridays
-https://www.disneycareers.com/en/job/glendale/product-design-accessories-intern-spring-2027/391/101275223024
 ````
 
 ````text
@@ -140,13 +133,6 @@ Crown Equipment
 Industrial Design Co-op – Summer 2027 (Kinston, NC)
 Kinston, NC
 https://us-careers.crown.com/job/Kinston-Industrial-Design-Co-op-Summer-2027-NC-28504/1453150700/
-````
-
-````text
-Disney Consumer Products
-Product Design (Accessories) Intern, Spring 2027
-Glendale, CA · in office Monday–Thursday, remote Fridays
-https://www.disneycareers.com/en/job/glendale/product-design-accessories-intern-spring-2027/391/101275223024
 ````
 
 ````text
@@ -486,13 +472,6 @@ https://careers-arteriorshome.icims.com/jobs/2105/junior-product-designer/job
 ````
 
 ````text
-Centric Brands
-Assistant Designer – Jewelry
-New York, NY
-https://careers-centricbrands.icims.com/jobs/23641/assistant%2c-designer---jewelry/job
-````
-
-````text
 Chaumet
 Assistant Designer Intern, Studio Création (Stage)
 Paris, France · on-site
@@ -752,13 +731,6 @@ https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Industrial-Designer-TX
 ````
 
 ````text
-FOCO
-Junior Footwear Product Designer – Licensed Sports Gear
-Piscataway, NJ
-https://www.mediabistro.com/jobs/3539638799-junior-footwear-product-designer-licensed-sports-gear
-````
-
-````text
 Haworth
 Colors, Materials & Finishes (CMF) Industrial Design Intern
 Holland, MI (on-site)
@@ -850,13 +822,6 @@ https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006
 ````
 
 ````text
-Smurfit Westrock
-Assoc Dsgn, Graphic Design
-California, MO
-https://www.mediabistro.com/jobs/3539132189-assoc-dsgngraphic-design
-````
-
-````text
 Tandem Design
 Industrial Designer (Part-Time, Entry-Level)
 Irvine area, CA (hybrid; must be local to Orange County/LA)
@@ -910,13 +875,6 @@ Milwaukee Tool
 Fall 2027: Industrial Design Co-Op
 Brookfield / Milwaukee, WI (on-site)
 https://tti.yello.co/external/requisitions/ZofQFlp_xjvkUUdBh91gdQ
-````
-
-````text
-Nyker
-Junior Industrial Designer
-Brighton, UK
-https://lemanoosh.com/jobs/junior-industrial-designer-16/
 ````
 
 ````text
@@ -1381,13 +1339,6 @@ https://www.uline.jobs/JobDetails?culture=en&jobid=R268436
 ````
 
 ````text
-Chicago Fire FC
-Creative Presentation Designer
-Chicago, IL
-https://www.mediabistro.com/jobs/3542579729-creative-presentation-designer-job-at-chicago-fire-fc-in-chicago
-````
-
-````text
 NBCUniversal (NBC News)
 NBC News Creative & Digital Design Internships – Summer 2027
 New York, NY · on-site
@@ -1507,31 +1458,10 @@ https://www.entertainmentcareers.net/bubba-s-la/spring-paid-intern-motion-design
 ````
 
 ````text
-Cotton Citizen
-Junior Graphic Designer
-Los Angeles, CA
-https://www.mediabistro.com/jobs/3542756355-junior-graphic-designer
-````
-
-````text
-Trope Publishing Co.
-Entry-Level Graphic Designer – Marketing & Print
-Chicago, IL
-https://www.mediabistro.com/jobs/3539867741-trope-publishing-co-is-hiring-entry-level-graphic-designer-marketing-print
-````
-
-````text
 Qualtrics
 Graphic Designer
 Provo, UT (hybrid, 3 office days a week)
 https://builtin.com/job/graphic-designer/11469404
-````
-
-````text
-Disney (FX Networks)
-FX Design & VFX Intern, Spring 2027
-Burbank, CA · on-site
-https://www.mediabistro.com/jobs/3543011965-fx-design-vfx-intern-spring-2027
 ````
 
 ````text
@@ -1556,13 +1486,6 @@ https://www.wayup.com/i-Automotive-j-Multimedia-Design-Intern-Aptiv-782004987380
 ````
 
 ````text
-Athena Global Advisors
-Summer 2027 Intern, Designer, Creative Department
-Philadelphia, PA (on-site)
-https://ats.rippling.com/athena-careers/jobs/6caed124-e1e5-45a8-a485-87bd9811c699
-````
-
-````text
 FOX Corporation
 FOX News Media Internship – Graphic Design (Summer 2027)
 New York, NY (on-site)
@@ -1581,13 +1504,6 @@ MOO
 Junior Graphic Designer
 Cape Town, South Africa (hybrid)
 https://jobs.lever.co/moo/f4614e24-4e9b-4c76-9373-39bbe2c9b34a
-````
-
-````text
-Mortenson
-Graphic Design Intern
-Minnesota (HQ)
-https://www.mortenson.com/careers/hq-business-support/graphic-design-intern-23351
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -1678,13 +1594,6 @@ Chanel
 UI/UX Designer Intern (Stage – UI/UX Designer, Fashion)
 Paris, France · on-site
 https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/Stage---UI-UX-Designer--H-F-X----Mode---Janvier-2026_JOBREQ00117395
-````
-
-````text
-Crown Equipment
-Marketing Digital UX Co-Op – Summer 2027
-New Bremen, OH · on-site
-https://us-careers.crown.com/job/New-Bremen-Marketing-Digital-UX-Co-Op-Summer-2027-OH-45869/1430744200/
 ````
 
 ````text

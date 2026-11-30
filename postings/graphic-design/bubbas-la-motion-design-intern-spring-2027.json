@@ -13,7 +13,12 @@
   "location": "Burbank, CA (on-site)",
   "region": "Elsewhere in US",
   "pay": "$16.90/hr",
-  "payDetail": {"low": 16.9, "high": 16.9, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 16.9,
+    "high": 16.9,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://www.entertainmentcareers.net/bubba-s-la/spring-paid-intern-motion-design/job/535359/",
   "source": "EntertainmentCareers.net",
@@ -33,5 +38,6 @@
   ],
   "facts": {},
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-11-30"
 }
