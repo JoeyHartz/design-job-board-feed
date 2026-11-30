@@ -23,7 +23,7 @@
   "url": "https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a",
   "source": "Watchlist · Zoox",
   "note": "Service design internship on robotaxi operations; open to service, interaction, HCI and industrial design students graduating Fall 2027 to Summer 2028.",
-  "status": "pending",
+  "status": "open",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "not-stated",
@@ -40,6 +40,11 @@
       "date": "2026-11-30",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

@@ -23,7 +23,7 @@
   "url": "https://jobs.lever.co/alpinestars/7240c493-a92e-4628-a0d2-af2eba3aba33",
   "source": "Watchlist · Alpinestars",
   "note": "Apparel graphics and tech-pack role for off-road, mountain bike and casual clothing; open to applicants with internship experience only.",
-  "status": "pending",
+  "status": "open",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "not-stated",
@@ -40,6 +40,11 @@
       "date": "2026-11-30",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

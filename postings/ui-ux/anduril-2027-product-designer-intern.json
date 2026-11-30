@@ -23,7 +23,7 @@
   "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5265097007",
   "source": "Watchlist · Anduril Industries",
   "note": "Software product design internship at a defense technology company; applicants must be US Persons and return to school afterwards.",
-  "status": "pending",
+  "status": "open",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "not-stated",
@@ -40,6 +40,11 @@
       "date": "2026-11-30",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

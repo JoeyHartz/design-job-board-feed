@@ -18,7 +18,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164349935",
   "source": "Watchlist · Bosch",
   "note": "In-house digital design internship at a Bosch power-tool accessories brand, with a focus on AI-assisted creative work; no visa sponsorship.",
-  "status": "pending",
+  "status": "open",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "no-sponsorship",
@@ -35,6 +35,11 @@
       "date": "2026-11-30",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

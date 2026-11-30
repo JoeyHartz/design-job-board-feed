@@ -18,7 +18,7 @@
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164321632",
   "source": "Watchlist · Bosch",
   "note": "Posting is in German and asks for fluent German and very good English; choose a UX design or a user research seat when applying.",
-  "status": "pending",
+  "status": "open",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "not-stated",
@@ -35,6 +35,11 @@
       "date": "2026-11-30",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {
