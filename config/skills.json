@@ -511,14 +511,14 @@
     {
       "id": "html-css",
       "name": "HTML/CSS",
-      "category": "Engineering and production",
+      "category": "Software",
       "programs": ["UX"],
       "match": ["html", "css", "html/css"]
     },
     {
       "id": "accessibility",
       "name": "Accessibility",
-      "category": "Engineering and production",
+      "category": "Making and craft",
       "programs": ["UX"],
       "match": ["accessibility", "wcag"]
     },
@@ -553,13 +553,6 @@
       "matchCase": ["Axure"]
     },
     {
-      "id": "claude-code",
-      "name": "Claude Code",
-      "category": "Software",
-      "programs": ["UX"],
-      "match": ["claude code"]
-    },
-    {
       "id": "embroidery",
       "name": "Embroidery",
       "category": "Making and craft",
@@ -569,7 +562,7 @@
     {
       "id": "injection-molding",
       "name": "Injection molding",
-      "category": "Making and craft",
+      "category": "Engineering and production",
       "programs": ["ID"],
       "match": ["injection molding"]
     },
@@ -587,13 +580,6 @@
       "programs": ["GD"],
       "match": [],
       "matchCase": ["Miro"]
-    },
-    {
-      "id": "radix-ui",
-      "name": "Radix UI",
-      "category": "Software",
-      "programs": ["UX"],
-      "match": ["radix ui"]
     },
     {
       "id": "responsive-design",
@@ -615,7 +601,7 @@
       "name": "Generative AI tools",
       "category": "Software",
       "programs": ["ID", "GD", "UX"],
-      "match": ["generative ai tools"]
+      "match": ["generative ai tools", "claude code"]
     },
     {
       "id": "rive",
@@ -678,7 +664,7 @@
     {
       "id": "sketchbook",
       "name": "Sketchbook",
-      "category": "Making and craft",
+      "category": "Software",
       "programs": ["ID"],
       "match": ["sketchbook"]
     },
@@ -717,13 +703,6 @@
       "category": "Engineering and production",
       "programs": ["ID"],
       "match": ["mold making"]
-    },
-    {
-      "id": "iterable",
-      "name": "Iterable",
-      "category": "Software",
-      "programs": ["GD"],
-      "match": ["iterable"]
     },
     {
       "id": "lightroom",
@@ -904,7 +883,7 @@
     {
       "id": "next-js",
       "name": "Next.js",
-      "category": "Engineering and production",
+      "category": "Software",
       "programs": ["UX"],
       "match": ["next.js", "nextjs"]
     },
