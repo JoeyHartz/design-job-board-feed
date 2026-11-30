@@ -128,7 +128,13 @@
     "maintainer": "Joey Hartz",
     "disclaimer": "Not an official publication of any institution.",
     "issuesUrl": "https://github.com/JoeyHartz/design-job-board-feed/issues",
-    "newDays": 7
+    "newDays": 7,
+    "timing": {
+      "ignoreFirstSeen": ["2026-10-22", "2026-10-23"],
+      "ignoreClosedReasons": ["removed: LinkedIn", "imported from artifact"],
+      "minForMedian": 5,
+      "minForEmployerRow": 3
+    }
   },
   "skillApproval": {"issueLabel": "skills-to-review", "notifyAtPostings": 2},
   "blockedUrlHosts": ["linkedin.com"],

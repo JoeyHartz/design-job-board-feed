@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Employers</title>
+<!--
+  Template for the site's Employers page. scripts/build_site.py copies this file,
+  fills in the shared menu and footer, and embeds one entry per employer where the
+  data placeholder is. Edit the page here. Nothing is loaded from outside.
+-->
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+    --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
+    --accent: #1b64be; --good-ink: #006c10; --good-soft: #e3f4e5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+      --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+      --accent: #6aabf1; --good-ink: #53c556; --good-soft: #0f2e13;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink);
+         font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 20px 16px 56px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  p { margin: 0 0 10px; }
+  a { color: var(--accent); }
+  .sub, .note { color: var(--ink-2); }
+  .note { font-size: 13px; }
+/*__SITE_CSS__*/
+  .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px 12px;
+             background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px; margin-top: 16px; }
+  .filters > div { min-width: 0; }
+  .filters .wide { grid-column: 1 / -1; }
+  .filters label { display: block; color: var(--ink-2); font-size: 13px; margin-bottom: 3px; }
+  input[type=search], select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis);
+           border-radius: 8px; padding: 7px 9px; width: 100%; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .bar { margin: 16px 0 8px; font-size: 16px; font-weight: 600; }
+  .emp { overflow-wrap: anywhere; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin-top: 10px; }
+  .emp h2 { font-size: 17px; margin: 0; }
+  .emp .also { color: var(--ink-2); font-size: 13px; margin: 2px 0 0; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px 16px; margin: 10px 0 0; }
+  .facts dt { color: var(--ink-2); font-size: 13px; }
+  .facts dd { margin: 0; }
+  .chip { display: inline-block; border-radius: 14px; padding: 1px 9px; font-size: 13px; background: var(--good-soft); color: var(--good-ink); font-weight: 600; margin-left: 8px; vertical-align: 2px; }
+  details { margin-top: 10px; }
+  summary { cursor: pointer; color: var(--accent); font-size: 14px; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 6px; }
+  th, td { text-align: left; padding: 5px 10px 5px 0; border-bottom: 1px solid var(--grid); vertical-align: top; }
+  th { color: var(--ink-2); font-weight: 600; white-space: nowrap; }
+  .empty { background: var(--surface); border: 1px dashed var(--axis); border-radius: 10px; padding: 24px; text-align: center; margin-top: 10px; }
+</style>
+</head>
+<body>
+<!--__SITE_NAV__-->
+<main>
+  <h1>Employers</h1>
+  <p class="sub" id="subtitle"></p>
+  <p class="note" id="caveat"></p>
+
+  <form class="filters" id="filters" role="search" aria-label="Find employers">
+    <div class="wide"><label for="q">Search employer or division</label><input type="search" id="q" autocomplete="off"></div>
+    <div><label for="program">Program</label><select id="program"></select></div>
+    <div><label for="industry">Industry</label><select id="industry"></select></div>
+    <div><label for="show">Show</label><select id="show"></select></div>
+    <div><label for="sort">Sort by</label><select id="sort"></select></div>
+  </form>
+
+  <div class="bar" id="count" role="status" aria-live="polite"></div>
+  <div id="list"></div>
+</main>
+<!--__SITE_FOOTER__-->
+
+<script id="employers-data" type="application/json">__EMPLOYERS_JSON__</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("employers-data").textContent);
+  var DEFAULTS = { q: "", program: "", industry: "", show: "", sort: "most" };
+  var state = {};
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+  function monthName(m) { return ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][parseInt(m.slice(5), 10) - 1] + " " + m.slice(0, 4); }
+  function industryName(id) { var x = D.industries.filter(function (i) { return i.id === id; })[0]; return x ? x.name : id; }
+  function fact(dl, label, value) { if (value) { var d = el("div"); d.appendChild(el("dt", "", label)); d.appendChild(el("dd", "", value)); dl.appendChild(d); } }
+
+  function matches(e) {
+    if (state.program && e.programs.indexOf(state.program) < 0) return false;
+    if (state.industry && e.industries.indexOf(state.industry) < 0) return false;
+    if (state.show === "open" && !e.open) return false;
+    if (state.show === "repeat" && e.total < 2) return false;
+    if (state.q) {
+      var words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+      for (var i = 0; i < words.length; i++) if (e.text.indexOf(words[i]) < 0) return false;
+    }
+    return true;
+  }
+  function sorted(list) {
+    var by = {
+      most: function (a, b) { return b.total - a.total || a.name.localeCompare(b.name); },
+      open: function (a, b) { return b.open - a.open || b.total - a.total || a.name.localeCompare(b.name); },
+      recent: function (a, b) { return b.lastSeen.localeCompare(a.lastSeen) || a.name.localeCompare(b.name); },
+      name: function (a, b) { return a.name.localeCompare(b.name); }
+    };
+    return list.slice().sort(by[state.sort] || by.most);
+  }
+
+  function card(e) {
+    var a = el("article", "emp"), h = el("h2", "", e.name);
+    if (e.open) h.appendChild(el("span", "chip", e.open + " open now"));
+    a.appendChild(h);
+    if (e.companies.length > 1) a.appendChild(el("p", "also", "Includes: " + e.companies.join(", ")));
+    var dl = el("dl", "facts");
+    fact(dl, "Jobs found", e.total + (e.total === 1 ? " job" : " jobs") + (e.open ? ", " + e.open + " open" : ", none open now"));
+    fact(dl, "Programs", e.programs.map(function (p) { return D.programLabels[p] || p; }).join(", "));
+    fact(dl, "Industry", e.industries.map(industryName).join(", "));
+    fact(dl, "Hires for", e.cycles.join(", "));
+    fact(dl, "Posted in", e.months.map(monthName).join(", "));
+    fact(dl, "Time up", e.daysUp === null ? "" : e.daysUp + (e.daysUp === 1 ? " day" : " days") + (e.closedMeasured > 1 ? " typically (" + e.closedMeasured + " closed jobs)" : " (1 closed job)"));
+    fact(dl, "Last new job", monthName(e.lastSeen.slice(0, 7)));
+    a.appendChild(dl);
+    var d = el("details"), wrap = el("div", "scroll"), t = el("table"), head = el("tr");
+    d.appendChild(el("summary", "", e.total === 1 ? "The job" : "All " + e.total + " jobs"));
+    ["Job", "Type", "Cycle", "Found", "Status"].forEach(function (c) { head.appendChild(el("th", "", c)); });
+    t.appendChild(head);
+    e.jobs.forEach(function (j) {
+      var tr = el("tr");
+      tr.appendChild(el("td", "", j.title + (j.company !== e.name ? " (" + j.company + ")" : "")));
+      [j.type, j.cycle || "Not stated", monthName(j.found), j.open ? "Open" : "Closed"].forEach(function (v) { tr.appendChild(el("td", "", v)); });
+      t.appendChild(tr);
+    });
+    wrap.appendChild(t); d.appendChild(wrap);
+    if (e.open) {
+      var p = el("p", "note"), link = el("a", "", "See " + e.name + "'s open jobs on the job board");
+      link.href = "../?q=" + encodeURIComponent(e.name);
+      p.appendChild(link); d.appendChild(p);
+    }
+    a.appendChild(d);
+    return a;
+  }
+
+  function render() {
+    var shown = sorted(D.employers.filter(matches)), list = $("list");
+    list.textContent = "";
+    $("count").textContent = shown.length === D.employers.length ? D.employers.length + " employers" : shown.length + " of " + D.employers.length + " employers";
+    if (!shown.length) { var box = el("div", "empty"); box.appendChild(el("p", "", "No employers match.")); list.appendChild(box); }
+    shown.forEach(function (e) { list.appendChild(card(e)); });
+    var q = new URLSearchParams();
+    Object.keys(DEFAULTS).forEach(function (k) { if (state[k] !== DEFAULTS[k]) q.set(k, state[k]); });
+    try { window.history.replaceState(null, "", window.location.pathname + (q.toString() ? "?" + q.toString() : "")); } catch (err) { /* opened as a file */ }
+  }
+
+  function fill(id, items) {
+    var sel = $(id);
+    items.forEach(function (it) { var o = el("option", "", it[1]); o.value = it[0]; sel.appendChild(o); });
+    sel.addEventListener("change", function () { state[id] = sel.value; render(); });
+  }
+  function controls() {
+    fill("program", [["", "All programs"]].concat(Object.keys(D.programLabels).map(function (p) { return [p, D.programLabels[p]]; })));
+    fill("industry", [["", "All industries"]].concat(D.industries.map(function (i) { return [i.id, i.name]; })));
+    fill("show", [["", "All employers"], ["open", "With open jobs now"], ["repeat", "With two or more jobs"]]);
+    fill("sort", [["most", "Most jobs"], ["open", "Most open now"], ["recent", "Most recent job"], ["name", "Name A to Z"]]);
+    var timer = null;
+    $("q").addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(function () { state.q = $("q").value.trim(); render(); }, 120); });
+    $("filters").addEventListener("submit", function (e) { e.preventDefault(); });
+    var q = new URLSearchParams(window.location.search);
+    Object.keys(DEFAULTS).forEach(function (k) { state[k] = q.get(k) || DEFAULTS[k]; });
+    ["program", "industry", "show", "sort"].forEach(function (k) {
+      if (!Array.prototype.some.call($(k).options, function (o) { return o.value === state[k]; })) state[k] = DEFAULTS[k];
+      $(k).value = state[k];
+    });
+    $("q").value = state.q;
+  }
+
+  $("subtitle").textContent = "Every employer the board has listed a job for, with what and when they hire. Updated " + D.date + ".";
+  $("caveat").textContent = D.caveat;
+  D.employers.forEach(function (e) { e.text = [e.name].concat(e.companies).join(" ").toLowerCase(); });
+  controls(); render();
+})();
+</script>
+</body>
+</html>

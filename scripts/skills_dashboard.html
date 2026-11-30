@@ -415,7 +415,16 @@
       var count = R.skills.filter(function (s) { return s.category === k; }).length;
       return { name: k, detail: count + " skills", st: mk(C.cat[k], C.n) };
     }));
-    picker(); trend(); table();
+    picker(); trend(); table(); share();
+  }
+  // The Program and Industry choice travels in the page address and to the other Trends tabs.
+  function share() {
+    var q = new URLSearchParams();
+    if (state.program !== "all") q.set("program", state.program);
+    if (state.industry !== "all") q.set("industry", state.industry);
+    var qs = q.toString() ? "?" + q.toString() : "";
+    try { window.history.replaceState(null, "", window.location.pathname + qs); } catch (e) { /* opened as a file */ }
+    Array.prototype.forEach.call(document.querySelectorAll(".tabs a"), function (a) { a.href = a.getAttribute("href").split("?")[0] + qs; });
   }
   function tiles() {
     var cov = mk(C.req, C.n), tags = mk(C.tagged, C.n), any = mk(C.any, C.n);
@@ -433,6 +442,9 @@
     });
   }
   function controls() {
+    var asked = new URLSearchParams(window.location.search);
+    if (PROGRAMS.indexOf(asked.get("program")) >= 0) state.program = asked.get("program");
+    if (R.industries.some(function (x) { return x.id === asked.get("industry"); })) state.industry = asked.get("industry");
     [["all", "All"]].concat(PROGRAMS.map(function (p) { return [p, p]; })).forEach(function (p) {
       var b = el("button", "", p[1]);
       b.type = "button";
@@ -449,6 +461,7 @@
     [["all", "All industries"]].concat(R.industries.map(function (x) { return [x.id, x.name]; })).forEach(function (x) {
       var o = el("option", "", x[1]); o.value = x[0]; ind.appendChild(o);
     });
+    ind.value = state.industry;
     ind.addEventListener("change", function () { state.industry = ind.value; recount(); defaultPicks(); render(); });
     var sel = $("category");
     [["all", "All kinds"]].concat(R.categories.map(function (c) { return [c, c]; })).forEach(function (c) {

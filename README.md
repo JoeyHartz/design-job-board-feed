@@ -7,7 +7,9 @@ The board, its process and its data are maintained by Joey Hartz. It is not an o
 **The site: [joeyhartz.github.io/design-job-board-feed](https://joeyhartz.github.io/design-job-board-feed/)**
 
 - **Jobs** (the home page): every open job, with search, filters for program, type, industry, region and skill, and a link you can copy to share any filtered view.
+- **Employers:** every employer the board has listed, with what and when they hire.
 - **Trends → Skills:** which skills and tools employers ask for, by program and industry.
+- **Trends → Timing:** when jobs are posted for each hiring cycle, and how long they stay up.
 
 **The published feed:**
 
@@ -25,7 +27,9 @@ This repo is the only source of data. Every posting and every watchlist entry is
 - **Filters on Jobs** include the hiring cycle, who the job is open to (first-year students through graduates) and a box to hide jobs that say they don't sponsor work visas. A job that doesn't state a class year stays in the list, marked "Class year not stated".
 - **Jobs** lists exactly the postings in `postings.json`, the published feed. Each job also shows its industry, its skills, and the board's own write-up of what the job involves and asks for, with a note that the employer's page is the authority. Pending, hidden and closed postings never appear.
 - **Sharing a view.** The page address changes as you search and filter, so "Copy link to this view" gives a link that opens the same list, for example industrial design internships in the Chicago area that ask for Rhino.
-- **Trends** holds the charts. Skills is the first tab.
+- **Employers** has one entry per employer the board has listed a job for (open or closed): how many jobs, which programs and industries, which cycles they hire for, the months they posted in, how long their jobs stayed up, and the list of jobs. Divisions and brands are grouped under their parent through the `employer` field. It names only employers that have had a posting; the watchlist is not published.
+- **Trends** holds the charts, in tabs that share one Program and Industry choice. **Skills** is the first tab. **Timing** shows when each hiring cycle's jobs are posted, how long jobs stay up (by type, program and industry), what's open now, and a month-by-month grid for employers with three or more dated jobs.
+- **What timing figures leave out.** Jobs first seen on the days the board was imported (Oct 22–23, 2026) have no usable date, and closures made for housekeeping (LinkedIn links removed by rule, import clean-up) aren't jobs ending, so both are left out. The dates and reasons are in `site.timing` in `config/board.json`, along with the minimum counts: a typical time up needs 5 closed jobs, and an employer needs 3 dated jobs to appear in the grid. A job's date is the employer's `postedAt` when the board has it, and `firstSeen` otherwise; the Timing tab says how many of each.
 - Every page is one self-contained file with no tracking and nothing loaded from outside, so "save page as" in a browser gives a working copy. Pages follow the reader's light or dark setting.
 - The name, the line about who the board is for, the maintainer and the "suggest a job" link are in `name` and `site` in `config/board.json`. The menu is the `MENU` list at the top of `scripts/build_site.py`.
 - To see the site before publishing, run `python3 scripts/build_site.py` and open `_site/index.html`.

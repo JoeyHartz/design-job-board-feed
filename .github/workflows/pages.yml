@@ -15,10 +15,7 @@ on:
   push:
     branches: [main]
     paths:
-      - scripts/build_site.py
-      - scripts/site_jobs.html
-      - scripts/skills_dashboard.html
-      - scripts/skills_report.py
+      - scripts/**
       - config/**
       - .github/workflows/pages.yml
   workflow_dispatch:

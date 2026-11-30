@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hiring timing</title>
+<!--
+  Template for the site's Trends > Timing page. scripts/build_site.py copies this
+  file, fills in the shared menu, tabs and footer, and embeds one anonymous row per
+  posting where the data placeholder is. Edit the page here. Nothing is loaded from outside.
+-->
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+    --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
+    --s1: #257de0; --s2: #f47230; --s3: #00b894; --bar: #257de0; --heat: 37,125,224; --wash: rgba(37,125,224,0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+      --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+      --s1: #338ced; --s2: #e76624; --s3: #00a888; --bar: #338ced; --heat: 51,140,237; --wash: rgba(51,140,237,0.12);
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink);
+         font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 20px 16px 56px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  h2 { font-size: 17px; margin: 0 0 2px; }
+  h3 { font-size: 14px; margin: 16px 0 4px; color: var(--ink-2); font-weight: 600; }
+  p { margin: 0 0 10px; }
+  .sub, .note { color: var(--ink-2); }
+  .note { font-size: 13px; }
+/*__SITE_CSS__*/
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-top: 16px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; margin-top: 16px; }
+  .filters label { color: var(--ink-2); font-size: 13px; margin-right: 6px; }
+  .seg { display: inline-flex; border: 1px solid var(--axis); border-radius: 8px; overflow: hidden; }
+  .seg button { font: inherit; color: var(--ink); background: var(--surface); border: 0; padding: 6px 12px; cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--axis); }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+  select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 8px; padding: 6px 8px; max-width: 100%; }
+  :focus-visible { outline: 2px solid var(--bar); outline-offset: 2px; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 16px; }
+  .tile { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .tile .label { color: var(--ink-2); font-size: 13px; }
+  .tile .value { font-size: 28px; font-weight: 600; line-height: 1.2; }
+  .tile .of { color: var(--ink-2); font-size: 13px; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: separate; border-spacing: 2px; font-size: 13px; }
+  th, td { padding: 6px 10px; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  th { color: var(--ink-2); font-weight: 600; }
+  th[scope=row] { text-align: left; color: var(--ink); font-weight: 400; }
+  td.cell { border-radius: 4px; min-width: 56px; }
+  td.total { color: var(--ink-2); }
+  .bars { margin-top: 8px; }
+  .row { display: grid; grid-template-columns: minmax(110px, 38%) 1fr; align-items: center; gap: 10px; padding: 3px 4px; border-radius: 6px; }
+  .row:hover, .row:focus-visible { background: var(--wash); }
+  .row .name { text-align: right; line-height: 1.2; }
+  .row .track { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .row .bar { height: 16px; min-width: 2px; background: var(--bar); border-radius: 0 4px 4px 0; flex: none; }
+  .row .seg2 { height: 16px; flex: none; }
+  .row .seg2 + .seg2 { margin-left: 2px; }
+  .row .seg2:last-of-type { border-radius: 0 4px 4px 0; }
+  .row .val { font-size: 13px; min-width: 0; font-variant-numeric: tabular-nums; }
+  .row .val span { color: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 8px 0 4px; font-size: 13px; }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 6px; }
+  .grid2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 24px; }
+  .grid2 > div, .card, .row .name { min-width: 0; overflow-wrap: anywhere; }
+  @media (max-width: 760px) { .grid2 { grid-template-columns: minmax(0, 1fr); } }
+  #tip { position: fixed; pointer-events: none; background: var(--surface); color: var(--ink); border: 1px solid var(--border);
+         border-radius: 8px; padding: 8px 10px; font-size: 13px; box-shadow: 0 4px 16px rgba(0,0,0,0.16); max-width: 280px; display: none; z-index: 5; }
+  #tip .t { color: var(--ink-2); margin-bottom: 2px; }
+</style>
+</head>
+<body>
+<!--__SITE_NAV__-->
+<main>
+  <!--__TRENDS_TABS__-->
+  <h1>When employers hire</h1>
+  <p class="sub" id="subtitle"></p>
+  <p class="note" id="caveat"></p>
+
+  <div class="filters">
+    <div><label id="lp">Program</label><span class="seg" id="programs" role="group" aria-labelledby="lp"></span></div>
+    <div><label for="industry">Industry</label><select id="industry"></select></div>
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card">
+    <h2>When each hiring cycle's jobs appear</h2>
+    <p class="note" id="cycleNote"></p>
+    <div class="scroll"><table id="cycleGrid"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>How long jobs stay up</h2>
+    <p class="note" id="upNote"></p>
+    <div class="grid2">
+      <div><h3>Days from posting to closing</h3><div class="bars" id="upHist"></div></div>
+      <div><h3>Typical days up, by type</h3><div class="bars" id="upType"></div></div>
+      <div><h3>Typical days up, by program</h3><div class="bars" id="upProgram"></div></div>
+      <div><h3>Typical days up, by industry</h3><div class="bars" id="upIndustry"></div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>What's open now</h2>
+    <p class="note" id="openNote"></p>
+    <div class="legend" id="openLegend"></div>
+    <div class="bars" id="openBars"></div>
+  </section>
+
+  <section class="card">
+    <h2>Employers by month</h2>
+    <p class="note" id="empNote"></p>
+    <div class="scroll"><table id="empGrid"></table></div>
+  </section>
+</main>
+<!--__SITE_FOOTER__-->
+<div id="tip" role="status"></div>
+
+<script id="timing-data" type="application/json">__TIMING_JSON__</script>
+<script>
+(function () {
+  "use strict";
+  var R = JSON.parse(document.getElementById("timing-data").textContent);
+  var PROGRAMS = R.programs.map(function (p) { return p.id; });
+  var COLORS = ["var(--s1)", "var(--s2)", "var(--s3)"];
+  var state = { program: "all", industry: "all" };
+  // Row: [program bits, industry, type, cycle, month (-1 = left out of timing), dated by employer (1) or by the
+  //       day the board found it (0), open now (1/0), days up (-1 = not measured), employer]
+  var F = [];
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+  function monthName(m) { return ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][parseInt(m.slice(5), 10) - 1] + " " + m.slice(0, 4); }
+  function median(a) { var s = a.slice().sort(function (x, y) { return x - y; }), n = s.length; return n ? (n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2) : null; }
+  function days(v) { return (Math.round(v * 10) / 10) + (v === 1 ? " day" : " days"); }
+  function scope() {
+    var prog = state.program === "all" ? "all programs" : R.programs[PROGRAMS.indexOf(state.program)].label;
+    var ind = R.industries.filter(function (x) { return x.id === state.industry; })[0];
+    return ind ? prog + ", " + ind.name : prog;
+  }
+  function refilter() {
+    var pi = PROGRAMS.indexOf(state.program), ii = -1;
+    R.industries.forEach(function (x, i) { if (x.id === state.industry) ii = i; });
+    F = R.rows.filter(function (r) { return (state.program === "all" || (r[0] >> pi) & 1) && (state.industry === "all" || r[1] === ii); });
+  }
+
+  var tip = $("tip");
+  function showTip(lines, x, y) {
+    tip.textContent = "";
+    lines.forEach(function (t, i) { tip.appendChild(el("div", i ? "" : "t", t)); });
+    tip.style.display = "block";
+    tip.style.left = Math.max(8, Math.min(x + 14, window.innerWidth - tip.offsetWidth - 8)) + "px";
+    tip.style.top = Math.max(8, y + 16 + tip.offsetHeight > window.innerHeight ? y - tip.offsetHeight - 12 : y + 16) + "px";
+  }
+  function hover(node, lines) {
+    node.tabIndex = 0;
+    node.addEventListener("pointermove", function (e) { showTip(lines, e.clientX, e.clientY); });
+    node.addEventListener("pointerleave", function () { tip.style.display = "none"; });
+    node.addEventListener("focus", function () { var b = node.getBoundingClientRect(); showTip(lines, b.left + b.width / 2, b.bottom - 6); });
+    node.addEventListener("blur", function () { tip.style.display = "none"; });
+  }
+
+  // A table of counts with shaded cells: rows down the side, months across the top.
+  function grid(table, rowNames, counts, corner, tipFor) {
+    table.textContent = "";
+    var months = R.months, max = 1;
+    counts.forEach(function (row) { row.forEach(function (v) { if (v > max) max = v; }); });
+    var head = el("tr");
+    head.appendChild(el("th", "", corner));
+    months.forEach(function (m) { var th = el("th", "", monthName(m)); th.scope = "col"; head.appendChild(th); });
+    var tot = el("th", "", "Total"); tot.scope = "col"; head.appendChild(tot);
+    table.appendChild(head);
+    rowNames.forEach(function (name, ri) {
+      var tr = el("tr"), th = el("th", "", name), sum = 0;
+      th.scope = "row"; tr.appendChild(th);
+      months.forEach(function (m, mi) {
+        var v = counts[ri][mi], td = el("td", "cell", v ? String(v) : "");
+        sum += v;
+        if (v) { td.style.background = "rgba(" + getComputedStyle(document.documentElement).getPropertyValue("--heat").trim() + "," + (0.12 + 0.5 * v / max).toFixed(2) + ")"; hover(td, tipFor(name, m, v)); }
+        tr.appendChild(td);
+      });
+      tr.appendChild(el("td", "total", String(sum)));
+      table.appendChild(tr);
+    });
+  }
+
+  function bars(host, items, empty) {
+    host.textContent = "";
+    if (!items.length) { host.appendChild(el("p", "note", empty)); return; }
+    var max = Math.max.apply(null, items.map(function (i) { return i.value || 0; })) || 1;
+    items.forEach(function (i) {
+      var row = el("div", "row"), track = el("div", "track");
+      row.appendChild(el("div", "name", i.name));
+      if (i.value !== null) {
+        var bar = el("div", "bar"); bar.style.width = "calc(" + (i.value / max * 100) + "% - " + Math.round(i.value / max * 110) + "px)"; track.appendChild(bar);
+      }
+      var val = el("div", "val", i.text); if (i.sub) val.appendChild(el("span", "", "  " + i.sub)); track.appendChild(val);
+      row.appendChild(track);
+      hover(row, i.tip);
+      host.appendChild(row);
+    });
+  }
+  function typical(host, groups) {
+    bars(host, groups.filter(function (g) { return g.days.length; }).map(function (g) {
+      var enough = g.days.length >= R.minForMedian, med = median(g.days);
+      return { name: g.name, value: enough ? med : null, text: enough ? days(med) : "too few to say",
+               sub: g.days.length + (g.days.length === 1 ? " closed job" : " closed jobs"),
+               tip: [g.name, enough ? "Half closed within " + days(med) + "." : "Fewer than " + R.minForMedian + " closed jobs: no typical figure.",
+                     g.days.length + " measured, from " + days(Math.min.apply(null, g.days)) + " to " + days(Math.max.apply(null, g.days)) + "."] };
+    }), "No closed jobs to measure for this choice yet.");
+  }
+
+  function render() {
+    refilter();
+    var timed = F.filter(function (r) { return r[4] >= 0; }), up = F.filter(function (r) { return r[7] >= 0; }), open = F.filter(function (r) { return r[6]; });
+    var byEmployer = timed.filter(function (r) { return r[5]; }).length, upDays = up.map(function (r) { return r[7]; });
+
+    $("tiles").textContent = "";
+    [["Jobs with a usable date", String(timed.length), byEmployer + " dated by the employer, " + (timed.length - byEmployer) + " by the day the board found them"],
+     ["Typical time up", upDays.length >= R.minForMedian ? days(median(upDays)) : "Too few", upDays.length + " closed jobs measured"],
+     ["Open now", String(open.length), "of " + F.length + " jobs counted"]].forEach(function (d) {
+      var t = el("div", "tile"); t.appendChild(el("div", "label", d[0])); t.appendChild(el("div", "value", d[1])); t.appendChild(el("div", "of", d[2])); $("tiles").appendChild(t);
+    });
+
+    // 1. cycles by month
+    var cycles = R.cycles.concat(["Not stated"]), cc = cycles.map(function () { return R.months.map(function () { return 0; }); });
+    timed.forEach(function (r) { cc[r[3] < 0 ? cycles.length - 1 : r[3]][r[4]]++; });
+    var keep = cycles.map(function (c, i) { return cc[i].some(Boolean); });
+    $("cycleNote").textContent = "Jobs for " + scope() + ", by the month they were posted and the cycle they hire for. Read across a row to see when that cycle's jobs come out.";
+    grid($("cycleGrid"), cycles.filter(function (c, i) { return keep[i]; }), cc.filter(function (c, i) { return keep[i]; }), "Hiring cycle",
+         function (name, m, v) { return [name + " · " + monthName(m), v + (v === 1 ? " job posted" : " jobs posted")]; });
+
+    // 2. time up
+    $("upNote").textContent = "For closed jobs, the days between the job appearing and it coming down, for " + scope() + ". "
+      + "A typical figure is the median, shown only when at least " + R.minForMedian + " closed jobs can be measured. " + R.upCaveat;
+    var buckets = [[0, 7, "Up to a week"], [8, 14, "8 to 14 days"], [15, 21, "15 to 21 days"], [22, 28, "22 to 28 days"], [29, 1e9, "More than 4 weeks"]];
+    bars($("upHist"), upDays.length ? buckets.map(function (b) {
+      var n = upDays.filter(function (d) { return d >= b[0] && d <= b[1]; }).length;
+      return { name: b[2], value: n, text: String(n), sub: upDays.length >= R.smallSampleBelow ? Math.round(n / upDays.length * 100) + "%" : "",
+               tip: [b[2], n + " of " + upDays.length + " closed jobs"] };
+    }) : [], "No closed jobs to measure for this choice yet.");
+    typical($("upType"), R.types.map(function (t, i) { return { name: t, days: up.filter(function (r) { return r[2] === i; }).map(function (r) { return r[7]; }) }; }));
+    typical($("upProgram"), R.programs.map(function (p, i) { return { name: p.label, days: up.filter(function (r) { return (r[0] >> i) & 1; }).map(function (r) { return r[7]; }) }; }));
+    typical($("upIndustry"), R.industries.map(function (x, i) { return { name: x.name, days: up.filter(function (r) { return r[1] === i; }).map(function (r) { return r[7]; }) }; })
+      .sort(function (a, b) { return b.days.length - a.days.length; }));
+
+    // 3. open now, by industry and type
+    $("openNote").textContent = open.length + " open jobs for " + scope() + ", by industry and type.";
+    var legend = $("openLegend"); legend.textContent = "";
+    R.types.forEach(function (t, i) { var s = el("span"), k = el("i"); k.style.background = COLORS[i]; s.appendChild(k); s.appendChild(document.createTextNode(t)); legend.appendChild(s); });
+    var host = $("openBars"); host.textContent = "";
+    var groups = R.industries.map(function (x, i) {
+      var rows = open.filter(function (r) { return r[1] === i; });
+      return { name: x.name, n: rows.length, parts: R.types.map(function (t, ti) { return rows.filter(function (r) { return r[2] === ti; }).length; }) };
+    }).filter(function (g) { return g.n; }).sort(function (a, b) { return b.n - a.n || a.name.localeCompare(b.name); });
+    var max = Math.max.apply(null, groups.map(function (g) { return g.n; }).concat([1]));
+    if (!groups.length) host.appendChild(el("p", "note", "No open jobs for this choice."));
+    groups.forEach(function (g) {
+      var row = el("div", "row"), track = el("div", "track");
+      row.appendChild(el("div", "name", g.name));
+      g.parts.forEach(function (n, ti) {
+        if (!n) return;
+        var s = el("div", "seg2"); s.style.background = COLORS[ti]; s.style.width = "calc(" + (n / max * 100) + "% - " + Math.round(n / max * 60) + "px)"; track.appendChild(s);
+      });
+      track.appendChild(el("div", "val", String(g.n)));
+      row.appendChild(track);
+      hover(row, [g.name].concat(R.types.map(function (t, ti) { return g.parts[ti] + " " + t; })));
+      host.appendChild(row);
+    });
+
+    // 4. employers by month
+    var per = {};
+    timed.forEach(function (r) { (per[r[8]] = per[r[8]] || R.months.map(function () { return 0; }))[r[4]]++; });
+    var emps = Object.keys(per).map(function (k) { return { name: R.employers[k], counts: per[k], n: per[k].reduce(function (a, b) { return a + b; }, 0) }; })
+      .filter(function (e) { return e.n >= R.minForEmployerRow; }).sort(function (a, b) { return b.n - a.n || a.name.localeCompare(b.name); });
+    $("empNote").textContent = emps.length
+      ? "Employers with at least " + R.minForEmployerRow + " dated jobs for " + scope() + ", by the month each job was posted. Counts only: these are small numbers."
+      : "No employer has " + R.minForEmployerRow + " or more dated jobs for this choice yet.";
+    grid($("empGrid"), emps.map(function (e) { return e.name; }), emps.map(function (e) { return e.counts; }), "Employer",
+         function (name, m, v) { return [name + " · " + monthName(m), v + (v === 1 ? " job posted" : " jobs posted")]; });
+    if (!emps.length) $("empGrid").textContent = "";
+    share();
+  }
+
+  // The Program and Industry choice travels in the page address and to the other Trends tabs.
+  function share() {
+    var q = new URLSearchParams();
+    if (state.program !== "all") q.set("program", state.program);
+    if (state.industry !== "all") q.set("industry", state.industry);
+    var qs = q.toString() ? "?" + q.toString() : "";
+    try { window.history.replaceState(null, "", window.location.pathname + qs); } catch (e) { /* opened as a file */ }
+    Array.prototype.forEach.call(document.querySelectorAll(".tabs a"), function (a) { a.href = a.getAttribute("href").split("?")[0] + qs; });
+  }
+  function controls() {
+    var q = new URLSearchParams(window.location.search);
+    if (PROGRAMS.indexOf(q.get("program")) >= 0) state.program = q.get("program");
+    if (R.industries.some(function (x) { return x.id === q.get("industry"); })) state.industry = q.get("industry");
+    [["all", "All"]].concat(PROGRAMS.map(function (p) { return [p, p]; })).forEach(function (p) {
+      var b = el("button", "", p[1]); b.type = "button";
+      b.title = p[0] === "all" ? "All programs" : R.programs[PROGRAMS.indexOf(p[0])].label;
+      b.setAttribute("aria-pressed", String(p[0] === state.program));
+      b.addEventListener("click", function () {
+        state.program = p[0];
+        Array.prototype.forEach.call($("programs").children, function (c) { c.setAttribute("aria-pressed", String(c === b)); });
+        render();
+      });
+      $("programs").appendChild(b);
+    });
+    var ind = $("industry");
+    [["all", "All industries"]].concat(R.industries.map(function (x) { return [x.id, x.name]; })).forEach(function (x) { var o = el("option", "", x[1]); o.value = x[0]; ind.appendChild(o); });
+    ind.value = state.industry;
+    ind.addEventListener("change", function () { state.industry = ind.value; render(); });
+  }
+
+  $("subtitle").textContent = "When internships, co-ops and entry-level design jobs are posted, and how long they stay up. Updated " + R.date + ".";
+  $("caveat").textContent = R.caveat;
+  controls(); render();
+})();
+</script>
+</body>
+</html>
