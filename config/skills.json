@@ -731,6 +731,14 @@
       "category": "Software",
       "programs": ["GD"],
       "match": ["lightroom"]
+    },
+    {
+      "id": "jira",
+      "name": "Jira",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": [],
+      "matchCase": ["Jira"]
     }
   ]
 }
