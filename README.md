@@ -148,7 +148,7 @@ The daily routine never adds, removes, renames or changes the status of watchlis
 
 **Possible off-scope hints** flag a new posting for a quick look by hand, never removing it: the link mentions engineering but the title doesn't, the title says senior, lead, manager, director, principal, head of or staff ("art director" is allowed), or the pay or note says unpaid. The word lists are in `scopeFlags` in `config/board.json`.
 
-**Routine checks.** On a daily collection run, the build compares what the routine reported in `run/pending.json` with the files and lists each check as pass or FAIL in section 4 of the log: every feed, page and board entry and the day's 12 search entries were reported; `lastChecked` changed only on entries reported as checked; 14–18 general searches ran; the weekday matches the Chicago date; new postings use the exact "Watchlist · <name>" source label; and at least 20 old postings were re-checked, with results that match the files.
+**Routine checks.** On a daily collection run, the build compares what the routine reported in `run/pending.json` with the files and lists each check as pass or FAIL in section 4 of the log: every feed, page and board entry and the day's 24 search entries were reported; `lastChecked` changed only on entries reported as checked; 14–18 general searches ran; the weekday matches the Chicago date; new postings use the exact "Watchlist · <name>" source label; and at least 20 old postings were re-checked, with results that match the files.
 
 **Re-checks.** Each run the routine re-opens the 25 open postings it has gone longest without trying (LinkedIn links are skipped, since they can't be read), closes the ones that are gone and updates `lastVerified` on the rest. When a page can't be read (some sites refuse automated visits), it records the date in `lastCheckFailed` and changes nothing else; that moves the posting to the back of the queue, so the same unreadable pages don't use up the day's slots. `list_index.py recheck` says how many postings couldn't be read on their last attempt. While it has a posting open, it also fills in `facts.requirements` and `skills` if they're missing, so older postings gain skill tags over a few weeks. It never rewrites ones that are already there. That covers the board about every two to three weeks. Section 3 of the log lists them. Postings closed this way count toward the safety stop, so a bad run can't empty the feed.
 
@@ -253,7 +253,7 @@ python3 scripts/list_index.py
 
 `python3 scripts/fetch_jobs.py <watchlist id>` prints the design-titled jobs in that entry's job list (`--all` for every job).
 
-`list_index.py` also takes `postings`, `watchlist`, `searches` (the 12 search entries due today), `recheck` (the postings due for a re-check today, and which still need requirements or skills filled in) or `skills` (the skill ids).
+`list_index.py` also takes `postings`, `watchlist`, `searches` (the 24 search entries due today), `recheck` (the postings due for a re-check today, and which still need requirements or skills filled in) or `skills` (the skill ids).
 
 ## Reading a log
 
