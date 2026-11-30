@@ -8,6 +8,8 @@ into a folder and published from there; they are not committed to the repo.
   _site/index.html                  Jobs: the open postings, with search and filters
   _site/trends/index.html           sends visitors to the first Trends tab
   _site/trends/skills/index.html    Trends > Skills: the skills report with charts
+  _site/trends/timing/index.html    Trends > Timing: when jobs are posted and how long they stay up
+  _site/employers/index.html        Employers: one entry per employer, with what and when they hire
 
 Every page is one self-contained file: nothing is loaded from outside, so
 "save page as" in a browser gives a working copy.
@@ -39,8 +41,8 @@ TEMPLATES = Path(__file__).resolve().parent
 JOBS_PLACEHOLDER = "__JOBS_JSON__"
 
 # (key, label, path from the site root). Add a page here and every menu gets it.
-MENU = [("jobs", "Jobs", ""), ("trends", "Trends", "trends/skills/")]
-TREND_TABS = [("skills", "Skills", "trends/skills/")]
+MENU = [("jobs", "Jobs", ""), ("employers", "Employers", "employers/"), ("trends", "Trends", "trends/skills/")]
+TREND_TABS = [("skills", "Skills", "trends/skills/"), ("timing", "Timing", "trends/timing/")]
 
 SITE_CSS = """
   .site-nav { background: var(--surface); border-bottom: 1px solid var(--border); }
@@ -200,6 +202,148 @@ def jobs_page(root: Path, board: Board, today: dt.date):
 
 
 # --------------------------------------------------------------------------
+# Timing and employers
+# --------------------------------------------------------------------------
+
+class Timing:
+    """The dates a posting contributes to timing figures, and which postings are left out.
+
+    Left out of every timing figure: postings first seen on the days the board was
+    imported (their dates say when the import ran, not when the job appeared), and
+    closures that were housekeeping, not a job ending (config: site.timing).
+    """
+
+    def __init__(self, board: Board):
+        cfg = board.cfg.get("site", {}).get("timing", {})
+        self.ignore_first_seen = set(cfg.get("ignoreFirstSeen", []))
+        self.ignore_reasons = tuple(cfg.get("ignoreClosedReasons", []))
+        self.min_for_median = cfg.get("minForMedian", 5)
+        self.min_for_employer_row = cfg.get("minForEmployerRow", 3)
+
+    def start(self, d):
+        """(date the job appeared, True if it is the employer's own posted date), or (None, False)."""
+        posted = parse_date(d.get("postedAt"))
+        if posted:
+            return posted, True
+        if d.get("firstSeen") in self.ignore_first_seen:
+            return None, False
+        return parse_date(d.get("firstSeen")), False
+
+    def days_up(self, d):
+        """Days from appearing to closing for a closed job that really ended, else None."""
+        start, _ = self.start(d)
+        end = parse_date(d.get("closedAt"))
+        if d.get("status") != "closed" or not start or not end or end < start:
+            return None
+        if str(d.get("closedReason") or "").startswith(self.ignore_reasons) and self.ignore_reasons:
+            return None
+        return (end - start).days
+
+
+def counted_postings(root: Path, board: Board):
+    """Approved postings, open and closed, in id order (the same set the skills report counts)."""
+    return skills_report.load_postings(root, board)
+
+
+def employer_of(d):
+    return skills_report.clean(d.get("employer") or d.get("company"))
+
+
+def median(values):
+    s = sorted(values)
+    n = len(s)
+    if not n:
+        return None
+    m = s[n // 2] if n % 2 else (s[n // 2 - 1] + s[n // 2]) / 2
+    return int(m) if float(m).is_integer() else m
+
+
+def timing_data(root: Path, board: Board, today: dt.date):
+    timing = Timing(board)
+    posts = counted_postings(root, board)
+    programs = list(board.program_order)
+    industries = skills_report.load_industries(root)
+    ind_index = {i["id"]: n for n, i in enumerate(industries)}
+    types = list(board.cfg.get("levels", []))
+    cycles = sorted({d["cycle"] for d in posts if derive_fields.valid_cycle(d.get("cycle"))}, key=cycle_order)
+    starts = {d["id"]: timing.start(d) for d in posts}
+    months = sorted({s.strftime("%Y-%m") for s, _ in starts.values() if s})
+    employers = sorted({employer_of(d) for d in posts}, key=str.casefold)
+    emp_index = {e: i for i, e in enumerate(employers)}
+    rows = []
+    for d in posts:
+        start, by_employer = starts[d["id"]]
+        up = timing.days_up(d)
+        rows.append([sum(1 << programs.index(p) for p in d["programs"] if p in programs),
+                     ind_index.get(d.get("industry"), -1),
+                     types.index(d["level"]) if d.get("level") in types else -1,
+                     cycles.index(d["cycle"]) if d.get("cycle") in cycles else -1,
+                     months.index(start.strftime("%Y-%m")) if start else -1, int(by_employer),
+                     int(d.get("status") == "open"), -1 if up is None else up, emp_index[employer_of(d)]])
+    return {
+        "date": today.isoformat(), "smallSampleBelow": skills_report.SMALL_SAMPLE,
+        "minForMedian": timing.min_for_median, "minForEmployerRow": timing.min_for_employer_row,
+        "programs": [{"id": p, "label": board.programs[p]["label"]} for p in programs],
+        "industries": industries, "types": types, "cycles": cycles, "months": months, "employers": employers,
+        "caveat": ("A job's date is the employer's own posted date when the board has it, and otherwise the day "
+                   "the board found it, which can be days later. Jobs brought in when the board was first set up "
+                   "have no usable date and are left out of the timing figures, as are jobs removed for "
+                   "housekeeping reasons. This is a few weeks of data: treat it as a first look, not a pattern."),
+        "upCaveat": ("Closing dates before December 2026 are the day the board noticed, which can be up to two "
+                     "weeks after the job came down, so earlier figures run long."),
+        "rows": rows,
+    }
+
+
+def employers_data(root: Path, board: Board, today: dt.date):
+    timing = Timing(board)
+    posts = counted_postings(root, board)
+    groups = {}
+    for d in posts:
+        groups.setdefault(employer_of(d), []).append(d)
+    out = []
+    for name in sorted(groups, key=str.casefold):
+        ds = groups[name]
+        starts = [timing.start(d)[0] for d in ds]
+        ups = [u for u in (timing.days_up(d) for d in ds) if u is not None]
+        jobs = sorted(ds, key=lambda d: (d.get("status") != "open", d.get("firstSeen", ""), d.get("title", "")))
+        out.append({
+            "name": name,
+            "companies": sorted({skills_report.clean(d.get("company")) for d in ds}, key=str.casefold),
+            "total": len(ds), "open": sum(1 for d in ds if d.get("status") == "open"),
+            "programs": [p for p in board.program_order if any(p in d["programs"] for d in ds)],
+            "industries": sorted({d["industry"] for d in ds if isinstance(d.get("industry"), str) and d["industry"]}),
+            "cycles": sorted({d["cycle"] for d in ds if derive_fields.valid_cycle(d.get("cycle"))}, key=cycle_order),
+            "months": sorted({s.strftime("%Y-%m") for s in starts if s}),
+            "daysUp": median(ups), "closedMeasured": len(ups),
+            "lastSeen": max((d.get("firstSeen") or "" for d in ds), default=""),
+            "jobs": [{"title": d.get("title", ""), "company": skills_report.clean(d.get("company")),
+                      "type": d.get("level", ""), "cycle": d["cycle"] if derive_fields.valid_cycle(d.get("cycle")) else "",
+                      "found": (d.get("firstSeen") or "")[:7], "open": d.get("status") == "open"} for d in jobs],
+        })
+    return {
+        "date": today.isoformat(),
+        "programLabels": {p: board.programs[p]["label"] for p in board.program_order},
+        "industries": skills_report.load_industries(root),
+        "caveat": ("Built from the jobs this board has listed since October 2026, open and closed, so it shows what "
+                   "the board has seen, not everything an employer hires for. \"Posted in\" and \"Time up\" leave "
+                   "out jobs brought in when the board was first set up, whose dates aren't usable. Most employers "
+                   "have one or two jobs here: read these as notes, not patterns."),
+        "employers": out,
+    }
+
+
+def timing_page(root: Path, board: Board, today: dt.date):
+    template = (TEMPLATES / "site_timing.html").read_text(encoding="utf-8")
+    return embed(fill(template, board, "trends", 2, tab="timing"), "__TIMING_JSON__", timing_data(root, board, today))
+
+
+def employers_page(root: Path, board: Board, today: dt.date):
+    template = (TEMPLATES / "site_employers.html").read_text(encoding="utf-8")
+    return embed(fill(template, board, "employers", 1), "__EMPLOYERS_JSON__", employers_data(root, board, today))
+
+
+# --------------------------------------------------------------------------
 # Trends pages
 # --------------------------------------------------------------------------
 
@@ -222,6 +366,8 @@ def build(root: Path, out: Path, today: dt.date):
         "index.html": jobs_page(root, board, today),
         "trends/index.html": redirect_page(board, "skills/", "Go to Trends: Skills"),
         "trends/skills/index.html": skills_page(root, board, today),
+        "trends/timing/index.html": timing_page(root, board, today),
+        "employers/index.html": employers_page(root, board, today),
     }
     for rel, text in pages.items():
         path = out / rel

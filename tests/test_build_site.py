@@ -28,9 +28,11 @@ class SiteTests(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
-    def posting(self, in_feed=True, folder="industrial-design", **kw):
+    def posting(self, in_feed=True, folder="industrial-design", drop=(), **kw):
         d = json.loads((SAMPLES / "posting.json").read_text(encoding="utf-8"))
         d.update(kw)
+        for key in drop:
+            d.pop(key, None)
         p = self.tmp / "postings" / folder / f"{d['id']}.json"
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(d, indent=2), encoding="utf-8")
@@ -100,11 +102,14 @@ class SiteTests(unittest.TestCase):
         out = self.tmp / "_site"
         self.assertEqual(build_site.main(["--root", str(self.tmp), "--out", str(out), "--today", "2026-11-30"]), 0)
         files = sorted(p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file())
-        self.assertEqual(files, ["index.html", "trends/index.html", "trends/skills/index.html"])
+        self.assertEqual(files, ["employers/index.html", "index.html", "trends/index.html", "trends/skills/index.html",
+                                 "trends/timing/index.html"])
         jobs = (out / "index.html").read_text(encoding="utf-8")
         skills = (out / "trends" / "skills" / "index.html").read_text(encoding="utf-8")
-        for page in (jobs, skills):
-            for marker in ("__SITE_", "__TRENDS_TABS__", "__JOBS_JSON__", "__REPORT_JSON__"):
+        timing = (out / "trends" / "timing" / "index.html").read_text(encoding="utf-8")
+        employers = (out / "employers" / "index.html").read_text(encoding="utf-8")
+        for page in (jobs, skills, timing, employers):
+            for marker in ("__SITE_", "__TRENDS_TABS__", "__JOBS_JSON__", "__REPORT_JSON__", "__TIMING_JSON__", "__EMPLOYERS_JSON__"):
                 self.assertNotIn(marker, page)
             for outside in ("<link", "src=", "@import", "url(", "//cdn"):
                 self.assertNotIn(outside, page)
@@ -113,12 +118,70 @@ class SiteTests(unittest.TestCase):
             self.assertIn("https://github.com/JoeyHartz/design-job-board-feed/issues", page)
             for word in ("School", "University", "Illinois Urbana"):
                 self.assertNotIn(word, page)
-        self.assertIn('<a href="./" aria-current="page">Jobs</a><a href="trends/skills/">Trends</a>', jobs)
-        self.assertIn('<a href="../../">Jobs</a><a href="../../trends/skills/" aria-current="page">Trends</a>', skills)
-        self.assertIn('<nav class="tabs" aria-label="Trends"><a href="../../trends/skills/" aria-current="page">Skills</a></nav>', skills)
+        self.assertIn('<a href="./" aria-current="page">Jobs</a><a href="employers/">Employers</a><a href="trends/skills/">Trends</a>', jobs)
+        self.assertIn('<a href="../../">Jobs</a><a href="../../employers/">Employers</a>'
+                      '<a href="../../trends/skills/" aria-current="page">Trends</a>', skills)
+        self.assertIn('<a href="../">Jobs</a><a href="../employers/" aria-current="page">Employers</a>', employers)
+        self.assertIn('<nav class="tabs" aria-label="Trends"><a href="../../trends/skills/" aria-current="page">Skills</a>'
+                      '<a href="../../trends/timing/">Timing</a></nav>', skills)
+        self.assertIn('<a href="../../trends/timing/" aria-current="page">Timing</a></nav>', timing)
+        self.assertEqual(len(self.embedded(timing, "timing-data")["rows"]), 1)
+        self.assertEqual(len(self.embedded(employers, "employers-data")["employers"]), 1)
         self.assertIn('url=skills/', (out / "trends" / "index.html").read_text(encoding="utf-8"))
         self.assertEqual(len(self.embedded(jobs, "jobs-data")["jobs"]), 1)
         self.assertEqual(len(self.embedded(skills, "report-data")["rows"]), 1)
+
+    def timing(self):
+        return build_site.timing_data(self.tmp, Board(self.tmp), TODAY)
+
+    def test_timing_rows_use_the_right_dates_and_leave_out_the_import_and_housekeeping(self):
+        # Row: [program bits, industry, type, cycle, month, dated by employer, open, days up, employer]
+        self.posting(id="a-posted", postedAt="2026-09-30", firstSeen="2026-11-02", url="https://e.com/1")
+        self.posting(id="b-found", firstSeen="2026-11-02", url="https://e.com/2", drop=("postedAt",))
+        self.posting(id="c-import", firstSeen="2026-10-22", url="https://e.com/3", drop=("postedAt", "cycle"))
+        self.posting(id="d-import-posted", firstSeen="2026-10-23", postedAt="2026-10-01", url="https://e.com/4")
+        self.posting(id="e-closed", firstSeen="2026-11-02", status="closed", closedAt="2026-11-20", drop=("postedAt",),
+                     closedReason="no longer listed (re-checked 2026-11-20)", url="https://e.com/5", folder="_archive/industrial-design")
+        self.posting(id="f-linkedin", firstSeen="2026-11-02", status="closed", closedAt="2026-11-07", drop=("postedAt",),
+                     closedReason="removed: LinkedIn link can't be checked", url="https://e.com/6", folder="_archive/industrial-design")
+        self.posting(id="g-import-closed", firstSeen="2026-10-22", status="closed", closedAt="2026-11-20", drop=("postedAt",),
+                     closedReason="no longer listed", url="https://e.com/7", folder="_archive/industrial-design")
+        self.posting(id="h-pending", status="pending", url="https://e.com/8")
+        d = self.timing()
+        self.assertEqual(d["months"], ["2026-09", "2026-10", "2026-11"])
+        rows = d["rows"]
+        self.assertEqual(len(rows), 7)                                           # the pending one isn't counted
+        self.assertEqual([(r[4], r[5]) for r in rows], [(0, 1), (2, 0), (-1, 0), (1, 1), (2, 0), (2, 0), (-1, 0)])
+        self.assertEqual([r[7] for r in rows], [-1, -1, -1, -1, 18, -1, -1])     # only the real closure is measured
+        self.assertEqual([r[6] for r in rows], [1, 1, 1, 1, 0, 0, 0])
+        self.assertEqual((rows[0][0], d["types"][rows[0][2]], d["cycles"][rows[0][3]], rows[2][3]), (1, "Internship", "Summer 2027", -1))
+        self.assertEqual((d["minForMedian"], d["minForEmployerRow"], d["employers"]), (5, 3, ["Sample Co"]))
+        for row in rows:
+            self.assertTrue(all(isinstance(v, int) for v in row))                # numbers only: no ids, titles or names
+
+    def test_employers_group_divisions_and_summarise_them(self):
+        self.posting(id="a", company="Acme Toys", employer="Acme", title="Toy Design Intern", firstSeen="2026-11-10",
+                     url="https://e.com/1", drop=("postedAt",))
+        self.posting(id="b", company="Acme", title="Graphic Designer", programs=["GD"], level="Entry-level", cycle="Full-time",
+                     industry="retail-consumer-brands", firstSeen="2026-10-22", url="https://e.com/2", drop=("postedAt",))
+        self.posting(id="c", company="Acme", title="Old Intern", status="closed", closedAt="2026-11-12", firstSeen="2026-11-02",
+                     closedReason="deadline passed (2026-11-11)", url="https://e.com/3", drop=("postedAt",), folder="_archive/industrial-design")
+        self.posting(id="d", company="Solo Studio", url="https://e.com/4")
+        self.posting(id="e", company="Hidden Co", status="hidden", url="https://e.com/5")
+        d = build_site.employers_data(self.tmp, Board(self.tmp), TODAY)
+        self.assertEqual([e["name"] for e in d["employers"]], ["Acme", "Solo Studio"])
+        acme = d["employers"][0]
+        self.assertEqual((acme["companies"], acme["total"], acme["open"]), (["Acme", "Acme Toys"], 3, 2))
+        self.assertEqual((acme["programs"], acme["industries"]), (["ID", "GD"], ["consumer-products", "retail-consumer-brands"]))
+        self.assertEqual((acme["cycles"], acme["months"]), (["Summer 2027", "Full-time"], ["2026-11"]))   # the import-day job adds no month
+        self.assertEqual((acme["daysUp"], acme["closedMeasured"], acme["lastSeen"]), (10, 1, "2026-11-10"))
+        self.assertEqual([(j["title"], j["open"]) for j in acme["jobs"]],
+                         [("Graphic Designer", True), ("Toy Design Intern", True), ("Old Intern", False)])
+        self.assertEqual(sorted(acme["jobs"][0]), ["company", "cycle", "found", "open", "title", "type"])   # no links or ids
+        self.assertEqual(d["employers"][1]["daysUp"], None)
+
+    def test_median(self):
+        self.assertEqual([build_site.median(v) for v in ([], [4], [1, 2], [3, 1, 2], [1, 2, 4, 9])], [None, 4, 1.5, 2, 3])
 
     def test_same_input_gives_the_same_pages(self):
         self.posting(id="a")
