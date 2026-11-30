@@ -827,11 +827,12 @@ class Build:
 
         active = {i: d for i, d in base.items() if d.get("status") == "active"}
         fetched = sorted(i for i, d in active.items() if d.get("method") in rc.get("fetchedMethods", []))
+        per_run = rc.get("searchEntriesPerRun", 12)
         search = sorted((i for i, d in active.items() if d.get("method") == "search"),
-                        key=lambda i: (active[i].get("lastChecked") or "", i))[:rc.get("searchEntriesPerRun", 12)]
+                        key=lambda i: (active[i].get("lastChecked") or "", i))[:per_run]
         expected = fetched + search
         missing = [i for i in expected if i not in reported]
-        rows.append(("Every feed, page and board entry, plus the 12 oldest search entries, is reported",
+        rows.append((f"Every feed, page and board entry, plus the {per_run} oldest search entries, is reported",
                      not missing, f"{len(expected) - len(missing)} of {len(expected)} reported"
                      + (f"; missing: {', '.join(missing)}" if missing else "")))
         unknown = [i for i in reported if i not in cur]

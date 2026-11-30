@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "athena-global-advisors",
+  "company": "Athena Global Advisors",
+  "programs": [
+    "GD"
+  ],
+  "status": "active",
+  "method": "search",
+  "sourceUrl": "",
+  "careersUrl": "https://ats.rippling.com/athena-careers",
+  "segment": "Design studios and agencies",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 2 postings already on the board, found through a job board or search; checked by web search"
+    }
+  ]
+}

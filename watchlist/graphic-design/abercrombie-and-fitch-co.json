@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "abercrombie-and-fitch-co",
+  "company": "Abercrombie & Fitch Co.",
+  "programs": [
+    "GD"
+  ],
+  "status": "active",
+  "method": "workday",
+  "sourceUrl": "https://abercrombie.wd108.myworkdayjobs.com/anf",
+  "careersUrl": "",
+  "segment": "Fashion, footwear and accessories",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; its workday job list reads directly"
+    }
+  ]
+}

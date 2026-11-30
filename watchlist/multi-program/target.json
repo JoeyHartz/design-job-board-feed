@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "target",
+  "company": "Target",
+  "programs": [
+    "ID",
+    "GD",
+    "UX"
+  ],
+  "status": "active",
+  "method": "workday",
+  "sourceUrl": "https://target.wd5.myworkdayjobs.com/targetcareers",
+  "careersUrl": "",
+  "segment": "Consumer products",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 3 postings already on the board, found through a job board or search; its workday job list reads directly"
+    }
+  ]
+}

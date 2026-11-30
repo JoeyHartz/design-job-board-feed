@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "electrolux-group",
+  "company": "Electrolux Group",
+  "programs": [
+    "ID"
+  ],
+  "status": "active",
+  "method": "workday",
+  "sourceUrl": "https://electrolux.wd3.myworkdayjobs.com/ElectroluxCareerSite",
+  "careersUrl": "",
+  "segment": "Consumer products",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; its workday job list reads directly"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "toshiba-global-commerce-solutions",
+  "company": "Toshiba Global Commerce Solutions",
+  "programs": [
+    "ID"
+  ],
+  "status": "active",
+  "method": "greenhouse",
+  "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/toshibaglobalcommercesolutions/jobs",
+  "careersUrl": "",
+  "segment": "Medical, industrial and building products",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; its greenhouse job list reads directly"
+    }
+  ]
+}

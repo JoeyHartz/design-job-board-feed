@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "david-yurman",
+  "company": "David Yurman",
+  "programs": [
+    "ID"
+  ],
+  "status": "active",
+  "method": "workday",
+  "sourceUrl": "https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers",
+  "careersUrl": "",
+  "segment": "Fashion, footwear and accessories",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 5 postings already on the board, found through a job board or search; its workday job list reads directly"
+    }
+  ]
+}

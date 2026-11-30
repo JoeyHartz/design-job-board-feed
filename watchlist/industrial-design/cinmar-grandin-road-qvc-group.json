@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "cinmar-grandin-road-qvc-group",
+  "company": "Cinmar / Grandin Road (QVC Group)",
+  "programs": [
+    "ID"
+  ],
+  "status": "active",
+  "method": "workday",
+  "sourceUrl": "https://qvc.wd5.myworkdayjobs.com/QRG",
+  "careersUrl": "",
+  "segment": "Furniture, lighting and interiors",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; its workday job list reads directly"
+    }
+  ]
+}

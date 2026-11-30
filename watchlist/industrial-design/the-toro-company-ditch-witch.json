@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "the-toro-company-ditch-witch",
+  "company": "The Toro Company (Ditch Witch)",
+  "programs": [
+    "ID"
+  ],
+  "status": "active",
+  "method": "workday",
+  "sourceUrl": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers",
+  "careersUrl": "",
+  "segment": "Medical, industrial and building products",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; its workday job list reads directly"
+    }
+  ]
+}

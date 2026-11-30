@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "earthbound-brands",
+  "company": "Earthbound Brands",
+  "programs": [
+    "ID"
+  ],
+  "status": "active",
+  "method": "bamboohr",
+  "sourceUrl": "https://earthbound.bamboohr.com/careers/list",
+  "careersUrl": "",
+  "segment": "Consumer products",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; its bamboohr job list reads directly"
+    }
+  ]
+}
