@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Collect new design-titled jobs from every watchlist entry with a public job list.
 
-Standard library only. Run by the daily maintenance Action each morning, before
+Standard library only. Run by the daily maintenance Action, overnight before
 the routine. For every active watchlist entry whose method is a job system
 (greenhouse, lever, ashby, bamboohr, smartrecruiters, workday) it runs
 fetch_jobs.py's "new jobs" check: design-titled jobs whose link or requisition
