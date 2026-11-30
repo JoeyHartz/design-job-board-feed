@@ -127,7 +127,7 @@ class EmployersReportTests(unittest.TestCase):
         for name in ("Quiet Studio", "Gone Corp", "acme.example"):
             for page in pages.values():
                 self.assertNotIn(name, page)
-        self.assertEqual(json.loads((REPO / "config" / "board.json").read_text(encoding="utf-8"))["site"]["pageSize"], 25)
+        self.assertEqual(json.loads((REPO / "config" / "board.json").read_text(encoding="utf-8"))["site"]["pageSize"], 10)
 
 
 if __name__ == "__main__":

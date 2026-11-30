@@ -168,7 +168,7 @@
   // ---- pages ---------------------------------------------------------------
   // Shows PAGE_SIZE entries at a time. The page number travels in the address like the filters do,
   // and any change to a filter, the search or the sort goes back to page 1.
-  var PAGE_SIZE = D.pageSize || 25, lastView = null;
+  var PAGE_SIZE = D.pageSize || 10, lastView = null;
   function pageCount(total) { return Math.max(1, Math.ceil(total / PAGE_SIZE)); }
   function keepPage(total) {
     var view = JSON.stringify(Object.keys(DEFAULTS).map(function (k) { return state[k]; }));
