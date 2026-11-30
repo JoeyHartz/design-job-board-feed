@@ -1,6 +1,10 @@
 name: Daily maintenance
 
-# Runs without Claude. Daily, before the 7:35 AM CT routine:
+# Runs without Claude. Daily, well before the 7:35 AM CT routine. GitHub often starts
+# scheduled workflows hours late (about eight hours late in late November 2026), so
+# this is scheduled for the evening before: on time it runs at about 8 PM CT, and
+# eight hours late it still finishes around 4 AM CT. The routine accepts reports
+# generated within the last 16 hours (ROUTINE.md step 1).
 #   1. close open postings whose deadline has passed
 #   2. collect new design-titled jobs from every watchlist job list -> reports/candidates.*
 #   3. check every open posting's link -> reports/links.* (flags only; nothing is closed)
@@ -9,7 +13,7 @@ name: Daily maintenance
 
 on:
   schedule:
-    - cron: "40 11 * * *"   # daily, 5:40 AM CST / 6:40 AM CDT
+    - cron: "10 2 * * *"    # daily, 8:10 PM CST / 9:10 PM CDT the evening before (see the note above)
     - cron: "17 13 * * 1"   # Mondays, 7:17 AM CST / 8:17 AM CDT: weekly digest and skills report
   workflow_dispatch:
     inputs:
@@ -31,7 +35,7 @@ jobs:
   maintain:
     runs-on: ubuntu-latest
     env:
-      DAILY: ${{ github.event.schedule == '40 11 * * *' || inputs.task == 'daily' || inputs.task == 'both' || inputs.task == 'all' }}
+      DAILY: ${{ github.event.schedule == '10 2 * * *' || inputs.task == 'daily' || inputs.task == 'both' || inputs.task == 'all' }}
       DIGEST: ${{ github.event.schedule == '17 13 * * 1' || inputs.task == 'digest' || inputs.task == 'both' || inputs.task == 'all' }}
       SKILLS: ${{ github.event.schedule == '17 13 * * 1' || inputs.task == 'skills' || inputs.task == 'all' }}
     steps:
