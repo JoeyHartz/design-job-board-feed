@@ -717,6 +717,13 @@
       "category": "Engineering and production",
       "programs": ["ID"],
       "match": ["mold making"]
+    },
+    {
+      "id": "iterable",
+      "name": "Iterable",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["iterable"]
     }
   ]
 }
