@@ -652,6 +652,13 @@
       "category": "Making and craft",
       "programs": ["ID"],
       "match": ["cnc fabrication"]
+    },
+    {
+      "id": "woodworking",
+      "name": "Woodworking",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["woodworking"]
     }
   ]
 }
