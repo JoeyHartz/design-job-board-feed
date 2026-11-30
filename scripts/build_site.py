@@ -188,7 +188,7 @@ def jobs_data(root: Path, board: Board, today: dt.date):
     return {
         "name": board.cfg.get("name", "Job board"), "date": today.isoformat(),
         "audience": site.get("audience", ""), "emphasis": site.get("emphasis", ""), "notice": notice,
-        "newDays": site.get("newDays", 7), "closingSoonDays": board.thresholds.get("closingSoonDays", 14),
+        "newDays": site.get("newDays", 7), "pageSize": site.get("pageSize", 25), "closingSoonDays": board.thresholds.get("closingSoonDays", 14),
         "programs": [{"id": p, "label": board.programs[p]["label"]} for p in board.program_order],
         "types": list(board.cfg.get("levels", [])), "regions": list(board.cfg.get("regions", [])),
         "industries": industries, "skills": [{"id": s, "name": names[s]} for s in used],
@@ -323,7 +323,7 @@ def employers_data(root: Path, board: Board, today: dt.date):
                       "found": (d.get("firstSeen") or "")[:7], "open": d.get("status") == "open"} for d in jobs],
         })
     return {
-        "date": today.isoformat(),
+        "date": today.isoformat(), "pageSize": board.cfg.get("site", {}).get("pageSize", 25),
         "programLabels": {p: board.programs[p]["label"] for p in board.program_order},
         "industries": skills_report.load_industries(root),
         "caveat": ("Built from the jobs this board has listed since October 2026, open and closed, so it shows what "
