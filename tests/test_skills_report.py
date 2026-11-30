@@ -278,7 +278,7 @@ class RunTests(Repo):
         before = self.posting_hashes()
         taxonomy = (self.tmp / "config" / "skills.json").read_bytes()
         self.assertEqual(self.run_main(), 0)
-        names = ("skills.json", "skills.md", "skills.html")
+        names = ("skills.json", "skills.md")
         first = [(self.tmp / "reports" / n).read_bytes() for n in names]
         self.assertEqual(self.run_main(), 0)
         second = [(self.tmp / "reports" / n).read_bytes() for n in names]
@@ -295,8 +295,11 @@ class RunTests(Repo):
         self.assertIn("not the full posting text", md)
 
     def dashboard(self):
+        """The Trends > Skills page as the site builder makes it (the page is no longer written to reports/)."""
+        import build_site
         self.assertEqual(self.run_main(), 0)
-        return (self.tmp / "reports" / "skills.html").read_text(encoding="utf-8")
+        self.assertFalse((self.tmp / "reports" / "skills.html").exists())
+        return build_site.skills_page(self.tmp, Board(self.tmp), TODAY)
 
     def embedded(self, page):
         import re
@@ -331,8 +334,8 @@ class RunTests(Repo):
 
     def test_dashboard_is_one_offline_file_without_posting_ids(self):
         page = self.dashboard()
-        for outside in ("http://", "https://", "//cdn", "<link", "src="):
-            self.assertNotIn(outside, page.replace("http://www.w3.org/2000/svg", ""))
+        for outside in ("<link", "src=", "@import", "url(", "//cdn"):          # nothing is loaded from outside
+            self.assertNotIn(outside, page)
         for pid in ("open-id", "closed-multi", "open-bare"):       # ids stay in skills.json
             self.assertNotIn(pid, page)
 

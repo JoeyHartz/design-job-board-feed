@@ -1,6 +1,6 @@
 # What counts as a qualifying job
 
-These rules decide which postings go on the ID + GD Job Board. The daily routine (`ROUTINE.md`) follows them, and so should anyone adding a posting by hand.
+These rules decide which postings go on the Design Job Board. The daily routine (`ROUTINE.md`) follows them, and so should anyone adding a posting by hand.
 
 ## Scope
 

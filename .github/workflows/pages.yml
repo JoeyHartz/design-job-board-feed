@@ -1,18 +1,25 @@
-name: Publish skills dashboard
+name: Publish site
 
-# Publishes reports/skills.html as the repo's GitHub Pages site, and nothing else
-# from the repo. Needs one setting, made once by a person:
+# Builds the public site (the job board and the Trends pages) with
+# scripts/build_site.py and publishes it with GitHub Pages. Only the built pages
+# are published, nothing else from the repo, and they are not committed.
+# Needs one setting, made once by a person:
 #   Settings -> Pages -> Build and deployment -> Source: "GitHub Actions"
-# Until that is set, this workflow fails at the deploy step and changes nothing.
 
 on:
   workflow_run:
-    workflows: ["Daily maintenance", "Skill approvals"]   # both can rewrite the dashboard
+    # Every workflow that changes what the pages show. Their commits are made by
+    # the Actions bot, which never starts other workflows on its own.
+    workflows: ["Build feed", "Daily maintenance", "Skill approvals"]
     types: [completed]
   push:
     branches: [main]
     paths:
-      - reports/skills.html
+      - scripts/build_site.py
+      - scripts/site_jobs.html
+      - scripts/skills_dashboard.html
+      - scripts/skills_report.py
+      - config/**
       - .github/workflows/pages.yml
   workflow_dispatch:
 
@@ -37,10 +44,13 @@ jobs:
         with:
           ref: main
 
-      - name: Build the site folder
-        run: |
-          mkdir _site
-          cp reports/skills.html _site/index.html
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the pages
+        run: python3 scripts/build_site.py --out _site
 
       - name: Upload the site
         uses: actions/upload-pages-artifact@v3

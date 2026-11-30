@@ -1,6 +1,13 @@
-# ID + GD Job Board
+# Design Job Board
 
-Open internships, co-ops and entry-level roles for Industrial Design, Graphic Design and UI/UX students in the School of Art & Design at the University of Illinois Urbana-Champaign. Updated each weekday.
+Open internships, co-ops and entry-level roles for industrial design, graphic design and UI/UX students. Updated each weekday.
+
+The board, its process and its data are maintained by Joey Hartz. It is not an official publication of any institution.
+
+**The site: [joeyhartz.github.io/design-job-board-feed](https://joeyhartz.github.io/design-job-board-feed/)**
+
+- **Jobs** (the home page): every open job, with search, filters for program, type, industry, region and skill, and a link you can copy to share any filtered view.
+- **Trends → Skills:** which skills and tools employers ask for, by program and industry.
 
 **The published feed:**
 
@@ -10,6 +17,19 @@ Open internships, co-ops and entry-level roles for Industrial Design, Graphic De
 - Listings are gathered automatically and can close without notice. Confirm details on the employer's site before applying.
 
 This repo is the only source of data. Every posting and every watchlist entry is one small JSON file. A GitHub Action rebuilds the feed whenever a file changes, and once a day.
+
+## The site
+
+`scripts/build_site.py` builds the public site, and the **Publish site** Action (`.github/workflows/pages.yml`) publishes it with GitHub Pages after every feed build, daily maintenance run and skill approval. The pages are built fresh each time and are not saved in the repo. Only the built pages are published, nothing else from the repo.
+
+- **Jobs** lists exactly the postings in `postings.json`, the published feed. Each job also shows its industry, its skills, and the board's own write-up of what the job involves and asks for, with a note that the employer's page is the authority. Pending, hidden and closed postings never appear.
+- **Sharing a view.** The page address changes as you search and filter, so "Copy link to this view" gives a link that opens the same list, for example industrial design internships in the Chicago area that ask for Rhino.
+- **Trends** holds the charts. Skills is the first tab.
+- Every page is one self-contained file with no tracking and nothing loaded from outside, so "save page as" in a browser gives a working copy. Pages follow the reader's light or dark setting.
+- The name, the line about who the board is for, the maintainer and the "suggest a job" link are in `name` and `site` in `config/board.json`. The menu is the `MENU` list at the top of `scripts/build_site.py`.
+- To see the site before publishing, run `python3 scripts/build_site.py` and open `_site/index.html`.
+
+It needs one setting, made once: **Settings → Pages → Build and deployment → Source: "GitHub Actions"**.
 
 ## What the folders mean
 
@@ -22,7 +42,7 @@ This repo is the only source of data. Every posting and every watchlist entry is
 | `watchlist/<program>/`, `watchlist/multi-program/` | Companies and job boards the daily routine checks |
 | `watchlist/_inactive/<program>/` | Watchlist entries that are switched off |
 | `watchlist/_errors/` | Watchlist entries the build couldn't use |
-| `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary), `skills.md` (the weekly skills report) and `skills.html` (the same as a dashboard with charts) |
+| `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary) and `skills.md` (the weekly skills report) |
 | `logs/YYYY/MM/` | One Markdown log per build that changed something, and one per daily run |
 | `config/board.json` | Programs, allowed values, feed columns, time zone and thresholds |
 | `config/criteria.md` | What counts as a qualifying job |
@@ -31,7 +51,7 @@ This repo is the only source of data. Every posting and every watchlist entry is
 | `config/skills-ignored.json` | Proposed skill names you rejected, so they aren't proposed again (created on the first rejection) |
 | `ROUTINE.md` | Steps for the daily collection run |
 | `schema/` | The file formats, as JSON Schema |
-| `scripts/` | `build_feed.py` (the build) and `list_index.py` (a one-line-per-file index) |
+| `scripts/` | `build_feed.py` (the build), `build_site.py` (the public site) and `list_index.py` (a one-line-per-file index) |
 | `tests/` | Tests for the build, with sample files |
 
 **You don't need to put a file in the right folder.** The build reads the fields and moves the file where it belongs. A file is named `<id>.json`, and the build fixes the name if it doesn't match `id`.
@@ -148,17 +168,9 @@ To change a posting's industry, edit the `industry` line in its file. `python3 s
 
 Most industries have fewer than 20 postings with written-up requirements, so for now they show counts without percentages.
 
-#### The dashboard
+#### On the site
 
-`reports/skills.html` is the same report as a page with charts: coverage at the top, the most asked-for skills (for all programs or one, all industries or one, and all kinds of skill or one), the kinds of skill, a month-by-month line chart for up to four skills you choose, a table of every number, and the proposed skills. Hover or tab over a bar or the line chart for exact counts. It follows your computer's light or dark setting.
-
-It is a single file with the numbers built in and nothing loaded from outside, so it works three ways:
-
-- **GitHub Pages (best for sharing with faculty).** The **Publish skills dashboard** Action (`.github/workflows/pages.yml`) publishes this one file, and nothing else from the repo, as a web page at `https://<owner>.github.io/<repo>/`. It runs after each Daily maintenance run, so the page follows the Monday report, and you can run it by hand from the **Actions** tab. It needs one setting, made once: **Settings → Pages → Build and deployment → Source: "GitHub Actions"**. Until then the Action fails at its last step and nothing is published.
-- **Download it.** Open `reports/skills.html` on GitHub, click the download button, and open the file in a browser.
-- **Email it.** The file can be attached to an email as is.
-
-The Monday Action rewrites it from the template `scripts/skills_dashboard.html`. To change how the page looks, edit the template, never `reports/skills.html`.
+The same report is the **Trends → Skills** page of the public site (see "The site" below): coverage at the top, the most asked-for skills (for all programs or one, all industries or one, and all kinds of skill or one), the kinds of skill, a month-by-month line chart for up to four skills you choose, a table of every number, and the proposed skills. Hover or tab over a bar or the line chart for exact counts. To change how the page looks, edit the template `scripts/skills_dashboard.html`.
 
 Two things to keep in mind when reading it:
 
