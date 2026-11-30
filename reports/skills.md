@@ -80,7 +80,7 @@ Groups with fewer than 20 postings are marked "small sample" and show no percent
 | 7 | Presentation skills | 17 of 97 UX postings (18%) |
 | 8 | Design systems | 13 of 97 UX postings (13%) |
 | 9 | Concept development | 12 of 97 UX postings (12%) |
-| 10 | Generative AI tools | 11 of 97 UX postings (11%) |
+| 10 | Generative AI tools | 12 of 97 UX postings (12%) |
 
 ## Categories
 
@@ -89,10 +89,10 @@ Postings that mention at least one skill in the category.
 | Category | Overall | ID | GD | UX |
 |---|---|---|---|---|
 | Software | 242 of 509 (48%) | 141 of 286 (49%) | 60 of 144 (42%) | 51 of 97 (53%) |
-| Making and craft | 300 of 509 (59%) | 175 of 286 (61%) | 84 of 144 (58%) | 54 of 97 (56%) |
+| Making and craft | 300 of 509 (59%) | 174 of 286 (61%) | 84 of 144 (58%) | 55 of 97 (57%) |
 | Research and strategy | 155 of 509 (30%) | 96 of 286 (34%) | 23 of 144 (16%) | 43 of 97 (44%) |
 | Business and communication | 197 of 509 (39%) | 94 of 286 (33%) | 68 of 144 (47%) | 43 of 97 (44%) |
-| Engineering and production | 118 of 509 (23%) | 64 of 286 (22%) | 39 of 144 (27%) | 18 of 97 (19%) |
+| Engineering and production | 102 of 509 (20%) | 66 of 286 (23%) | 37 of 144 (26%) | 1 of 97 (1%) |
 
 ## By industry
 
