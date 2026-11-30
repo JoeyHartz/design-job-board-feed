@@ -703,6 +703,13 @@
       "category": "Software",
       "programs": ["UX"],
       "match": ["python"]
+    },
+    {
+      "id": "plm-software",
+      "name": "PLM software",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["plm software"]
     }
   ]
 }
