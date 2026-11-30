@@ -188,24 +188,24 @@ class ReportTests(Repo):
         self.assertIn("| tagged | not-a-skill |", text)
 
     def test_proposed_skills_from_new_skills_lists(self):
-        self.posting("p1", newSkills=["Grasshopper", "Substance Painter", "Figma"])
-        self.posting("p2", newSkills=["grasshopper", "Grasshopper", " ", 7], programs=["ID"])
-        self.posting("p3", newSkills=["Grasshopper", "rhino"])
+        self.posting("p1", newSkills=["Quillfish", "Marbleworks Pro", "Figma"])
+        self.posting("p2", newSkills=["quillfish", "Quillfish", " ", 7], programs=["ID"])
+        self.posting("p3", newSkills=["Quillfish", "rhino"])
         self.posting("p4", newSkills="Houdini")
         self.posting("p5", folder="graphic-design", status="pending", newSkills=["Houdini"])
         r = self.report()
         self.assertEqual(r["proposedSkills"], [
-            {"name": "Grasshopper", "count": 3, "postings": ["p1", "p2", "p3"]},
-            {"name": "Substance Painter", "count": 1, "postings": ["p1"]}])   # Figma and rhino are already covered
+            {"name": "Quillfish", "count": 3, "postings": ["p1", "p2", "p3"]},
+            {"name": "Marbleworks Pro", "count": 1, "postings": ["p1"]}])   # Figma and rhino are already covered
         text = skills_report.to_markdown(r, Board(self.tmp))
-        self.assertIn("Grasshopper (3), Substance Painter (1)", text)
+        self.assertIn("Quillfish (3), Marbleworks Pro (1)", text)
         # once a person adds the skill, it drops off the list
         path = self.tmp / "config" / "skills.json"
         tax = json.loads(path.read_text(encoding="utf-8"))
-        tax["skills"].append({"id": "grasshopper", "name": "Grasshopper", "category": "Software",
-                              "programs": ["ID"], "match": ["grasshopper"]})
+        tax["skills"].append({"id": "quillfish", "name": "Quillfish", "category": "Software",
+                              "programs": ["ID"], "match": ["quillfish"]})
         path.write_text(json.dumps(tax), encoding="utf-8")
-        self.assertEqual([p["name"] for p in self.report()["proposedSkills"]], ["Substance Painter"])
+        self.assertEqual([p["name"] for p in self.report()["proposedSkills"]], ["Marbleworks Pro"])
 
     def test_by_industry(self):
         self.posting("bad-industry", industry="not-an-industry", facts={"requirements": "Rhino."})
@@ -256,8 +256,8 @@ class ReportTests(Repo):
     def test_unmatched_terms(self):
         terms = {t["term"]: t["count"] for t in self.report()["unmatchedTerms"]}
         self.assertEqual(terms.get("Pantone"), 2)
-        self.assertEqual(terms.get("Grasshopper Studio"), 1)
-        self.assertNotIn("Grasshopper", terms)                 # only seen inside the phrase
+        self.assertEqual(terms.get("Quillfish Studio"), 1)
+        self.assertNotIn("Quillfish", terms)                 # only seen inside the phrase
         for known in ("Rhino", "SolidWorks", "Illustrator", "Figma", "Sketch", "Familiar"):
             self.assertNotIn(known, terms)
 

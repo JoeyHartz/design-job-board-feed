@@ -16,7 +16,8 @@ It is the only script that changes config/skills.json, and only on a tick.
   python3 scripts/skill_approvals.py apply <issue-body-file>
       Does nothing until the "Apply my choices" box at the top is ticked, so
       any number of skills can be decided in one go. Then reads the ticked boxes:
-      Add as <category> -> a new entry at the end of config/skills.json
+      Add as <category> -> a new entry at the end of config/skills.json, and
+                           its id on the tagged postings that proposed it
       Reject            -> the name goes into config/skills-ignored.json and
                            is never proposed again
       More than one box ticked for a skill -> left alone, and reported.
@@ -201,6 +202,46 @@ def add_to_taxonomy(root: Path, entries):
     path.write_text(new, encoding="utf-8")
 
 
+SKILLS_LINE_RE = re.compile(r'^(\s*"skills": )\[[^\n]*?\](,?)$', re.M)
+
+
+def tag_proposers(root: Path, new_ids):
+    """Give an added skill's id to the tagged postings that proposed it.
+
+    `new_ids` maps slug(proposed name) -> the new skill id. A posting that named
+    the skill in `newSkills` and has a `skills` list gets the id appended, so the
+    report counts it even when its requirements text doesn't name the tool.
+    Only the one `skills` line changes. Returns the number of postings changed.
+    """
+    board = Board(root)
+    base = root / board.paths["postings"]
+    changed = 0
+    for path in sorted(base.rglob("*.json")):
+        if board.paths["errors"] in path.relative_to(base).parts:
+            continue
+        try:
+            text = path.read_text(encoding="utf-8")
+            d = json.loads(text)
+        except (OSError, ValueError, UnicodeDecodeError):
+            continue
+        if not isinstance(d, dict) or not isinstance(d.get("skills"), list) or not isinstance(d.get("newSkills"), list):
+            continue
+        add = [new_ids[slug(n)] for n in d["newSkills"] if isinstance(n, str) and slug(n) in new_ids]
+        skills = d["skills"] + [i for i in dict.fromkeys(add) if i not in d["skills"]]
+        if skills == d["skills"]:
+            continue
+        d["skills"] = skills
+        line = json.dumps(skills, ensure_ascii=False)
+        new = SKILLS_LINE_RE.sub(lambda m: m.group(1) + line + m.group(2), text, count=1)
+        try:
+            ok = json.loads(new) == d
+        except ValueError:
+            ok = False
+        path.write_text(new if ok else dump_json(d), encoding="utf-8")
+        changed += 1
+    return changed
+
+
 def apply(root: Path, body: str, today: dt.date, approver: str = "a person"):
     add, reject = parse(body)
     items, taxonomy, _ = proposals(root)
@@ -231,6 +272,7 @@ def apply(root: Path, body: str, today: dt.date, approver: str = "a person"):
             done["added"].append(key)
     if entries:
         add_to_taxonomy(root, entries)
+        done["postingsTagged"] = tag_proposers(root, {e["id"]: e["id"] for e in entries})
     if rejected:
         ignored = load_ignored(root)
         ignored += [{"name": p["name"], "rejected": today.isoformat(), "by": approver} for p in rejected]

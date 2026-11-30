@@ -4,7 +4,7 @@
   "title": "Hardware Interaction Designer",
   "company": "Oura",
   "industry": "consumer-electronics",
-  "skills": ["figma", "cad-general", "prototyping", "generative-ai-tools", "collaboration", "fusion-360", "rhino", "solidworks", "blender"],
+  "skills": ["figma", "cad-general", "prototyping", "generative-ai-tools", "collaboration", "fusion-360", "rhino", "solidworks", "blender", "arduino", "raspberry-pi"],
   "newSkills": ["Arduino", "Raspberry Pi"],
   "programs": [
     "UX"

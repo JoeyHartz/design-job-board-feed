@@ -753,6 +753,268 @@
       "category": "Making and craft",
       "programs": ["ID"],
       "match": ["cnc milling"]
+    },
+    {
+      "id": "wireframing",
+      "name": "Wireframing",
+      "category": "Making and craft",
+      "programs": ["UX"],
+      "match": ["wireframing"]
+    },
+    {
+      "id": "information-architecture",
+      "name": "Information architecture",
+      "category": "Research and strategy",
+      "programs": ["UX"],
+      "match": ["information architecture"]
+    },
+    {
+      "id": "a-b-testing",
+      "name": "A/B testing",
+      "category": "Research and strategy",
+      "programs": ["UX"],
+      "match": ["a/b testing", "a/b test", "a/b tests", "ab testing"]
+    },
+    {
+      "id": "ergonomics",
+      "name": "Ergonomics",
+      "category": "Research and strategy",
+      "programs": ["ID", "UX"],
+      "match": ["ergonomics"]
+    },
+    {
+      "id": "esko-artpro",
+      "name": "Esko ArtPro+",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["esko artpro", "artpro+", "artpro"]
+    },
+    {
+      "id": "esko-automation-engine",
+      "name": "Esko Automation Engine",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["esko automation engine"]
+    },
+    {
+      "id": "arduino",
+      "name": "Arduino",
+      "category": "Software",
+      "programs": ["ID", "UX"],
+      "match": ["arduino"]
+    },
+    {
+      "id": "data-visualization",
+      "name": "Data visualization",
+      "category": "Making and craft",
+      "programs": ["GD", "UX"],
+      "match": ["data visualization"]
+    },
+    {
+      "id": "protopie",
+      "name": "ProtoPie",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["protopie"]
+    },
+    {
+      "id": "card-sorting",
+      "name": "Card sorting",
+      "category": "Research and strategy",
+      "programs": ["UX"],
+      "match": ["card sorting"]
+    },
+    {
+      "id": "clay-modeling",
+      "name": "Clay modeling",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["clay modeling", "clay modelling"]
+    },
+    {
+      "id": "framer",
+      "name": "Framer",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["framer"]
+    },
+    {
+      "id": "garment-construction",
+      "name": "Garment construction",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["garment construction"]
+    },
+    {
+      "id": "google-analytics",
+      "name": "Google Analytics",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["google analytics"]
+    },
+    {
+      "id": "grasshopper",
+      "name": "Grasshopper",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["grasshopper"]
+    },
+    {
+      "id": "hand-drafting",
+      "name": "Hand drafting",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["hand drafting"]
+    },
+    {
+      "id": "hotjar",
+      "name": "Hotjar",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["hotjar"]
+    },
+    {
+      "id": "incopy",
+      "name": "InCopy",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["incopy"]
+    },
+    {
+      "id": "industrial-sewing",
+      "name": "Industrial sewing",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["industrial sewing"]
+    },
+    {
+      "id": "laser-cutting",
+      "name": "Laser cutting",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["laser cutting"]
+    },
+    {
+      "id": "lottie",
+      "name": "Lottie",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["lottie"]
+    },
+    {
+      "id": "next-js",
+      "name": "Next.js",
+      "category": "Engineering and production",
+      "programs": ["UX"],
+      "match": ["next.js", "nextjs"]
+    },
+    {
+      "id": "pantone-color-matching",
+      "name": "Pantone color matching",
+      "category": "Engineering and production",
+      "programs": ["GD"],
+      "match": ["pantone color matching", "pantone matching"]
+    },
+    {
+      "id": "pattern-cutting",
+      "name": "Pattern cutting",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["pattern cutting"]
+    },
+    {
+      "id": "principle",
+      "name": "Principle",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": [],
+      "matchCase": ["Principle"]
+    },
+    {
+      "id": "raspberry-pi",
+      "name": "Raspberry Pi",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["raspberry pi"]
+    },
+    {
+      "id": "sheet-metal",
+      "name": "Sheet metal",
+      "category": "Engineering and production",
+      "programs": ["ID"],
+      "match": ["sheet metal"]
+    },
+    {
+      "id": "solid-edge",
+      "name": "Solid Edge",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["solid edge"]
+    },
+    {
+      "id": "spine",
+      "name": "Spine",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": [],
+      "matchCase": ["Spine"]
+    },
+    {
+      "id": "storyboarding",
+      "name": "Storyboarding",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["storyboarding"]
+    },
+    {
+      "id": "subd-modeling",
+      "name": "SubD modeling",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["subd modeling", "sub-d modeling", "subd modelling", "subdivision modeling"]
+    },
+    {
+      "id": "substance-3d",
+      "name": "Substance 3D",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["substance painter", "substance designer", "substance 3d"],
+      "matchCase": ["Substance"]
+    },
+    {
+      "id": "technical-writing",
+      "name": "Technical writing",
+      "category": "Business and communication",
+      "programs": ["GD"],
+      "match": ["technical writing"]
+    },
+    {
+      "id": "trapcode",
+      "name": "Trapcode",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["trapcode"]
+    },
+    {
+      "id": "usertesting",
+      "name": "UserTesting",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["usertesting"]
+    },
+    {
+      "id": "uv-mapping",
+      "name": "UV mapping",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["uv mapping"]
+    },
+    {
+      "id": "webflow",
+      "name": "Webflow",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["webflow"]
     }
   ]
 }

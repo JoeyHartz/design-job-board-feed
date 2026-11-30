@@ -2,7 +2,27 @@
   "version": 1,
   "ignored": [
     {
+      "name": "Digital asset management",
+      "rejected": "2026-11-30",
+      "by": "JoeyHartz"
+    },
+    {
       "name": "Gouache",
+      "rejected": "2026-11-30",
+      "by": "JoeyHartz"
+    },
+    {
+      "name": "SAP",
+      "rejected": "2026-11-30",
+      "by": "JoeyHartz"
+    },
+    {
+      "name": "Sculpting",
+      "rejected": "2026-11-30",
+      "by": "JoeyHartz"
+    },
+    {
+      "name": "Smartsheet",
       "rejected": "2026-11-30",
       "by": "JoeyHartz"
     }
