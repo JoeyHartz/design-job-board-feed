@@ -75,6 +75,7 @@ class SiteTests(unittest.TestCase):
         self.assertEqual((job["cycle"], job["employer"], d["cycles"]), ("Summer 2027", "", ["Summer 2027"]))
         self.assertEqual(job["eligibility"], {"classStanding": "junior", "workAuthorization": "not-stated", "enrollment": "current-student"})
         self.assertEqual((d["name"], d["newDays"], d["closingSoonDays"]), ("Design Job Board", 7, 14))
+        self.assertEqual((d["pageSize"], build_site.employers_data(self.tmp, Board(self.tmp), TODAY)["pageSize"]), (10, 10))
         self.assertEqual(d["types"], ["Internship", "Co-op", "Entry-level"])
 
     def test_cycles_sort_by_calendar_and_bad_values_are_dropped(self):

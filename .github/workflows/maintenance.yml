@@ -116,13 +116,14 @@ jobs:
         run: |
           git pull --rebase origin main || true
           python3 scripts/skills_report.py
+          python3 scripts/employers_report.py
 
       - name: Commit skills report
         if: env.SKILLS == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898237+github-actions[bot]@users.noreply.github.com"
-          git add reports/skills.json reports/skills.md
+          git add reports/skills.json reports/skills.md reports/employers.md reports/employers.csv
           if git diff --cached --quiet; then
             echo "Skills report unchanged."
             exit 0

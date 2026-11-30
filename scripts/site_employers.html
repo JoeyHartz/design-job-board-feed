@@ -56,6 +56,11 @@
   table { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 6px; }
   th, td { text-align: left; padding: 5px 10px 5px 0; border-bottom: 1px solid var(--grid); vertical-align: top; }
   th { color: var(--ink-2); font-weight: 600; white-space: nowrap; }
+  .pager { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; margin: 18px 0 0; }
+  .pager button { font: inherit; min-width: 38px; padding: 6px 10px; border: 1px solid var(--axis); border-radius: 8px; background: var(--surface); color: var(--ink); cursor: pointer; }
+  .pager button[aria-current="page"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+  .pager button:disabled { color: var(--ink-2); cursor: default; opacity: 0.6; }
+  .pager span { color: var(--ink-2); padding: 0 2px; }
   .empty { background: var(--surface); border: 1px dashed var(--axis); border-radius: 10px; padding: 24px; text-align: center; margin-top: 10px; }
 </style>
 </head>
@@ -76,6 +81,7 @@
 
   <div class="bar" id="count" role="status" aria-live="polite"></div>
   <div id="list"></div>
+  <nav class="pager" id="pager" aria-label="Pages of employers" hidden></nav>
 </main>
 <!--__SITE_FOOTER__-->
 
@@ -92,6 +98,50 @@
   function monthName(m) { return ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][parseInt(m.slice(5), 10) - 1] + " " + m.slice(0, 4); }
   function industryName(id) { var x = D.industries.filter(function (i) { return i.id === id; })[0]; return x ? x.name : id; }
   function fact(dl, label, value) { if (value) { var d = el("div"); d.appendChild(el("dt", "", label)); d.appendChild(el("dd", "", value)); dl.appendChild(d); } }
+
+  // ---- pages ---------------------------------------------------------------
+  // Shows PAGE_SIZE entries at a time. The page number travels in the address like the filters do,
+  // and any change to a filter, the search or the sort goes back to page 1.
+  var PAGE_SIZE = D.pageSize || 10, lastView = null;
+  function pageCount(total) { return Math.max(1, Math.ceil(total / PAGE_SIZE)); }
+  function keepPage(total) {
+    var view = JSON.stringify(Object.keys(DEFAULTS).map(function (k) { return state[k]; }));
+    if (lastView !== null && view !== lastView) state.page = 1;
+    lastView = view;
+    state.page = Math.min(Math.max(1, state.page || 1), pageCount(total));
+  }
+  function pager(total) {
+    var host = $("pager"), pages = pageCount(total);
+    host.textContent = "";
+    host.hidden = pages < 2;
+    if (pages < 2) return;
+    function button(label, page, opts) {
+      var b = el("button", "", label);
+      b.type = "button";
+      if (opts && opts.current) b.setAttribute("aria-current", "page");
+      if (opts && opts.name) b.setAttribute("aria-label", opts.name);
+      if (page < 1 || page > pages) b.disabled = true;
+      else b.addEventListener("click", function () {
+        state.page = page; render();
+        $("count").scrollIntoView({ block: "start" });
+        var now = host.querySelector('[aria-current="page"]'); if (now) now.focus({ preventScroll: true });
+      });
+      host.appendChild(b);
+    }
+    button("Previous", state.page - 1, { name: "Previous page" });
+    var shown = [1, pages, state.page - 1, state.page, state.page + 1].filter(function (n, i, a) { return n >= 1 && n <= pages && a.indexOf(n) === i; })
+      .sort(function (a, b) { return a - b; });
+    shown.forEach(function (n, i) {
+      if (i && n - shown[i - 1] > 1) host.appendChild(el("span", "", "…"));
+      button(String(n), n, { current: n === state.page, name: "Page " + n + " of " + pages });
+    });
+    button("Next", state.page + 1, { name: "Next page" });
+  }
+  function pageNote(total, noun) {
+    if (total <= PAGE_SIZE) return "";
+    var from = (state.page - 1) * PAGE_SIZE + 1;
+    return ", showing " + from + " to " + Math.min(total, from + PAGE_SIZE - 1);
+  }
 
   function matches(e) {
     if (state.program && e.programs.indexOf(state.program) < 0) return false;
@@ -151,11 +201,14 @@
   function render() {
     var shown = sorted(D.employers.filter(matches)), list = $("list");
     list.textContent = "";
-    $("count").textContent = shown.length === D.employers.length ? D.employers.length + " employers" : shown.length + " of " + D.employers.length + " employers";
+    keepPage(shown.length);
+    $("count").textContent = (shown.length === D.employers.length ? D.employers.length + " employers" : shown.length + " of " + D.employers.length + " employers") + pageNote(shown.length);
     if (!shown.length) { var box = el("div", "empty"); box.appendChild(el("p", "", "No employers match.")); list.appendChild(box); }
-    shown.forEach(function (e) { list.appendChild(card(e)); });
+    shown.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE).forEach(function (e) { list.appendChild(card(e)); });
+    pager(shown.length);
     var q = new URLSearchParams();
     Object.keys(DEFAULTS).forEach(function (k) { if (state[k] !== DEFAULTS[k]) q.set(k, state[k]); });
+    if (state.page > 1) q.set("page", String(state.page));
     try { window.history.replaceState(null, "", window.location.pathname + (q.toString() ? "?" + q.toString() : "")); } catch (err) { /* opened as a file */ }
   }
 
@@ -174,6 +227,7 @@
     $("filters").addEventListener("submit", function (e) { e.preventDefault(); });
     var q = new URLSearchParams(window.location.search);
     Object.keys(DEFAULTS).forEach(function (k) { state[k] = q.get(k) || DEFAULTS[k]; });
+    state.page = parseInt(q.get("page"), 10) || 1;
     ["program", "industry", "show", "sort"].forEach(function (k) {
       if (!Array.prototype.some.call($(k).options, function (o) { return o.value === state[k]; })) state[k] = DEFAULTS[k];
       $(k).value = state[k];

@@ -129,6 +129,7 @@
     "disclaimer": "Not an official publication of any institution.",
     "issuesUrl": "https://github.com/JoeyHartz/design-job-board-feed/issues",
     "newDays": 7,
+    "pageSize": 10,
     "timing": {
       "ignoreFirstSeen": ["2026-10-22", "2026-10-23"],
       "ignoreClosedReasons": ["removed: LinkedIn", "imported from artifact"],

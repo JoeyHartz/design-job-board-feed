@@ -29,6 +29,7 @@ This repo is the only source of data. Every posting and every watchlist entry is
 - **Jobs** lists exactly the postings in `postings.json`, the published feed. Each job also shows its industry, its skills, and the board's own write-up of what the job involves and asks for, with a note that the employer's page is the authority. Pending, hidden and closed postings never appear.
 - **Sharing a view.** The page address changes as you search and filter, so "Copy link to this view" gives a link that opens the same list, for example industrial design internships in the Chicago area that ask for Rhino.
 - **Employers** has one entry per employer the board has listed a job for (open or closed): how many jobs, which programs and industries, which cycles they hire for, the months they posted in, how long their jobs stayed up, and the list of jobs. Divisions and brands are grouped under their parent through the `employer` field. It names only employers that have had a posting; the watchlist is not published.
+- **Paging.** Jobs and Employers show 10 entries at a time, with page buttons at the bottom. The page number travels in the address like the filters, and changing a filter, the search or the sort goes back to page 1. The number per page is `site.pageSize` in `config/board.json`.
 - **Trends** holds the charts, in tabs that share one Program and Industry choice. **Skills** is the first tab. **Timing** shows when each hiring cycle's jobs are posted, how long jobs stay up (by type, program and industry), what's open now, and a month-by-month grid for employers with three or more dated jobs.
 - **Pay**, the third Trends tab, shows what postings say they pay: internships and co-ops per hour, entry-level jobs per year, each with a spread, a typical (median) figure by type, program and industry, and how often pay is stated at all. It uses `payDetail`. A figure is only converted within its own kind (a monthly stipend becomes an hourly rate at 40 hours a week; an hourly full-time wage becomes a yearly figure at 2,080 hours). Pay in other currencies and one-off stipends are left out of the comparisons, a typical figure needs at least 5 jobs, and nothing is ever shown by employer.
 - **What timing figures leave out.** Jobs first seen on the days the board was imported (Oct 22–23, 2026) have no usable date, and closures made for housekeeping (LinkedIn links removed by rule, import clean-up) aren't jobs ending, so both are left out. The dates and reasons are in `site.timing` in `config/board.json`, along with the minimum counts: a typical time up needs 5 closed jobs, and an employer needs 3 dated jobs to appear in the grid. A job's date is the employer's `postedAt` when the board has it, and `firstSeen` otherwise; the Timing tab says how many of each.
@@ -49,7 +50,7 @@ It needs one setting, made once: **Settings → Pages → Build and deployment �
 | `watchlist/<program>/`, `watchlist/multi-program/` | Companies and job boards the daily routine checks |
 | `watchlist/_inactive/<program>/` | Watchlist entries that are switched off |
 | `watchlist/_errors/` | Watchlist entries the build couldn't use |
-| `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary) and `skills.md` (the weekly skills report) |
+| `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary), `skills.md` (the weekly skills report) and `employers.md` (every employer and the whole watchlist) |
 | `logs/YYYY/MM/` | One Markdown log per build that changed something, and one per daily run |
 | `config/board.json` | Programs, allowed values, feed columns, time zone and thresholds |
 | `config/criteria.md` | What counts as a qualifying job |
@@ -224,6 +225,17 @@ An entry added from the issue is deliberately simple. **To add a skill yourself,
 - `softwareList` (optional): a name that only counts next to another software name in a list. This is how "Figma or Sketch" counts as the Sketch app while "sketch concepts" counts as hand sketching.
 
 Then run the tests and `python3 scripts/skills_report.py` (or the Action with task `skills`) to see the result. `python3 scripts/skills_report.py --unmatched` prints just the unmatched terms.
+
+### Employer and watchlist list
+
+**[`reports/employers.md`](reports/employers.md)** is the fuller employer list, for you: it is kept in the repo and is not published on the site. `reports/employers.csv` has the same rows for a spreadsheet. `scripts/employers_report.py` rewrites both every Monday with the skills report (or run the Action with task `skills`).
+
+- **Employers with postings:** every employer the board has listed, whether it is on the watchlist, how many jobs (open and total), programs, industries, the cycles it hires for, the months it posted in, how long its jobs stayed up, and when its last new job appeared.
+- **On the watchlist, no qualifying posting yet:** companies the routine checks that haven't produced a posting the board kept, with how each is checked, when it was last checked and its careers page.
+- **Job boards on the watchlist:** how many postings and employers each board has led to.
+- **Found outside the watchlist:** employers with two or more postings and no watchlist entry of their own. These are the candidates for adding to the watchlist.
+
+A watchlist entry is tied to an employer when the names match (ignoring capitals, punctuation, a trailing bracket and words like "Inc." or "Group"), or when every posting whose `source` names that entry belongs to one employer. A company listed under a different name on the watchlist than on its postings will show up in both the "no posting yet" and the "outside the watchlist" tables; that is the sign to rename one of them.
 
 ### Run it yourself
 
