@@ -746,6 +746,13 @@
       "category": "Software",
       "programs": ["UX"],
       "match": ["figjam"]
+    },
+    {
+      "id": "cnc-milling",
+      "name": "CNC milling",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["cnc milling"]
     }
   ]
 }
