@@ -1,6 +1,6 @@
 {
-  "name": "ID + GD Job Board",
-  "description": "Internships, co-ops and entry-level roles for Industrial Design, Graphic Design and UI/UX students, School of Art & Design, University of Illinois Urbana-Champaign.",
+  "name": "Design Job Board",
+  "description": "Internships, co-ops and entry-level roles for industrial design, graphic design and UI/UX students. Maintained by Joey Hartz; not an official publication of any institution.",
   "timeZone": "America/Chicago",
   "timeZoneLabel": "CT",
   "programs": {
@@ -69,13 +69,14 @@
     ],
     "jsonIndent": 1,
     "markdown": {
-      "title": "ID + GD Job Board",
-      "intro": "Open internships, co-ops and entry-level jobs for Industrial Design, Graphic Design and UI/UX students in the School of Art & Design at the University of Illinois Urbana-Champaign.",
+      "title": "Design Job Board",
+      "intro": "Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.",
       "notice": "Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.",
       "newDays": 7,
       "about": [
         "This list is updated every weekday. Jobs are found on company career sites and design job boards, checked against the board's criteria (design is the main job; internship, co-op or 0–2 years of experience), and approved by a person before they appear. Jobs are removed when their deadline passes or the posting closes.",
-        "Questions or a job to suggest? Contact the School of Art & Design professional preparation office."
+        "Questions or a job to suggest? Open an issue at https://github.com/JoeyHartz/design-job-board-feed/issues.",
+        "The board is curated with a Chicago and Midwest emphasis. It is maintained by Joey Hartz and is not an official publication of any institution."
       ]
     }
   },
@@ -100,6 +101,14 @@
     "urlCheckSkipHosts": ["wayup.com"]
   },
   "approval": {"required": true, "issueLabel": "pending-approval", "approvers": ["JoeyHartz"], "staleAfterDays": 7},
+  "site": {
+    "audience": "For industrial design, graphic design and UI/UX students.",
+    "emphasis": "Curated with a Chicago and Midwest emphasis, so the Region filter is built around that.",
+    "maintainer": "Joey Hartz",
+    "disclaimer": "Not an official publication of any institution.",
+    "issuesUrl": "https://github.com/JoeyHartz/design-job-board-feed/issues",
+    "newDays": 7
+  },
   "skillApproval": {"issueLabel": "skills-to-review", "notifyAtPostings": 2},
   "blockedUrlHosts": ["linkedin.com"],
   "jobKeywords": ["design", "designer", "designers", "cmf", "ux", "ui", "graphic", "visual", "creative", "art director", "illustrator", "illustration", "motion", "animation", "animator", "packaging", "industrial design", "sculpt", "sculptor", "sculpting", "model maker", "modeler", "3d artist", "production artist", "brand"],

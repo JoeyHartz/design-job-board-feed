@@ -5,10 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skills employers ask for</title>
 <!--
-  Template for reports/skills.html. scripts/skills_report.py copies this file and
-  puts the report's numbers where the data placeholder is. Edit the page here,
-  never in reports/skills.html. No outside files or libraries: the page works
-  offline and from GitHub Pages alike.
+  Template for the site's Trends > Skills page. scripts/build_site.py copies this
+  file, fills in the shared menu, tabs and footer, and puts the report's numbers
+  where the data placeholder is. Edit the page here. Nothing is loaded from outside.
 -->
 <style>
   :root {
@@ -36,6 +35,7 @@
   p { margin: 0 0 10px; }
   .sub, .note, caption { color: var(--ink-2); }
   .note { font-size: 13px; }
+/*__SITE_CSS__*/
   .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
           padding: 16px; margin-top: 16px; }
   .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 16px; }
@@ -93,7 +93,9 @@
 </style>
 </head>
 <body>
+<!--__SITE_NAV__-->
 <main>
+  <!--__TRENDS_TABS__-->
   <h1>Skills employers ask for</h1>
   <p class="sub" id="subtitle"></p>
   <p class="note" id="caveat"></p>
@@ -143,6 +145,7 @@
     <div class="chips" id="proposed"></div>
   </section>
 </main>
+<!--__SITE_FOOTER__-->
 <div id="tip" role="status"></div>
 
 <script id="report-data" type="application/json">__REPORT_JSON__</script>

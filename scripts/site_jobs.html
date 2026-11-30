@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Job Board</title>
+<!--
+  Template for the site's home page, the job board. scripts/build_site.py copies
+  this file, fills in the shared menu and footer, and embeds the open jobs where
+  the data placeholder is. Edit the page here. Nothing is loaded from outside.
+-->
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+    --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
+    --accent: #1b64be; --accent-soft: #e6f0fc; --warn-ink: #7a4b00; --warn-soft: #fdf0d2;
+    --good-ink: #006c10; --good-soft: #e3f4e5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+      --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+      --accent: #6aabf1; --accent-soft: #10294a; --warn-ink: #f6c667; --warn-soft: #3a2a08;
+      --good-ink: #53c556; --good-soft: #0f2e13;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink);
+         font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 20px 16px 56px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  p { margin: 0 0 10px; }
+  a { color: var(--accent); }
+  .sub, .note { color: var(--ink-2); }
+  .note { font-size: 13px; }
+/*__SITE_CSS__*/
+  .filters > div { min-width: 0; }
+  .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px 12px;
+             background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px; margin-top: 16px; }
+  .filters .wide { grid-column: 1 / -1; }
+  .filters label { display: block; color: var(--ink-2); font-size: 13px; margin-bottom: 3px; }
+  input[type=search], select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis);
+           border-radius: 8px; padding: 7px 9px; width: 100%; }
+  .seg { display: inline-flex; border: 1px solid var(--axis); border-radius: 8px; overflow: hidden; }
+  .seg button { font: inherit; color: var(--ink); background: var(--surface); border: 0; padding: 7px 12px; cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--axis); }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+  button.link { font: inherit; background: none; border: 0; color: var(--accent); cursor: pointer; padding: 0; text-decoration: underline; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; justify-content: space-between; margin: 16px 0 8px; }
+  .bar strong { font-size: 16px; }
+  .job { overflow-wrap: anywhere; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin-top: 10px; }
+  .job h2 { font-size: 17px; margin: 0; line-height: 1.3; }
+  .job h2 a { text-decoration: none; }
+  .job h2 a:hover { text-decoration: underline; }
+  .job .where { color: var(--ink-2); margin: 2px 0 8px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+  .chip { border: 1px solid var(--axis); border-radius: 14px; padding: 1px 9px; font-size: 13px; max-width: 100%; overflow-wrap: anywhere; }
+  .chip.new { background: var(--good-soft); color: var(--good-ink); border-color: transparent; font-weight: 600; }
+  .chip.soon { background: var(--warn-soft); color: var(--warn-ink); border-color: transparent; font-weight: 600; }
+  button.chip { font: inherit; font-size: 13px; background: var(--accent-soft); color: var(--ink); border-color: transparent; cursor: pointer; }
+  .job .about { margin: 6px 0 0; }
+  .job details { margin-top: 8px; }
+  .job summary { cursor: pointer; color: var(--accent); font-size: 14px; }
+  .job dl { margin: 8px 0 0; }
+  .job dt { font-weight: 600; font-size: 13px; color: var(--ink-2); margin-top: 6px; }
+  .job dd { margin: 0; }
+  .empty { background: var(--surface); border: 1px dashed var(--axis); border-radius: 10px; padding: 24px; text-align: center; margin-top: 10px; }
+</style>
+</head>
+<body>
+<!--__SITE_NAV__-->
+<main>
+  <h1 id="title"></h1>
+  <p class="sub" id="subtitle"></p>
+  <p class="note" id="notice"></p>
+
+  <form class="filters" id="filters" role="search" aria-label="Find jobs">
+    <div class="wide"><label for="q">Search title, company, location or summary</label><input type="search" id="q" autocomplete="off"></div>
+    <div><label id="lp">Program</label><span class="seg" id="program" role="group" aria-labelledby="lp"></span></div>
+    <div><label for="type">Type</label><select id="type"></select></div>
+    <div><label for="industry">Industry</label><select id="industry"></select></div>
+    <div><label for="region">Region</label><select id="region"></select></div>
+    <div><label for="skill">Skill asked for</label><select id="skill"></select></div>
+    <div><label for="sort">Sort by</label><select id="sort"></select></div>
+  </form>
+
+  <div class="bar">
+    <strong id="count" role="status" aria-live="polite"></strong>
+    <span><button type="button" class="link" id="clear">Clear filters</button> · <button type="button" class="link" id="copy">Copy link to this view</button></span>
+  </div>
+  <div id="list"></div>
+</main>
+<!--__SITE_FOOTER__-->
+
+<script id="jobs-data" type="application/json">__JOBS_JSON__</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("jobs-data").textContent);
+  var DAY = 86400000;
+  var today = new Date(); today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+  var DEFAULTS = { q: "", program: "", type: "", industry: "", region: "", skill: "", sort: "new" };
+  var state = {};
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  function day(s) { var p = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ""); return p ? new Date(+p[1], +p[2] - 1, +p[3]) : null; }
+  function nice(s) {
+    var d = day(s);
+    return d ? ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear() : s;
+  }
+  function isNew(j) { var d = day(j.found); return d && (today - d) / DAY < D.newDays; }
+  function daysLeft(j) { var d = day(j.deadline); return d ? Math.round((d - today) / DAY) : null; }
+  function industryName(id) { var x = D.industries.filter(function (i) { return i.id === id; })[0]; return x ? x.name : ""; }
+  function skillById(id) { for (var i = 0; i < D.skills.length; i++) if (D.skills[i].id === id) return i; return -1; }
+
+  // ---- state in the page address, so a filtered view can be shared ----------
+  function readUrl() {
+    var params = new URLSearchParams(window.location.search);
+    Object.keys(DEFAULTS).forEach(function (k) { state[k] = params.get(k) || DEFAULTS[k]; });
+    if (D.programs.map(function (p) { return p.id; }).indexOf(state.program) < 0) state.program = "";
+    ["type", "industry", "region", "skill", "sort"].forEach(function (k) {
+      var ok = Array.prototype.some.call($(k).options, function (o) { return o.value === state[k]; });
+      if (!ok) state[k] = DEFAULTS[k];
+    });
+  }
+  function writeUrl() {
+    var params = new URLSearchParams();
+    Object.keys(DEFAULTS).forEach(function (k) { if (state[k] !== DEFAULTS[k]) params.set(k, state[k]); });
+    var qs = params.toString();
+    try { window.history.replaceState(null, "", window.location.pathname + (qs ? "?" + qs : "")); } catch (e) { /* opened as a file */ }
+  }
+
+  // ---- filtering ------------------------------------------------------------
+  function matches(j) {
+    if (state.program && j.programs.indexOf(state.program) < 0) return false;
+    if (state.type && j.type !== state.type) return false;
+    if (state.industry && j.industry !== state.industry) return false;
+    if (state.region && j.region !== state.region) return false;
+    if (state.skill && j.skills.indexOf(skillById(state.skill)) < 0) return false;
+    if (state.q) {
+      var words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+      for (var i = 0; i < words.length; i++) if (j.text.indexOf(words[i]) < 0) return false;
+    }
+    return true;
+  }
+  function sorted(jobs) {
+    var by = {
+      "new": function (a, b) { return b.found.localeCompare(a.found) || a.company.localeCompare(b.company); },
+      "closing": function (a, b) { return (a.deadline || "9999").localeCompare(b.deadline || "9999") || b.found.localeCompare(a.found); },
+      "company": function (a, b) { return a.company.localeCompare(b.company) || a.title.localeCompare(b.title); }
+    };
+    return jobs.slice().sort(by[state.sort] || by["new"]);
+  }
+
+  // ---- one job --------------------------------------------------------------
+  function card(j) {
+    var a = el("article", "job");
+    var h = el("h2"), link = el("a", "", j.title);
+    link.href = j.url; link.rel = "noopener";
+    h.appendChild(link); a.appendChild(h);
+    a.appendChild(el("div", "where", j.company + (j.location ? " · " + j.location : "")));
+    var chips = el("div", "chips");
+    if (isNew(j)) chips.appendChild(el("span", "chip new", "New"));
+    var left = daysLeft(j);
+    if (left !== null && left >= 0 && left <= D.closingSoonDays) chips.appendChild(el("span", "chip soon", left === 0 ? "Closes today" : "Closes in " + left + (left === 1 ? " day" : " days")));
+    [j.program, j.type, j.term, j.region, j.pay ? "Pay: " + j.pay : "", j.deadline ? "Apply by " + nice(j.deadline) : "", industryName(j.industry)]
+      .forEach(function (t) { if (t) chips.appendChild(el("span", "chip", t)); });
+    a.appendChild(chips);
+    if (j.note) a.appendChild(el("p", "about", j.note));
+    if (j.skills.length) {
+      var sk = el("div", "chips");
+      sk.setAttribute("aria-label", "Skills asked for");
+      j.skills.forEach(function (i) {
+        var b = el("button", "chip", D.skills[i].name);
+        b.type = "button"; b.title = "Show jobs asking for " + D.skills[i].name;
+        b.addEventListener("click", function () { state.skill = D.skills[i].id; sync(); render(); $("skill").focus(); });
+        sk.appendChild(b);
+      });
+      a.appendChild(sk);
+    }
+    if (j.summary || j.duties || j.requirements) {
+      var d = el("details"), dl = el("dl");
+      d.appendChild(el("summary", "", "What the job involves and asks for"));
+      [["About", j.summary], ["What you'd do", j.duties], ["What it asks for", j.requirements]].forEach(function (p) {
+        if (p[1]) { dl.appendChild(el("dt", "", p[0])); dl.appendChild(el("dd", "", p[1])); }
+      });
+      d.appendChild(dl);
+      d.appendChild(el("p", "note", "This is the board's own summary, not the employer's wording. The employer's page is the authority: check it before you apply."));
+      a.appendChild(d);
+    }
+    a.appendChild(el("p", "note", "Found " + nice(j.found)));
+    return a;
+  }
+
+  function render() {
+    var shown = sorted(D.jobs.filter(matches)), list = $("list");
+    list.textContent = "";
+    $("count").textContent = shown.length === D.jobs.length ? D.jobs.length + " open jobs"
+      : shown.length + " of " + D.jobs.length + " open jobs";
+    if (!shown.length) {
+      var box = el("div", "empty");
+      box.appendChild(el("p", "", "No open jobs match these filters."));
+      list.appendChild(box);
+    }
+    shown.forEach(function (j) { list.appendChild(card(j)); });
+    writeUrl();
+  }
+
+  // ---- controls -------------------------------------------------------------
+  function fill(id, first, items) {
+    var sel = $(id);
+    [["", first]].concat(items).forEach(function (it) { var o = el("option", "", it[1]); o.value = it[0]; sel.appendChild(o); });
+    sel.addEventListener("change", function () { state[id] = sel.value; render(); });
+  }
+  function count(test) { return D.jobs.filter(test).length; }
+  function sync() {
+    $("q").value = state.q;
+    ["type", "industry", "region", "skill", "sort"].forEach(function (k) { $(k).value = state[k]; });
+    Array.prototype.forEach.call($("program").children, function (b) { b.setAttribute("aria-pressed", String(b.value === state.program)); });
+  }
+  function controls() {
+    [["", "All"]].concat(D.programs.map(function (p) { return [p.id, p.id, p.label]; })).forEach(function (p) {
+      var b = el("button", "", p[1]);
+      b.type = "button"; b.value = p[0]; if (p[2]) b.title = p[2];
+      b.addEventListener("click", function () { state.program = p[0]; sync(); render(); });
+      $("program").appendChild(b);
+    });
+    fill("type", "All types", D.types.map(function (t) { return [t, t + " (" + count(function (j) { return j.type === t; }) + ")"]; }));
+    fill("industry", "All industries", D.industries.map(function (i) { return [i.id, i.name + " (" + count(function (j) { return j.industry === i.id; }) + ")"]; })
+      .filter(function (it) { return !/\(0\)$/.test(it[1]); }));
+    fill("region", "All regions", D.regions.map(function (r) { return [r, r + " (" + count(function (j) { return j.region === r; }) + ")"]; }));
+    fill("skill", "Any skill", D.skills.map(function (s, i) { return [s.id, s.name + " (" + count(function (j) { return j.skills.indexOf(i) >= 0; }) + ")"]; }));
+    var sort = $("sort");
+    [["new", "Newest first"], ["closing", "Closing soonest"], ["company", "Company A to Z"]].forEach(function (it) {
+      var o = el("option", "", it[1]); o.value = it[0]; sort.appendChild(o);
+    });
+    sort.addEventListener("change", function () { state.sort = sort.value; render(); });
+    var timer = null;
+    $("q").addEventListener("input", function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () { state.q = $("q").value.trim(); render(); }, 120);
+    });
+    $("filters").addEventListener("submit", function (e) { e.preventDefault(); });
+    $("clear").addEventListener("click", function () { Object.keys(DEFAULTS).forEach(function (k) { state[k] = DEFAULTS[k]; }); sync(); render(); });
+    $("copy").addEventListener("click", function () {
+      var done = function (ok) { $("copy").textContent = ok ? "Link copied" : "Copy the address from your browser"; setTimeout(function () { $("copy").textContent = "Copy link to this view"; }, 2500); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(window.location.href).then(function () { done(true); }, function () { done(false); });
+      else done(false);
+    });
+  }
+
+  document.title = D.name;
+  $("title").textContent = D.name;
+  $("subtitle").textContent = D.audience + " Updated " + nice(D.date) + ".";
+  $("notice").textContent = D.notice + " " + D.emphasis;
+  D.jobs.forEach(function (j) {
+    j.text = [j.title, j.company, j.location, j.note, j.summary, j.duties, j.requirements, j.term, industryName(j.industry)]
+      .concat(j.skills.map(function (i) { return D.skills[i].name; })).join(" ").toLowerCase();
+  });
+  controls(); readUrl(); sync(); render();
+})();
+</script>
+</body>
+</html>

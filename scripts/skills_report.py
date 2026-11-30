@@ -10,8 +10,9 @@ posting, and keyword matches of config/skills.json against our own write-up
 
   reports/skills.json   machine-readable counts
   reports/skills.md     the same as a readable page
-  reports/skills.html   the same as a dashboard with charts (one file, works offline),
-                        built from the template scripts/skills_dashboard.html
+
+The same report as a page with charts is built by scripts/build_site.py for the
+public site (Trends > Skills), from the template scripts/skills_dashboard.html.
 
 It never changes a posting and never changes config/skills.json (only
 skill_approvals.py does, when a person ticks a box in the "Skills to review" issue). The board
@@ -36,7 +37,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_feed import Board, dump_json, md, parse_date  # noqa: E402
 
 DEFAULT_ROOT = Path(__file__).resolve().parent.parent
-DASHBOARD_TEMPLATE = Path(__file__).resolve().parent / "skills_dashboard.html"
 DATA_PLACEHOLDER = "__REPORT_JSON__"
 COUNTED_STATUSES = ("open", "closed")     # pending, hidden and error postings are left out
 TEXT_FACTS = ("summary", "duties", "requirements")
@@ -590,8 +590,6 @@ def main(argv=None):
     # The per-posting rows only feed the dashboard; they would triple the size of skills.json.
     (out / "skills.json").write_text(dump_json({k: v for k, v in report.items() if k != "rows"}), encoding="utf-8")
     (out / "skills.md").write_text(to_markdown(report, board) + "\n", encoding="utf-8")
-    (out / "skills.html").write_text(to_html(report, board, DASHBOARD_TEMPLATE.read_text(encoding="utf-8")),
-                                     encoding="utf-8")
     cov = report["coverage"]["overall"]
     print(f"# {report['postings']['counted']} postings counted, {cov['count']} with requirements, "
           f"{len(report['noSkillMatched'])} with no skill matched")
