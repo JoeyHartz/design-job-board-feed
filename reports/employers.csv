@@ -79,7 +79,7 @@ Tecovas,yes,active,greenhouse,,,"Fashion, footwear and accessories",2,2,ID,"Fash
 Textron Aviation,yes,active,web search,2026-11-18,https://txtav.com/en/careers,Aircraft interiors,2,0,ID; GD,Transportation,Summer 2027,,,0,2026-10-23,Textron Aviation
 URBN,yes,active,web search,2026-11-19,https://homeoffice-na-urbn.icims.com/,Furniture and home goods,2,0,ID,"Furniture, lighting and interiors",Summer 2027,,,0,2026-10-22,Urban Outfitters Home; URBN
 Weave Robotics,yes,active,web search,,https://www.weaverobotics.com/,Consumer electronics,2,2,ID,Consumer electronics,Spring 2027,2026-11,,0,2026-11-20,Weave Robotics
-Wilson,no,,,,,,2,2,ID; GD,"Toys, sports and outdoor",Summer 2027,2026-11,,0,2026-11-19,Wilson; Wilson (EvoShield)
+Wilson,yes,active,web search,2026-11-23,https://careers-wilson.icims.com/jobs/search?ss=1,In-house ID + GD,2,2,ID; GD,"Toys, sports and outdoor",Summer 2027,2026-11,,0,2026-11-19,Wilson; Wilson (EvoShield)
 Zoox,yes,active,lever,,,Transportation,2,2,ID; UX,Transportation,Summer 2027,2026-11,,0,2026-11-20,Zoox
 A2 Product Development,yes,active,web search,,,Design studios and agencies,1,1,ID,Design studios and agencies,Full-time,,,0,2026-10-23,A2 Product Development
 Abercrombie & Fitch Co.,yes,active,workday,,,"Fashion, footwear and accessories",1,1,GD,"Fashion, footwear and accessories",Full-time,2026-10,,0,2026-10-28,Abercrombie & Fitch Co.
@@ -190,7 +190,7 @@ Jack Morton Worldwide,yes,active,web search,,,Design studios and agencies,1,0,GD
 JAK Creative Design,yes,active,web search,,,Design studios and agencies,1,0,GD,Design studios and agencies,Full-time,,,0,2026-10-23,JAK Creative Design
 Jazwares,yes,active,web search,,,"Toys, sports and outdoor",1,0,ID,"Toys, sports and outdoor",Full-time,2026-10,11,1,2026-10-29,Jazwares
 JetZero,yes,active,web search,,,Transportation,1,0,ID,Transportation,Summer 2027,2026-10,20,1,2026-10-27,JetZero
-Kaleidoscope,no,,,,,,1,0,GD,Design studios and agencies,,2026-11,5,1,2026-11-04,Kaleidoscope
+Kaleidoscope,yes,active,web search,,,Design studios and agencies,1,0,GD,Design studios and agencies,,2026-11,5,1,2026-11-04,Kaleidoscope
 KEEN Footwear,yes,active,greenhouse,,,"Fashion, footwear and accessories",1,1,ID,"Fashion, footwear and accessories",Summer 2027,2026-11,,0,2026-11-09,KEEN Footwear
 KeyBank,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,Summer 2027,,,0,2026-10-23,KeyBank
 Kia (Hyundai America Technical Center),yes,active,web search,,https://careers-americas.hyundai.com/,Transportation,1,1,ID,Transportation,Full-time,2026-11,,0,2026-11-17,Kia (Hyundai America Technical Center)
@@ -301,7 +301,7 @@ The Toro Company (Ditch Witch),yes,active,workday,,,"Medical, industrial and bui
 TikTok,yes,active,web search,,,Software and digital,1,0,GD,Software and digital,,,,0,2026-10-23,TikTok
 Tillamook County Creamery Association,yes,active,web search,,,Retail and consumer brands,1,0,GD,Retail and consumer brands,,2026-10,,0,2026-10-28,Tillamook County Creamery Association
 Toshiba Global Commerce Solutions,yes,active,greenhouse,,,"Medical, industrial and building products",1,0,ID,"Medical, industrial and building products",Spring 2027,2026-11,15,1,2026-11-05,Toshiba Global Commerce Solutions
-Trek,no,,,,,,1,0,ID,Transportation,Summer 2027,2026-10,,0,2026-10-28,Trek
+Trek,yes,active,workday,2026-11-30,https://www.trekbikes.com/us/en_US/careers/,Bicycles,1,0,ID,Transportation,Summer 2027,2026-10,,0,2026-10-28,Trek
 Trig,yes,active,web search,,https://www.trig.com/,Design studios and agencies,1,1,ID,Design studios and agencies,,,,0,2026-10-22,Trig
 Trope Publishing Co.,yes,active,web search,,,"Media, entertainment and hospitality",1,1,GD,"Media, entertainment and hospitality",Full-time,2026-11,,0,2026-11-04,Trope Publishing Co.
 Tuniform,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,Full-time,2026-11,16,1,2026-11-04,Tuniform
@@ -452,7 +452,6 @@ Surge Creates,yes,active,web search,2026-11-18,https://surge-creates.com/careers
 Teague,yes,active,greenhouse,2026-11-30,https://teague.com/careers,Design consultancy,0,0,ID; UX,,,,,0,,
 The Bureau of Small Projects,yes,active,web search,2026-11-18,https://www.smallprojectsbureau.com/#careers,Branding studio,0,0,GD,,,,,0,,
 Topstep,yes,active,greenhouse,2026-11-30,https://job-boards.greenhouse.io/topsteptrader,"Fintech: product design, Chicago",0,0,UX,,,,,0,,
-Trek Bicycle,yes,active,workday,2026-11-30,https://www.trekbikes.com/us/en_US/careers/,Bicycles,0,0,ID,,,,,0,,
 TricorBraun,yes,active,workday,2026-11-30,https://www.tricorbraun.com/careers,Packaging,0,0,ID,,,,,0,,
 Ulta Beauty,yes,active,web search,2026-11-18,https://careers.ulta.com/careers,"Retail brand and marketing design, Chicago area",0,0,GD,,,,,0,,
 University of Illinois Press,yes,active,web search,2026-11-19,https://www.press.uillinois.edu/about/employment.html,Book and publication design,0,0,GD,,,,,0,,
@@ -462,7 +461,6 @@ VSA Partners,yes,active,greenhouse,2026-11-30,https://job-boards.greenhouse.io/v
 Wahl,yes,active,web search,2026-11-20,https://wahl.com/careers,Personal care products,0,0,ID,,,,,0,,
 Welch Packaging,yes,active,web search,2026-11-20,https://www.welchpkg.com/careers,Packaging,0,0,ID,,,,,0,,
 Whirlpool,yes,active,web search,2026-11-20,https://www.whirlpoolcareers.com/,In-house ID,0,0,ID,,,,,0,,
-Wilson Sporting Goods,yes,active,web search,2026-11-23,https://careers-wilson.icims.com/jobs/search?ss=1,In-house ID + GD,0,0,ID; GD,,,,,0,,
 Wright Auction House,yes,active,web search,2026-11-19,https://www.ragoarts.com/contact/opportunities,"Auction catalog design, Chicago",0,0,GD,,,,,0,,
 Zebra Technologies,yes,active,careers page,2026-11-30,https://www.builtinchicago.org/company/zebra-technologies/jobs,In-house ID,0,0,ID,,,,,0,,
 Ziba Design,yes,active,careers page,2026-11-30,https://www.ziba.com/careers,Design consultancy,0,0,ID; UX,,,,,0,,
