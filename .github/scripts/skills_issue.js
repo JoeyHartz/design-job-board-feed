@@ -9,7 +9,7 @@ module.exports = async ({ github, context }) => {
   const cfg = board.skillApproval || {};
   const label = cfg.issueLabel || 'skills-to-review';
   const approvers = ((board.approval || {}).approvers || []).map(a => '@' + a).join(' ');
-  const body = fs.readFileSync('reports/skill-approvals.md', 'utf8');
+  let body = fs.readFileSync('reports/skill-approvals.md', 'utf8');
   const listed = b => new Set([...(b || '').matchAll(/^\s*[-*]\s+\[[ xX]\]\s+Reject\s+`([^`]+)`/gm)].map(m => m[1]));
   const notify = b => new Set((((b || '').match(/<!-- notify: ([^>]*?) -->/) || [])[1] || '').split(',').filter(Boolean));
   const now = listed(body);
@@ -26,6 +26,16 @@ module.exports = async ({ github, context }) => {
                                         state: 'closed', state_reason: 'completed' });
     }
     return;
+  }
+  // Keep the boxes a person has ticked but not applied yet, so a refresh in the
+  // middle of a review doesn't wipe them. "Apply my choices" itself always resets.
+  if (issue) {
+    const choice = /^(\s*[-*]\s+)\[[xX]\](\s+(?:Add|Reject)\s+`[^`]+`.*)$/gm;
+    const ticked = new Set([...(issue.body || '').matchAll(choice)].map(m => m[2].trim()));
+    if (ticked.size) {
+      body = body.replace(/^(\s*[-*]\s+)\[ \](\s+(?:Add|Reject)\s+`[^`]+`.*)$/gm,
+        (line, a, b) => ticked.has(b.trim()) ? `${a}[x]${b}` : line);
+    }
   }
   const before = issue ? notify(issue.body) : new Set();
   const added = [...notify(body)].filter(k => !before.has(k));

@@ -704,6 +704,15 @@ class SkillsFieldTests(BoardTest):
         self.assertEqual(probs, [("Warning", "bad-new.json", "newSkills is not a list of names"),
                                  ("Warning", "bad-new.json", "unknown skill id: nope")])
 
+    def test_bad_new_skill_categories_is_a_warning(self):
+        self.posting(id="ok-kind", newSkills=["Grasshopper"], newSkillCategories={"Grasshopper": "Software"},
+                     url="https://e.com/jobs/1", title="A")
+        self.posting(id="bad-kind", newSkills=["Grasshopper"], newSkillCategories=["Software"], url="https://e.com/jobs/2", title="B")
+        b, code = self.build()
+        self.assertEqual((code, len(self.feed())), (0, 2))
+        probs = [(p[0], p[1].split("/")[-1], p[2]) for p in b.problems() if "kill" in p[2]]
+        self.assertEqual(probs, [("Warning", "bad-kind.json", "newSkillCategories is not a set of name and category pairs")])
+
     def test_industry_problems_are_warnings(self):
         self.git("init", "-q")
         self.git("commit", "-q", "--allow-empty", "-m", "base")

@@ -1,6 +1,8 @@
 name: Skill approvals
 
-# Runs when someone ticks boxes in the "Skills to review" issue.
+# Runs when someone ticks "Apply my choices" in the "Skills to review" issue.
+# Ticking the other boxes does nothing on its own, so many skills can be decided
+# in one go and applied together.
 # A skill ticked "Add ... as <category>" is added to config/skills.json; a skill
 # ticked Reject goes into config/skills-ignored.json and is never proposed again.
 # Then it rewrites the skills report and refreshes the issue.
@@ -21,7 +23,10 @@ concurrency:
 
 jobs:
   review:
-    if: github.event_name == 'workflow_dispatch' || contains(github.event.issue.labels.*.name, 'skills-to-review')
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (contains(github.event.issue.labels.*.name, 'skills-to-review') &&
+       contains(github.event.issue.body, '[x] **Apply my choices**'))
     runs-on: ubuntu-latest
     steps:
       - name: Check out
