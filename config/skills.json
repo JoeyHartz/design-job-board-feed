@@ -688,6 +688,14 @@
       "category": "Research and strategy",
       "programs": ["UX"],
       "match": ["service blueprints"]
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": [],
+      "matchCase": ["React"]
     }
   ]
 }
