@@ -51,6 +51,11 @@
       "type": "object",
       "description": "Key details in our own short words (duties, requirements, how to apply). Never pasted posting text. New postings must include `requirements`: the software, skills and experience the posting asks for."
     },
+    "industry": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9\\-]*$",
+      "description": "One id from config/industries.json: the industry the job is in. An unknown id is a build warning, not an error."
+    },
     "skills": {
       "type": "array",
       "uniqueItems": true,

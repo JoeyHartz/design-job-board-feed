@@ -207,6 +207,15 @@ def load_postings(root: Path, board: Board, statuses=COUNTED_STATUSES):
     return out
 
 
+def load_industries(root: Path):
+    """[{id, name}] from config/industries.json, or [] when the file is missing or unreadable."""
+    try:
+        data = json.loads((root / "config" / "industries.json").read_text(encoding="utf-8"))
+        return [{"id": i["id"], "name": i.get("name", i["id"])} for i in data["industries"]]
+    except (OSError, ValueError, KeyError, TypeError):
+        return []
+
+
 def requirements_text(d):
     facts = d.get("facts") if isinstance(d.get("facts"), dict) else {}
     return clean(facts.get("requirements"))
@@ -338,6 +347,8 @@ def build_report(root: Path, today: dt.date):
     matcher = Matcher(taxonomy)
     posts = load_postings(root, board)
     programs = list(board.program_order)
+    industries = load_industries(root)
+    industry_ids = {i["id"] for i in industries}
 
     rows, unknown = [], {}
     for d in posts:
@@ -347,17 +358,20 @@ def build_report(root: Path, today: dt.date):
             unknown[str(d["id"])] = bad
         rows.append({"id": str(d["id"]), "programs": [p for p in programs if p in d["programs"]],
                      "month": month_of(d), "skills": keywords | (tags or set()),
+                     "industry": d.get("industry") if d.get("industry") in industry_ids else None,
                      "hasRequirements": bool(requirements_text(d)),
                      "tagged": tags is not None, "keywords": bool(keywords)})
     months = sorted({r["month"] for r in rows})
     groups = {"overall": rows,
               "byProgram": {p: [r for r in rows if p in r["programs"]] for p in programs},
+              "byIndustry": {i["id"]: [r for r in rows if r["industry"] == i["id"]] for i in industries},
               "byMonth": {m: [r for r in rows if r["month"] == m] for m in months}}
 
     def breakdown(hit):
         return {"overall": stat(sum(1 for r in rows if hit(r)), len(rows)),
                 "byProgram": {p: stat(sum(1 for r in g if hit(r)), len(g)) for p, g in groups["byProgram"].items()},
-                "byMonth": {m: stat(sum(1 for r in g if hit(r)), len(g)) for m, g in groups["byMonth"].items()}}
+                "byMonth": {m: stat(sum(1 for r in g if hit(r)), len(g)) for m, g in groups["byMonth"].items()},
+                "byIndustry": {i: stat(sum(1 for r in g if hit(r)), len(g)) for i, g in groups["byIndustry"].items()}}
 
     def by_program_month(hit):
         return {p: {m: stat(sum(1 for r in g if r["month"] == m and hit(r)), sum(1 for r in g if r["month"] == m))
@@ -381,7 +395,14 @@ def build_report(root: Path, today: dt.date):
         "smallSampleBelow": SMALL_SAMPLE,
         "postings": {"counted": len(rows),
                      "byProgram": {p: len(g) for p, g in groups["byProgram"].items()},
-                     "byMonth": {m: len(g) for m, g in groups["byMonth"].items()}},
+                     "byMonth": {m: len(g) for m, g in groups["byMonth"].items()},
+                     "byIndustry": {i: len(g) for i, g in groups["byIndustry"].items()}},
+        "industries": industries,
+        "withIndustry": stat(sum(1 for r in rows if r["industry"]), len(rows)),
+        # One anonymous row per counted posting, for the dashboard (not written to skills.json).
+        "rows": [{"programs": r["programs"], "month": r["month"], "industry": r["industry"],
+                  "hasRequirements": r["hasRequirements"], "tagged": r["tagged"],
+                  "skills": sorted(r["skills"])} for r in rows],
         "coverage": breakdown(lambda r: r["hasRequirements"]),
         "withAnySkill": breakdown(lambda r: bool(r["skills"])),
         "sources": {"skillTags": breakdown(lambda r: r["tagged"]),
@@ -463,6 +484,22 @@ def to_markdown(report, board: Board):
                      + " | ".join(show(c["byProgram"][p]) for p in programs) + " |")
     lines.append("")
 
+    if report["industries"]:
+        ind = report["withIndustry"]
+        lines += ["## By industry", "",
+                  f"{show(ind, 'postings')} have an industry. The top skills are counts of postings in that "
+                  "industry that ask for the skill; most industries are small samples for now, so compare the "
+                  "counts with the \"With requirements\" column before reading much into them.", "",
+                  "| Industry | Postings | With requirements | Top 5 skills |", "|---|---:|---|---|"]
+        for i in report["industries"]:
+            n = report["postings"]["byIndustry"][i["id"]]
+            top = sorted((s for s in report["skills"] if s["byIndustry"][i["id"]]["count"] > 0),
+                         key=lambda s: (-s["byIndustry"][i["id"]]["count"], s["name"].casefold(), s["id"]))[:5]
+            lines.append(f"| {md(i['name'])} | {n} | {show(cov['byIndustry'][i['id']])} | "
+                         + (", ".join(f"{md(s['name'])} ({s['byIndustry'][i['id']]['count']})" for s in top) or "none yet")
+                         + " |")
+        lines.append("")
+
     lines += ["## Month by month: top 10 skills", "",
               "By the month each posting was first found. With only a few months of data, treat these as "
               "snapshots rather than trends.", "",
@@ -501,17 +538,30 @@ def to_markdown(report, board: Board):
 def to_html(report, board: Board, template: str):
     """The dashboard page: the template with the report's numbers embedded.
 
-    Only counts and names go in. Posting ids and the unmatched-terms list are
-    left out; they are in skills.json and skills.md.
+    It carries one anonymous row per posting (programs, month, industry and skill
+    indexes) so the page can count for any mix of filters. Posting ids, titles,
+    companies and the unmatched-terms list are left out.
     """
-    data = {k: report[k] for k in ("date", "smallSampleBelow", "postings", "coverage", "withAnySkill",
-                                   "sources", "categories", "proposedSkills")}
-    data["proposedSkills"] = [{"name": p["name"], "count": p["count"]} for p in report["proposedSkills"]]
-    data["boardName"] = board.cfg.get("name", "job board")
-    data["programLabels"] = {p: board.programs[p]["label"] for p in report["postings"]["byProgram"]}
-    data["skills"] = [{"id": s["id"], "name": s["name"], "category": s["category"], "overall": s["overall"],
-                       "byProgram": s["byProgram"],
-                       "byMonthByProgram": {"all": s["byMonth"], **s["byProgramMonth"]}} for s in report["skills"]]
+    skill_index = {s["id"]: i for i, s in enumerate(report["skills"])}
+    programs = list(report["postings"]["byProgram"])
+    months = list(report["postings"]["byMonth"])
+    industry_index = {i["id"]: n for n, i in enumerate(report["industries"])}
+    data = {
+        "date": report["date"],
+        "smallSampleBelow": report["smallSampleBelow"],
+        "boardName": board.cfg.get("name", "job board"),
+        "programs": [{"id": p, "label": board.programs[p]["label"]} for p in programs],
+        "months": months,
+        "industries": report["industries"],
+        "categories": [c["name"] for c in report["categories"]],
+        "skills": [{"id": s["id"], "name": s["name"], "category": s["category"]} for s in report["skills"]],
+        "proposedSkills": [{"name": p["name"], "count": p["count"]} for p in report["proposedSkills"]],
+        # One row per posting, with no ids or names: [program bits, month index, industry index or -1,
+        # flags (1 = has requirements, 2 = has skill tags), [skill indexes]]. The page counts from these.
+        "rows": [[sum(1 << programs.index(p) for p in r["programs"]), months.index(r["month"]),
+                  industry_index.get(r["industry"], -1), int(r["hasRequirements"]) + 2 * int(r["tagged"]),
+                  sorted(skill_index[s] for s in r["skills"])] for r in report["rows"]],
+    }
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     # Safe inside a <script> block whatever a skill or program is called.
     blob = blob.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
@@ -537,7 +587,8 @@ def main(argv=None):
         return 0
     out = root / "reports"
     out.mkdir(exist_ok=True)
-    (out / "skills.json").write_text(dump_json(report), encoding="utf-8")
+    # The per-posting rows only feed the dashboard; they would triple the size of skills.json.
+    (out / "skills.json").write_text(dump_json({k: v for k, v in report.items() if k != "rows"}), encoding="utf-8")
     (out / "skills.md").write_text(to_markdown(report, board) + "\n", encoding="utf-8")
     (out / "skills.html").write_text(to_html(report, board, DASHBOARD_TEMPLATE.read_text(encoding="utf-8")),
                                      encoding="utf-8")

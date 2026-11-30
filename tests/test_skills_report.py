@@ -207,6 +207,29 @@ class ReportTests(Repo):
         path.write_text(json.dumps(tax), encoding="utf-8")
         self.assertEqual([p["name"] for p in self.report()["proposedSkills"]], ["Substance Painter"])
 
+    def test_by_industry(self):
+        self.posting("bad-industry", industry="not-an-industry", facts={"requirements": "Rhino."})
+        r = self.report()
+        self.assertEqual(r["postings"]["byIndustry"]["consumer-products"], 1)
+        self.assertEqual(r["postings"]["byIndustry"]["design-studios-agencies"], 1)
+        self.assertEqual(r["postings"]["byIndustry"]["software-digital"], 1)     # open-ux; the pending one isn't counted
+        self.assertEqual(sum(r["postings"]["byIndustry"].values()), 3)
+        self.assertEqual((r["withIndustry"]["count"], r["withIndustry"]["of"]), (3, 5))   # unknown id counts as none
+        rhino = self.skill(r, "rhino")["byIndustry"]
+        self.assertEqual(rhino["consumer-products"], {"count": 1, "of": 1, "share": None, "smallSample": True})
+        self.assertEqual(rhino["software-digital"]["count"], 0)
+        self.assertEqual(r["coverage"]["byIndustry"]["design-studios-agencies"]["count"], 1)
+        text = skills_report.to_markdown(r, Board(self.tmp))
+        self.assertIn("## By industry", text)
+        self.assertIn("| Consumer products | 1 | 1 of 1 (small sample) | ", text)
+        self.assertIn("| Transportation | 0 | 0 of 0 | none yet |", text)
+
+    def test_missing_industry_list_still_reports(self):
+        (self.tmp / "config" / "industries.json").unlink()
+        r = self.report()
+        self.assertEqual((r["industries"], r["postings"]["byIndustry"]), ([], {}))
+        self.assertNotIn("## By industry", skills_report.to_markdown(r, Board(self.tmp)))
+
     def test_no_tags_yet(self):
         r = self.report()
         self.assertEqual(r["sources"]["skillTags"]["overall"]["count"], 0)
@@ -280,21 +303,31 @@ class RunTests(Repo):
         blob = re.search(r'<script id="report-data" type="application/json">(.*?)</script>', page, re.S).group(1)
         return json.loads(blob)
 
-    def test_dashboard_embeds_the_same_numbers(self):
+    def test_dashboard_embeds_one_anonymous_row_per_posting(self):
         page = self.dashboard()
         data = self.embedded(page)
         report = json.loads((self.tmp / "reports" / "skills.json").read_text(encoding="utf-8"))
         self.assertNotIn(skills_report.DATA_PLACEHOLDER, page)
+        self.assertNotIn("rows", report)                           # rows feed the page only
         self.assertEqual(data["date"], "2026-11-29")
-        self.assertEqual(data["postings"], report["postings"])
-        self.assertEqual(data["coverage"], report["coverage"])
-        self.assertEqual(data["programLabels"]["UX"], "UI/UX & Digital Product")
-        rhino = next(s for s in data["skills"] if s["id"] == "rhino")
-        full = next(s for s in report["skills"] if s["id"] == "rhino")
-        self.assertEqual(rhino["overall"], full["overall"])
-        self.assertEqual(rhino["byMonthByProgram"]["all"], full["byMonth"])
-        self.assertEqual(rhino["byMonthByProgram"]["ID"]["2026-10"], {"count": 1, "of": 1, "share": None, "smallSample": True})
-        self.assertEqual(rhino["byMonthByProgram"]["GD"]["2026-10"]["of"], 0)
+        self.assertEqual([p["id"] for p in data["programs"]], ["ID", "GD", "UX"])
+        self.assertEqual(data["programs"][2]["label"], "UI/UX & Digital Product")
+        self.assertEqual(data["months"], ["2026-10", "2026-11"])
+        self.assertEqual(len(data["rows"]), report["postings"]["counted"])
+        names = [s["id"] for s in data["skills"]]
+        inds = [i["id"] for i in data["industries"]]
+        # recount from the rows and compare with the report's own numbers
+        for sid in ("rhino", "figma", "illustrator"):
+            full = next(s for s in report["skills"] if s["id"] == sid)
+            hits = [r for r in data["rows"] if names.index(sid) in r[4]]
+            self.assertEqual(len(hits), full["overall"]["count"], sid)
+            for bit, prog in enumerate(("ID", "GD", "UX")):
+                self.assertEqual(sum(1 for r in hits if r[0] >> bit & 1), full["byProgram"][prog]["count"], (sid, prog))
+            for ind, st in full["byIndustry"].items():
+                self.assertEqual(sum(1 for r in hits if r[2] == inds.index(ind)), st["count"], (sid, ind))
+        self.assertEqual(sum(1 for r in data["rows"] if r[3] & 1), report["coverage"]["overall"]["count"])
+        self.assertEqual(sum(1 for r in data["rows"] if r[2] == -1), 1)            # open-bare has no industry
+        self.assertEqual(sorted(len(r) for r in data["rows"]), [5, 5, 5, 5])
 
     def test_dashboard_is_one_offline_file_without_posting_ids(self):
         page = self.dashboard()

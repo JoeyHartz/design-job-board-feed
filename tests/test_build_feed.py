@@ -690,6 +690,34 @@ class SkillsFieldTests(BoardTest):
         self.assertEqual(probs, [("Warning", "bad-new.json", "newSkills is not a list of names"),
                                  ("Warning", "bad-new.json", "unknown skill id: nope")])
 
+    def test_industry_problems_are_warnings(self):
+        self.git("init", "-q")
+        self.git("commit", "-q", "--allow-empty", "-m", "base")
+        self.posting(id="good", url="https://e.com/jobs/1", title="A", industry="transportation")
+        self.posting(id="unknown", url="https://e.com/jobs/2", title="B", industry="space-travel")
+        self.posting(id="wrong-type", url="https://e.com/jobs/3", title="C", industry=["transportation"])
+        d = sample_posting(id="none", url="https://e.com/jobs/4", title="D")
+        del d["industry"]
+        self.put("postings/industrial-design/none.json", d)
+        b, code = self.build()
+        self.assertEqual((code, len(self.feed())), (0, 4))
+        probs = {p[1].split("/")[-1]: (p[0], p[2]) for p in b.problems() if "industry" in p[2]}
+        self.assertEqual(probs, {"unknown.json": ("Warning", "unknown industry: space-travel"),
+                                 "wrong-type.json": ("Warning", 'unknown industry: ["transportation"]'),
+                                 "none.json": ("Warning", "no industry")})
+        (self.tmp / "config" / "industries.json").unlink()        # no list: nothing is checked, nothing breaks
+        b, code = self.build()
+        self.assertEqual(code, 0)
+        self.assertEqual([p for p in b.problems() if "unknown industry" in p[2]], [])
+
+    def test_real_postings_sample_and_config_agree_on_industries(self):
+        ids = {i["id"] for i in json.loads((REPO / "config" / "industries.json").read_text(encoding="utf-8"))["industries"]}
+        self.assertIn("other", ids)
+        self.assertIn(sample_posting()["industry"], ids)
+        schema = json.loads((REPO / "schema" / "posting.schema.json").read_text(encoding="utf-8"))
+        import re
+        self.assertTrue(all(re.match(schema["properties"]["industry"]["pattern"], i) for i in ids))
+
     def test_schema_describes_skills(self):
         schema = json.loads((REPO / "schema" / "posting.schema.json").read_text(encoding="utf-8"))
         field = schema["properties"]["skills"]
@@ -704,7 +732,7 @@ class SkillsFieldTests(BoardTest):
 class ListIndexTests(unittest.TestCase):
     def test_fill_in_names_what_a_posting_lacks(self):
         import list_index
-        self.assertEqual(list_index.fill_in({"facts": {}}), ["requirements", "skills"])
-        self.assertEqual(list_index.fill_in({"facts": {"requirements": " "}, "skills": []}), ["requirements"])
-        self.assertEqual(list_index.fill_in({"facts": {"requirements": "Rhino."}}), ["skills"])
+        self.assertEqual(list_index.fill_in({"facts": {}}), ["requirements", "skills", "industry"])
+        self.assertEqual(list_index.fill_in({"facts": {"requirements": " "}, "skills": [], "industry": "other"}), ["requirements"])
+        self.assertEqual(list_index.fill_in({"facts": {"requirements": "Rhino."}, "industry": "other"}), ["skills"])
         self.assertEqual(list_index.fill_in(sample_posting()), [])
