@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "leadventure",
+  "company": "LeadVenture",
+  "programs": [
+    "UX"
+  ],
+  "status": "active",
+  "method": "search",
+  "sourceUrl": "",
+  "careersUrl": "",
+  "segment": "Software and digital",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; checked by web search"
+    }
+  ]
+}

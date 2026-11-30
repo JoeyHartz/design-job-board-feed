@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "arcteryx",
+  "company": "Arc'teryx",
+  "programs": [
+    "ID"
+  ],
+  "status": "active",
+  "method": "lever",
+  "sourceUrl": "https://api.lever.co/v0/postings/arcteryx.com?mode=json",
+  "careersUrl": "",
+  "segment": "Fashion, footwear and accessories",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; its lever job list reads directly"
+    }
+  ]
+}

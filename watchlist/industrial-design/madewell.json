@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "madewell",
+  "company": "Madewell",
+  "programs": [
+    "ID"
+  ],
+  "status": "active",
+  "method": "workday",
+  "sourceUrl": "https://jcrew.wd1.myworkdayjobs.com/MadewellCareers",
+  "careersUrl": "",
+  "segment": "Fashion, footwear and accessories",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; its workday job list reads directly"
+    }
+  ]
+}

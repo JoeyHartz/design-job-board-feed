@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "meijer",
+  "company": "Meijer",
+  "programs": [
+    "ID",
+    "GD",
+    "UX"
+  ],
+  "status": "active",
+  "method": "search",
+  "sourceUrl": "",
+  "careersUrl": "https://jobs.meijer.com/",
+  "segment": "Retail and consumer brands",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 2 postings already on the board, found through a job board or search; checked by web search"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "e-l-f-beauty",
+  "company": "e.l.f. Beauty",
+  "programs": [
+    "ID",
+    "GD"
+  ],
+  "status": "active",
+  "method": "lever",
+  "sourceUrl": "https://api.lever.co/v0/postings/elfbeauty?mode=json",
+  "careersUrl": "",
+  "segment": "Retail and consumer brands",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; its lever job list reads directly"
+    }
+  ]
+}

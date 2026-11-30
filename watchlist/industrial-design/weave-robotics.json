@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "weave-robotics",
+  "company": "Weave Robotics",
+  "programs": [
+    "ID"
+  ],
+  "status": "active",
+  "method": "search",
+  "sourceUrl": "",
+  "careersUrl": "https://www.weaverobotics.com/",
+  "segment": "Consumer electronics",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 2 postings already on the board, found through a job board or search; checked by web search"
+    }
+  ]
+}

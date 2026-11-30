@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "daimler-truck-north-america",
+  "company": "Daimler Truck North America",
+  "programs": [
+    "ID",
+    "UX"
+  ],
+  "status": "active",
+  "method": "workday",
+  "sourceUrl": "https://dtna.wd5.myworkdayjobs.com/DTNA_external",
+  "careersUrl": "",
+  "segment": "Transportation",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 3 postings already on the board, found through a job board or search; its workday job list reads directly"
+    }
+  ]
+}

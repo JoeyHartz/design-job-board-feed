@@ -1,13 +1,13 @@
 employer,on_watchlist,watchlist_status,checked_by,last_checked,careers_url,segment,jobs_total,jobs_open,programs,industries,cycles,months_posted,typical_days_up,closed_jobs_measured,last_new_job,company_names
 Disney,yes,active,web search,2026-11-27,https://www.disneycareers.com/en/,Consumer products and live entertainment,16,4,ID; GD; UX,"Consumer products; Fashion, footwear and accessories; Media, entertainment and hospitality; Toys, sports and outdoor",Winter 2027; Spring 2027; Summer 2027,2026-10; 2026-11,12,2,2026-11-27,Disney; Disney (FX Networks); Disney (Walt Disney World Resort); Disney Consumer Products; Disney Experiences; Disney Live Entertainment; Walt Disney Animation Studios; Walt Disney Imagineering
-SharkNinja,no,,,,,,8,6,ID; UX,Consumer products,Spring 2027; Summer 2027,2026-11,,0,2026-11-29,SharkNinja
+SharkNinja,yes,active,greenhouse,,,Consumer products,8,6,ID; UX,Consumer products,Spring 2027; Summer 2027,2026-11,,0,2026-11-29,SharkNinja
 Crown Equipment,yes,active,web search,2026-11-26,https://www.crown.com/en-us/careers,Material-handling equipment,7,6,ID; GD; UX,"Medical, industrial and building products",Spring 2027; Summer 2027,2026-11,,0,2026-11-27,Crown Equipment
 General Motors,yes,active,workday,2026-11-30,https://search-careers.gm.com/,Automotive,6,4,ID; GD,Transportation,Summer 2027,2026-11,6,1,2026-11-03,General Motors
 Milwaukee Tool,yes,active,web search,2026-11-25,,Tools,6,6,ID,"Medical, industrial and building products",Summer 2027; Fall 2027; Full-time,2026-11,,0,2026-11-12,Milwaukee Tool
 TEAMS Design,yes,active,careers page,2026-11-30,https://www.teamsdesign.com/careers,ID consultancy,6,6,ID; GD; UX,Design studios and agencies,Spring 2027,2026-11,,0,2026-11-13,TEAMS Design
 Tesla,yes,active,web search,2026-11-18,https://www.tesla.com/careers,Vehicle and product design,6,6,ID; GD,Transportation,Spring 2027,2026-11,,0,2026-11-18,Tesla
 Under Armour,yes,active,careers page,2026-11-30,https://careers.underarmour.com/go/Corporate/8749200/,Footwear and apparel,6,6,ID,"Fashion, footwear and accessories",Summer 2027; Full-time,2026-11,,0,2026-11-16,Under Armour
-David Yurman,no,,,,,,5,3,ID,"Fashion, footwear and accessories",Summer 2027,2026-11,19,1,2026-11-10,David Yurman
+David Yurman,yes,active,workday,,,"Fashion, footwear and accessories",5,3,ID,"Fashion, footwear and accessories",Summer 2027,2026-11,19,1,2026-11-10,David Yurman
 Menasha,yes,active,workday,2026-11-30,https://www.menasha.com/careers/,Structural packaging and displays,5,4,ID; GD,"Packaging, print and signage",Spring 2027; Summer 2027,2026-10; 2026-11,22,1,2026-11-19,Menasha
 Polaris,yes,active,workday,2026-11-30,https://www.polaris.com/en-us/careers/,Powersports vehicles,5,5,ID; GD; UX,Transportation,,2026-11,,0,2026-11-10,Polaris; Polaris Inc.
 PUMA,yes,active,web search,2026-11-17,https://about.puma.com/en/careers,Footwear and apparel,5,4,ID; GD,"Fashion, footwear and accessories",Spring 2027; Full-time,2026-11,,0,2026-11-11,PUMA
@@ -20,9 +20,9 @@ Stanley Black & Decker,yes,active,workday,2026-11-30,https://sbdinc.wd1.myworkda
 Williams-Sonoma,yes,active,web search,2026-11-17,https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1,Lighting and home goods,4,1,ID,"Consumer products; Furniture, lighting and interiors",Summer 2027; Full-time,2026-11,,0,2026-11-17,"Rejuvenation; West Elm (Williams-Sonoma, Inc.); Williams-Sonoma"
 3M,yes,active,workday,2026-11-30,https://www.3m.com/3M/en_US/careers-us/,Manufacturing,3,3,ID; GD; UX,"Medical, industrial and building products",Summer 2027,2026-11,,0,2026-11-09,3M
 Brunswick,yes,active,workday,2026-11-30,https://www.brunswick.com/careers,Marine and recreation,3,2,ID; UX,Transportation,Summer 2027,2026-11,,0,2026-11-09,Brunswick Boat Group; Mercury Marine
-Centric Brands,no,,,,,,3,1,ID; GD,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-11,Centric Brands
+Centric Brands,yes,active,web search,,https://careers-centricbrands.icims.com/,"Fashion, footwear and accessories",3,1,ID; GD,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-11,Centric Brands
 Chanel,yes,active,workday,2026-11-30,https://www.chanel.com/us/careers/,Fashion and jewelry design,3,3,ID; UX,"Fashion, footwear and accessories",Spring 2027,2026-11,,0,2026-11-13,Chanel
-Daimler Truck North America,no,,,,,,3,0,ID; UX,Transportation,Summer 2027,2026-10; 2026-11,2,1,2026-11-10,Daimler Truck North America
+Daimler Truck North America,yes,active,workday,,,Transportation,3,0,ID; UX,Transportation,Summer 2027,2026-10; 2026-11,2,1,2026-11-10,Daimler Truck North America
 Dimensional Innovations,yes,active,web search,2026-11-27,https://dimin.com/careers,Experiential and environmental design,3,3,ID; GD; UX,Design studios and agencies,Summer 2027,2026-11,,0,2026-11-12,Dimensional Innovations
 Fiskars,yes,active,workday,2026-11-30,https://fiskarsgroup.com/careers/,Consumer tools and housewares,3,0,ID; GD,Consumer products,Summer 2027; Full-time,2026-10; 2026-11,8,2,2026-11-17,Fiskars; Fiskars Group; Fiskars Group (Vita Brands)
 Formlabs,yes,active,greenhouse,2026-11-30,https://careers.formlabs.com/,3D printers and materials,3,3,ID,"Medical, industrial and building products",Spring 2027; Full-time,2026-11,,0,2026-11-10,Formlabs
@@ -32,295 +32,295 @@ Italdesign,yes,active,web search,2026-11-29,https://www.italdesign.it/en/work-wi
 Shure,yes,active,web search,2026-11-25,https://careersus-shure.icims.com/jobs/search?ss=1,In-house ID,3,3,ID; UX,Consumer electronics,Summer 2027,2026-11,,0,2026-11-04,Shure
 Steelcase,yes,active,smartrecruiters,2026-11-30,https://careers.smartrecruiters.com/SteelcaseInc/americas-career-page,Furniture,3,0,ID,"Furniture, lighting and interiors",Spring 2027; Summer 2027,2026-11,20,1,2026-11-10,Steelcase
 Stryker,yes,active,workday,2026-11-30,https://careers.stryker.com/,Medical devices,3,2,ID; UX,"Medical, industrial and building products",Summer 2027,2026-11,,0,2026-11-10,Stryker
-Target,no,,,,,,3,3,ID; GD; UX,"Consumer products; Furniture, lighting and interiors; Retail and consumer brands",Summer 2027; Full-time,2026-10; 2026-11,,0,2026-11-19,Target
+Target,yes,active,workday,,,Consumer products,3,3,ID; GD; UX,"Consumer products; Furniture, lighting and interiors; Retail and consumer brands",Summer 2027; Full-time,2026-10; 2026-11,,0,2026-11-19,Target
 Uline,yes,active,web search,2026-11-18,https://www.uline.jobs/,Catalog and digital design,3,2,GD; UX,"Packaging, print and signage; Software and digital",Summer 2027,2026-11,,0,2026-11-18,Uline
-Above,no,,,,,,2,1,ID,Design studios and agencies,,2026-11,,0,2026-11-29,Above
-Airbus,no,,,,,,2,0,ID,Transportation,Spring 2027,2026-10; 2026-11,16,2,2026-11-10,Airbus
+Above,yes,active,web search,,https://above.teamtailor.com/,Design studios and agencies,2,1,ID,Design studios and agencies,,2026-11,,0,2026-11-29,Above
+Airbus,yes,active,workday,,,Transportation,2,0,ID,Transportation,Spring 2027,2026-10; 2026-11,16,2,2026-11-10,Airbus
 Allegion,yes,active,workday,2026-11-30,https://www.allegion.com/corp/en/careers.html,Locks and security hardware,2,1,ID; UX,"Medical, industrial and building products",Spring 2027; Summer 2027,2026-11,,0,2026-11-10,Allegion
-Amazon,no,,,,,,2,1,GD; UX,Retail and consumer brands; Software and digital,Summer 2027,2026-11,,0,2026-11-05,Amazon
+Amazon,yes,active,web search,,,Retail and consumer brands,2,1,GD; UX,Retail and consumer brands; Software and digital,Summer 2027,2026-11,,0,2026-11-05,Amazon
 Andersen,yes,active,web search,2026-11-24,https://andersen.avature.net/careers,Windows and doors,2,2,ID; GD,"Medical, industrial and building products",Summer 2027,2026-11,,0,2026-11-10,Andersen
-Arteriors Home,no,,,,,,2,1,ID,"Furniture, lighting and interiors",Full-time,2026-11,,0,2026-11-11,Arteriors Home
-Athena Global Advisors,no,,,,,,2,1,GD,Design studios and agencies,Summer 2027,2026-11,4,1,2026-11-05,Athena Global Advisors
+Arteriors Home,yes,active,web search,,https://careers-arteriorshome.icims.com/,"Furniture, lighting and interiors",2,1,ID,"Furniture, lighting and interiors",Full-time,2026-11,,0,2026-11-11,Arteriors Home
+Athena Global Advisors,yes,active,web search,,https://ats.rippling.com/athena-careers,Design studios and agencies,2,1,GD,Design studios and agencies,Summer 2027,2026-11,4,1,2026-11-05,Athena Global Advisors
 Bass Pro Shops,yes,active,workday,2026-11-30,https://careers.basspro.com/,Outdoor retail,2,0,ID,Transportation,Full-time,2026-11,4,1,2026-11-05,Bass Pro Shops; Bass Pro Shops (White River Marine Group)
 BAT,yes,active,web search,2026-11-24,https://careers.bat.com/,Consumer products,2,1,ID,Retail and consumer brands,Fall 2027,2026-11,,0,2026-11-24,BAT
 Bosch,yes,active,smartrecruiters,2026-11-30,https://www.bosch.us/careers/,,2,2,ID,"Medical, industrial and building products",Spring 2027,2026-11,,0,2026-11-12,Bosch Home Comfort; Robert Bosch Power Tools GmbH
-BSH Home Appliances Group,no,,,,,,2,2,ID; UX,Consumer products,Spring 2027,2026-11,,0,2026-11-29,BSH Home Appliances Group
+BSH Home Appliances Group,yes,active,web search,,https://jobs.bsh-group.de/,Consumer products,2,2,ID; UX,Consumer products,Spring 2027,2026-11,,0,2026-11-29,BSH Home Appliances Group
 Chaumet,yes,active,web search,2026-11-26,https://www.chaumet.com/en-us/pages/recruitment,Fine jewelry,2,1,ID,"Fashion, footwear and accessories",Spring 2027,2026-11,,0,2026-11-11,Chaumet
-Databricks,no,,,,,,2,2,UX,Software and digital,Summer 2027; Full-time,2026-10,,0,2026-10-27,Databricks
+Databricks,yes,active,web search,,https://www.databricks.com/,Software and digital,2,2,UX,Software and digital,Summer 2027; Full-time,2026-10,,0,2026-10-27,Databricks
 DICK'S Sporting Goods,yes,active,workday,2026-11-30,https://www.dickssportinggoods.jobs/,Sporting goods,2,1,GD; UX,"Fashion, footwear and accessories; Retail and consumer brands",Summer 2027; Full-time,2026-10,,0,2026-10-29,DICK'S Sporting Goods
 Field Museum,yes,active,careers page,2026-11-30,https://www.builtinchicago.org/company/field-museum-of-natural-history/jobs,Museum: exhibitions,2,1,GD,"Media, entertainment and hospitality",,2026-11,,0,2026-11-19,Field Museum
-Figma,no,,,,,,2,1,UX,Software and digital,Summer 2027; Full-time,2026-11,,0,2026-11-05,Figma
-FOCO,no,,,,,,2,1,ID,"Fashion, footwear and accessories; Toys, sports and outdoor",Full-time,2026-11,4,1,2026-11-05,FOCO
-FOX Corporation,no,,,,,,2,1,GD,"Media, entertainment and hospitality",Spring 2027; Summer 2027,2026-10,27,1,2026-10-27,FOX Corporation
-Gemini,no,,,,,,2,1,GD; UX,Software and digital,Spring 2027,,,0,2026-10-23,Gemini
+Figma,yes,active,greenhouse,,,Software and digital,2,1,UX,Software and digital,Summer 2027; Full-time,2026-11,,0,2026-11-05,Figma
+FOCO,yes,active,web search,,,"Fashion, footwear and accessories",2,1,ID,"Fashion, footwear and accessories; Toys, sports and outdoor",Full-time,2026-11,4,1,2026-11-05,FOCO
+FOX Corporation,yes,active,web search,,,"Media, entertainment and hospitality",2,1,GD,"Media, entertainment and hospitality",Spring 2027; Summer 2027,2026-10,27,1,2026-10-27,FOX Corporation
+Gemini,yes,active,greenhouse,,,Software and digital,2,1,GD; UX,Software and digital,Spring 2027,,,0,2026-10-23,Gemini
 HARMAN,yes,active,web search,2026-11-29,https://jobs.harman.com/,Audio products,2,2,ID,Consumer electronics,,,,0,2026-10-22,HARMAN
 Henkel,yes,active,web search,2026-11-29,https://www.henkel.com/careers,Consumer brands,2,2,ID,Consumer products,Spring 2027; Summer 2027,,,0,2026-10-22,Henkel
 JLL,yes,active,workday,2026-11-30,https://www.jll.com/en-us/careers,"Real estate marketing design, Chicago",2,1,GD,"Corporate and institutions; Packaging, print and signage",Summer 2027; Full-time,2026-11,,0,2026-11-19,JLL
 Key Tech,yes,active,careers page,2026-11-30,https://www.keytechinc.com/careers/,Product development consultancy,2,1,ID,Design studios and agencies,Spring 2027; Full-time,2026-11,,0,2026-11-11,Key Tech
 Kohl's,yes,active,workday,2026-11-30,https://careers.kohls.com/,Retail: product and marketing design,2,1,ID; GD,Consumer products; Retail and consumer brands,Summer 2027,,,0,2026-10-23,Kohl's
-Lasko Products,no,,,,,,2,1,ID,Consumer products,Full-time,2026-11,,0,2026-11-10,Lasko Products
+Lasko Products,yes,active,greenhouse,,,Consumer products,2,1,ID,Consumer products,Full-time,2026-11,,0,2026-11-10,Lasko Products
 LEGO,yes,active,workday,2026-11-30,https://www.lego.com/en-us/careers,Toys,2,0,ID,"Toys, sports and outdoor",Spring 2027,,,0,2026-10-22,LEGO
 Longchamp,yes,active,workday,2026-11-30,https://www.longchamp.com/us/en/maison-longchamp/careers/recruitment.html,Leather goods,2,1,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-16,Longchamp
-Meijer,no,,,,,,2,0,ID; GD; UX,Retail and consumer brands,Summer 2027,2026-10,12,1,2026-10-28,Meijer
-Munchkin,no,,,,,,2,1,ID,"Toys, sports and outdoor",Full-time,2026-11,15,1,2026-11-05,Munchkin
-Naked Wolfe,no,,,,,,2,2,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-11,Naked Wolfe
+Meijer,yes,active,web search,,https://jobs.meijer.com/,Retail and consumer brands,2,0,ID; GD; UX,Retail and consumer brands,Summer 2027,2026-10,12,1,2026-10-28,Meijer
+Munchkin,yes,active,web search,,,"Toys, sports and outdoor",2,1,ID,"Toys, sports and outdoor",Full-time,2026-11,15,1,2026-11-05,Munchkin
+Naked Wolfe,yes,active,web search,,https://apply.workable.com/naked-wolfe,"Fashion, footwear and accessories",2,2,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-11,Naked Wolfe
 New Balance,yes,active,workday,2026-11-30,https://jobs.newbalance.com/,Footwear and apparel,2,1,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-10,New Balance
 Newell Brands,yes,active,web search,2026-11-17,https://careers.newellbrands.com/index,Consumer products,2,2,ID; GD,Consumer products,Summer 2027,2026-11,,0,2026-11-17,Newell Brands
-Nex,no,,,,,,2,2,GD,"Media, entertainment and hospitality",Summer 2027,2026-11,,0,2026-11-19,Nex
+Nex,yes,active,greenhouse,,,"Media, entertainment and hospitality",2,2,GD,"Media, entertainment and hospitality",Summer 2027,2026-11,,0,2026-11-19,Nex
 Ogilvy,yes,active,greenhouse,2026-11-30,https://www.ogilvy.com/careers,"Ad agency, Chicago",2,2,GD,Design studios and agencies,Summer 2027,2026-11,,0,2026-11-23,Ogilvy
 Philips,yes,active,workday,2026-11-30,https://www.careers.philips.com,Medical,2,1,ID,"Consumer products; Medical, industrial and building products",Summer 2027,2026-11,17,1,2026-11-09,Philips
-Procter & Gamble,no,,,,,,2,2,ID; GD,Retail and consumer brands,Spring 2027; Summer 2027,2026-11,,0,2026-11-23,Procter & Gamble
-Rawlings Sporting Goods,no,,,,,,2,2,ID,"Toys, sports and outdoor",Spring 2027; Summer 2027,2026-10,,0,2026-10-26,Rawlings Sporting Goods
+Procter & Gamble,yes,active,workday,,,Retail and consumer brands,2,2,ID; GD,Retail and consumer brands,Spring 2027; Summer 2027,2026-11,,0,2026-11-23,Procter & Gamble
+Rawlings Sporting Goods,yes,active,web search,,,"Toys, sports and outdoor",2,2,ID,"Toys, sports and outdoor",Spring 2027; Summer 2027,2026-10,,0,2026-10-26,Rawlings Sporting Goods
 Rogue Fitness,yes,active,workday,2026-11-30,https://www.roguefitness.com/about-us/join-our-team,Fitness equipment,2,1,ID; GD,"Toys, sports and outdoor",Summer 2027; Full-time,2026-11,,0,2026-11-10,Rogue Fitness
 Sonos,yes,active,workday,2026-11-30,https://sonos.wd1.myworkdayjobs.com/Sonos,Consumer electronics,2,1,GD; UX,Consumer electronics,Summer 2027,2026-11,17,1,2026-11-09,Sonos
-Steve Madden,no,,,,,,2,1,ID,"Fashion, footwear and accessories",Full-time,2026-10; 2026-11,,0,2026-11-16,Steve Madden
+Steve Madden,yes,active,web search,,https://myjobs.adp.com/,"Fashion, footwear and accessories",2,1,ID,"Fashion, footwear and accessories",Full-time,2026-10; 2026-11,,0,2026-11-16,Steve Madden
 STIHL,yes,active,web search,2026-11-18,https://jobs.stihl.com/,Power tools and outdoor equipment,2,2,ID,"Medical, industrial and building products",Spring 2027,,,0,2026-10-22,STIHL
-Tecovas,no,,,,,,2,2,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-11,Tecovas
+Tecovas,yes,active,greenhouse,,,"Fashion, footwear and accessories",2,2,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-11,Tecovas
 Textron Aviation,yes,active,web search,2026-11-18,https://txtav.com/en/careers,Aircraft interiors,2,0,ID; GD,Transportation,Summer 2027,,,0,2026-10-23,Textron Aviation
 URBN,yes,active,web search,2026-11-19,https://homeoffice-na-urbn.icims.com/,Furniture and home goods,2,0,ID,"Furniture, lighting and interiors",Summer 2027,,,0,2026-10-22,Urban Outfitters Home; URBN
-Weave Robotics,no,,,,,,2,2,ID,Consumer electronics,Spring 2027,2026-11,,0,2026-11-20,Weave Robotics
+Weave Robotics,yes,active,web search,,https://www.weaverobotics.com/,Consumer electronics,2,2,ID,Consumer electronics,Spring 2027,2026-11,,0,2026-11-20,Weave Robotics
 Wilson,no,,,,,,2,2,ID; GD,"Toys, sports and outdoor",Summer 2027,2026-11,,0,2026-11-19,Wilson; Wilson (EvoShield)
-Zoox,no,,,,,,2,2,ID; UX,Transportation,Summer 2027,2026-11,,0,2026-11-20,Zoox
-A2 Product Development,no,,,,,,1,1,ID,Design studios and agencies,Full-time,,,0,2026-10-23,A2 Product Development
-Abercrombie & Fitch Co.,no,,,,,,1,1,GD,"Fashion, footwear and accessories",Full-time,2026-10,,0,2026-10-28,Abercrombie & Fitch Co.
-Accuknox,no,,,,,,1,1,UX,Software and digital,Full-time,2026-11,,0,2026-11-02,Accuknox
+Zoox,yes,active,lever,,,Transportation,2,2,ID; UX,Transportation,Summer 2027,2026-11,,0,2026-11-20,Zoox
+A2 Product Development,yes,active,web search,,,Design studios and agencies,1,1,ID,Design studios and agencies,Full-time,,,0,2026-10-23,A2 Product Development
+Abercrombie & Fitch Co.,yes,active,workday,,,"Fashion, footwear and accessories",1,1,GD,"Fashion, footwear and accessories",Full-time,2026-10,,0,2026-10-28,Abercrombie & Fitch Co.
+Accuknox,yes,active,web search,,,Software and digital,1,1,UX,Software and digital,Full-time,2026-11,,0,2026-11-02,Accuknox
 adidas,yes,active,web search,2026-11-19,https://careers.adidas-group.com/,Footwear and apparel,1,0,ID,"Fashion, footwear and accessories",Spring 2027,,,0,2026-10-22,adidas
 Adobe,yes,active,workday,2026-11-30,https://careers.adobe.com/,Software,1,1,GD,Software and digital,Summer 2027,2026-11,,0,2026-11-09,Adobe
-AFL,no,,,,,,1,0,GD,"Medical, industrial and building products",Spring 2027,,,0,2026-10-23,AFL
-Allied Solutions,no,,,,,,1,0,UX,Corporate and institutions,,,,0,2026-10-23,Allied Solutions
-Alpinestars,no,,,,,,1,1,GD,"Fashion, footwear and accessories",Full-time,,,0,2026-10-23,Alpinestars
-ALSKAR DESIGN,no,,,,,,1,1,ID,Design studios and agencies,,,,0,2026-10-22,ALSKAR DESIGN
-American Electric Power,no,,,,,,1,0,UX,Corporate and institutions,,,,0,2026-10-23,American Electric Power
+AFL,yes,active,web search,,,"Medical, industrial and building products",1,0,GD,"Medical, industrial and building products",Spring 2027,,,0,2026-10-23,AFL
+Allied Solutions,yes,active,web search,,,Corporate and institutions,1,0,UX,Corporate and institutions,,,,0,2026-10-23,Allied Solutions
+Alpinestars,yes,active,lever,,,"Fashion, footwear and accessories",1,1,GD,"Fashion, footwear and accessories",Full-time,,,0,2026-10-23,Alpinestars
+ALSKAR DESIGN,yes,active,web search,,https://www.alskar.com/,Design studios and agencies,1,1,ID,Design studios and agencies,,,,0,2026-10-22,ALSKAR DESIGN
+American Electric Power,yes,active,web search,,,Corporate and institutions,1,0,UX,Corporate and institutions,,,,0,2026-10-23,American Electric Power
 American Honda,yes,active,web search,2026-11-24,https://careers.honda.com/us/en,Automotive design,1,0,ID,Transportation,Summer 2027,,,0,2026-10-22,American Honda
-Amplify,no,,,,,,1,1,UX,Software and digital,Summer 2027,2026-11,,0,2026-11-16,Amplify
-Anduril Industries,no,,,,,,1,0,UX,Software and digital,Full-time,,,0,2026-10-23,Anduril Industries
-Apparatus,no,,,,,,1,1,ID,"Furniture, lighting and interiors",Full-time,2026-11,,0,2026-11-11,Apparatus
-Aptiv,no,,,,,,1,1,GD,Transportation,,,,0,2026-10-23,Aptiv
-Arc'teryx,no,,,,,,1,1,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-10,Arc'teryx
-ART-KON-TOR,no,,,,,,1,1,ID,Design studios and agencies,,,,0,2026-10-22,ART-KON-TOR
-Arthrex,no,,,,,,1,0,GD,"Medical, industrial and building products",,,,0,2026-10-23,Arthrex
-Article Student Living,no,,,,,,1,0,GD,Corporate and institutions,Summer 2027,,,0,2026-10-23,Article Student Living
-Baird,no,,,,,,1,0,GD,Corporate and institutions,Rolling,2026-10,,0,2026-10-28,Baird
+Amplify,yes,active,ashby,,,Software and digital,1,1,UX,Software and digital,Summer 2027,2026-11,,0,2026-11-16,Amplify
+Anduril Industries,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,Full-time,,,0,2026-10-23,Anduril Industries
+Apparatus,yes,active,greenhouse,,,"Furniture, lighting and interiors",1,1,ID,"Furniture, lighting and interiors",Full-time,2026-11,,0,2026-11-11,Apparatus
+Aptiv,yes,active,web search,,,Transportation,1,1,GD,Transportation,,,,0,2026-10-23,Aptiv
+Arc'teryx,yes,active,lever,,,"Fashion, footwear and accessories",1,1,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-10,Arc'teryx
+ART-KON-TOR,yes,active,web search,,https://product.art-kon-tor.de/,Design studios and agencies,1,1,ID,Design studios and agencies,,,,0,2026-10-22,ART-KON-TOR
+Arthrex,yes,active,web search,,,"Medical, industrial and building products",1,0,GD,"Medical, industrial and building products",,,,0,2026-10-23,Arthrex
+Article Student Living,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,Summer 2027,,,0,2026-10-23,Article Student Living
+Baird,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,Rolling,2026-10,,0,2026-10-28,Baird
 Battelle,yes,active,web search,2026-11-24,https://jobs.battelle.org/,Medical device and human factors design,1,0,ID,"Medical, industrial and building products",Summer 2027,,,0,2026-10-22,Battelle
 Baxter,yes,active,workday,2026-11-30,https://jobs.baxter.com/,Medical device design,1,0,UX,"Medical, industrial and building products",,,,0,2026-10-23,Baxter
-Benco Dental,no,,,,,,1,0,GD,"Medical, industrial and building products",,,,0,2026-10-23,Benco Dental
-Benson Integrated Marketing,no,,,,,,1,0,GD,"Packaging, print and signage",Full-time,,,0,2026-10-23,Benson Integrated Marketing
-Berlin Packaging,no,,,,,,1,0,GD,"Packaging, print and signage",,2026-10,14,1,2026-10-26,Berlin Packaging
-Berry Global,no,,,,,,1,0,GD,"Packaging, print and signage",,,,0,2026-10-23,Berry Global
-BISCO Inc.,no,,,,,,1,0,GD,"Medical, industrial and building products",Full-time,2026-11,17,1,2026-11-10,BISCO Inc.
-Black Ink Projects,no,,,,,,1,0,ID; GD,Design studios and agencies,Full-time,,,0,2026-10-23,Black Ink Projects
+Benco Dental,yes,active,web search,,,"Medical, industrial and building products",1,0,GD,"Medical, industrial and building products",,,,0,2026-10-23,Benco Dental
+Benson Integrated Marketing,yes,active,web search,,,"Packaging, print and signage",1,0,GD,"Packaging, print and signage",Full-time,,,0,2026-10-23,Benson Integrated Marketing
+Berlin Packaging,yes,active,greenhouse,,,"Packaging, print and signage",1,0,GD,"Packaging, print and signage",,2026-10,14,1,2026-10-26,Berlin Packaging
+Berry Global,yes,active,web search,,https://careers-berryglobal.icims.com/,"Packaging, print and signage",1,0,GD,"Packaging, print and signage",,,,0,2026-10-23,Berry Global
+BISCO Inc.,yes,active,web search,,https://biscodentalproducts.applytojob.com/,"Medical, industrial and building products",1,0,GD,"Medical, industrial and building products",Full-time,2026-11,17,1,2026-11-10,BISCO Inc.
+Black Ink Projects,yes,active,web search,,,Design studios and agencies,1,0,ID; GD,Design studios and agencies,Full-time,,,0,2026-10-23,Black Ink Projects
 BMW Group Designworks,yes,active,web search,2026-11-24,https://www.bmwgroup.jobs/en/jobfinder.html,Design consultancy (BMW Group),1,1,ID,Transportation,Spring 2027,2026-11,,0,2026-11-20,BMW Group Designworks
 Bombardier,yes,active,web search,2026-11-25,https://jobs.bombardier.com/,Business jet interiors,1,0,ID,Transportation,Winter 2027,,,0,2026-10-22,Bombardier
-Boucheron,no,,,,,,1,0,ID,"Fashion, footwear and accessories",,,,0,2026-10-22,Boucheron
+Boucheron,yes,active,web search,,,"Fashion, footwear and accessories",1,0,ID,"Fashion, footwear and accessories",,,,0,2026-10-22,Boucheron
 bould design,yes,active,web search,2026-11-26,https://bould-design.squarespace.com/careers,ID consultancy,1,1,ID,Design studios and agencies,Rolling,,,0,2026-10-22,bould design
-Box Clever,no,,,,,,1,1,ID,Design studios and agencies,Winter 2026,,,0,2026-10-22,Box Clever
-Bubba's LA,no,,,,,,1,1,GD,Design studios and agencies,Spring 2027,2026-11,,0,2026-11-05,Bubba's LA
-Bunzl Distribution NA,no,,,,,,1,0,GD,"Packaging, print and signage",Full-time,2026-11,4,1,2026-11-05,Bunzl Distribution NA
-Businessolver,no,,,,,,1,0,UX,Software and digital,,,,0,2026-10-23,Businessolver
+Box Clever,yes,active,web search,,,Design studios and agencies,1,1,ID,Design studios and agencies,Winter 2026,,,0,2026-10-22,Box Clever
+Bubba's LA,yes,active,web search,,,Design studios and agencies,1,1,GD,Design studios and agencies,Spring 2027,2026-11,,0,2026-11-05,Bubba's LA
+Bunzl Distribution NA,yes,active,web search,,,"Packaging, print and signage",1,0,GD,"Packaging, print and signage",Full-time,2026-11,4,1,2026-11-05,Bunzl Distribution NA
+Businessolver,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,,,,0,2026-10-23,Businessolver
 Cambridge Consultants,yes,active,greenhouse,2026-11-30,https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited,Product development consultancy,1,1,ID,Design studios and agencies,,,,0,2026-10-22,Cambridge Consultants
 CannonDesign,yes,active,greenhouse,2026-11-30,https://www.cannondesign.com/careers,Architecture: environmental graphics,1,0,GD,Design studios and agencies,Full-time,,,0,2026-10-22,CannonDesign
-CapTech,no,,,,,,1,0,UX,Software and digital,Summer 2027,,,0,2026-10-23,CapTech
+CapTech,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,Summer 2027,,,0,2026-10-23,CapTech
 CHAMPRO Sports,yes,active,careers page,2026-11-30,https://champrosports.com/topic/careers,Sporting goods,1,1,GD,"Toys, sports and outdoor",Full-time,2026-11,,0,2026-11-10,CHAMPRO Sports
 Chicago Fire FC,yes,active,web search,2026-11-26,https://www.teamworkonline.com/soccer-jobs/chicago-fire-fc/chicago-fire,Sports team creative,1,1,GD,"Media, entertainment and hospitality",Full-time,2026-11,,0,2026-11-17,Chicago Fire FC
-Children's Hospital Colorado,no,,,,,,1,0,GD,Corporate and institutions,,2026-10,,0,2026-10-28,Children's Hospital Colorado
-Cinmar / Grandin Road (QVC Group),no,,,,,,1,1,ID,"Furniture, lighting and interiors",Full-time,2026-11,,0,2026-11-16,Cinmar / Grandin Road (QVC Group)
+Children's Hospital Colorado,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,,2026-10,,0,2026-10-28,Children's Hospital Colorado
+Cinmar / Grandin Road (QVC Group),yes,active,workday,,,"Furniture, lighting and interiors",1,1,ID,"Furniture, lighting and interiors",Full-time,2026-11,,0,2026-11-16,Cinmar / Grandin Road (QVC Group)
 Claire's,yes,active,web search,2026-11-26,https://secure5.saashr.com/ta/ClairesStores.careers,Jewelry and accessories,1,0,ID; GD,"Fashion, footwear and accessories",Summer 2027,,,0,2026-10-22,Claire's
-Coinbase,no,,,,,,1,0,UX,Software and digital,,,,0,2026-10-23,Coinbase
-Cotton Citizen,no,,,,,,1,1,GD,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-04,Cotton Citizen
+Coinbase,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,,,,0,2026-10-23,Coinbase
+Cotton Citizen,yes,active,web search,,,"Fashion, footwear and accessories",1,1,GD,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-04,Cotton Citizen
 Crate & Barrel,yes,active,web search,2026-11-20,https://jobs.crateandbarrel.com/,In-house product + GD,1,1,ID,"Furniture, lighting and interiors",Full-time,2026-11,,0,2026-11-23,Crate & Barrel
-Cresco Labs,no,,,,,,1,0,GD,Retail and consumer brands,Full-time,,,0,2026-10-23,Cresco Labs
-Criador Labs,no,,,,,,1,1,ID,Design studios and agencies,,2026-11,,0,2026-11-13,Criador Labs
-David&Goliath,no,,,,,,1,0,GD,Design studios and agencies,Full-time,2026-11,6,1,2026-11-03,David&Goliath
-Deckel & Moneypenny,no,,,,,,1,0,ID,Design studios and agencies,Spring 2027,2026-10,27,1,2026-10-28,Deckel & Moneypenny
+Cresco Labs,yes,active,greenhouse,,,Retail and consumer brands,1,0,GD,Retail and consumer brands,Full-time,,,0,2026-10-23,Cresco Labs
+Criador Labs,yes,active,web search,,,Design studios and agencies,1,1,ID,Design studios and agencies,,2026-11,,0,2026-11-13,Criador Labs
+David&Goliath,yes,active,lever,,,Design studios and agencies,1,0,GD,Design studios and agencies,Full-time,2026-11,6,1,2026-11-03,David&Goliath
+Deckel & Moneypenny,yes,active,web search,,https://deckelmoneypenny.com/,Design studios and agencies,1,0,ID,Design studios and agencies,Spring 2027,2026-10,27,1,2026-10-28,Deckel & Moneypenny
 Deeplocal,yes,active,careers page,,https://deeplocal.applytojob.com/apply,Experiential design and fabrication,1,0,ID,Design studios and agencies,Spring 2027,,,0,2026-10-22,Deeplocal
 Design Central,yes,active,careers page,2026-11-30,https://designcentral.com/careers,ID consultancy,1,1,ID,Design studios and agencies,Full-time,2026-11,,0,2026-11-10,Design Central
-DFTBA,no,,,,,,1,0,GD,Retail and consumer brands,Full-time,,,0,2026-10-23,DFTBA
-DNAM Brands,no,,,,,,1,1,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-16,DNAM Brands
-DoorDash,no,,,,,,1,0,UX,Software and digital,Summer 2027,2026-10,,0,2026-10-28,DoorDash
+DFTBA,yes,active,web search,,,Retail and consumer brands,1,0,GD,Retail and consumer brands,Full-time,,,0,2026-10-23,DFTBA
+DNAM Brands,yes,active,lever,,,"Fashion, footwear and accessories",1,1,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-16,DNAM Brands
+DoorDash,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,Summer 2027,2026-10,,0,2026-10-28,DoorDash
 DS Smith,yes,active,web search,2026-11-27,https://www.dssmith.com/us/packaging/about/careers,Packaging,1,1,ID; GD,"Packaging, print and signage",,,,0,2026-10-23,DS Smith
-Duke Energy,no,,,,,,1,0,UX,Corporate and institutions,Summer 2027,2026-10,19,1,2026-10-30,Duke Energy
-Duolingo,no,,,,,,1,0,GD,Software and digital,Summer 2027,2026-10,8,1,2026-10-29,Duolingo
+Duke Energy,yes,active,workday,,,Corporate and institutions,1,0,UX,Corporate and institutions,Summer 2027,2026-10,19,1,2026-10-30,Duke Energy
+Duolingo,yes,active,web search,,https://careers.duolingo.com/,Software and digital,1,0,GD,Software and digital,Summer 2027,2026-10,8,1,2026-10-29,Duolingo
 Dyson,yes,active,web search,2026-11-23,https://careers.dyson.com/,Consumer products,1,0,ID,Consumer products,Full-time,2026-10,10,1,2026-10-30,Dyson
-e.l.f. Beauty,no,,,,,,1,0,ID; GD,Retail and consumer brands,,2026-10,15,1,2026-10-26,e.l.f. Beauty
-Earthbound Brands,no,,,,,,1,1,ID,Consumer products,Full-time,2026-11,,0,2026-11-10,Earthbound Brands
-EBizCharge,no,,,,,,1,0,GD,Software and digital,Full-time,,,0,2026-10-23,EBizCharge
-Electrolux Group,no,,,,,,1,1,ID,Consumer products,Full-time,2026-11,,0,2026-11-18,Electrolux Group
-Epic,no,,,,,,1,0,UX,Software and digital,,,,0,2026-10-23,Epic
-Epsilon,no,,,,,,1,0,UX,Software and digital,,2026-10,,0,2026-10-28,Epsilon
-Everon,no,,,,,,1,0,GD,Corporate and institutions,,,,0,2026-10-23,Everon
-Excel Sports Management,no,,,,,,1,0,GD,"Media, entertainment and hospitality",Spring 2027,2026-11,8,1,2026-11-13,Excel Sports Management
-Exclusive Resorts,no,,,,,,1,0,GD,"Media, entertainment and hospitality",,,,0,2026-10-23,Exclusive Resorts
-Federal Home Loan Bank of Dallas,no,,,,,,1,0,GD,Corporate and institutions,Summer 2027,2026-10,,0,2026-10-28,Federal Home Loan Bank of Dallas
-Fittes,no,,,,,,1,0,ID,Consumer products,Winter 2027,2026-10,,0,2026-10-28,Fittes
-Flare Energy Services,no,,,,,,1,0,GD,Corporate and institutions,Full-time,2026-11,5,1,2026-11-04,Flare Energy Services
+e.l.f. Beauty,yes,active,lever,,,Retail and consumer brands,1,0,ID; GD,Retail and consumer brands,,2026-10,15,1,2026-10-26,e.l.f. Beauty
+Earthbound Brands,yes,active,bamboohr,,,Consumer products,1,1,ID,Consumer products,Full-time,2026-11,,0,2026-11-10,Earthbound Brands
+EBizCharge,yes,active,web search,,,Software and digital,1,0,GD,Software and digital,Full-time,,,0,2026-10-23,EBizCharge
+Electrolux Group,yes,active,workday,,,Consumer products,1,1,ID,Consumer products,Full-time,2026-11,,0,2026-11-18,Electrolux Group
+Epic,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,,,,0,2026-10-23,Epic
+Epsilon,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,,2026-10,,0,2026-10-28,Epsilon
+Everon,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,,,,0,2026-10-23,Everon
+Excel Sports Management,yes,active,greenhouse,,,"Media, entertainment and hospitality",1,0,GD,"Media, entertainment and hospitality",Spring 2027,2026-11,8,1,2026-11-13,Excel Sports Management
+Exclusive Resorts,yes,active,web search,,,"Media, entertainment and hospitality",1,0,GD,"Media, entertainment and hospitality",,,,0,2026-10-23,Exclusive Resorts
+Federal Home Loan Bank of Dallas,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,Summer 2027,2026-10,,0,2026-10-28,Federal Home Loan Bank of Dallas
+Fittes,yes,active,web search,,,Consumer products,1,0,ID,Consumer products,Winter 2027,2026-10,,0,2026-10-28,Fittes
+Flare Energy Services,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,Full-time,2026-11,5,1,2026-11-04,Flare Energy Services
 Flexsteel,yes,active,web search,2026-11-27,https://www.flexsteel.com/pages/careers,Furniture,1,0,ID,"Furniture, lighting and interiors",Rolling,,,0,2026-10-22,Flexsteel
-Flick,no,,,,,,1,0,GD,Other,,,,0,2026-10-23,Flick
-FLUID Design,no,,,,,,1,0,ID,Design studios and agencies,Spring 2027,,,0,2026-10-22,FLUID Design
+Flick,yes,active,web search,,,Other,1,0,GD,Other,,,,0,2026-10-23,Flick
+FLUID Design,yes,active,web search,,https://join.com/companies/fluid,Design studios and agencies,1,0,ID,Design studios and agencies,Spring 2027,,,0,2026-10-22,FLUID Design
 Forvia (Faurecia),yes,active,web search,2026-11-27,https://www.forvia.com/en/careers,Automotive interiors,1,0,ID,Transportation,,,,0,2026-10-22,Forvia (Faurecia)
-Gemline,no,,,,,,1,0,ID,"Fashion, footwear and accessories",Full-time,,,0,2026-10-23,Gemline
+Gemline,yes,active,web search,,,"Fashion, footwear and accessories",1,0,ID,"Fashion, footwear and accessories",Full-time,,,0,2026-10-23,Gemline
 Generac,yes,active,workday,2026-11-30,https://careers.generac.com/en/,Generators and power equipment,1,0,ID,"Medical, industrial and building products",,,,0,2026-10-22,Generac
-Ginori 1735 (Kering),no,,,,,,1,0,ID,Consumer products,,,,0,2026-10-22,Ginori 1735 (Kering)
-Glantz,no,,,,,,1,0,GD,"Packaging, print and signage",Full-time,2026-11,24,1,2026-11-05,Glantz
-GoTeez,no,,,,,,1,0,GD,"Packaging, print and signage",Full-time,2026-11,5,1,2026-11-04,GoTeez
-Grainger,no,,,,,,1,0,UX,Software and digital,,,,0,2026-10-23,Grainger
-Groupe SEB,no,,,,,,1,1,ID,Consumer products,,2026-11,,0,2026-11-16,Groupe SEB
-Haberdashery London,no,,,,,,1,0,ID,"Furniture, lighting and interiors",Full-time,,,0,2026-10-23,Haberdashery London
+Ginori 1735 (Kering),yes,active,web search,,https://www.kering.com/,Consumer products,1,0,ID,Consumer products,,,,0,2026-10-22,Ginori 1735 (Kering)
+Glantz,yes,active,web search,,https://apply.workable.com/glantz,"Packaging, print and signage",1,0,GD,"Packaging, print and signage",Full-time,2026-11,24,1,2026-11-05,Glantz
+GoTeez,yes,active,web search,,,"Packaging, print and signage",1,0,GD,"Packaging, print and signage",Full-time,2026-11,5,1,2026-11-04,GoTeez
+Grainger,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,,,,0,2026-10-23,Grainger
+Groupe SEB,yes,active,web search,,https://groupeseb.referrals.selectminds.com/,Consumer products,1,1,ID,Consumer products,,2026-11,,0,2026-11-16,Groupe SEB
+Haberdashery London,yes,active,web search,,,"Furniture, lighting and interiors",1,0,ID,"Furniture, lighting and interiors",Full-time,,,0,2026-10-23,Haberdashery London
 Haleon,yes,active,web search,2026-11-29,https://www.haleon.com/careers,Consumer health packaging,1,0,ID,Retail and consumer brands,,,,0,2026-10-22,Haleon
-"Harry N. Abrams, Inc.",no,,,,,,1,0,GD,"Media, entertainment and hospitality",Full-time,2026-10,13,1,2026-10-27,"Harry N. Abrams, Inc."
+"Harry N. Abrams, Inc.",yes,active,web search,,,"Media, entertainment and hospitality",1,0,GD,"Media, entertainment and hospitality",Full-time,2026-10,13,1,2026-10-27,"Harry N. Abrams, Inc."
 Hatch Duo,yes,active,careers page,2026-11-30,https://hatchduo.com/careers,ID consultancy,1,1,ID,Design studios and agencies,Full-time,2026-11,,0,2026-11-12,Hatch Duo
-HCSS,no,,,,,,1,0,UX,Software and digital,Full-time,,,0,2026-10-23,HCSS
-HDR,no,,,,,,1,1,UX,Corporate and institutions,,,,0,2026-10-23,HDR
-HEIMPLANET,no,,,,,,1,0,ID,"Toys, sports and outdoor",,,,0,2026-10-23,HEIMPLANET
-Hill's Pet Nutrition,no,,,,,,1,0,GD,Retail and consumer brands,,,,0,2026-10-23,Hill's Pet Nutrition
+HCSS,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,Full-time,,,0,2026-10-23,HCSS
+HDR,yes,active,web search,,,Corporate and institutions,1,1,UX,Corporate and institutions,,,,0,2026-10-23,HDR
+HEIMPLANET,yes,active,web search,,,"Toys, sports and outdoor",1,0,ID,"Toys, sports and outdoor",,,,0,2026-10-23,HEIMPLANET
+Hill's Pet Nutrition,yes,active,web search,,,Retail and consumer brands,1,0,GD,Retail and consumer brands,,,,0,2026-10-23,Hill's Pet Nutrition
 Hilton,yes,active,web search,2026-11-29,https://jobs.hilton.com/,Hospitality brand design,1,0,GD,"Media, entertainment and hospitality",Summer 2027,,,0,2026-10-23,Hilton
-Hollow Star Solutions,no,,,,,,1,0,UX,Software and digital,,,,0,2026-10-23,Hollow Star Solutions
-Hubbell,no,,,,,,1,0,UX,"Medical, industrial and building products",Summer 2027,,,0,2026-10-23,Hubbell
+Hollow Star Solutions,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,,,,0,2026-10-23,Hollow Star Solutions
+Hubbell,yes,active,web search,,https://careers.hubbell.com/,"Medical, industrial and building products",1,0,UX,"Medical, industrial and building products",Summer 2027,,,0,2026-10-23,Hubbell
 Humanscale,yes,active,careers page,2026-11-30,https://www.humanscale.com/about/company-overview/careers.cfm,Furniture,1,0,ID,"Furniture, lighting and interiors",,,,0,2026-10-23,Humanscale
-HUSH,no,,,,,,1,1,GD,Design studios and agencies,,,,0,2026-10-23,HUSH
-Hy-Vee,no,,,,,,1,0,UX,Retail and consumer brands,Summer 2027,,,0,2026-10-23,Hy-Vee
-IBM,no,,,,,,1,0,UX,Software and digital,,,,0,2026-10-23,IBM
-IDEMIA Public Security,no,,,,,,1,0,GD,Software and digital,Summer 2027,2026-10,,0,2026-10-28,IDEMIA Public Security
-Imagine (The Imagine Group),no,,,,,,1,0,GD,"Packaging, print and signage",Summer 2027,,,0,2026-10-23,Imagine (The Imagine Group)
-Immuta,no,,,,,,1,1,UX,Software and digital,Summer 2027,,,0,2026-10-23,Immuta
-industrialpartners,no,,,,,,1,1,ID,Design studios and agencies,,,,0,2026-10-22,industrialpartners
-Insomniac Events,no,,,,,,1,0,GD,"Media, entertainment and hospitality",Full-time,,,0,2026-10-23,Insomniac Events
-International Paper,no,,,,,,1,1,ID,"Packaging, print and signage",Full-time,2026-11,,0,2026-11-11,International Paper
-Intuit,no,,,,,,1,1,UX,Software and digital,Summer 2027,,,0,2026-10-23,Intuit
-Jack Morton Worldwide,no,,,,,,1,0,GD,Design studios and agencies,Full-time,,,0,2026-10-23,Jack Morton Worldwide
-JAK Creative Design,no,,,,,,1,0,GD,Design studios and agencies,Full-time,,,0,2026-10-23,JAK Creative Design
-Jazwares,no,,,,,,1,0,ID,"Toys, sports and outdoor",Full-time,2026-10,11,1,2026-10-29,Jazwares
-JetZero,no,,,,,,1,0,ID,Transportation,Summer 2027,2026-10,20,1,2026-10-27,JetZero
+HUSH,yes,active,lever,,,Design studios and agencies,1,1,GD,Design studios and agencies,,,,0,2026-10-23,HUSH
+Hy-Vee,yes,active,workday,,,Retail and consumer brands,1,0,UX,Retail and consumer brands,Summer 2027,,,0,2026-10-23,Hy-Vee
+IBM,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,,,,0,2026-10-23,IBM
+IDEMIA Public Security,yes,active,web search,,,Software and digital,1,0,GD,Software and digital,Summer 2027,2026-10,,0,2026-10-28,IDEMIA Public Security
+Imagine (The Imagine Group),yes,active,web search,,,"Packaging, print and signage",1,0,GD,"Packaging, print and signage",Summer 2027,,,0,2026-10-23,Imagine (The Imagine Group)
+Immuta,yes,active,lever,,,Software and digital,1,1,UX,Software and digital,Summer 2027,,,0,2026-10-23,Immuta
+industrialpartners,yes,active,web search,,https://industrialpartners.de/,Design studios and agencies,1,1,ID,Design studios and agencies,,,,0,2026-10-22,industrialpartners
+Insomniac Events,yes,active,web search,,,"Media, entertainment and hospitality",1,0,GD,"Media, entertainment and hospitality",Full-time,,,0,2026-10-23,Insomniac Events
+International Paper,yes,active,web search,,,"Packaging, print and signage",1,1,ID,"Packaging, print and signage",Full-time,2026-11,,0,2026-11-11,International Paper
+Intuit,yes,active,web search,,,Software and digital,1,1,UX,Software and digital,Summer 2027,,,0,2026-10-23,Intuit
+Jack Morton Worldwide,yes,active,web search,,,Design studios and agencies,1,0,GD,Design studios and agencies,Full-time,,,0,2026-10-23,Jack Morton Worldwide
+JAK Creative Design,yes,active,web search,,,Design studios and agencies,1,0,GD,Design studios and agencies,Full-time,,,0,2026-10-23,JAK Creative Design
+Jazwares,yes,active,web search,,,"Toys, sports and outdoor",1,0,ID,"Toys, sports and outdoor",Full-time,2026-10,11,1,2026-10-29,Jazwares
+JetZero,yes,active,web search,,,Transportation,1,0,ID,Transportation,Summer 2027,2026-10,20,1,2026-10-27,JetZero
 Kaleidoscope,no,,,,,,1,0,GD,Design studios and agencies,,2026-11,5,1,2026-11-04,Kaleidoscope
-KEEN Footwear,no,,,,,,1,1,ID,"Fashion, footwear and accessories",Summer 2027,2026-11,,0,2026-11-09,KEEN Footwear
-KeyBank,no,,,,,,1,0,GD,Corporate and institutions,Summer 2027,,,0,2026-10-23,KeyBank
-Kia (Hyundai America Technical Center),no,,,,,,1,1,ID,Transportation,Full-time,2026-11,,0,2026-11-17,Kia (Hyundai America Technical Center)
-Kimley-Horn,no,,,,,,1,0,GD,Corporate and institutions,,,,0,2026-10-23,Kimley-Horn
+KEEN Footwear,yes,active,greenhouse,,,"Fashion, footwear and accessories",1,1,ID,"Fashion, footwear and accessories",Summer 2027,2026-11,,0,2026-11-09,KEEN Footwear
+KeyBank,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,Summer 2027,,,0,2026-10-23,KeyBank
+Kia (Hyundai America Technical Center),yes,active,web search,,https://careers-americas.hyundai.com/,Transportation,1,1,ID,Transportation,Full-time,2026-11,,0,2026-11-17,Kia (Hyundai America Technical Center)
+Kimley-Horn,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,,,,0,2026-10-23,Kimley-Horn
 KISKA,yes,active,web search,2026-11-30,https://kiska.com/careers/,Design agency,1,1,ID,Design studios and agencies,,,,0,2026-10-23,KISKA
 Klein Tools,yes,active,web search,2026-11-30,https://www.kleintools.com/careers,Hand tools,1,0,ID,Consumer products,,,,0,2026-10-22,Klein Tools
-KnowBe4,no,,,,,,1,0,GD,Software and digital,,,,0,2026-10-23,KnowBe4
+KnowBe4,yes,active,web search,,,Software and digital,1,0,GD,Software and digital,,,,0,2026-10-23,KnowBe4
 Kohler,yes,active,web search,2026-11-23,https://www.kohlercompany.com/careers/,Kitchen and bath,1,0,ID,Consumer products,Summer 2027,,,0,2026-10-23,Kohler
-Konrad Group,no,,,,,,1,0,UX,Design studios and agencies,Full-time,,,0,2026-10-23,Konrad Group
-KREWE,no,,,,,,1,1,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-12,KREWE
-Kroenke Sports & Entertainment,no,,,,,,1,0,GD,"Media, entertainment and hospitality",,,,0,2026-10-23,Kroenke Sports & Entertainment
-L.L.Bean,no,,,,,,1,1,ID,"Toys, sports and outdoor",Full-time,2026-11,,0,2026-11-10,L.L.Bean
+Konrad Group,yes,active,web search,,,Design studios and agencies,1,0,UX,Design studios and agencies,Full-time,,,0,2026-10-23,Konrad Group
+KREWE,yes,active,web search,,https://ats.rippling.com/krewe,"Fashion, footwear and accessories",1,1,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-12,KREWE
+Kroenke Sports & Entertainment,yes,active,web search,,,"Media, entertainment and hospitality",1,0,GD,"Media, entertainment and hospitality",,,,0,2026-10-23,Kroenke Sports & Entertainment
+L.L.Bean,yes,active,workday,,,"Toys, sports and outdoor",1,1,ID,"Toys, sports and outdoor",Full-time,2026-11,,0,2026-11-10,L.L.Bean
 Lacoste,yes,active,web search,2026-11-30,https://careers.lacoste.com/en,Fashion and accessories,1,0,ID,"Fashion, footwear and accessories",,,,0,2026-10-22,Lacoste
-LCS,no,,,,,,1,0,GD,Corporate and institutions,,2026-10,,0,2026-10-28,LCS
-LeadVenture,no,,,,,,1,1,UX,Software and digital,Full-time,2026-11,,0,2026-11-03,LeadVenture
-Leviton,no,,,,,,1,0,GD,"Medical, industrial and building products",Rolling,,,0,2026-10-23,Leviton
-LF Studios (LifeFormations),no,,,,,,1,1,ID,"Media, entertainment and hospitality",Spring 2027,2026-11,,0,2026-11-16,LF Studios (LifeFormations)
-lifestyledesign,no,,,,,,1,0,ID,Design studios and agencies,Rolling,,,0,2026-10-23,lifestyledesign
-LIGANOVA GmbH,no,,,,,,1,1,ID,Design studios and agencies,,2026-11,,0,2026-11-20,LIGANOVA GmbH
-LJA,no,,,,,,1,0,GD,Corporate and institutions,,2026-10,,0,2026-10-28,LJA
-Loudr Agency,no,,,,,,1,0,GD,Design studios and agencies,Full-time,,,0,2026-10-23,Loudr Agency
+LCS,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,,2026-10,,0,2026-10-28,LCS
+LeadVenture,yes,active,web search,,,Software and digital,1,1,UX,Software and digital,Full-time,2026-11,,0,2026-11-03,LeadVenture
+Leviton,yes,active,web search,,,"Medical, industrial and building products",1,0,GD,"Medical, industrial and building products",Rolling,,,0,2026-10-23,Leviton
+LF Studios (LifeFormations),yes,active,web search,,https://lifeformations.betterteam.com/,"Media, entertainment and hospitality",1,1,ID,"Media, entertainment and hospitality",Spring 2027,2026-11,,0,2026-11-16,LF Studios (LifeFormations)
+lifestyledesign,yes,active,web search,,,Design studios and agencies,1,0,ID,Design studios and agencies,Rolling,,,0,2026-10-23,lifestyledesign
+LIGANOVA GmbH,yes,active,web search,,https://join.com/companies/liganova,Design studios and agencies,1,1,ID,Design studios and agencies,,2026-11,,0,2026-11-20,LIGANOVA GmbH
+LJA,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,,2026-10,,0,2026-10-28,LJA
+Loudr Agency,yes,active,web search,,,Design studios and agencies,1,0,GD,Design studios and agencies,Full-time,,,0,2026-10-23,Loudr Agency
 Love's Travel Stops,yes,active,web search,2026-11-30,https://jobs.loves.com/,In-house marketing design,1,0,GD,Retail and consumer brands,Summer 2027,,,0,2026-10-22,Love's Travel Stops
-Lowe's,no,,,,,,1,1,ID,Consumer products,Summer 2027,2026-11,,0,2026-11-16,Lowe's
-Lucid Motors,no,,,,,,1,1,ID,Transportation,Summer 2027,2026-11,,0,2026-11-23,Lucid Motors
+Lowe's,yes,active,workday,,,Consumer products,1,1,ID,Consumer products,Summer 2027,2026-11,,0,2026-11-16,Lowe's
+Lucid Motors,yes,active,web search,,https://lucidmotors.com/,Transportation,1,1,ID,Transportation,Summer 2027,2026-11,,0,2026-11-23,Lucid Motors
 M3 Design,yes,active,careers page,2026-11-30,https://www.m3design.com/careers/,Consulting,1,1,ID,Design studios and agencies,,2026-11,,0,2026-11-09,M3 Design
-Madewell,no,,,,,,1,1,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-12,Madewell
-Manhead,no,,,,,,1,0,GD,"Fashion, footwear and accessories",Full-time,2026-10,19,1,2026-10-28,Manhead
-Manulife,no,,,,,,1,0,UX,Corporate and institutions,Summer 2027,2026-10,10,1,2026-10-30,Manulife
-Marshall Group,no,,,,,,1,0,ID,Consumer electronics,Full-time,,,0,2026-10-23,Marshall Group
-MathWorks,no,,,,,,1,0,UX,Software and digital,,,,0,2026-10-23,MathWorks
-Matic Robots,no,,,,,,1,0,UX,Consumer electronics,,,,0,2026-10-23,Matic Robots
-MATTE Projects,no,,,,,,1,0,GD,Design studios and agencies,Full-time,,,0,2026-10-23,MATTE Projects
-Matthews,no,,,,,,1,0,GD,"Packaging, print and signage",,,,0,2026-10-23,Matthews
+Madewell,yes,active,workday,,,"Fashion, footwear and accessories",1,1,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-12,Madewell
+Manhead,yes,active,web search,,,"Fashion, footwear and accessories",1,0,GD,"Fashion, footwear and accessories",Full-time,2026-10,19,1,2026-10-28,Manhead
+Manulife,yes,active,workday,,,Corporate and institutions,1,0,UX,Corporate and institutions,Summer 2027,2026-10,10,1,2026-10-30,Manulife
+Marshall Group,yes,active,web search,,https://careers.marshall.com/,Consumer electronics,1,0,ID,Consumer electronics,Full-time,,,0,2026-10-23,Marshall Group
+MathWorks,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,,,,0,2026-10-23,MathWorks
+Matic Robots,yes,active,web search,,,Consumer electronics,1,0,UX,Consumer electronics,,,,0,2026-10-23,Matic Robots
+MATTE Projects,yes,active,greenhouse,,,Design studios and agencies,1,0,GD,Design studios and agencies,Full-time,,,0,2026-10-23,MATTE Projects
+Matthews,yes,active,web search,,,"Packaging, print and signage",1,0,GD,"Packaging, print and signage",,,,0,2026-10-23,Matthews
 McDonald's,yes,active,careers page,2026-11-30,https://jobs.mcdonalds.com/,Brand and packaging design,1,1,UX,Retail and consumer brands,Summer 2027,2026-11,,0,2026-11-24,McDonald's
-Medpace,no,,,,,,1,0,UX,Corporate and institutions,Spring 2027,2026-10,11,1,2026-10-29,Medpace
-Mesquite Entertainment (CasaBlanca & Virgin River),no,,,,,,1,0,GD,"Media, entertainment and hospitality",Full-time,2026-10,,0,2026-10-28,Mesquite Entertainment (CasaBlanca & Virgin River)
+Medpace,yes,active,web search,,,Corporate and institutions,1,0,UX,Corporate and institutions,Spring 2027,2026-10,11,1,2026-10-29,Medpace
+Mesquite Entertainment (CasaBlanca & Virgin River),yes,active,web search,,,"Media, entertainment and hospitality",1,0,GD,"Media, entertainment and hospitality",Full-time,2026-10,,0,2026-10-28,Mesquite Entertainment (CasaBlanca & Virgin River)
 MillerKnoll (Colebrook Bosson Saunders),yes,active,workday,2026-11-30,https://www.millerknoll.com/careers,Furniture,1,0,ID,"Furniture, lighting and interiors",Full-time,,,0,2026-10-23,MillerKnoll (Colebrook Bosson Saunders)
 MNML,yes,active,careers page,2026-11-30,https://mnml.com/careers,"Product design studio, Chicago",1,1,ID,Design studios and agencies,,,,0,2026-10-22,MNML
-MODYN,no,,,,,,1,0,ID,Design studios and agencies,Spring 2027,,,0,2026-10-22,MODYN
-MOO,no,,,,,,1,1,GD,"Packaging, print and signage",Full-time,,,0,2026-10-23,MOO
-Morph,no,,,,,,1,1,ID,Consumer electronics,,2026-11,,0,2026-11-03,Morph
+MODYN,yes,active,web search,,,Design studios and agencies,1,0,ID,Design studios and agencies,Spring 2027,,,0,2026-10-22,MODYN
+MOO,yes,active,lever,,,"Packaging, print and signage",1,1,GD,"Packaging, print and signage",Full-time,,,0,2026-10-23,MOO
+Morph,yes,active,greenhouse,,,Consumer electronics,1,1,ID,Consumer electronics,,2026-11,,0,2026-11-03,Morph
 Mortenson,yes,active,web search,2026-11-30,https://www.mortenson.com/careers,Construction company marketing design,1,1,GD,Corporate and institutions,Summer 2027,,,0,2026-10-23,Mortenson
-Mous,no,,,,,,1,1,ID,Consumer electronics,Full-time,2026-11,,0,2026-11-29,Mous
-Mulberry,no,,,,,,1,1,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-16,Mulberry
-Muuto,no,,,,,,1,1,ID,"Furniture, lighting and interiors",Spring 2027,2026-11,,0,2026-11-05,Muuto
-National Life Group,no,,,,,,1,0,GD,Corporate and institutions,Summer 2027,,,0,2026-10-23,National Life Group
-Nebo Agency,no,,,,,,1,1,UX,Design studios and agencies,Full-time,2026-11,,0,2026-11-03,Nebo Agency
-Nintendo of America,no,,,,,,1,1,UX,"Media, entertainment and hospitality",Summer 2027,,,0,2026-10-23,Nintendo of America
-Nominal,no,,,,,,1,1,UX,Software and digital,Summer 2027,2026-10,,0,2026-10-26,Nominal
-Noto,no,,,,,,1,1,ID,Design studios and agencies,Spring 2027,2026-11,,0,2026-11-04,Noto
-Now Studio,no,,,,,,1,1,ID,Design studios and agencies,,2026-10,,0,2026-10-27,Now Studio
-npk – strategic product innovation,no,,,,,,1,0,ID,Design studios and agencies,Full-time,,,0,2026-10-23,npk – strategic product innovation
-Nyker,no,,,,,,1,1,ID,Design studios and agencies,Full-time,,,0,2026-10-23,Nyker
-O'Reilly Auto Parts,no,,,,,,1,1,UX,Retail and consumer brands,Full-time,,,0,2026-10-23,O'Reilly Auto Parts
-OluKai,no,,,,,,1,0,GD,"Fashion, footwear and accessories",Full-time,2026-10,,0,2026-10-28,OluKai
+Mous,yes,active,web search,,https://careers.mous.co/,Consumer electronics,1,1,ID,Consumer electronics,Full-time,2026-11,,0,2026-11-29,Mous
+Mulberry,yes,active,lever,,,"Fashion, footwear and accessories",1,1,ID,"Fashion, footwear and accessories",Full-time,2026-11,,0,2026-11-16,Mulberry
+Muuto,yes,active,web search,,,"Furniture, lighting and interiors",1,1,ID,"Furniture, lighting and interiors",Spring 2027,2026-11,,0,2026-11-05,Muuto
+National Life Group,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,Summer 2027,,,0,2026-10-23,National Life Group
+Nebo Agency,yes,active,web search,,,Design studios and agencies,1,1,UX,Design studios and agencies,Full-time,2026-11,,0,2026-11-03,Nebo Agency
+Nintendo of America,yes,active,web search,,,"Media, entertainment and hospitality",1,1,UX,"Media, entertainment and hospitality",Summer 2027,,,0,2026-10-23,Nintendo of America
+Nominal,yes,active,web search,,https://jobs.gem.com/,Software and digital,1,1,UX,Software and digital,Summer 2027,2026-10,,0,2026-10-26,Nominal
+Noto,yes,active,web search,,,Design studios and agencies,1,1,ID,Design studios and agencies,Spring 2027,2026-11,,0,2026-11-04,Noto
+Now Studio,yes,active,web search,,,Design studios and agencies,1,1,ID,Design studios and agencies,,2026-10,,0,2026-10-27,Now Studio
+npk – strategic product innovation,yes,active,web search,,,Design studios and agencies,1,0,ID,Design studios and agencies,Full-time,,,0,2026-10-23,npk – strategic product innovation
+Nyker,yes,active,web search,,,Design studios and agencies,1,1,ID,Design studios and agencies,Full-time,,,0,2026-10-23,Nyker
+O'Reilly Auto Parts,yes,active,web search,,,Retail and consumer brands,1,1,UX,Retail and consumer brands,Full-time,,,0,2026-10-23,O'Reilly Auto Parts
+OluKai,yes,active,web search,,,"Fashion, footwear and accessories",1,0,GD,"Fashion, footwear and accessories",Full-time,2026-10,,0,2026-10-28,OluKai
 Oshkosh Corporation,yes,active,workday,2026-11-30,https://careers.oshkoshcorp.com/us/en/home,Specialty vehicles,1,1,ID,Transportation,,,,0,2026-10-22,Oshkosh Corporation
-Oura,no,,,,,,1,1,UX,Consumer electronics,Full-time,2026-11,,0,2026-11-16,Oura
+Oura,yes,active,greenhouse,,,Consumer electronics,1,1,UX,Consumer electronics,Full-time,2026-11,,0,2026-11-16,Oura
 PA Consulting (Essential Design),yes,active,smartrecruiters,2026-11-30,https://www.paconsulting.com/careers/design-and-engineering,Product design consultancy,1,1,ID,Design studios and agencies,Full-time,2026-11,,0,2026-11-11,PA Consulting (Essential Design)
-PACCAR,no,,,,,,1,1,ID,Transportation,Summer 2027,2026-11,,0,2026-11-06,PACCAR
-Packaging Corporation of America,no,,,,,,1,0,ID,"Packaging, print and signage",,,,0,2026-10-23,Packaging Corporation of America
-Patreon,no,,,,,,1,1,UX,Software and digital,Summer 2027,,,0,2026-10-23,Patreon
-Pattern,no,,,,,,1,1,UX,Software and digital,Summer 2027,2026-11,,0,2026-11-11,Pattern
-Pernod Ricard,no,,,,,,1,0,GD,Retail and consumer brands,Spring 2027,2026-11,15,1,2026-11-04,Pernod Ricard
+PACCAR,yes,active,web search,,https://jobs.paccar.com/,Transportation,1,1,ID,Transportation,Summer 2027,2026-11,,0,2026-11-06,PACCAR
+Packaging Corporation of America,yes,active,web search,,,"Packaging, print and signage",1,0,ID,"Packaging, print and signage",,,,0,2026-10-23,Packaging Corporation of America
+Patreon,yes,active,ashby,,,Software and digital,1,1,UX,Software and digital,Summer 2027,,,0,2026-10-23,Patreon
+Pattern,yes,active,lever,,,Software and digital,1,1,UX,Software and digital,Summer 2027,2026-11,,0,2026-11-11,Pattern
+Pernod Ricard,yes,active,web search,,,Retail and consumer brands,1,0,GD,Retail and consumer brands,Spring 2027,2026-11,15,1,2026-11-04,Pernod Ricard
 Pilotfish,yes,active,careers page,2026-11-30,https://www.pilotfish.eu/career,Product design consultancy,1,1,ID,Design studios and agencies,,,,0,2026-10-22,Pilotfish
 Plexus,yes,active,web search,2026-11-17,https://www.plexus.com/careers/,User-centered design (medical and industrial),1,1,ID,"Medical, industrial and building products",Summer 2027,,,0,2026-10-22,Plexus
-Pratt Industries,no,,,,,,1,1,ID,"Packaging, print and signage",Spring 2027,2026-11,,0,2026-11-23,Pratt Industries
-PriestmanGoode,no,,,,,,1,1,ID,Design studios and agencies,,2026-11,,0,2026-11-27,PriestmanGoode
+Pratt Industries,yes,active,web search,,https://careers.prattindustries.com/,"Packaging, print and signage",1,1,ID,"Packaging, print and signage",Spring 2027,2026-11,,0,2026-11-23,Pratt Industries
+PriestmanGoode,yes,active,web search,,https://www.priestmangoode.com/,Design studios and agencies,1,1,ID,Design studios and agencies,,2026-11,,0,2026-11-27,PriestmanGoode
 Priority Designs,yes,active,web search,2026-11-17,https://yourpayrollhr.com/ta/PRIORITYDESIGNS.careers?CareersSearch,Product design consultancy,1,1,ID,Design studios and agencies,Spring 2027,,,0,2026-10-22,Priority Designs
-PTC (Arena),no,,,,,,1,1,GD; UX,Software and digital,Summer 2027,2026-11,,0,2026-11-26,PTC (Arena)
-Qualtrics,no,,,,,,1,1,GD,Software and digital,Full-time,2026-11,,0,2026-11-03,Qualtrics
+PTC (Arena),yes,active,workday,,,Software and digital,1,1,GD; UX,Software and digital,Summer 2027,2026-11,,0,2026-11-26,PTC (Arena)
+Qualtrics,yes,active,web search,,,Software and digital,1,1,GD,Software and digital,Full-time,2026-11,,0,2026-11-03,Qualtrics
 Radio Flyer,yes,active,careers page,2026-11-30,https://www.builtinchicago.org/company/radio-flyer/jobs,In-house ID + GD,1,1,GD,"Toys, sports and outdoor",Summer 2027,2026-11,,0,2026-11-11,Radio Flyer
-Ralph Lauren,no,,,,,,1,0,UX,"Fashion, footwear and accessories",Full-time,,,0,2026-10-23,Ralph Lauren
-Ravenhill Studio,no,,,,,,1,1,ID,"Furniture, lighting and interiors",Full-time,,,0,2026-10-23,Ravenhill Studio
-RE:LAB,no,,,,,,1,0,ID,Design studios and agencies,,2026-10,21,1,2026-10-30,RE:LAB
-Reingold,no,,,,,,1,0,GD,Design studios and agencies,,,,0,2026-10-23,Reingold
-Revelyst (Giro),no,,,,,,1,1,ID,"Toys, sports and outdoor",Full-time,2026-11,,0,2026-11-10,Revelyst (Giro)
-Riot Games,no,,,,,,1,1,GD,"Media, entertainment and hospitality",Summer 2027,2026-11,,0,2026-11-19,Riot Games
-Rivian,no,,,,,,1,1,ID,Transportation,,,,0,2026-10-23,Rivian
-Riviera Dining Group,no,,,,,,1,0,GD,Retail and consumer brands,Full-time,2026-10,,0,2026-10-28,Riviera Dining Group
-Roblox,no,,,,,,1,0,UX,"Media, entertainment and hospitality",Full-time,,,0,2026-10-23,Roblox
+Ralph Lauren,yes,active,web search,,,"Fashion, footwear and accessories",1,0,UX,"Fashion, footwear and accessories",Full-time,,,0,2026-10-23,Ralph Lauren
+Ravenhill Studio,yes,active,web search,,,"Furniture, lighting and interiors",1,1,ID,"Furniture, lighting and interiors",Full-time,,,0,2026-10-23,Ravenhill Studio
+RE:LAB,yes,active,web search,,https://zinrec.intervieweb.it/,Design studios and agencies,1,0,ID,Design studios and agencies,,2026-10,21,1,2026-10-30,RE:LAB
+Reingold,yes,active,web search,,,Design studios and agencies,1,0,GD,Design studios and agencies,,,,0,2026-10-23,Reingold
+Revelyst (Giro),yes,active,workday,,,"Toys, sports and outdoor",1,1,ID,"Toys, sports and outdoor",Full-time,2026-11,,0,2026-11-10,Revelyst (Giro)
+Riot Games,yes,active,web search,,https://www.riotgames.com/,"Media, entertainment and hospitality",1,1,GD,"Media, entertainment and hospitality",Summer 2027,2026-11,,0,2026-11-19,Riot Games
+Rivian,yes,active,web search,,,Transportation,1,1,ID,Transportation,,,,0,2026-10-23,Rivian
+Riviera Dining Group,yes,active,web search,,,Retail and consumer brands,1,0,GD,Retail and consumer brands,Full-time,2026-10,,0,2026-10-28,Riviera Dining Group
+Roblox,yes,active,web search,,https://careers.roblox.com/,"Media, entertainment and hospitality",1,0,UX,"Media, entertainment and hospitality",Full-time,,,0,2026-10-23,Roblox
 Rush Street Interactive,yes,active,greenhouse,2026-11-30,https://www.rushstreetinteractive.com/careers,"Online gaming, Chicago",1,0,GD,Software and digital,Spring 2027,,,0,2026-10-22,Rush Street Interactive
-Salomon,no,,,,,,1,1,ID,"Toys, sports and outdoor",Spring 2027,2026-11,,0,2026-11-04,Salomon
-Samyang America,no,,,,,,1,0,GD,Retail and consumer brands,Full-time,,,0,2026-10-23,Samyang America
-Schweitzer Engineering Laboratories,no,,,,,,1,0,UX,"Medical, industrial and building products",Full-time,,,0,2026-10-23,Schweitzer Engineering Laboratories
-Scout Motors,no,,,,,,1,1,ID,Transportation,Summer 2027,2026-11,,0,2026-11-20,Scout Motors
+Salomon,yes,active,web search,,,"Toys, sports and outdoor",1,1,ID,"Toys, sports and outdoor",Spring 2027,2026-11,,0,2026-11-04,Salomon
+Samyang America,yes,active,web search,,https://workforcenow.adp.com/,Retail and consumer brands,1,0,GD,Retail and consumer brands,Full-time,,,0,2026-10-23,Samyang America
+Schweitzer Engineering Laboratories,yes,active,web search,,,"Medical, industrial and building products",1,0,UX,"Medical, industrial and building products",Full-time,,,0,2026-10-23,Schweitzer Engineering Laboratories
+Scout Motors,yes,active,greenhouse,,,Transportation,1,1,ID,Transportation,Summer 2027,2026-11,,0,2026-11-20,Scout Motors
 ServiceNow,yes,active,smartrecruiters,2026-11-30,https://careers.servicenow.com/,Software: product design,1,1,UX,Software and digital,Summer 2027,2026-10,,0,2026-10-28,ServiceNow
-Shield Pharmaceuticals,no,,,,,,1,0,GD,Other,,,,0,2026-10-23,Shield Pharmaceuticals
-Simon Property Group,no,,,,,,1,0,UX,Corporate and institutions,,,,0,2026-10-23,Simon Property Group
-Smurfit Westrock,no,,,,,,1,1,ID,"Packaging, print and signage",Full-time,2026-11,,0,2026-11-02,Smurfit Westrock
-Solace,no,,,,,,1,0,UX,Software and digital,Summer 2027,,,0,2026-10-23,Solace
-SpaceX,no,,,,,,1,1,ID,Consumer electronics,Full-time,2026-11,,0,2026-11-11,SpaceX
-Specialized,no,,,,,,1,1,ID,Transportation,Full-time,2026-11,,0,2026-11-23,Specialized
-SPX Technologies,no,,,,,,1,0,GD,"Medical, industrial and building products",,,,0,2026-10-23,SPX Technologies
-SRS Acquiom,no,,,,,,1,0,UX,Software and digital,Full-time,,,0,2026-10-23,SRS Acquiom
-Starz,no,,,,,,1,0,GD,"Media, entertainment and hospitality",Full-time,2026-10,,0,2026-10-28,Starz
-Storable,no,,,,,,1,0,GD,Software and digital,Full-time,,,0,2026-10-23,Storable
+Shield Pharmaceuticals,yes,active,web search,,,Other,1,0,GD,Other,,,,0,2026-10-23,Shield Pharmaceuticals
+Simon Property Group,yes,active,web search,,,Corporate and institutions,1,0,UX,Corporate and institutions,,,,0,2026-10-23,Simon Property Group
+Smurfit Westrock,yes,active,web search,,,"Packaging, print and signage",1,1,ID,"Packaging, print and signage",Full-time,2026-11,,0,2026-11-02,Smurfit Westrock
+Solace,yes,active,ashby,,,Software and digital,1,0,UX,Software and digital,Summer 2027,,,0,2026-10-23,Solace
+SpaceX,yes,active,greenhouse,,,Consumer electronics,1,1,ID,Consumer electronics,Full-time,2026-11,,0,2026-11-11,SpaceX
+Specialized,yes,active,workday,,,Transportation,1,1,ID,Transportation,Full-time,2026-11,,0,2026-11-23,Specialized
+SPX Technologies,yes,active,web search,,,"Medical, industrial and building products",1,0,GD,"Medical, industrial and building products",,,,0,2026-10-23,SPX Technologies
+SRS Acquiom,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,Full-time,,,0,2026-10-23,SRS Acquiom
+Starz,yes,active,web search,,,"Media, entertainment and hospitality",1,0,GD,"Media, entertainment and hospitality",Full-time,2026-10,,0,2026-10-28,Starz
+Storable,yes,active,web search,,,Software and digital,1,0,GD,Software and digital,Full-time,,,0,2026-10-23,Storable
 Sub-Zero Group,yes,active,web search,2026-11-18,https://www.subzero-wolf.com/company/careers,Premium kitchen appliances,1,0,ID,Consumer products,,,,0,2026-10-22,Sub-Zero Group
-Swift Creatives,no,,,,,,1,0,ID,Design studios and agencies,Spring 2027,2026-10,15,1,2026-10-27,Swift Creatives
-Tandem Design,no,,,,,,1,1,ID,Design studios and agencies,,2026-11,,0,2026-11-02,Tandem Design
-Taphandles,no,,,,,,1,0,ID,"Packaging, print and signage",Full-time,,,0,2026-10-23,Taphandles
-Teads,no,,,,,,1,0,GD,Software and digital,Full-time,2026-10,,0,2026-10-28,Teads
-Texas Instruments,no,,,,,,1,0,UX,Software and digital,,,,0,2026-10-23,Texas Instruments
-The Athletic (New York Times),no,,,,,,1,0,UX,"Media, entertainment and hospitality",Summer 2027,,,0,2026-10-23,The Athletic (New York Times)
-The Bernard Group,no,,,,,,1,0,ID,"Packaging, print and signage",,2026-10,,0,2026-10-28,The Bernard Group
-The James Brand,no,,,,,,1,0,ID,Consumer products,Full-time,2026-11,8,1,2026-11-02,The James Brand
-The Minnesota Star Tribune,no,,,,,,1,0,UX,"Media, entertainment and hospitality",Summer 2027,,,0,2026-10-23,The Minnesota Star Tribune
-The Toro Company (Ditch Witch),no,,,,,,1,1,ID,"Medical, industrial and building products",Full-time,2026-11,,0,2026-11-11,The Toro Company (Ditch Witch)
-TikTok,no,,,,,,1,0,GD,Software and digital,,,,0,2026-10-23,TikTok
-Tillamook County Creamery Association,no,,,,,,1,0,GD,Retail and consumer brands,,2026-10,,0,2026-10-28,Tillamook County Creamery Association
-Toshiba Global Commerce Solutions,no,,,,,,1,0,ID,"Medical, industrial and building products",Spring 2027,2026-11,15,1,2026-11-05,Toshiba Global Commerce Solutions
+Swift Creatives,yes,active,web search,,,Design studios and agencies,1,0,ID,Design studios and agencies,Spring 2027,2026-10,15,1,2026-10-27,Swift Creatives
+Tandem Design,yes,active,web search,,https://www.tandem-design.com/,Design studios and agencies,1,1,ID,Design studios and agencies,,2026-11,,0,2026-11-02,Tandem Design
+Taphandles,yes,active,web search,,,"Packaging, print and signage",1,0,ID,"Packaging, print and signage",Full-time,,,0,2026-10-23,Taphandles
+Teads,yes,active,web search,,,Software and digital,1,0,GD,Software and digital,Full-time,2026-10,,0,2026-10-28,Teads
+Texas Instruments,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,,,,0,2026-10-23,Texas Instruments
+The Athletic (New York Times),yes,active,lever,,,"Media, entertainment and hospitality",1,0,UX,"Media, entertainment and hospitality",Summer 2027,,,0,2026-10-23,The Athletic (New York Times)
+The Bernard Group,yes,active,web search,,,"Packaging, print and signage",1,0,ID,"Packaging, print and signage",,2026-10,,0,2026-10-28,The Bernard Group
+The James Brand,yes,active,web search,,https://thejamesbrand.com/,Consumer products,1,0,ID,Consumer products,Full-time,2026-11,8,1,2026-11-02,The James Brand
+The Minnesota Star Tribune,yes,active,web search,,,"Media, entertainment and hospitality",1,0,UX,"Media, entertainment and hospitality",Summer 2027,,,0,2026-10-23,The Minnesota Star Tribune
+The Toro Company (Ditch Witch),yes,active,workday,,,"Medical, industrial and building products",1,1,ID,"Medical, industrial and building products",Full-time,2026-11,,0,2026-11-11,The Toro Company (Ditch Witch)
+TikTok,yes,active,web search,,,Software and digital,1,0,GD,Software and digital,,,,0,2026-10-23,TikTok
+Tillamook County Creamery Association,yes,active,web search,,,Retail and consumer brands,1,0,GD,Retail and consumer brands,,2026-10,,0,2026-10-28,Tillamook County Creamery Association
+Toshiba Global Commerce Solutions,yes,active,greenhouse,,,"Medical, industrial and building products",1,0,ID,"Medical, industrial and building products",Spring 2027,2026-11,15,1,2026-11-05,Toshiba Global Commerce Solutions
 Trek,no,,,,,,1,0,ID,Transportation,Summer 2027,2026-10,,0,2026-10-28,Trek
-Trig,no,,,,,,1,1,ID,Design studios and agencies,,,,0,2026-10-22,Trig
-Trope Publishing Co.,no,,,,,,1,1,GD,"Media, entertainment and hospitality",Full-time,2026-11,,0,2026-11-04,Trope Publishing Co.
-Tuniform,no,,,,,,1,0,UX,Software and digital,Full-time,2026-11,16,1,2026-11-04,Tuniform
-Union Home Mortgage,no,,,,,,1,0,GD,Corporate and institutions,,,,0,2026-10-23,Union Home Mortgage
-University of Illinois Chicago,no,,,,,,1,0,GD,Corporate and institutions,Full-time,2026-10,,0,2026-10-28,University of Illinois Chicago
-VANMOKUM,no,,,,,,1,1,ID,"Furniture, lighting and interiors",Spring 2027,2026-11,,0,2026-11-12,VANMOKUM
-Vermeer,no,,,,,,1,0,UX,"Medical, industrial and building products",,,,0,2026-10-23,Vermeer
-Vertiv,no,,,,,,1,0,UX,"Medical, industrial and building products",Summer 2027,,,0,2026-10-23,Vertiv
-Viget,no,,,,,,1,1,UX,Design studios and agencies,Summer 2027,2026-11,,0,2026-11-05,Viget
-W.C. Bradley Co. (Char-Broil),no,,,,,,1,1,ID,Consumer products,Full-time,2026-11,,0,2026-11-11,W.C. Bradley Co. (Char-Broil)
-Warrior Sports,no,,,,,,1,1,ID,"Toys, sports and outdoor",Full-time,2026-11,,0,2026-11-10,Warrior Sports
+Trig,yes,active,web search,,https://www.trig.com/,Design studios and agencies,1,1,ID,Design studios and agencies,,,,0,2026-10-22,Trig
+Trope Publishing Co.,yes,active,web search,,,"Media, entertainment and hospitality",1,1,GD,"Media, entertainment and hospitality",Full-time,2026-11,,0,2026-11-04,Trope Publishing Co.
+Tuniform,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,Full-time,2026-11,16,1,2026-11-04,Tuniform
+Union Home Mortgage,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,,,,0,2026-10-23,Union Home Mortgage
+University of Illinois Chicago,yes,active,web search,,,Corporate and institutions,1,0,GD,Corporate and institutions,Full-time,2026-10,,0,2026-10-28,University of Illinois Chicago
+VANMOKUM,yes,active,web search,,https://vanmokum.homerun.co/,"Furniture, lighting and interiors",1,1,ID,"Furniture, lighting and interiors",Spring 2027,2026-11,,0,2026-11-12,VANMOKUM
+Vermeer,yes,active,web search,,,"Medical, industrial and building products",1,0,UX,"Medical, industrial and building products",,,,0,2026-10-23,Vermeer
+Vertiv,yes,active,web search,,,"Medical, industrial and building products",1,0,UX,"Medical, industrial and building products",Summer 2027,,,0,2026-10-23,Vertiv
+Viget,yes,active,lever,,,Design studios and agencies,1,1,UX,Design studios and agencies,Summer 2027,2026-11,,0,2026-11-05,Viget
+W.C. Bradley Co. (Char-Broil),yes,active,web search,,https://jobs.wcbradley.com/,Consumer products,1,1,ID,Consumer products,Full-time,2026-11,,0,2026-11-11,W.C. Bradley Co. (Char-Broil)
+Warrior Sports,yes,active,workday,,,"Toys, sports and outdoor",1,1,ID,"Toys, sports and outdoor",Full-time,2026-11,,0,2026-11-10,Warrior Sports
 Weber Blackstone,yes,active,workday,2026-11-30,https://weber.wd115.myworkdayjobs.com/WB,In-house ID,1,1,GD,Consumer products,Full-time,2026-11,,0,2026-11-11,Weber Blackstone
-WellSky,no,,,,,,1,0,UX,Software and digital,Full-time,2026-11,5,1,2026-11-04,WellSky
-Western National Insurance,no,,,,,,1,0,UX,Corporate and institutions,,,,0,2026-10-23,Western National Insurance
+WellSky,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,Full-time,2026-11,5,1,2026-11-04,WellSky
+Western National Insurance,yes,active,web search,,,Corporate and institutions,1,0,UX,Corporate and institutions,,,,0,2026-10-23,Western National Insurance
 Whipsaw,yes,active,careers page,2026-11-30,https://www.whipsaw.com/careers,Consulting,1,1,UX,Design studios and agencies,Full-time,2026-11,,0,2026-11-20,Whipsaw
 woom,yes,active,bamboohr,2026-11-30,https://woom.com/en_US/careers,Kids' bikes,1,0,ID,Transportation,,,,0,2026-10-23,woom
-Zillow,no,,,,,,1,0,UX,Software and digital,,,,0,2026-10-23,Zillow
-Zurn Elkay Water Solutions,no,,,,,,1,0,UX,"Medical, industrial and building products",Summer 2027,,,0,2026-10-23,Zurn Elkay Water Solutions
-zweigrad,no,,,,,,1,1,ID,Design studios and agencies,Spring 2027,2026-10,,0,2026-10-28,zweigrad
+Zillow,yes,active,web search,,,Software and digital,1,0,UX,Software and digital,,,,0,2026-10-23,Zillow
+Zurn Elkay Water Solutions,yes,active,web search,,,"Medical, industrial and building products",1,0,UX,"Medical, industrial and building products",Summer 2027,,,0,2026-10-23,Zurn Elkay Water Solutions
+zweigrad,yes,active,web search,,https://zweigrad.de/,Design studios and agencies,1,1,ID,Design studios and agencies,Spring 2027,2026-10,,0,2026-10-28,zweigrad
 Abbott,yes,active,workday,2026-11-30,https://www.jobs.abbott/,Medical devices: human factors and design,0,0,ID,,,,,0,,
 AbbVie,yes,active,web search,2026-11-24,https://careers.abbvie.com/en,Pharma: device and human factors design,0,0,ID,,,,,0,,
 AbelsonTaylor,yes,active,greenhouse,2026-11-30,https://job-boards.greenhouse.io/abelsontaylor,Healthcare ad agency,0,0,GD,,,,,0,,

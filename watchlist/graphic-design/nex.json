@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "nex",
+  "company": "Nex",
+  "programs": [
+    "GD"
+  ],
+  "status": "active",
+  "method": "greenhouse",
+  "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nex/jobs",
+  "careersUrl": "",
+  "segment": "Media, entertainment and hospitality",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 2 postings already on the board, found through a job board or search; its greenhouse job list reads directly"
+    }
+  ]
+}
