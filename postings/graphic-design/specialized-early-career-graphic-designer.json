@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "specialized-early-career-graphic-designer",
+  "title": "Early Career Level Graphic Designer",
+  "company": "Specialized",
+  "industry": "transportation",
+  "programs": [
+    "GD"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Morgan Hill, CA (office)",
+  "region": "Elsewhere in US",
+  "pay": "",
+  "deadline": "",
+  "url": "https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Level-Graphic-Designer_R0012114-1",
+  "source": "Watchlist · Specialized",
+  "note": "Entry-level graphics role on the bike maker's Color & Concepts team, covering product graphics, race-team projects and tech packs.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
+  "postedAt": "2026-11-19",
+  "firstSeen": "2026-11-30",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Make accurate tech packs that carry design intent to vendors, adapt designs across platforms, support race-team and limited-edition projects, research for brand and product work, and help build creative decks.",
+    "requirements": "A BFA in graphic design or a related field and/or earlier professional design experience is preferred, with a portfolio of graphic design work. Asks for Adobe Creative Cloud (especially Illustrator, Acrobat and Photoshop), working knowledge of InDesign, Lightroom, Copilot and Figma, project management software (Jira a plus) and strong presentation skills.",
+    "apply": "Apply on Specialized's Workday posting with a portfolio."
+  },
+  "skills": [
+    "adobe-creative-cloud",
+    "illustrator",
+    "acrobat",
+    "photoshop",
+    "indesign",
+    "figma",
+    "generative-ai-tools",
+    "project-management",
+    "presentation-skills",
+    "color-cmf",
+    "collaboration"
+  ],
+  "newSkills": [
+    "Tech packs",
+    "Lightroom",
+    "Jira"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}
