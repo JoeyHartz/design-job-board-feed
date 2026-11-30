@@ -506,6 +506,20 @@ class RoutineCheckTests(BoardTest):
         self.assertEqual(failed, [])
         self.assertIn("| Routine check problems | 0 |", (self.tmp / b.log_path).read_text(encoding="utf-8"))
 
+    def test_log_says_whether_helpers_were_used(self):
+        def log_for(helpers):
+            pending = self.good_pending()
+            if helpers is not None:
+                pending["helpers"] = helpers
+            _, b = self.run_checks(pending)
+            return (self.tmp / b.log_path).read_text(encoding="utf-8")
+        self.assertIn("Helpers: not reported.", log_for(None))
+        self.assertIn("Helpers: not used; the routine did every check itself. Note: no helper tool in this session",
+                      log_for({"used": False, "note": "no helper tool in this session"}))
+        self.assertIn("Helpers: used. 3 search batches and 4 re-check batches; 1 redone by the routine itself.",
+                      log_for({"used": True, "searchBatches": 3, "recheckBatches": 4, "redoneByYou": 1}))
+        self.assertIn("Helpers: not reported.", log_for("yes"))                 # a bad value never breaks the build
+
     def test_failures_are_caught(self):
         self.set_watch("feedco", lastChecked="2026-11-05")
         self.set_watch("s1", lastChecked="2026-11-05")      # changed but not reported
