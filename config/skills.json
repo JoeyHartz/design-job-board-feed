@@ -696,6 +696,13 @@
       "programs": ["UX"],
       "match": [],
       "matchCase": ["React"]
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["python"]
     }
   ]
 }
