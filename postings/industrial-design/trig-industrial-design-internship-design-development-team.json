@@ -4,6 +4,8 @@
   "title": "Industrial Design Internship (Design + Development Team)",
   "company": "Trig",
   "industry": "design-studios-agencies",
+  "skills": ["solidworks", "illustrator", "keyshot", "hand-sketching", "rendering", "sketchbook", "photoshop", "materials-knowledge", "prototyping", "cnc-fabrication", "3d-printing"],
+  "newSkills": ["Laser cutting"],
   "programs": [
     "ID"
   ],
@@ -17,8 +19,9 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Second-year coursework completed; apply by email with resume and portfolio.",
   "status": "open",
+  "eligibility": {"classStanding": "junior", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-27",
   "closedAt": "",
   "closedReason": "",
@@ -29,7 +32,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Industrial or Product Design undergraduates past their second year, with SolidWorks, Adobe Illustrator, hand sketching, rendering software (Sketchbook Pro, Photoshop) and materials and processes coursework. KeyShot preferred; CNC, laser cutting and 3D printing a plus."},
   "previousStatus": "",
   "errorDetail": ""
 }

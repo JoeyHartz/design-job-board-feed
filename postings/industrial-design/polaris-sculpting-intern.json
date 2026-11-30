@@ -5,6 +5,8 @@
   "company": "Polaris Inc.",
   "employer": "Polaris",
   "industry": "transportation",
+  "skills": ["alias", "blender", "gravity-sketch", "maya", "rhino", "fusion-360", "nx", "model-making", "collaboration"],
+  "newSkills": ["Clay modeling"],
   "programs": [
     "ID"
   ],
@@ -18,8 +20,9 @@
   "source": "leManoosh",
   "note": "Clay and digital sculpting for powersports vehicles.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-26",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Student in an AAS, bachelor's or master's program (transportation or industrial design, sculpting, digital modeling, fine arts) with a PDF portfolio of clay modeling and digital modeling; needs Alias, Blender, Gravity Sketch, Maya, Rhino, Fusion, NX or similar. US persons only, no visa sponsorship."},
   "previousStatus": "",
   "errorDetail": ""
 }

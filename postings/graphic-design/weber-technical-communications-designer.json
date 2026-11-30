@@ -4,6 +4,8 @@
   "title": "Technical Communications Designer",
   "company": "Weber Blackstone",
   "industry": "consumer-products",
+  "skills": ["indesign", "illustrator", "acrobat", "microsoft-office", "solidworks", "layout", "typography"],
+  "newSkills": ["InCopy", "SAP", "Technical writing"],
   "programs": [
     "GD"
   ],
@@ -19,9 +21,10 @@
   "source": "Watchlist · Weber",
   "note": "Layout of grill manuals, assembly guides and warning labels in InDesign; open to 0–3 years of experience.",
   "status": "open",
+  "postedAt": "2026-10-26",
   "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
   "firstSeen": "2026-11-11",
-  "lastUpdated": "2026-11-11",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-11",
   "closedAt": "",
   "closedReason": "",

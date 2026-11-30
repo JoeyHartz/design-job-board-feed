@@ -4,6 +4,8 @@
   "title": "UX/UI Designer",
   "company": "Stanley Black & Decker",
   "industry": "medical-industrial-building",
+  "skills": ["figma", "adobe-xd", "adobe-creative-cloud", "solidworks", "rhino", "keyshot", "design-thinking", "injection-molding", "dfm"],
+  "newSkills": ["Ergonomics"],
   "programs": [
     "UX"
   ],
@@ -21,7 +23,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
   "firstSeen": "2026-11-18",
-  "lastUpdated": "2026-11-19",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-18",
   "closedAt": "",
   "closedReason": "",

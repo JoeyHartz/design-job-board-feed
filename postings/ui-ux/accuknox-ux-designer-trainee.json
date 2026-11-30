@@ -4,6 +4,7 @@
   "title": "UX Designer Trainee",
   "company": "Accuknox",
   "industry": "software-digital",
+  "skills": ["figma", "html-css", "collaboration"],
   "programs": [
     "UX"
   ],
@@ -18,8 +19,9 @@
   "source": "Built In Chicago",
   "note": "Cybersecurity platform; open to freshers with 0–1 year of experience and a strong portfolio.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
   "firstSeen": "2026-11-02",
-  "lastUpdated": "2026-11-02",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-19",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +32,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Aimed at newcomers with up to one year of experience and a strong portfolio, a grasp of UX/UI and user-centered design basics, familiarity with Figma, and good communication and collaboration. Basic HTML/CSS and exposure to B2B SaaS or dashboard design are a bonus."},
   "previousStatus": "",
   "errorDetail": ""
 }

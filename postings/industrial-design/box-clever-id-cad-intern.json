@@ -4,6 +4,7 @@
   "title": "Industrial Design 3D CAD Modeler Internship",
   "company": "Box Clever",
   "industry": "design-studios-agencies",
+  "skills": ["cad-general", "solidworks", "rhino", "keyshot", "vizcom", "photoshop", "dfm", "rendering", "google-workspace", "presentation-skills", "collaboration"],
   "programs": [
     "ID"
   ],
@@ -18,8 +19,9 @@
   "source": "leManoosh",
   "note": "Good fit for a student taking a semester off or a recent grad.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "either"},
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-23",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +32,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Industrial Design bachelor's held or in progress, plus a portfolio. Advanced CAD in Solidworks and Rhino with DFM awareness, visualization in Keyshot, Vizcom and Flora, Photoshop retouching, Google Slides presentations, and strong visual and verbal communication in a collaborative team."},
   "previousStatus": "",
   "errorDetail": ""
 }

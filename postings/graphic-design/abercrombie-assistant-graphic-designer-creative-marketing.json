@@ -4,6 +4,7 @@
   "title": "Assistant Graphic Designer, Creative Marketing – A&F Co. (Remote)",
   "company": "Abercrombie & Fitch Co.",
   "industry": "fashion-footwear-accessories",
+  "skills": ["figma", "adobe-creative-cloud", "typography", "layout", "after-effects", "motion-design", "collaboration"],
   "programs": [
     "GD"
   ],
@@ -18,8 +19,10 @@
   "source": "Abercrombie & Fitch Co. Careers",
   "note": "Fashion retail marketing design; asks for 1–2 years in a fast-paced creative environment.",
   "status": "open",
+  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "postedAt": "2026-08-13",
   "firstSeen": "2026-10-28",
-  "lastUpdated": "2026-10-28",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-18",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Bachelor's in graphic design, marketing or similar plus 1-2+ years in a cross-functional creative team, ideally fashion retail marketing. Needs Figma, Adobe Creative Suite, typography and layout for digital, and a print-to-digital portfolio; motion graphics and After Effects are a plus."},
   "previousStatus": "",
   "errorDetail": ""
 }

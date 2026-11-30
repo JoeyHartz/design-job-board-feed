@@ -4,11 +4,14 @@
   "title": "Industrial Design Intern",
   "company": "Milwaukee Tool",
   "industry": "medical-industrial-building",
+  "skills": ["rendering", "cad-general", "concept-development", "collaboration"],
+  "newSkills": ["Storyboarding"],
   "programs": [
     "ID"
   ],
   "level": "Internship",
   "term": "",
+  "cycle": "Summer 2027",
   "location": "Brookfield, WI",
   "region": "Midwest",
   "pay": "Paid",
@@ -17,8 +20,9 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Power tools.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-26",
   "closedAt": "",
   "closedReason": "",
@@ -29,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Industrial Design student (BS, BA or BFA), with a portfolio that shows process: ideation, renderings, storyboarding and CAD modeling. Also wants teamwork, adaptability across several projects and clear communication."},
   "previousStatus": "",
   "errorDetail": ""
 }

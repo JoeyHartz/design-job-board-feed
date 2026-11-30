@@ -4,6 +4,8 @@
   "title": "Intern, Industrial Design",
   "company": "HARMAN",
   "industry": "consumer-electronics",
+  "skills": ["adobe-creative-cloud", "rhino", "keyshot", "rendering", "color-cmf", "trend-research", "concept-development", "presentation-skills", "collaboration", "dfm"],
+  "newSkills": ["Grasshopper"],
   "programs": [
     "ID"
   ],
@@ -17,8 +19,10 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Audio products (JBL, Harman Kardon).",
   "status": "open",
+  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "postedAt": "2026-08-25",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-24",
   "closedAt": "",
   "closedReason": "",
@@ -29,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Industrial or product design bachelor's (or equivalent) with consumer product experience; Adobe Creative Suite, Rhinoceros and KeyShot, photoreal rendering, CMF definition, trend research through concept work, basic manufacturing and tooling knowledge, strong presenting. Grasshopper is a bonus."},
   "previousStatus": "",
   "errorDetail": ""
 }

@@ -4,6 +4,8 @@
   "title": "Graphic Prepress Technician Intern/Co-op (Spring Jan–Jun 2027)",
   "company": "Menasha",
   "industry": "packaging-print-signage",
+  "skills": ["adobe-creative-cloud", "illustrator", "photoshop", "indesign", "acrobat", "production-prepress", "print-production"],
+  "newSkills": ["Esko ArtPro+", "Esko Automation Engine"],
   "programs": [
     "GD"
   ],
@@ -20,7 +22,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-11-19",
-  "lastUpdated": "2026-11-19",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-19",
   "closedAt": "",
   "closedReason": "",

@@ -4,6 +4,7 @@
   "title": "Industrial Designer, CMF",
   "company": "Weave Robotics",
   "industry": "consumer-electronics",
+  "skills": ["adobe-creative-cloud", "keyshot", "cad-general", "color-cmf", "materials-knowledge"],
   "programs": [
     "ID"
   ],
@@ -20,7 +21,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "either"},
   "firstSeen": "2026-11-20",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-20",
   "closedAt": "",
   "closedReason": "",

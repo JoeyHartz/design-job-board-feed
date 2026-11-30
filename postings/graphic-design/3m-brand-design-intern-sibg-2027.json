@@ -4,6 +4,7 @@
   "title": "Internship - 2027 Undergraduate 3M Brand Design Intern (SIBG)",
   "company": "3M",
   "industry": "medical-industrial-building",
+  "skills": ["adobe-creative-cloud", "photoshop", "indesign", "illustrator", "branding-identity", "packaging", "layout", "typography", "concept-development", "collaboration"],
   "programs": [
     "GD"
   ],
@@ -18,8 +19,9 @@
   "source": "Watchlist · 3M",
   "note": "Brand design for 3M's Safety & Industrial group; 10–12 week internship. Must be authorized to work in the US without sponsorship.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
   "firstSeen": "2026-11-09",
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-24",
   "closedAt": "",
   "closedReason": "",
@@ -36,6 +38,7 @@
     }
   ],
   "facts": {
+    "requirements": "Must be working toward a bachelor's or higher and be US work-authorized with no visa sponsorship. Preferred: a design-related major, Photoshop, InDesign and Illustrator, brand and packaging experience, and a portfolio showing branding, layout, typography and concept work; teamwork skills.",
     "summary": "Brand design intern on the Safety & Industrial team; full-time 10–12 weeks; on-site at least four days a week; no visa sponsorship."
   },
   "previousStatus": "",

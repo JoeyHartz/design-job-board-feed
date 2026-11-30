@@ -4,6 +4,7 @@
   "title": "Designer Intern, Owned Brands (Summer 2027)",
   "company": "Target",
   "industry": "consumer-products",
+  "skills": ["adobe-creative-cloud", "illustrator", "photoshop", "indesign", "cad-general", "trend-research", "materials-knowledge", "presentation-skills"],
   "programs": [
     "ID",
     "GD"
@@ -20,8 +21,9 @@
   "source": "WayUp",
   "note": "Product, graphics, prints and colorways for Home and Apparel. Open to ID, GD and fashion majors graduating by summer 2028.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-13",
   "closedAt": "",
   "closedReason": "",
@@ -32,7 +34,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Bachelor's student in product, industrial, fashion, textile or graphic design or fine arts with a portfolio. Adobe Creative Cloud (Illustrator, Photoshop, InDesign), CAD illustration or other 2D/3D software, trend research, basic materials and construction knowledge, presentation skills."},
   "previousStatus": "",
   "errorDetail": ""
 }

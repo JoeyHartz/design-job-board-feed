@@ -4,6 +4,7 @@
   "title": "Early Career Industrial Designer",
   "company": "Specialized",
   "industry": "transportation",
+  "skills": ["hand-sketching", "rendering", "cad-general", "presentation-skills", "model-making", "prototyping", "color-cmf", "materials-knowledge", "dfm", "collaboration", "concept-development", "keyshot", "blender", "3d-printing", "cnc-fabrication"],
   "programs": [
     "ID"
   ],
@@ -20,7 +21,7 @@
   "status": "open",
   "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
   "firstSeen": "2026-11-23",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-23",
   "closedAt": "",
   "closedReason": "",

@@ -4,6 +4,7 @@
   "title": "Engineering and Product Design Internship (Advance Development)",
   "company": "STIHL",
   "industry": "medical-industrial-building",
+  "skills": ["hand-sketching", "cad-general"],
   "programs": [
     "ID"
   ],
@@ -18,8 +19,9 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Requires very good German.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-27",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +32,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Enrolled student of product, industrial or technical design, design engineering or similar, with sound technical understanding, sketching and visualisation practice and some product design experience. CAD and graphics software experience wanted; very good German required."},
   "previousStatus": "",
   "errorDetail": ""
 }

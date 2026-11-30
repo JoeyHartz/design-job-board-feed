@@ -4,6 +4,8 @@
   "title": "Apparel Designer I, Design Exploration",
   "company": "Under Armour",
   "industry": "fashion-footwear-accessories",
+  "skills": ["hand-sketching", "presentation-skills", "illustrator", "photoshop", "materials-knowledge"],
+  "newSkills": ["Garment construction"],
   "programs": [
     "ID"
   ],
@@ -21,7 +23,7 @@
   "status": "open",
   "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "no-sponsorship", "enrollment": "graduate"},
   "firstSeen": "2026-11-12",
-  "lastUpdated": "2026-11-12",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-12",
   "closedAt": "",
   "closedReason": "",

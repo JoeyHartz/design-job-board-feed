@@ -4,6 +4,7 @@
   "title": "Intern – User Centered Design (Summer 2027)",
   "company": "Plexus",
   "industry": "medical-industrial-building",
+  "skills": ["hand-sketching", "adobe-creative-cloud", "illustrator", "photoshop", "indesign", "rendering", "keyshot", "solidworks", "model-making", "prototyping", "presentation-skills"],
   "programs": [
     "ID"
   ],
@@ -19,8 +20,9 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Requires enrollment in a BS/BFA in Industrial Design; medical and industrial products.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-26",
   "closedAt": "",
   "closedReason": "",
@@ -31,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Industrial Design bachelor's student enrolled for the whole internship. Preferred: sophomore or junior standing, 3.0+ GPA, sketching and form development, Illustrator, Photoshop, InDesign, KeyShot rendering, SolidWorks, model making (foam, rapid prototyping) and clear presenting of ideas."},
   "previousStatus": "",
   "errorDetail": ""
 }

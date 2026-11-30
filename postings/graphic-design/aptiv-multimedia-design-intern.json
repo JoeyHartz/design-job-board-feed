@@ -4,6 +4,7 @@
   "title": "Multimedia Design Intern",
   "company": "Aptiv",
   "industry": "transportation",
+  "skills": ["adobe-creative-cloud", "premiere-pro", "after-effects", "typography", "layout", "storytelling"],
   "programs": [
     "GD"
   ],
@@ -17,8 +18,9 @@
   "source": "WayUp",
   "note": "Automotive tech marketing team: graphics, video and social content. Premiere and After Effects expected.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-27",
   "closedAt": "",
   "closedReason": "",
@@ -29,7 +31,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Bachelor's student in graphic or multimedia design, digital media, marketing, communications or similar. Should know Adobe Creative Cloud, especially Premiere Pro and After Effects, plus typography, layout and visual storytelling. A portfolio of design, video or multimedia work is required."},
   "previousStatus": "",
   "errorDetail": ""
 }

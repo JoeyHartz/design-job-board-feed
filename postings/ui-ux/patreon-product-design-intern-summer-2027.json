@@ -4,6 +4,7 @@
   "title": "Product Design Intern – Summer 2027",
   "company": "Patreon",
   "industry": "software-digital",
+  "skills": ["prototyping"],
   "programs": [
     "UX"
   ],
@@ -18,8 +19,9 @@
   "source": "Ashby",
   "note": "Graduating Dec 2027–Jun 2028; product, interaction or UI/UX design students.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-12",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +32,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Bachelor's or Master's student graduating December 2027 to June 2028, studying product or interaction design, UI/UX, HCI or similar. Needs a portfolio of user-centered work that links product strategy to execution, and grounding in visual and interaction design and in prototyping."},
   "previousStatus": "",
   "errorDetail": ""
 }

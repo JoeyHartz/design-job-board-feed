@@ -4,6 +4,7 @@
   "title": "Industrial Design Internship – Shaving Experience Design",
   "company": "Philips",
   "industry": "consumer-products",
+  "skills": ["rhino", "solidworks", "keyshot", "blender", "adobe-creative-cloud", "hand-sketching", "prototyping"],
   "programs": [
     "ID"
   ],
@@ -17,8 +18,10 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Personal care products.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "postedAt": "2026-10-08",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-26",
   "closedAt": "",
   "closedReason": "",
@@ -29,7 +32,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Current Bachelor's or Master's student in industrial or product design with a portfolio showing sketching, form development, prototyping and visual communication. Experience with or interest in Rhino, SolidWorks, KeyShot, Blender and Adobe Creative Suite."},
   "previousStatus": "",
   "errorDetail": ""
 }

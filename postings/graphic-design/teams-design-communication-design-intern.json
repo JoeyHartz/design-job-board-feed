@@ -4,6 +4,7 @@
   "title": "Communication Design Intern",
   "company": "TEAMS Design",
   "industry": "design-studios-agencies",
+  "skills": ["photoshop", "illustrator", "indesign", "layout", "packaging", "video-editing", "generative-ai-tools"],
   "programs": [
     "GD"
   ],
@@ -19,7 +20,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-11-12",
-  "lastUpdated": "2026-11-12",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-12",
   "closedAt": "",
   "closedReason": "",

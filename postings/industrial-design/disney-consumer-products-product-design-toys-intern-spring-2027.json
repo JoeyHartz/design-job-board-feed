@@ -5,6 +5,8 @@
   "company": "Disney Consumer Products",
   "employer": "Disney",
   "industry": "toys-sports-outdoor",
+  "skills": ["hand-sketching", "adobe-creative-cloud", "procreate", "illustration", "rhino", "zbrush", "blender", "solidworks", "maya", "collaboration", "model-making", "prototyping", "3d-printing", "injection-molding"],
+  "newSkills": ["Sculpting"],
   "programs": [
     "ID"
   ],
@@ -20,8 +22,10 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "",
   "status": "open",
+  "eligibility": {"classStanding": "senior", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
+  "postedAt": "2026-10-19",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-11-24",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-24",
   "closedAt": "",
   "closedReason": "",
@@ -32,7 +36,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Enrolled senior pursuing a BFA or design degree with unrestricted work authorization. Portfolio of sketching, character and toy illustration; hand and digital sketching, Adobe Creative Suite, Procreate. Pluses: Rhino, ZBrush, Blender, SolidWorks, Maya, model-making, sculpting, 3D printing, injection-molding awareness."},
   "previousStatus": "",
   "errorDetail": ""
 }

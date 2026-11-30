@@ -5,6 +5,7 @@
   "company": "Mercury Marine",
   "employer": "Brunswick",
   "industry": "transportation",
+  "skills": ["figma", "sketch-app", "microsoft-office", "adobe-creative-cloud", "photoshop", "illustrator", "prototyping", "storytelling"],
   "programs": [
     "UX"
   ],
@@ -20,8 +21,9 @@
   "source": "Watchlist · Brunswick",
   "note": "UX/UI for marine propulsion products; must be authorized to work in the US.",
   "status": "open",
+  "eligibility": {"classStanding": "sophomore", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
   "firstSeen": "2026-11-09",
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-25",
   "closedAt": "",
   "closedReason": "",
@@ -38,6 +40,7 @@
     }
   ],
   "facts": {
+    "requirements": "Bachelor's student in graphic design, UX/UI or similar, at least a second-semester sophomore with 48 credits, free full-time May-August 2027. Wants UI/HCI or lo-fi prototyping experience, user storytelling, design critique, Figma, Sketch, Microsoft Office, Photoshop and Illustrator. No visa sponsorship.",
     "summary": "Needs full-time availability May through August 2027; UI design and HCI experience listed."
   },
   "previousStatus": "",

@@ -4,11 +4,14 @@
   "title": "6-Month CGI Internship (Hamburg)",
   "company": "TEAMS Design",
   "industry": "design-studios-agencies",
+  "skills": ["blender", "3ds-max", "rhino", "v-ray", "keyshot", "adobe-creative-cloud", "photoshop", "after-effects", "premiere-pro", "rendering", "generative-ai-tools", "vizcom"],
+  "newSkills": ["UV mapping"],
   "programs": [
     "ID"
   ],
   "level": "Internship",
   "term": "Six months, spring or autumn 2027",
+  "cycle": "Spring 2027",
   "location": "Hamburg, Germany · on-site",
   "region": "International",
   "pay": "",
@@ -19,7 +22,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-11-13",
-  "lastUpdated": "2026-11-13",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-13",
   "closedAt": "",
   "closedReason": "",

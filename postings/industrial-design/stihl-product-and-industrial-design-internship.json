@@ -4,6 +4,7 @@
   "title": "Product and Industrial Design Internship",
   "company": "STIHL",
   "industry": "medical-industrial-building",
+  "skills": ["hand-sketching", "adobe-creative-cloud", "illustrator", "photoshop", "rhino", "keyshot", "blender", "vizcom", "creo"],
   "programs": [
     "ID"
   ],
@@ -19,8 +20,9 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Power tools and outdoor equipment; posting is in German.",
   "status": "open",
+  "eligibility": {"classStanding": "junior", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-27",
   "closedAt": "",
   "closedReason": "",
@@ -31,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Enrolled product or industrial design student who has finished the foundation stage of the degree, with very strong drawing ability and Adobe CS (Illustrator, Photoshop); some 3D experience in Rhino, Keyshot, Blender, Vizcom or Creo is a plus. Valid work and residence permit where applicable."},
   "previousStatus": "",
   "errorDetail": ""
 }

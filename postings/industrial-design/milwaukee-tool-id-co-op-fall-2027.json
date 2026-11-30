@@ -4,6 +4,7 @@
   "title": "Fall 2027: Industrial Design Co-Op",
   "company": "Milwaukee Tool",
   "industry": "medical-industrial-building",
+  "skills": ["rendering", "cad-general", "collaboration"],
   "programs": [
     "ID"
   ],
@@ -18,8 +19,9 @@
   "source": "Watchlist · Physical Design Internships board",
   "note": "For students pursuing a BS/BA/BFA in Industrial Design; portfolio and resume required; housing stipend offered.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-12",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +32,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Industrial Design student (BS, BA or BFA), with a portfolio and resume that show process: visual thinking, ideation, renderings, storyboards and CAD modeling. Also asks for teamwork, adaptability across several projects and clear communication."},
   "previousStatus": "",
   "errorDetail": ""
 }

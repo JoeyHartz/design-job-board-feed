@@ -4,6 +4,8 @@
   "title": "Junior Leather Goods Designer",
   "company": "Mulberry",
   "industry": "fashion-footwear-accessories",
+  "skills": ["adobe-creative-cloud", "photoshop", "illustrator", "indesign", "hand-sketching", "rendering", "prototyping", "model-making", "technical-drawings", "materials-knowledge", "cad-general", "collaboration"],
+  "newSkills": ["Pattern cutting"],
   "programs": [
     "ID"
   ],
@@ -20,7 +22,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
   "firstSeen": "2026-11-16",
-  "lastUpdated": "2026-11-16",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-16",
   "closedAt": "",
   "closedReason": "",

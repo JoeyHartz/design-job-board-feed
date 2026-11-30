@@ -4,6 +4,7 @@
   "title": "Interaction Design Internship",
   "company": "TEAMS Design",
   "industry": "design-studios-agencies",
+  "skills": ["figma", "adobe-creative-cloud", "design-systems", "collaboration"],
   "programs": [
     "UX",
     "ID"
@@ -20,7 +21,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-11-11",
-  "lastUpdated": "2026-11-11",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-11",
   "closedAt": "",
   "closedReason": "",
