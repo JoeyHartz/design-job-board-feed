@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**265 open jobs** · updated Nov 30, 2026 · [readable version](postings.md)
+**267 open jobs** · updated Nov 30, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (28) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (41) · [UI/UX & Digital Product](#uiux--digital-product) (51) · [ID + GD](#id--gd) (8)
+Jump to: [New this week](#new-this-week) (30) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (43) · [UI/UX & Digital Product](#uiux--digital-product) (51) · [ID + GD](#id--gd) (8)
 
 ## New this week
 
@@ -106,6 +106,20 @@ SpaceX
 Graphic Designer (Starlink)
 Bastrop, TX (on-site)
 https://boards.greenhouse.io/spacex/jobs/8570230002
+````
+
+````text
+Specialized
+Early Career Level Graphic Designer
+Morgan Hill, CA (office)
+https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Level-Graphic-Designer_R0012114-1
+````
+
+````text
+Target
+Target Creative Intern – Minneapolis, MN (Starting Summer 2027)
+Minneapolis, MN
+https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Target-Creative-Intern-Minneapolis--MN--Starting-Summer-2027-_R0000480617
 ````
 
 ````text
@@ -1399,6 +1413,20 @@ SpaceX
 Graphic Designer (Starlink)
 Bastrop, TX (on-site)
 https://boards.greenhouse.io/spacex/jobs/8570230002
+````
+
+````text
+Specialized
+Early Career Level Graphic Designer
+Morgan Hill, CA (office)
+https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Level-Graphic-Designer_R0012114-1
+````
+
+````text
+Target
+Target Creative Intern – Minneapolis, MN (Starting Summer 2027)
+Minneapolis, MN
+https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Target-Creative-Intern-Minneapolis--MN--Starting-Summer-2027-_R0000480617
 ````
 
 ````text

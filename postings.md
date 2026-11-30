@@ -2,16 +2,16 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**265 open jobs** · updated Nov 30, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**267 open jobs** · updated Nov 30, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (10)
-- [New this week](#new-this-week) (28)
+- [New this week](#new-this-week) (30)
 - **[Industrial Design](#industrial-design)** (165): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (38) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (77) · [International](#industrial-design--international) (44)
-- **[Graphic Design](#graphic-design)** (41): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (2)
+- **[Graphic Design](#graphic-design)** (43): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (14) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (20) · [International](#graphic-design--international) (2)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (51): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (28) · [International](#uiux--digital-product--international) (6)
 - **[ID + GD](#id--gd)** (8): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
@@ -108,6 +108,16 @@ _Colour, material and finish role on Starlink consumer hardware; asks for 1+ yea
 SpaceX · Graphic Design · Entry-level · Full-time  
 Bastrop, TX (on-site) · Pay: not listed · Found Nov 30  
 _Packaging and print graphics for Starlink hardware; asks for 1+ year of professional design experience and US-person status under export rules._
+
+**[Early Career Level Graphic Designer](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Level-Graphic-Designer_R0012114-1)**  
+Specialized · Graphic Design · Entry-level · Full-time  
+Morgan Hill, CA (office) · Pay: not listed · Found Nov 30  
+_Entry-level graphics role on the bike maker's Color & Concepts team, covering product graphics, race-team projects and tech packs._
+
+**[Target Creative Intern – Minneapolis, MN (Starting Summer 2027)](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Target-Creative-Intern-Minneapolis--MN--Starting-Summer-2027-_R0000480617)**  
+Target · Graphic Design · Internship · Summer 2027  
+Minneapolis, MN · Pay: $26/hour · Found Nov 30  
+_Creative design internship in Target's in-house creative team; aimed at students who could start full time in Summer 2028._
 
 **[Service Designer Intern \[Summer 2027\]](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a)**  
 Zoox · UI/UX & Digital Product · Internship · Summer 2027 (12 weeks, May/June start)  
@@ -1025,7 +1035,7 @@ _Power tools and outdoor equipment; posting is in German._
 
 ## Graphic Design
 
-41 jobs: [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (2)
+43 jobs: [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (14) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (20) · [International](#graphic-design--international) (2)
 
 ### Graphic Design · Chicago area
 
@@ -1062,6 +1072,11 @@ _Sports uniforms and equipment graphics; asks for 2+ years of experience._
 Procter & Gamble · Entry-level · Full-time  
 Cincinnati, OH · Pay: $92,000–$116,500/year · Found Nov 30  
 _Packaging, in-store and digital design for beauty brands in P&G's BeautyHouse studio; entry level to three years of experience, no immigration sponsorship._
+
+**[Target Creative Intern – Minneapolis, MN (Starting Summer 2027)](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Target-Creative-Intern-Minneapolis--MN--Starting-Summer-2027-_R0000480617)**  
+Target · Internship · Summer 2027  
+Minneapolis, MN · Pay: $26/hour · Found Nov 30  
+_Creative design internship in Target's in-house creative team; aimed at students who could start full time in Summer 2028._
 
 **[Spring Design Co-op – Beauty House](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Design-Co-op-Spring-2027_R000156511)**  
 Procter & Gamble · Co-op · Spring 2027 (about January–April), full-time  
@@ -1155,6 +1170,11 @@ _In-house digital design internship at a Bosch power-tool accessories brand, wit
 SpaceX · Entry-level · Full-time  
 Bastrop, TX (on-site) · Pay: not listed · Found Nov 30  
 _Packaging and print graphics for Starlink hardware; asks for 1+ year of professional design experience and US-person status under export rules._
+
+**[Early Career Level Graphic Designer](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Level-Graphic-Designer_R0012114-1)**  
+Specialized · Entry-level · Full-time  
+Morgan Hill, CA (office) · Pay: not listed · Found Nov 30  
+_Entry-level graphics role on the bike maker's Color & Concepts team, covering product graphics, race-team projects and tech packs._
 
 **[2027 Ogilvy Creative Summer Internship (New York)](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005)**  
 Ogilvy · Internship · Summer 2027 (10 weeks, June–August)  
