@@ -18,8 +18,8 @@
   "note": "Basketball footwear design; 1+ years of experience.",
   "status": "open",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
-  "lastVerified": "2026-11-10",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -34,7 +34,24 @@
       "reason": "approved by JoeyHartz"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "At least 1 year designing footwear or other products (internships and school projects count), with strong sketching, illustration and rendering, accurate 2D technical drawings, Photoshop and Illustrator, and presentation tools such as Keynote, PowerPoint and Acrobat; an industrial design degree is not required. 3D software and hand prototyping are a plus, basic knowledge of materials and manufacturing is expected, and no visa sponsorship is offered."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "photoshop",
+    "illustrator",
+    "keynote",
+    "microsoft-office",
+    "acrobat",
+    "cad-general",
+    "technical-drawings",
+    "hand-sketching",
+    "illustration",
+    "rendering",
+    "materials-knowledge",
+    "prototyping",
+    "concept-development"
+  ]
 }

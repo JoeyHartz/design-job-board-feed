@@ -18,8 +18,8 @@
   "note": "Color, materials and finish for home appliances.",
   "status": "open",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
-  "lastVerified": "2026-11-10",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -41,5 +41,14 @@
     "apply": "Apply on Greenhouse and include work samples, either linked in the resume or added as a cover letter."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "adobe-creative-cloud",
+    "illustrator",
+    "indesign",
+    "photoshop",
+    "keyshot",
+    "rendering",
+    "color-cmf"
+  ]
 }

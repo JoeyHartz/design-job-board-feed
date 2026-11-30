@@ -2,18 +2,18 @@
 
 Open internships, co-ops and entry-level jobs for Industrial Design, Graphic Design and UI/UX students in the School of Art & Design at the University of Illinois Urbana-Champaign.
 
-**266 open jobs** · updated Nov 29, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**262 open jobs** · updated Nov 30, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
-- [Closing soon](#closing-soon) (12)
-- [New this week](#new-this-week) (21)
-- **[Industrial Design](#industrial-design)** (169): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (40) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (79) · [International](#industrial-design--international) (44)
-- **[Graphic Design](#graphic-design)** (44): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (3)
+- [Closing soon](#closing-soon) (10)
+- [New this week](#new-this-week) (14)
+- **[Industrial Design](#industrial-design)** (167): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (39) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (78) · [International](#industrial-design--international) (44)
+- **[Graphic Design](#graphic-design)** (43): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (2)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (44): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (24) · [International](#uiux--digital-product--international) (3)
-- **[ID + GD](#id--gd)** (9): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (6) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
+- **[ID + GD](#id--gd)** (8): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
 ## Closing soon
@@ -22,8 +22,6 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 
 | Apply by | Job | Company | Program |
 |---|---|---|---|
-| Nov 29 | [Junior Designer](https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Espoo/Junior-Designer_JR-009581) | Fiskars Group (Vita Brands) | Graphic Design |
-| Nov 29 | [Summer 2027 Intern – Industrial Design (Brand ID + Product, CMF)](https://search-careers.gm.com/en/jobs/jr-202621626/summer-2027-intern-industrial-design/) | General Motors | ID + GD |
 | Nov 30 | [Jr Industrial Designer](https://electrolux.wd3.myworkdayjobs.com/ElectroluxCareerSite/job/Curitiba/Jr-Industrial-Designer_JR82494) | Electrolux Group | Industrial Design |
 | Nov 30 | [2027 Summer Intern – Clay Sculpting](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Clay-Sculpting_JR-202619287) | General Motors | Industrial Design |
 | Nov 30 | [2027 Summer Intern – Digital Sculpting](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Sculpting_JR-202619286) | General Motors | Industrial Design |
@@ -111,46 +109,11 @@ McDonald's · UI/UX & Digital Product · Internship · Summer 2027 (June to Augu
 Chicago, IL (hybrid) · Pay: $32/hour (expected) · Found Nov 24  
 _Experience design internship in McDonald's Global Technology program for rising college seniors; Visual/Graphic Design majors are named and a portfolio is required._
 
-**[Assistant Designer, Crate&Barrel Kids](https://crateandbarrel.wd1.myworkdayjobs.com/CBH/job/Corporate-Headquarters/Assistant-Designer_R27596-1)**  
-Crate & Barrel · Industrial Design · Entry-level · Full-time  
-Northbrook, IL (on-site Monday–Thursday, remote Fridays) · Pay: not listed · Found Nov 23  
-_Furniture, lighting and decor design for the Kids brand; asks for a BFA in industrial or furniture design, 1+ year of technical design experience and SolidWorks._
-
-**[Intern, Exterior Design, Summer 2027](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007)**  
-Lucid Motors · Industrial Design · Internship · Summer 2027 (12 weeks, May–August or June–September)  
-Newark, CA (on-site) · Pay: $35–$51 (as listed; unit not stated) · Found Nov 23  
-_Automotive exterior design internship for students currently enrolled in a Bachelor's or Master's program; visa sponsorship is not guaranteed._
-
-**[2027 Ogilvy Creative Summer Internship (Chicago)](https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005)**  
-Ogilvy · Graphic Design · Internship · Summer 2027 (10 weeks, June–August)  
-Chicago, IL (hybrid, 3–4 days in office) · Pay: $20–$25/hour · **Apply by Jan 19, 2027** · Found Nov 23  
-_Creative-craft internship with art director and designer tracks (plus copywriter); portfolio link required and US work authorization needed._
-
-**[2027 Ogilvy Creative Summer Internship (New York)](https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005)**  
-Ogilvy · Graphic Design · Internship · Summer 2027 (10 weeks, June–August)  
-New York, NY (hybrid, 3–4 days in office) · Pay: $20–$25/hour · **Apply by Jan 19, 2027** · Found Nov 23  
-_New York version of the creative-craft internship, with art director and designer tracks (plus copywriter); portfolio link required and US work authorization needed._
-
-**[Design Intern (Rockwall Corrugating)](https://careers.prattindustries.com/en/jobs/125-24836/design-intern/)**  
-Pratt Industries · Industrial Design · Internship · January 19 – August 7, 2027 (tentative)  
-Rockwall, TX · Pay: not listed · Found Nov 23  
-_Corrugated packaging design internship at a box plant for current college students in drafting, design, engineering or a related field._
-
-**[Spring Design Co-op – Beauty House](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Design-Co-op-Spring-2027_R000156511)**  
-Procter & Gamble · Graphic Design · Co-op · Spring 2027 (about January–April), full-time  
-Cincinnati, OH · Pay: $29–$50/hour · Found Nov 23  
-_Graphic design co-op in P&G's beauty design studio for students pursuing a BA/BS in Graphic Design; no immigration sponsorship._
-
-**[Early Career Industrial Designer](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Industrial-Designer_R0012126)**  
-Specialized · Industrial Design · Entry-level · Full-time  
-Morgan Hill, CA (office) · Pay: not listed · Found Nov 23  
-_Associate-level industrial design role on bicycles, components and equipment; internship, co-op or academic work counts toward the 1+ year of experience._
-
 [Back to top](#id--gd-job-board)
 
 ## Industrial Design
 
-169 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (40) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (79) · [International](#industrial-design--international) (44)
+167 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (39) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (78) · [International](#industrial-design--international) (44)
 
 ### Industrial Design · Chicago area
 
@@ -237,11 +200,6 @@ _Structural packaging design at a corrugated box plant; corrugated experience pr
 Design Central · Entry-level · Full-time  
 Columbus, OH (in person) · Pay: not listed · Found Nov 10  
 _Product design consultancy; 0–4 years of experience, apply by email with a portfolio._
-
-**[2027 Summer Industrial Design Intern](https://careers.steelcase.com/external/JobDescription?folderId=10686&source=Smart+Recruiter)**  
-Steelcase · Internship · May–August 2027 (possible extension)  
-Grand Rapids, MI · on-site · Pay: Competitive (rate not listed) · Found Nov 10  
-_Office furniture; undergrad or grad in industrial, product or furniture design; portfolio and US work authorization required (no sponsorship)._
 
 **[Associate Industrial Designer - Lacrosse](https://newbalance.wd1.myworkdayjobs.com/Warrior_Careers/job/Shelby-Township-MI---Warrior-Headquarters/Associate-Industrial-Designer--Lacrosse_R41397)**  
 Warrior Sports · Entry-level · Full-time  
@@ -576,11 +534,6 @@ _Customer-experience concepts and prototypes; degree in industrial or transporta
 Formlabs · Entry-level · Full-time  
 Boston, MA · Pay: $90,000–$120,000 a year plus equity · Found Nov 10  
 _3D printer hardware; needs an ID degree and a portfolio._
-
-**[Industrial Designer 1](https://careers.garmin.com/jobs/18738?lang=en-us)**  
-Garmin · Entry-level · Full-time  
-Portland, OR · Pay: not listed · Found Nov 10  
-_Consumer electronics and wearables; GPA 3.0+ expected._
 
 **[Associate Designer Hardgoods](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Associate-Designer-Hardgoods_JR11239)**  
 L.L.Bean · Entry-level · Full-time  
@@ -1012,7 +965,7 @@ _Power tools and outdoor equipment; posting is in German._
 
 ## Graphic Design
 
-44 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (3)
+43 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (13) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (2)
 
 ### Graphic Design · Chicago area
 
@@ -1236,11 +1189,6 @@ _Experiential design studio. Recent graduates only; current students aren't elig
 [Back to top](#id--gd-job-board)
 
 ### Graphic Design · International
-
-**[Junior Designer](https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Espoo/Junior-Designer_JR-009581)**  
-Fiskars Group (Vita Brands) · Entry-level · Full-time  
-Espoo, Finland · hybrid · Pay: not listed · **Apply by Nov 29, 2026** · Found Nov 17  
-_Illustration-focused junior role turning Moomin characters into products for Fiskars' Nordic brands; apply in English with CV and portfolio._
 
 **[Communication Design Intern](https://www.teamsdesign.com/en/careers/shanghai-intern-communiation-designer)**  
 TEAMS Design · Internship  
@@ -1500,7 +1448,7 @@ _UI/interaction internship for students currently enrolled full-time in an indus
 
 ## ID + GD
 
-9 jobs: [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (6) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
+8 jobs: [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 
 ### ID + GD · Chicago area
 
@@ -1537,11 +1485,6 @@ _Visualization and communication for the design studio; open to communication an
 Target · Internship · Summer 2027  
 Minneapolis, MN · Pay: $27/hr · Found Oct 23  
 _Product, graphics, prints and colorways for Home and Apparel. Open to ID, GD and fashion majors graduating by summer 2028._
-
-**[Summer 2027 Intern – Industrial Design (Brand ID + Product, CMF)](https://search-careers.gm.com/en/jobs/jr-202621626/summer-2027-intern-industrial-design/)**  
-General Motors · Internship · Summer 2027 (May/June start)  
-Warren, MI · GM Design Center · Pay: Paid + one-time stipend · **Apply by Nov 29, 2026** · Found Oct 22  
-_Open to ID, Graphic Design, Interior and CMF majors graduating Dec 2027 – May 2029._
 
 [Back to top](#id--gd-job-board)
 

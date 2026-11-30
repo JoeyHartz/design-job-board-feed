@@ -18,8 +18,8 @@
   "note": "Footwear and apparel design internship; applications reviewed on a rolling basis.",
   "status": "open",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
-  "lastVerified": "2026-11-10",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -34,7 +34,10 @@
       "reason": "approved by JoeyHartz"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Open to students in a 4-year undergraduate or graduate program who graduate between December 2027 and August 2028, or who finish in May or June 2027 and start right after; a portfolio link or work samples are asked for. The posting names no software or specific skills."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": []
 }

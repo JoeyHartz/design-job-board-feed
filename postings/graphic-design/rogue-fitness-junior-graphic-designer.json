@@ -18,8 +18,8 @@
   "note": "Fitness equipment brand; asks for 1–3 years of experience.",
   "status": "open",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
-  "lastVerified": "2026-11-10",
+  "lastUpdated": "2026-11-30",
+  "lastVerified": "2026-11-30",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -41,5 +41,19 @@
     "apply": "Apply through Rogue's Workday site with a portfolio."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "illustrator",
+    "indesign",
+    "photoshop",
+    "figma",
+    "wordpress",
+    "branding-identity",
+    "concept-development",
+    "html-css",
+    "marketing"
+  ],
+  "newSkills": [
+    "Iterable"
+  ]
 }

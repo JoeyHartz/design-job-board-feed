@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**266 open jobs** · updated Nov 29, 2026 · [readable version](postings.md)
+**262 open jobs** · updated Nov 30, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (21) · [Industrial Design](#industrial-design) (169) · [Graphic Design](#graphic-design) (44) · [UI/UX & Digital Product](#uiux--digital-product) (44) · [ID + GD](#id--gd) (9)
+Jump to: [New this week](#new-this-week) (14) · [Industrial Design](#industrial-design) (167) · [Graphic Design](#graphic-design) (43) · [UI/UX & Digital Product](#uiux--digital-product) (44) · [ID + GD](#id--gd) (8)
 
 ## New this week
 
@@ -106,55 +106,6 @@ McDonald's
 UX Intern
 Chicago, IL (hybrid)
 https://jobs.mcdonalds.com/job/Chicago-UX-Intern-IL-60607/1453120800/
-````
-
-````text
-Crate & Barrel
-Assistant Designer, Crate&Barrel Kids
-Northbrook, IL (on-site Monday–Thursday, remote Fridays)
-https://crateandbarrel.wd1.myworkdayjobs.com/CBH/job/Corporate-Headquarters/Assistant-Designer_R27596-1
-````
-
-````text
-Lucid Motors
-Intern, Exterior Design, Summer 2027
-Newark, CA (on-site)
-https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007
-````
-
-````text
-Ogilvy
-2027 Ogilvy Creative Summer Internship (Chicago)
-Chicago, IL (hybrid, 3–4 days in office)
-https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005
-````
-
-````text
-Ogilvy
-2027 Ogilvy Creative Summer Internship (New York)
-New York, NY (hybrid, 3–4 days in office)
-https://www.ogilvy.com/careers/4757353005?gh_jid=4757353005
-````
-
-````text
-Pratt Industries
-Design Intern (Rockwall Corrugating)
-Rockwall, TX
-https://careers.prattindustries.com/en/jobs/125-24836/design-intern/
-````
-
-````text
-Procter & Gamble
-Spring Design Co-op – Beauty House
-Cincinnati, OH
-https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Design-Co-op-Spring-2027_R000156511
-````
-
-````text
-Specialized
-Early Career Industrial Designer
-Morgan Hill, CA (office)
-https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Industrial-Designer_R0012126
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -696,13 +647,6 @@ https://careers.formlabs.com/job/8249032/apply/?gh_jid=8249032
 ````
 
 ````text
-Garmin
-Industrial Designer 1
-Portland, OR
-https://careers.garmin.com/jobs/18738?lang=en-us
-````
-
-````text
 L.L.Bean
 Associate Designer Hardgoods
 Freeport, ME (hybrid)
@@ -756,13 +700,6 @@ Stanley Black & Decker
 Industrial Design Engineering Intern – Summer 2027
 Towson, MD
 https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern---Summer-2027_REQ-1000052666
-````
-
-````text
-Steelcase
-2027 Summer Industrial Design Intern
-Grand Rapids, MI · on-site
-https://careers.steelcase.com/external/JobDescription?folderId=10686&source=Smart+Recruiter
 ````
 
 ````text
@@ -1451,13 +1388,6 @@ https://www.mediabistro.com/jobs/3542579729-creative-presentation-designer-job-a
 ````
 
 ````text
-Fiskars Group (Vita Brands)
-Junior Designer
-Espoo, Finland · hybrid
-https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Espoo/Junior-Designer_JR-009581
-````
-
-````text
 NBCUniversal (NBC News)
 NBC News Creative & Digital Design Internships – Summer 2027
 New York, NY · on-site
@@ -2034,13 +1964,6 @@ Target
 Designer Intern, Owned Brands (Summer 2027)
 Minneapolis, MN
 https://www.wayup.com/i-Retail-j-Designer-Intern-Owned-Brands-Minneapolis-MN-Starting-Summer-2027-Target-753832431468325/
-````
-
-````text
-General Motors
-Summer 2027 Intern – Industrial Design (Brand ID + Product, CMF)
-Warren, MI · GM Design Center
-https://search-careers.gm.com/en/jobs/jr-202621626/summer-2027-intern-industrial-design/
 ````
 
 [Back to top](#copy-and-paste-job-list)

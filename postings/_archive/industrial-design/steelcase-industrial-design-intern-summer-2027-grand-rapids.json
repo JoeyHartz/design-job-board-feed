@@ -16,12 +16,12 @@
   "url": "https://careers.steelcase.com/external/JobDescription?folderId=10686&source=Smart+Recruiter",
   "source": "Watchlist · Physical Design Internships",
   "note": "Office furniture; undergrad or grad in industrial, product or furniture design; portfolio and US work authorization required (no sponsorship).",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-10",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-11-30",
+  "closedReason": "no longer listed (re-checked 2026-11-30)",
   "statusHistory": [
     {
       "date": "2026-11-10",
@@ -32,6 +32,11 @@
       "date": "2026-11-10",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-11-30",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-11-30)"
     }
   ],
   "facts": {},
