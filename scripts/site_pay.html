@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pay</title>
+<!--
+  Template for the site's Trends > Pay page. scripts/build_site.py copies this
+  file, fills in the shared menu, tabs and footer, and embeds one anonymous row per
+  posting where the data placeholder is. Edit the page here. Nothing is loaded from outside.
+-->
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+    --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
+    --s1: #257de0; --s2: #f47230; --s3: #00b894; --bar: #257de0; --heat: 37,125,224; --wash: rgba(37,125,224,0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+      --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+      --s1: #338ced; --s2: #e76624; --s3: #00a888; --bar: #338ced; --heat: 51,140,237; --wash: rgba(51,140,237,0.12);
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink);
+         font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 20px 16px 56px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  h2 { font-size: 17px; margin: 0 0 2px; }
+  h3 { font-size: 14px; margin: 16px 0 4px; color: var(--ink-2); font-weight: 600; }
+  p { margin: 0 0 10px; }
+  .sub, .note { color: var(--ink-2); }
+  .note { font-size: 13px; }
+/*__SITE_CSS__*/
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-top: 16px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; margin-top: 16px; }
+  .filters label { color: var(--ink-2); font-size: 13px; margin-right: 6px; }
+  .seg { display: inline-flex; border: 1px solid var(--axis); border-radius: 8px; overflow: hidden; }
+  .seg button { font: inherit; color: var(--ink); background: var(--surface); border: 0; padding: 6px 12px; cursor: pointer; }
+  .seg button + button { border-left: 1px solid var(--axis); }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+  select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 8px; padding: 6px 8px; max-width: 100%; }
+  :focus-visible { outline: 2px solid var(--bar); outline-offset: 2px; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 16px; }
+  .tile { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .tile .label { color: var(--ink-2); font-size: 13px; }
+  .tile .value { font-size: 28px; font-weight: 600; line-height: 1.2; }
+  .tile .of { color: var(--ink-2); font-size: 13px; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: separate; border-spacing: 2px; font-size: 13px; }
+  th, td { padding: 6px 10px; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  th { color: var(--ink-2); font-weight: 600; }
+  th[scope=row] { text-align: left; color: var(--ink); font-weight: 400; }
+  td.cell { border-radius: 4px; min-width: 56px; }
+  td.total { color: var(--ink-2); }
+  .bars { margin-top: 8px; }
+  .row { display: grid; grid-template-columns: minmax(110px, 38%) 1fr; align-items: center; gap: 10px; padding: 3px 4px; border-radius: 6px; }
+  .row:hover, .row:focus-visible { background: var(--wash); }
+  .row .name { text-align: right; line-height: 1.2; }
+  .row .track { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .row .bar { height: 16px; min-width: 2px; background: var(--bar); border-radius: 0 4px 4px 0; flex: none; }
+  .row .seg2 { height: 16px; flex: none; }
+  .row .seg2 + .seg2 { margin-left: 2px; }
+  .row .seg2:last-of-type { border-radius: 0 4px 4px 0; }
+  .row .val { font-size: 13px; min-width: 0; font-variant-numeric: tabular-nums; }
+  .row .val span { color: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 8px 0 4px; font-size: 13px; }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 6px; }
+  .grid2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 24px; }
+  .grid2 > div, .card, .row .name { min-width: 0; overflow-wrap: anywhere; }
+  @media (max-width: 760px) { .grid2 { grid-template-columns: minmax(0, 1fr); } }
+  #tip { position: fixed; pointer-events: none; background: var(--surface); color: var(--ink); border: 1px solid var(--border);
+         border-radius: 8px; padding: 8px 10px; font-size: 13px; box-shadow: 0 4px 16px rgba(0,0,0,0.16); max-width: 280px; display: none; z-index: 5; }
+  #tip .t { color: var(--ink-2); margin-bottom: 2px; }
+</style>
+</head>
+<body>
+<!--__SITE_NAV__-->
+<main>
+  <!--__TRENDS_TABS__-->
+  <h1>What the jobs pay</h1>
+  <p class="sub" id="subtitle"></p>
+  <p class="note" id="caveat"></p>
+
+  <div class="filters">
+    <div><label id="lp">Program</label><span class="seg" id="programs" role="group" aria-labelledby="lp"></span></div>
+    <div><label for="industry">Industry</label><select id="industry"></select></div>
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section class="card">
+    <h2>Internships and co-ops: pay per hour</h2>
+    <p class="note" id="hourNote"></p>
+    <div class="grid2">
+      <div><h3>How many jobs pay what</h3><div class="bars" id="hourHist"></div></div>
+      <div><h3>Typical hourly pay, by type</h3><div class="bars" id="hourType"></div></div>
+      <div><h3>Typical hourly pay, by program</h3><div class="bars" id="hourProgram"></div></div>
+      <div><h3>Typical hourly pay, by industry</h3><div class="bars" id="hourIndustry"></div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Entry-level jobs: pay per year</h2>
+    <p class="note" id="yearNote"></p>
+    <div class="grid2">
+      <div><h3>How many jobs pay what</h3><div class="bars" id="yearHist"></div></div>
+      <div><h3>Typical annual pay, by program</h3><div class="bars" id="yearProgram"></div></div>
+      <div><h3>Typical annual pay, by industry</h3><div class="bars" id="yearIndustry"></div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>How often pay is stated</h2>
+    <p class="note" id="statedNote"></p>
+    <div class="bars" id="stated"></div>
+  </section>
+</main>
+<!--__SITE_FOOTER__-->
+<div id="tip" role="status"></div>
+
+<script id="pay-data" type="application/json">__PAY_JSON__</script>
+<script>
+(function () {
+  "use strict";
+  var R = JSON.parse(document.getElementById("pay-data").textContent);
+  var PROGRAMS = R.programs.map(function (p) { return p.id; });
+  var state = { program: "all", industry: "all" };
+  // Row: [program bits, industry, type, basis (0 = per hour, 1 = per year, -1 = not comparable), low, high,
+  //       says something about pay (1/0)]. Low and high are already in the basis unit, in US dollars.
+  var F = [];
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+  function median(a) { var s = a.slice().sort(function (x, y) { return x - y; }), n = s.length; return n ? (n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2) : null; }
+  function money(v, basis) {
+    return basis === 0 ? "$" + (Math.round(v * 100) / 100).toFixed(2).replace(/\.00$/, "") + "/hr"
+                       : "$" + (Math.round(v / 100) * 100).toLocaleString("en-US");
+  }
+  function mid(r) { return (r[4] + r[5]) / 2; }
+  function scope() {
+    var prog = state.program === "all" ? "all programs" : R.programs[PROGRAMS.indexOf(state.program)].label;
+    var ind = R.industries.filter(function (x) { return x.id === state.industry; })[0];
+    return ind ? prog + ", " + ind.name : prog;
+  }
+  function refilter() {
+    var pi = PROGRAMS.indexOf(state.program), ii = -1;
+    R.industries.forEach(function (x, i) { if (x.id === state.industry) ii = i; });
+    F = R.rows.filter(function (r) { return (state.program === "all" || (r[0] >> pi) & 1) && (state.industry === "all" || r[1] === ii); });
+  }
+
+  var tip = $("tip");
+  function showTip(lines, x, y) {
+    tip.textContent = "";
+    lines.forEach(function (t, i) { tip.appendChild(el("div", i ? "" : "t", t)); });
+    tip.style.display = "block";
+    tip.style.left = Math.max(8, Math.min(x + 14, window.innerWidth - tip.offsetWidth - 8)) + "px";
+    tip.style.top = Math.max(8, y + 16 + tip.offsetHeight > window.innerHeight ? y - tip.offsetHeight - 12 : y + 16) + "px";
+  }
+  function hover(node, lines) {
+    node.tabIndex = 0;
+    node.addEventListener("pointermove", function (e) { showTip(lines, e.clientX, e.clientY); });
+    node.addEventListener("pointerleave", function () { tip.style.display = "none"; });
+    node.addEventListener("focus", function () { var b = node.getBoundingClientRect(); showTip(lines, b.left + b.width / 2, b.bottom - 6); });
+    node.addEventListener("blur", function () { tip.style.display = "none"; });
+  }
+  function bars(host, items, empty) {
+    host.textContent = "";
+    if (!items.length) { host.appendChild(el("p", "note", empty)); return; }
+    var max = Math.max.apply(null, items.map(function (i) { return i.value || 0; })) || 1;
+    items.forEach(function (i) {
+      var row = el("div", "row"), track = el("div", "track");
+      row.appendChild(el("div", "name", i.name));
+      if (i.value !== null) { var bar = el("div", "bar"); bar.style.width = "calc(" + (i.value / max * 100) + "% - " + Math.round(i.value / max * 120) + "px)"; track.appendChild(bar); }
+      var val = el("div", "val", i.text); if (i.sub) val.appendChild(el("span", "", "  " + i.sub)); track.appendChild(val);
+      row.appendChild(track); hover(row, i.tip); host.appendChild(row);
+    });
+  }
+  // One bar per group: the median of each job's midpoint, shown only with enough jobs.
+  function typical(host, groups, basis) {
+    bars(host, groups.filter(function (g) { return g.rows.length; }).map(function (g) {
+      var n = g.rows.length, enough = n >= R.minForMedian, med = median(g.rows.map(mid));
+      var lo = Math.min.apply(null, g.rows.map(function (r) { return r[4]; })), hi = Math.max.apply(null, g.rows.map(function (r) { return r[5]; }));
+      return { name: g.name, value: enough ? med : null, text: enough ? money(med, basis) : "too few to say", sub: n + (n === 1 ? " job" : " jobs"),
+               tip: [g.name, enough ? "Half of these jobs pay " + money(med, basis) + " or more." : "Fewer than " + R.minForMedian + " jobs state comparable pay: no typical figure.",
+                     enough ? "Lowest stated " + money(lo, basis) + ", highest " + money(hi, basis) + "." : n + (n === 1 ? " job states pay." : " jobs state pay.")] };
+    }), "No jobs with comparable pay for this choice yet.");
+  }
+  function hist(host, rows, edges, basis) {
+    var mids = rows.map(mid);
+    bars(host, mids.length ? edges.map(function (e, i) {
+      var top = i + 1 < edges.length ? edges[i + 1] : Infinity;
+      var n = mids.filter(function (v) { return v >= e && v < top; }).length;
+      var name = i === 0 ? "Under " + money(top, basis).replace("/hr", "") : top === Infinity ? money(e, basis).replace("/hr", "") + " or more" : money(e, basis).replace("/hr", "") + " to " + money(top, basis).replace("/hr", "");
+      return { name: name, value: n, text: String(n), sub: mids.length >= R.smallSampleBelow ? Math.round(n / mids.length * 100) + "%" : "", tip: [name + (basis === 0 ? " an hour" : " a year"), n + " of " + mids.length + " jobs"] };
+    }) : [], "No jobs with comparable pay for this choice yet.");
+  }
+
+  function render() {
+    refilter();
+    var hourly = F.filter(function (r) { return r[3] === 0; }), yearly = F.filter(function (r) { return r[3] === 1; });
+    var says = F.filter(function (r) { return r[6]; }).length;
+    function tile(label, rows, basis) {
+      var ok = rows.length >= R.minForMedian;
+      return [label, ok ? money(median(rows.map(mid)), basis) : "Too few", rows.length + (rows.length === 1 ? " job" : " jobs") + " with comparable pay"];
+    }
+    $("tiles").textContent = "";
+    [tile("Typical internship or co-op", hourly, 0), tile("Typical entry-level job", yearly, 1),
+     ["Jobs that say what they pay", F.length >= R.smallSampleBelow ? Math.round(says / F.length * 100) + "%" : String(says), says + " of " + F.length + " jobs; " + (hourly.length + yearly.length) + " give a figure that can be compared"]]
+      .forEach(function (d) { var t = el("div", "tile"); t.appendChild(el("div", "label", d[0])); t.appendChild(el("div", "value", d[1])); t.appendChild(el("div", "of", d[2])); $("tiles").appendChild(t); });
+
+    var types = R.types.map(function (t, i) { return { name: t, i: i }; });
+    function byProgram(rows) { return R.programs.map(function (p, i) { return { name: p.label, rows: rows.filter(function (r) { return (r[0] >> i) & 1; }) }; }); }
+    function byIndustry(rows) { return R.industries.map(function (x, i) { return { name: x.name, rows: rows.filter(function (r) { return r[1] === i; }) }; }).sort(function (a, b) { return b.rows.length - a.rows.length; }); }
+
+    $("hourNote").textContent = hourly.length + " internships and co-ops for " + scope() + " state pay that can be compared. A job that gives a range counts at its midpoint. " + R.hourCaveat;
+    hist($("hourHist"), hourly, [0, 18, 22, 26, 30, 40], 0);
+    typical($("hourType"), types.filter(function (t) { return R.hourlyTypes.indexOf(t.name) >= 0; }).map(function (t) { return { name: t.name, rows: hourly.filter(function (r) { return r[2] === t.i; }) }; }), 0);
+    typical($("hourProgram"), byProgram(hourly), 0);
+    typical($("hourIndustry"), byIndustry(hourly), 0);
+
+    $("yearNote").textContent = yearly.length + " entry-level jobs for " + scope() + " state pay that can be compared. A job that gives a range counts at its midpoint. " + R.yearCaveat;
+    hist($("yearHist"), yearly, [0, 50000, 60000, 70000, 85000, 100000], 1);
+    typical($("yearProgram"), byProgram(yearly), 1);
+    typical($("yearIndustry"), byIndustry(yearly), 1);
+
+    $("statedNote").textContent = "The share of jobs for " + scope() + " that say anything about pay, including \"paid\" with no figure.";
+    bars($("stated"), types.map(function (t) {
+      var rows = F.filter(function (r) { return r[2] === t.i; }), n = rows.filter(function (r) { return r[6]; }).length;
+      return { name: t.name, n: rows.length, value: rows.length ? n / rows.length : 0, text: n + " of " + rows.length,
+               sub: rows.length >= R.smallSampleBelow ? Math.round(n / rows.length * 100) + "%" : "small sample", tip: [t.name, n + " of " + rows.length + " jobs say something about pay"] };
+    }).filter(function (i) { return i.n; }), "No jobs for this choice.");
+    share();
+  }
+
+  // The Program and Industry choice travels in the page address and to the other Trends tabs.
+  function share() {
+    var q = new URLSearchParams();
+    if (state.program !== "all") q.set("program", state.program);
+    if (state.industry !== "all") q.set("industry", state.industry);
+    var qs = q.toString() ? "?" + q.toString() : "";
+    try { window.history.replaceState(null, "", window.location.pathname + qs); } catch (e) { /* opened as a file */ }
+    Array.prototype.forEach.call(document.querySelectorAll(".tabs a"), function (a) { a.href = a.getAttribute("href").split("?")[0] + qs; });
+  }
+  function controls() {
+    var q = new URLSearchParams(window.location.search);
+    if (PROGRAMS.indexOf(q.get("program")) >= 0) state.program = q.get("program");
+    if (R.industries.some(function (x) { return x.id === q.get("industry"); })) state.industry = q.get("industry");
+    [["all", "All"]].concat(PROGRAMS.map(function (p) { return [p, p]; })).forEach(function (p) {
+      var b = el("button", "", p[1]); b.type = "button";
+      b.title = p[0] === "all" ? "All programs" : R.programs[PROGRAMS.indexOf(p[0])].label;
+      b.setAttribute("aria-pressed", String(p[0] === state.program));
+      b.addEventListener("click", function () {
+        state.program = p[0];
+        Array.prototype.forEach.call($("programs").children, function (c) { c.setAttribute("aria-pressed", String(c === b)); });
+        render();
+      });
+      $("programs").appendChild(b);
+    });
+    var ind = $("industry");
+    [["all", "All industries"]].concat(R.industries.map(function (x) { return [x.id, x.name]; })).forEach(function (x) { var o = el("option", "", x[1]); o.value = x[0]; ind.appendChild(o); });
+    ind.value = state.industry;
+    ind.addEventListener("change", function () { state.industry = ind.value; render(); });
+  }
+
+  $("subtitle").textContent = "What internships, co-ops and entry-level design jobs say they pay. Updated " + R.date + ".";
+  $("caveat").textContent = R.caveat;
+  controls(); render();
+})();
+</script>
+</body>
+</html>
