@@ -674,6 +674,13 @@
       "programs": ["UX"],
       "match": [],
       "matchCase": ["SQL"]
+    },
+    {
+      "id": "sketchbook",
+      "name": "Sketchbook",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["sketchbook"]
     }
   ]
 }
