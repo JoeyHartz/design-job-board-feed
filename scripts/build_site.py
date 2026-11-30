@@ -9,6 +9,7 @@ into a folder and published from there; they are not committed to the repo.
   _site/trends/index.html           sends visitors to the first Trends tab
   _site/trends/skills/index.html    Trends > Skills: the skills report with charts
   _site/trends/timing/index.html    Trends > Timing: when jobs are posted and how long they stay up
+  _site/trends/pay/index.html       Trends > Pay: what the jobs say they pay
   _site/employers/index.html        Employers: one entry per employer, with what and when they hire
 
 Every page is one self-contained file: nothing is loaded from outside, so
@@ -42,7 +43,7 @@ JOBS_PLACEHOLDER = "__JOBS_JSON__"
 
 # (key, label, path from the site root). Add a page here and every menu gets it.
 MENU = [("jobs", "Jobs", ""), ("employers", "Employers", "employers/"), ("trends", "Trends", "trends/skills/")]
-TREND_TABS = [("skills", "Skills", "trends/skills/"), ("timing", "Timing", "trends/timing/")]
+TREND_TABS = [("skills", "Skills", "trends/skills/"), ("timing", "Timing", "trends/timing/"), ("pay", "Pay", "trends/pay/")]
 
 SITE_CSS = """
   .site-nav { background: var(--surface); border-bottom: 1px solid var(--border); }
@@ -333,6 +334,66 @@ def employers_data(root: Path, board: Board, today: dt.date):
     }
 
 
+HOURS_PER_YEAR = 2080       # 40 hours a week for 52 weeks
+HOURS_PER_MONTH = HOURS_PER_YEAR / 12
+HOURLY_TYPES = ("Internship", "Co-op")
+
+
+def comparable_pay(d):
+    """(basis, low, high) in US dollars, or None when a posting's pay can't be compared.
+
+    Internships and co-ops are compared per hour, entry-level jobs per year, and
+    a figure is only converted within its own kind (a monthly stipend becomes an
+    hourly rate; an hourly full-time wage becomes a salary). Pay in another
+    currency and one-off stipends are left out: converting them would mean
+    guessing an exchange rate or the hours worked.
+    """
+    pay = d.get("payDetail")
+    if not derive_fields.valid_pay_detail(pay) or pay["currency"] != "USD" or pay["period"] == "total":
+        return None
+    per_hour = {"hour": 1, "week": 1 / 40, "month": 1 / HOURS_PER_MONTH, "year": 1 / HOURS_PER_YEAR}[pay["period"]]
+    if d.get("level") in HOURLY_TYPES:
+        return 0, round(pay["low"] * per_hour, 2), round(pay["high"] * per_hour, 2)
+    if d.get("level") == "Entry-level":
+        return 1, round(pay["low"] * per_hour * HOURS_PER_YEAR), round(pay["high"] * per_hour * HOURS_PER_YEAR)
+    return None
+
+
+def pay_data(root: Path, board: Board, today: dt.date):
+    timing = Timing(board)
+    posts = counted_postings(root, board)
+    programs = list(board.program_order)
+    industries = skills_report.load_industries(root)
+    ind_index = {i["id"]: n for n, i in enumerate(industries)}
+    types = list(board.cfg.get("levels", []))
+    rows = []
+    for d in posts:
+        pay = comparable_pay(d)
+        rows.append([sum(1 << programs.index(p) for p in d["programs"] if p in programs),
+                     ind_index.get(d.get("industry"), -1),
+                     types.index(d["level"]) if d.get("level") in types else -1,
+                     pay[0] if pay else -1, pay[1] if pay else 0, pay[2] if pay else 0,
+                     int(bool(skills_report.clean(d.get("pay"))))])
+    return {
+        "date": today.isoformat(), "smallSampleBelow": skills_report.SMALL_SAMPLE, "minForMedian": timing.min_for_median,
+        "programs": [{"id": p, "label": board.programs[p]["label"]} for p in programs],
+        "industries": industries, "types": types, "hourlyTypes": list(HOURLY_TYPES),
+        "caveat": ("These are the figures employers put in their postings, for the jobs this board has listed since "
+                   "October 2026, open and closed. Only jobs that give a figure in US dollars are compared. Many "
+                   "postings say nothing about pay, and the ones that do may not be typical of the rest. "
+                   "A typical figure is the median, shown only when at least 5 jobs can be compared. Figures are by "
+                   "program, industry and type, never by employer."),
+        "hourCaveat": "Monthly stipends are turned into an hourly rate at 40 hours a week; one-off stipends are left out.",
+        "yearCaveat": "Hourly full-time wages are turned into a yearly figure at 2,080 hours.",
+        "rows": rows,
+    }
+
+
+def pay_page(root: Path, board: Board, today: dt.date):
+    template = (TEMPLATES / "site_pay.html").read_text(encoding="utf-8")
+    return embed(fill(template, board, "trends", 2, tab="pay"), "__PAY_JSON__", pay_data(root, board, today))
+
+
 def timing_page(root: Path, board: Board, today: dt.date):
     template = (TEMPLATES / "site_timing.html").read_text(encoding="utf-8")
     return embed(fill(template, board, "trends", 2, tab="timing"), "__TIMING_JSON__", timing_data(root, board, today))
@@ -367,6 +428,7 @@ def build(root: Path, out: Path, today: dt.date):
         "trends/index.html": redirect_page(board, "skills/", "Go to Trends: Skills"),
         "trends/skills/index.html": skills_page(root, board, today),
         "trends/timing/index.html": timing_page(root, board, today),
+        "trends/pay/index.html": pay_page(root, board, today),
         "employers/index.html": employers_page(root, board, today),
     }
     for rel, text in pages.items():

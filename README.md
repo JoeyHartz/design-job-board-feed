@@ -10,6 +10,7 @@ The board, its process and its data are maintained by Joey Hartz. It is not an o
 - **Employers:** every employer the board has listed, with what and when they hire.
 - **Trends → Skills:** which skills and tools employers ask for, by program and industry.
 - **Trends → Timing:** when jobs are posted for each hiring cycle, and how long they stay up.
+- **Trends → Pay:** what internships, co-ops and entry-level jobs say they pay, by program, industry and type.
 
 **The published feed:**
 
@@ -29,6 +30,7 @@ This repo is the only source of data. Every posting and every watchlist entry is
 - **Sharing a view.** The page address changes as you search and filter, so "Copy link to this view" gives a link that opens the same list, for example industrial design internships in the Chicago area that ask for Rhino.
 - **Employers** has one entry per employer the board has listed a job for (open or closed): how many jobs, which programs and industries, which cycles they hire for, the months they posted in, how long their jobs stayed up, and the list of jobs. Divisions and brands are grouped under their parent through the `employer` field. It names only employers that have had a posting; the watchlist is not published.
 - **Trends** holds the charts, in tabs that share one Program and Industry choice. **Skills** is the first tab. **Timing** shows when each hiring cycle's jobs are posted, how long jobs stay up (by type, program and industry), what's open now, and a month-by-month grid for employers with three or more dated jobs.
+- **Pay**, the third Trends tab, shows what postings say they pay: internships and co-ops per hour, entry-level jobs per year, each with a spread, a typical (median) figure by type, program and industry, and how often pay is stated at all. It uses `payDetail`. A figure is only converted within its own kind (a monthly stipend becomes an hourly rate at 40 hours a week; an hourly full-time wage becomes a yearly figure at 2,080 hours). Pay in other currencies and one-off stipends are left out of the comparisons, a typical figure needs at least 5 jobs, and nothing is ever shown by employer.
 - **What timing figures leave out.** Jobs first seen on the days the board was imported (Oct 22–23, 2026) have no usable date, and closures made for housekeeping (LinkedIn links removed by rule, import clean-up) aren't jobs ending, so both are left out. The dates and reasons are in `site.timing` in `config/board.json`, along with the minimum counts: a typical time up needs 5 closed jobs, and an employer needs 3 dated jobs to appear in the grid. A job's date is the employer's `postedAt` when the board has it, and `firstSeen` otherwise; the Timing tab says how many of each.
 - Every page is one self-contained file with no tracking and nothing loaded from outside, so "save page as" in a browser gives a working copy. Pages follow the reader's light or dark setting.
 - The name, the line about who the board is for, the maintainer and the "suggest a job" link are in `name` and `site` in `config/board.json`. The menu is the `MENU` list at the top of `scripts/build_site.py`.

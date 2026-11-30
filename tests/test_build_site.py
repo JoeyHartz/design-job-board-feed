@@ -102,14 +102,18 @@ class SiteTests(unittest.TestCase):
         out = self.tmp / "_site"
         self.assertEqual(build_site.main(["--root", str(self.tmp), "--out", str(out), "--today", "2026-11-30"]), 0)
         files = sorted(p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file())
-        self.assertEqual(files, ["employers/index.html", "index.html", "trends/index.html", "trends/skills/index.html",
-                                 "trends/timing/index.html"])
+        self.assertEqual(files, ["employers/index.html", "index.html", "trends/index.html", "trends/pay/index.html",
+                                 "trends/skills/index.html", "trends/timing/index.html"])
+        pay = (out / "trends" / "pay" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('<a href="../../trends/pay/" aria-current="page">Pay</a></nav>', pay)
+        self.assertEqual(self.embedded(pay, "pay-data")["rows"], [[1, 0, 0, 0, 25, 25, 1]])
         jobs = (out / "index.html").read_text(encoding="utf-8")
         skills = (out / "trends" / "skills" / "index.html").read_text(encoding="utf-8")
         timing = (out / "trends" / "timing" / "index.html").read_text(encoding="utf-8")
         employers = (out / "employers" / "index.html").read_text(encoding="utf-8")
-        for page in (jobs, skills, timing, employers):
-            for marker in ("__SITE_", "__TRENDS_TABS__", "__JOBS_JSON__", "__REPORT_JSON__", "__TIMING_JSON__", "__EMPLOYERS_JSON__"):
+        for page in (jobs, skills, timing, employers, pay):
+            for marker in ("__SITE_", "__TRENDS_TABS__", "__JOBS_JSON__", "__REPORT_JSON__", "__TIMING_JSON__",
+                           "__EMPLOYERS_JSON__", "__PAY_JSON__"):
                 self.assertNotIn(marker, page)
             for outside in ("<link", "src=", "@import", "url(", "//cdn"):
                 self.assertNotIn(outside, page)
@@ -123,8 +127,8 @@ class SiteTests(unittest.TestCase):
                       '<a href="../../trends/skills/" aria-current="page">Trends</a>', skills)
         self.assertIn('<a href="../">Jobs</a><a href="../employers/" aria-current="page">Employers</a>', employers)
         self.assertIn('<nav class="tabs" aria-label="Trends"><a href="../../trends/skills/" aria-current="page">Skills</a>'
-                      '<a href="../../trends/timing/">Timing</a></nav>', skills)
-        self.assertIn('<a href="../../trends/timing/" aria-current="page">Timing</a></nav>', timing)
+                      '<a href="../../trends/timing/">Timing</a><a href="../../trends/pay/">Pay</a></nav>', skills)
+        self.assertIn('<a href="../../trends/timing/" aria-current="page">Timing</a>', timing)
         self.assertEqual(len(self.embedded(timing, "timing-data")["rows"]), 1)
         self.assertEqual(len(self.embedded(employers, "employers-data")["employers"]), 1)
         self.assertIn('url=skills/', (out / "trends" / "index.html").read_text(encoding="utf-8"))
@@ -179,6 +183,37 @@ class SiteTests(unittest.TestCase):
                          [("Graphic Designer", True), ("Toy Design Intern", True), ("Old Intern", False)])
         self.assertEqual(sorted(acme["jobs"][0]), ["company", "cycle", "found", "open", "title", "type"])   # no links or ids
         self.assertEqual(d["employers"][1]["daysUp"], None)
+
+    def test_pay_is_compared_within_its_own_kind_only(self):
+        def pay(level, low, high, period, currency="USD"):
+            return build_site.comparable_pay({"level": level, "payDetail": {"low": low, "high": high, "period": period, "currency": currency}})
+        self.assertEqual(pay("Internship", 20, 25, "hour"), (0, 20, 25))
+        self.assertEqual(pay("Co-op", 5200, 5200, "month"), (0, 30, 30))              # a monthly stipend, per hour
+        self.assertEqual(pay("Internship", 1000, 1000, "week"), (0, 25, 25))
+        self.assertEqual(pay("Internship", 104000, 166400, "year"), (0, 50, 80))      # annualised intern pay
+        self.assertEqual(pay("Entry-level", 60000, 65000, "year"), (1, 60000, 65000))
+        self.assertEqual(pay("Entry-level", 30, 30, "hour"), (1, 62400, 62400))       # an hourly wage, per year
+        self.assertEqual(pay("Entry-level", 5000, 5000, "month"), (1, 60000, 60000))
+        self.assertIsNone(pay("Internship", 6000, 6000, "total"))                     # a one-off stipend
+        self.assertIsNone(pay("Internship", 2000, 2000, "month", "EUR"))              # not US dollars
+        self.assertIsNone(pay("Entry-level", 27500, 27500, "year", "GBP"))
+        self.assertIsNone(build_site.comparable_pay({"level": "Internship", "pay": "Paid (rate not listed)"}))
+        self.assertIsNone(build_site.comparable_pay({"level": "Internship", "payDetail": {"low": 30, "high": 20, "period": "hour", "currency": "USD"}}))
+
+    def test_pay_rows_are_numbers_only_and_count_who_states_pay(self):
+        # Row: [program bits, industry, type, basis, low, high, says something about pay]
+        self.posting(id="a", url="https://e.com/1")                                                    # $25/hr internship
+        self.posting(id="b", url="https://e.com/2", pay="Paid (rate not listed)", drop=("payDetail",))
+        self.posting(id="c", url="https://e.com/3", pay="", drop=("payDetail",))
+        self.posting(id="d", url="https://e.com/4", level="Entry-level", programs=["GD", "UX"], pay="$60,000–70,000",
+                     payDetail={"low": 60000, "high": 70000, "period": "year", "currency": "USD"})
+        self.posting(id="e", url="https://e.com/5", pay="€800/month", payDetail={"low": 800, "high": 800, "period": "month", "currency": "EUR"})
+        self.posting(id="f", url="https://e.com/6", status="pending")
+        d = build_site.pay_data(self.tmp, Board(self.tmp), TODAY)
+        self.assertEqual(d["rows"], [[1, 0, 0, 0, 25, 25, 1], [1, 0, 0, -1, 0, 0, 1], [1, 0, 0, -1, 0, 0, 0],
+                                     [6, 0, 2, 1, 60000, 70000, 1], [1, 0, 0, -1, 0, 0, 1]])
+        self.assertEqual((d["minForMedian"], d["hourlyTypes"]), (5, ["Internship", "Co-op"]))
+        self.assertNotIn("employers", d)                                              # pay is never shown by employer
 
     def test_median(self):
         self.assertEqual([build_site.median(v) for v in ([], [4], [1, 2], [3, 1, 2], [1, 2, 4, 9])], [None, 4, 1.5, 2, 3])
