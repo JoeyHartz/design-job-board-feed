@@ -710,6 +710,13 @@
       "category": "Software",
       "programs": ["GD"],
       "match": ["plm software"]
+    },
+    {
+      "id": "mold-making",
+      "name": "Mold making",
+      "category": "Engineering and production",
+      "programs": ["ID"],
+      "match": ["mold making"]
     }
   ]
 }
