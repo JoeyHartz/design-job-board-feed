@@ -666,6 +666,14 @@
       "category": "Software",
       "programs": ["ID"],
       "match": ["vizcom"]
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": [],
+      "matchCase": ["SQL"]
     }
   ]
 }
