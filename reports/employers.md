@@ -5,9 +5,9 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | | Count |
 |---|---:|
 | Employers with at least one posting | 322 |
-| …of which are on the watchlist | 319 |
-| …found outside the watchlist | 3 |
-| Watchlist companies with no qualifying posting yet | 145 |
+| …of which are on the watchlist | 322 |
+| …found outside the watchlist | 0 |
+| Watchlist companies with no qualifying posting yet | 143 |
 | Job boards on the watchlist | 4 |
 
 "Posted in" and "Time up" leave out postings brought in when the board was first set up and closures made for housekeeping. The same list is in `reports/employers.csv` for a spreadsheet.
@@ -96,7 +96,7 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | Textron Aviation | yes | 0 open of 2 | ID, GD | Transportation | Summer 2027 |  |  | Oct 2026 |
 | URBN | yes | 0 open of 2 | ID | Furniture, lighting and interiors | Summer 2027 |  |  | Oct 2026 |
 | Weave Robotics | yes | 2 open of 2 | ID | Consumer electronics | Spring 2027 | Nov 2026 |  | Nov 2026 |
-| Wilson | no | 2 open of 2 | ID, GD | Toys, sports and outdoor | Summer 2027 | Nov 2026 |  | Nov 2026 |
+| Wilson | yes | 2 open of 2 | ID, GD | Toys, sports and outdoor | Summer 2027 | Nov 2026 |  | Nov 2026 |
 | Zoox | yes | 2 open of 2 | ID, UX | Transportation | Summer 2027 | Nov 2026 |  | Nov 2026 |
 | A2 Product Development | yes | 1 open of 1 | ID | Design studios and agencies | Full-time |  |  | Oct 2026 |
 | Abercrombie & Fitch Co. | yes | 1 open of 1 | GD | Fashion, footwear and accessories | Full-time | Oct 2026 |  | Oct 2026 |
@@ -207,7 +207,7 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | JAK Creative Design | yes | 0 open of 1 | GD | Design studios and agencies | Full-time |  |  | Oct 2026 |
 | Jazwares | yes | 0 open of 1 | ID | Toys, sports and outdoor | Full-time | Oct 2026 | 11 days (1 closed) | Oct 2026 |
 | JetZero | yes | 0 open of 1 | ID | Transportation | Summer 2027 | Oct 2026 | 20 days (1 closed) | Oct 2026 |
-| Kaleidoscope | no | 0 open of 1 | GD | Design studios and agencies |  | Nov 2026 | 5 days (1 closed) | Nov 2026 |
+| Kaleidoscope | yes | 0 open of 1 | GD | Design studios and agencies |  | Nov 2026 | 5 days (1 closed) | Nov 2026 |
 | KEEN Footwear | yes | 1 open of 1 | ID | Fashion, footwear and accessories | Summer 2027 | Nov 2026 |  | Nov 2026 |
 | KeyBank | yes | 0 open of 1 | GD | Corporate and institutions | Summer 2027 |  |  | Oct 2026 |
 | Kia (Hyundai America Technical Center) | yes | 1 open of 1 | ID | Transportation | Full-time | Nov 2026 |  | Nov 2026 |
@@ -318,7 +318,7 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | TikTok | yes | 0 open of 1 | GD | Software and digital |  |  |  | Oct 2026 |
 | Tillamook County Creamery Association | yes | 0 open of 1 | GD | Retail and consumer brands |  | Oct 2026 |  | Oct 2026 |
 | Toshiba Global Commerce Solutions | yes | 0 open of 1 | ID | Medical, industrial and building products | Spring 2027 | Nov 2026 | 15 days (1 closed) | Nov 2026 |
-| Trek | no | 0 open of 1 | ID | Transportation | Summer 2027 | Oct 2026 |  | Oct 2026 |
+| Trek | yes | 0 open of 1 | ID | Transportation | Summer 2027 | Oct 2026 |  | Oct 2026 |
 | Trig | yes | 1 open of 1 | ID | Design studios and agencies |  |  |  | Oct 2026 |
 | Trope Publishing Co. | yes | 1 open of 1 | GD | Media, entertainment and hospitality | Full-time | Nov 2026 |  | Nov 2026 |
 | Tuniform | yes | 0 open of 1 | UX | Software and digital | Full-time | Nov 2026 | 16 days (1 closed) | Nov 2026 |
@@ -476,7 +476,6 @@ Companies the routine checks that have not produced a posting the board kept. So
 | Teague | ID, UX | Design consultancy | greenhouse | 2026-11-30 | [link](https://teague.com/careers) |
 | The Bureau of Small Projects | GD | Branding studio | web search | 2026-11-18 | [link](https://www.smallprojectsbureau.com/#careers) |
 | Topstep | UX | Fintech: product design, Chicago | greenhouse | 2026-11-30 | [link](https://job-boards.greenhouse.io/topsteptrader) |
-| Trek Bicycle | ID | Bicycles | workday | 2026-11-30 | [link](https://www.trekbikes.com/us/en_US/careers/) |
 | TricorBraun | ID | Packaging | workday | 2026-11-30 | [link](https://www.tricorbraun.com/careers) |
 | Ulta Beauty | GD | Retail brand and marketing design, Chicago area | web search | 2026-11-18 | [link](https://careers.ulta.com/careers) |
 | University of Illinois Press | GD | Book and publication design | web search | 2026-11-19 | [link](https://www.press.uillinois.edu/about/employment.html) |
@@ -486,7 +485,6 @@ Companies the routine checks that have not produced a posting the board kept. So
 | Wahl | ID | Personal care products | web search | 2026-11-20 | [link](https://wahl.com/careers) |
 | Welch Packaging | ID | Packaging | web search | 2026-11-20 | [link](https://www.welchpkg.com/careers) |
 | Whirlpool | ID | In-house ID | web search | 2026-11-20 | [link](https://www.whirlpoolcareers.com/) |
-| Wilson Sporting Goods | ID, GD | In-house ID + GD | web search | 2026-11-23 | [link](https://careers-wilson.icims.com/jobs/search?ss=1) |
 | Wright Auction House | GD | Auction catalog design, Chicago | web search | 2026-11-19 | [link](https://www.ragoarts.com/contact/opportunities) |
 | Zebra Technologies | ID | In-house ID | careers page | 2026-11-30 | [link](https://www.builtinchicago.org/company/zebra-technologies/jobs) |
 | Ziba Design | ID, UX | Design consultancy | careers page | 2026-11-30 | [link](https://www.ziba.com/careers) |
@@ -506,5 +504,5 @@ Employers with two or more postings that have no watchlist entry of their own. T
 
 | Employer | Jobs | Programs | Industry | Last new job |
 |---|---|---|---|---|
-| Wilson | 2 open of 2 | ID, GD | Toys, sports and outdoor | Nov 2026 |
+| None | | | | |
 

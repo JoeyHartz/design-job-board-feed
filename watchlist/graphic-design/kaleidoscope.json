@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "kaleidoscope",
+  "company": "Kaleidoscope",
+  "programs": [
+    "GD"
+  ],
+  "status": "active",
+  "method": "search",
+  "sourceUrl": "",
+  "careersUrl": "",
+  "segment": "Design studios and agencies",
+  "lastChecked": "",
+  "found": 0,
+  "statusHistory": [
+    {
+      "date": "2026-11-30",
+      "status": "active",
+      "reason": "added at Joey's request: 1 posting already on the board, found through a search; checked by web search (its Lever job list no longer answers). A different company from Kaleidoscope Innovation"
+    }
+  ]
+}
