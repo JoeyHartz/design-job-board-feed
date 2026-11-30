@@ -12,6 +12,7 @@
   "location": "Ada Township, MI",
   "region": "Midwest",
   "pay": "$25.54/hr",
+  "payDetail": {"low": 25.54, "high": 25.54, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4480667802/",
   "source": "LinkedIn",

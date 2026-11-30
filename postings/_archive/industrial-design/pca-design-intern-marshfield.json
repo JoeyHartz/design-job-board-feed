@@ -12,6 +12,7 @@
   "location": "Marshfield, WI",
   "region": "Midwest",
   "pay": "$20/hr",
+  "payDetail": {"low": 20, "high": 20, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4469831922/",
   "source": "LinkedIn",

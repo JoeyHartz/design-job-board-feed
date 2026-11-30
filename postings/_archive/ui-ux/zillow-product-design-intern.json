@@ -12,6 +12,7 @@
   "location": "Remote or Washington (as listed)",
   "region": "Elsewhere in US",
   "pay": "$104,000–166,000/yr (annualized)",
+  "payDetail": {"low": 104000, "high": 166000, "period": "year", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4482030559/",
   "source": "LinkedIn",

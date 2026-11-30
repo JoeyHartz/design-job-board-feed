@@ -12,6 +12,7 @@
   "location": "New York, NY",
   "region": "Elsewhere in US",
   "pay": "$22/hr",
+  "payDetail": {"low": 22, "high": 22, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://careers-humanscale.icims.com/jobs/4133/industrial-design-intern/job",
   "source": "Watchlist · Humanscale",

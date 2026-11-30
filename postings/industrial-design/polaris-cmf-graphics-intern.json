@@ -12,6 +12,7 @@
   "location": "Medina, MN (on-site)",
   "region": "Midwest",
   "pay": "$19.50–30.75/hr",
+  "payDetail": {"low": 19.5, "high": 30.75, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.careerbuilder.com/job-details/cmf-graphics-intern-advanced-digital-material-focus-medina-mn--19a324c4-9ab9-4ece-8427-8b65f51143b4",
   "source": "CareerBuilder",

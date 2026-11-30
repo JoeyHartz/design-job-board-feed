@@ -12,6 +12,7 @@
   "location": "Chicago, IL (hybrid)",
   "region": "Chicago area",
   "pay": "$20–22/hr",
+  "payDetail": {"low": 20, "high": 22, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://jobs.lever.co/kaleidoscopeimaging/84b4ca7d-f917-45ba-8a93-688fc0271230",
   "source": "Lever",

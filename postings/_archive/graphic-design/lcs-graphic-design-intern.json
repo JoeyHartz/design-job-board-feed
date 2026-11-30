@@ -12,6 +12,7 @@
   "location": "Des Moines, IA",
   "region": "Midwest",
   "pay": "$22.50/hr",
+  "payDetail": {"low": 22.5, "high": 22.5, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4479605921/",
   "source": "LinkedIn",

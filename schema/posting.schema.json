@@ -25,6 +25,28 @@
       "type": "string",
       "anyOf": [{"const": ""}, {"pattern": "^\\d{4}-\\d{2}-\\d{2}$"}]
     },
+    "employer": {"type": "string", "description": "The parent employer, when `company` is a division, brand or variant of one already on the board (e.g. company \"Disney Consumer Products\", employer \"Disney\"). Left out when it is the same as `company`."},
+    "cycle": {"type": "string", "pattern": "^((Winter|Spring|Summer|Fall) \\d{4}|Full-time|Rolling)$", "description": "The hiring cycle, from the season the job starts: \"Summer 2027\", \"Full-time\" or \"Rolling\". `term` stays as the readable text. Left out when the posting doesn't say."},
+    "payDetail": {
+      "type": "object",
+      "required": ["low", "high", "period", "currency"],
+      "properties": {
+        "low": {"type": "number"}, "high": {"type": "number"},
+        "period": {"enum": ["hour", "week", "month", "year", "total"]},
+        "currency": {"enum": ["USD", "CAD", "EUR", "GBP"]}
+      },
+      "description": "Pay as numbers, when `pay` states one clear rate. Left out otherwise."
+    },
+    "postedAt": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The date the employer posted the job, when the page or job system shows one. `firstSeen` is when the board found it."},
+    "eligibility": {
+      "type": "object",
+      "properties": {
+        "classStanding": {"enum": ["first-year", "sophomore", "junior", "senior", "recent-graduate", "not-stated"], "description": "The earliest year that can apply."},
+        "workAuthorization": {"enum": ["sponsorship-available", "no-sponsorship", "not-stated"]},
+        "enrollment": {"enum": ["current-student", "graduate", "either", "not-stated"]}
+      },
+      "description": "Who can apply, as the posting states it. \"not-stated\" means the posting was read and doesn't say; a missing `eligibility` means nobody has looked yet."
+    },
     "url": {"type": "string", "pattern": "^http"},
     "source": {"type": "string"},
     "note": {"type": "string"},

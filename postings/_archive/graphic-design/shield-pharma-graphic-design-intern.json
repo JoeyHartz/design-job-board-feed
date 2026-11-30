@@ -12,6 +12,7 @@
   "location": "Ronkonkoma, NY",
   "region": "Elsewhere in US",
   "pay": "$20–22/hr",
+  "payDetail": {"low": 20, "high": 22, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4482888755/",
   "source": "LinkedIn",

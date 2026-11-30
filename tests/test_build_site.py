@@ -66,11 +66,28 @@ class SiteTests(unittest.TestCase):
                          ["cad-general", "concept-development", "hand-sketching", "prototyping", "rhino", "solidworks"])
         self.assertIn("Rhino or SolidWorks", job["requirements"])
         self.assertEqual((job["deadline"], job["programs"], job["type"]), ("2026-12-15", ["ID"], "Internship"))
-        self.assertEqual(sorted(job), ["company", "deadline", "duties", "found", "industry", "location", "note", "pay",
-                                       "program", "programs", "region", "requirements", "skills", "summary", "term",
-                                       "title", "type", "url"])              # no id, source, status history or dates checked
+        self.assertEqual(sorted(job), ["company", "cycle", "deadline", "duties", "eligibility", "employer", "found",
+                                       "industry", "location", "note", "pay", "program", "programs", "region",
+                                       "requirements", "skills", "summary", "term", "title", "type",
+                                       "url"])                               # no id, source, status history or dates checked
+        self.assertEqual((job["cycle"], job["employer"], d["cycles"]), ("Summer 2027", "", ["Summer 2027"]))
+        self.assertEqual(job["eligibility"], {"classStanding": "junior", "workAuthorization": "not-stated", "enrollment": "current-student"})
         self.assertEqual((d["name"], d["newDays"], d["closingSoonDays"]), ("Design Job Board", 7, 14))
         self.assertEqual(d["types"], ["Internship", "Co-op", "Entry-level"])
+
+    def test_cycles_sort_by_calendar_and_bad_values_are_dropped(self):
+        self.posting(id="a", cycle="Full-time", url="https://e.com/1")
+        self.posting(id="b", cycle="Summer 2027", url="https://e.com/2", employer="Parent Co")
+        self.posting(id="c", cycle="Spring 2027", url="https://e.com/3", eligibility={"classStanding": "wizard", "enrollment": "either"})
+        self.posting(id="d", cycle="Fall 2026", url="https://e.com/4", eligibility="anyone")
+        self.posting(id="e", cycle="sometime", url="https://e.com/5")
+        self.posting(id="f", cycle="Rolling", url="https://e.com/6")
+        d = self.data()
+        self.assertEqual(d["cycles"], ["Fall 2026", "Spring 2027", "Summer 2027", "Full-time", "Rolling"])
+        jobs = {j["url"][-1]: j for j in d["jobs"]}
+        self.assertEqual((jobs["5"]["cycle"], jobs["2"]["employer"]), ("", "Parent Co"))
+        self.assertEqual((jobs["3"]["eligibility"], jobs["4"]["eligibility"]), ({"enrollment": "either"}, None))
+        self.assertEqual(d["eligibility"]["workAuthorization"][1], ["no-sponsorship", "No sponsorship"])
 
     def test_only_skills_in_use_are_listed_and_unknown_industry_is_blank(self):
         self.posting(id="a", industry="not-on-the-list", skills=["figma"], facts={})

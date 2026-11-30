@@ -12,6 +12,7 @@
   "location": "New York, NY (on-site)",
   "region": "Elsewhere in US",
   "pay": "$6,500/month",
+  "payDetail": {"low": 6500, "high": 6500, "period": "month", "currency": "USD"},
   "deadline": "",
   "url": "https://job-boards.greenhouse.io/morph/jobs/4467371009",
   "source": "Watchlist · leManoosh",

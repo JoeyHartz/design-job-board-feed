@@ -12,6 +12,7 @@
   "location": "Aurora, CO",
   "region": "Elsewhere in US",
   "pay": "$20/hr",
+  "payDetail": {"low": 20, "high": 20, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4480301623/",
   "source": "LinkedIn",

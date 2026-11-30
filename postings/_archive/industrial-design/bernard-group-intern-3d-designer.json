@@ -12,6 +12,7 @@
   "location": "Chanhassen, MN",
   "region": "Midwest",
   "pay": "$21/hr",
+  "payDetail": {"low": 21, "high": 21, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4483697073/",
   "source": "LinkedIn",

@@ -12,6 +12,7 @@
   "location": "Edina, MN",
   "region": "Midwest",
   "pay": "$20/hr",
+  "payDetail": {"low": 20, "high": 20, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4474534112/",
   "source": "LinkedIn",

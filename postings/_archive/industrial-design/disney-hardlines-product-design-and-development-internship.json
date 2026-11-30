@@ -12,6 +12,7 @@
   "location": "London, United Kingdom",
   "region": "International",
   "pay": "£28,000/year",
+  "payDetail": {"low": 28000, "high": 28000, "period": "year", "currency": "GBP"},
   "deadline": "2026-10-27",
   "url": "https://www.disneycareers.com/en/job/london/hardlines-product-design-and-development-internship/391/101905072656",
   "source": "Watchlist · Physical Design Internships",

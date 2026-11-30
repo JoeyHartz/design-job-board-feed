@@ -12,6 +12,7 @@
   "location": "Brampton, Ontario, Canada",
   "region": "International",
   "pay": "$25/hr",
+  "payDetail": {"low": 25, "high": 25, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Brampton-Ontario/Packaging-Structural-Design-Intern_R15680",
   "source": "Watchlist · Physical Design Internships",
