@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "ignored": [
+    {
+      "name": "Gouache",
+      "rejected": "2026-11-30",
+      "by": "JoeyHartz"
+    }
+  ]
+}
