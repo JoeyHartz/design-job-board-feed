@@ -12,6 +12,7 @@
   "location": "Somerville, MA",
   "region": "Elsewhere in US",
   "pay": "$1,575–1,950/week",
+  "payDetail": {"low": 1575, "high": 1950, "period": "week", "currency": "USD"},
   "deadline": "",
   "url": "https://careers.formlabs.com/job/8028577/apply/?gh_jid=8028577",
   "source": "Watchlist · Physical Design Internships",

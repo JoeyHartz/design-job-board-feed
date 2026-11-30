@@ -126,7 +126,9 @@ def greenhouse(url):
         url += ("&" if "?" in url else "?") + "content=true"
     d = http(url)
     for j in d.get("jobs", []):
-        yield row(j.get("title", ""), (j.get("location") or {}).get("name", ""), (j.get("updated_at") or "")[:10],
+        # first_published is when the job went up; updated_at changes whenever it is edited.
+        yield row(j.get("title", ""), (j.get("location") or {}).get("name", ""),
+                  (j.get("first_published") or j.get("updated_at") or "")[:10],
                   j.get("absolute_url", ""), plain_text(j.get("content")))
 
 

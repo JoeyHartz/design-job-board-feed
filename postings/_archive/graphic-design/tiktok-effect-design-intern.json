@@ -12,6 +12,7 @@
   "location": "San Jose, CA",
   "region": "Elsewhere in US",
   "pay": "$30/hr",
+  "payDetail": {"low": 30, "high": 30, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4447343085/",
   "source": "LinkedIn",

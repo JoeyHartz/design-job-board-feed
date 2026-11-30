@@ -12,6 +12,7 @@
   "location": "Remote (US)",
   "region": "Remote",
   "pay": "$23/hr",
+  "payDetail": {"low": 23, "high": 23, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4481212520/",
   "source": "LinkedIn",

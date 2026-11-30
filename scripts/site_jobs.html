@@ -40,6 +40,7 @@
   .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px 12px;
              background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px; margin-top: 16px; }
   .filters .wide { grid-column: 1 / -1; }
+  .filters .check label { color: var(--ink); font-size: 14px; margin: 0; cursor: pointer; }
   .filters label { display: block; color: var(--ink-2); font-size: 13px; margin-bottom: 3px; }
   input[type=search], select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--axis);
            border-radius: 8px; padding: 7px 9px; width: 100%; }
@@ -84,7 +85,10 @@
     <div><label for="industry">Industry</label><select id="industry"></select></div>
     <div><label for="region">Region</label><select id="region"></select></div>
     <div><label for="skill">Skill asked for</label><select id="skill"></select></div>
+    <div><label for="cycle">Hiring cycle</label><select id="cycle"></select></div>
+    <div><label for="standing">Open to</label><select id="standing"></select></div>
     <div><label for="sort">Sort by</label><select id="sort"></select></div>
+    <div class="wide check"><label for="nosponsor"><input type="checkbox" id="nosponsor"> Hide jobs that say they don't sponsor work visas</label></div>
   </form>
 
   <div class="bar">
@@ -102,7 +106,20 @@
   var D = JSON.parse(document.getElementById("jobs-data").textContent);
   var DAY = 86400000;
   var today = new Date(); today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
-  var DEFAULTS = { q: "", program: "", type: "", industry: "", region: "", skill: "", sort: "new" };
+  var DEFAULTS = { q: "", program: "", type: "", industry: "", region: "", skill: "", cycle: "", standing: "", nosponsor: "", sort: "new" };
+  var SELECTS = ["type", "industry", "region", "skill", "cycle", "standing", "sort"];
+  var YEARS = ["first-year", "sophomore", "junior", "senior"];
+  function label(kind, value) {
+    var hit = (D.eligibility[kind] || []).filter(function (v) { return v[0] === value; })[0];
+    return hit ? hit[1] : "";
+  }
+  // Can someone at this stage apply? A job that doesn't state a class year stays in the list.
+  function openTo(j, who) {
+    var el = j.eligibility || {}, min = el.classStanding || "not-stated", enr = el.enrollment || "not-stated";
+    if (who === "graduate") return min !== "not-stated" ? min === "recent-graduate" || enr === "either" : enr !== "current-student";
+    if (min === "recent-graduate" || enr === "graduate") return false;
+    return min === "not-stated" || YEARS.indexOf(min) <= YEARS.indexOf(who);
+  }
   var state = {};
 
   function $(id) { return document.getElementById(id); }
@@ -127,10 +144,11 @@
     var params = new URLSearchParams(window.location.search);
     Object.keys(DEFAULTS).forEach(function (k) { state[k] = params.get(k) || DEFAULTS[k]; });
     if (D.programs.map(function (p) { return p.id; }).indexOf(state.program) < 0) state.program = "";
-    ["type", "industry", "region", "skill", "sort"].forEach(function (k) {
+    SELECTS.forEach(function (k) {
       var ok = Array.prototype.some.call($(k).options, function (o) { return o.value === state[k]; });
       if (!ok) state[k] = DEFAULTS[k];
     });
+    state.nosponsor = state.nosponsor === "1" ? "1" : "";
   }
   function writeUrl() {
     var params = new URLSearchParams();
@@ -146,6 +164,9 @@
     if (state.industry && j.industry !== state.industry) return false;
     if (state.region && j.region !== state.region) return false;
     if (state.skill && j.skills.indexOf(skillById(state.skill)) < 0) return false;
+    if (state.cycle && j.cycle !== state.cycle) return false;
+    if (state.standing && !openTo(j, state.standing)) return false;
+    if (state.nosponsor && (j.eligibility || {}).workAuthorization === "no-sponsorship") return false;
     if (state.q) {
       var words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
       for (var i = 0; i < words.length; i++) if (j.text.indexOf(words[i]) < 0) return false;
@@ -174,6 +195,15 @@
     if (left !== null && left >= 0 && left <= D.closingSoonDays) chips.appendChild(el("span", "chip soon", left === 0 ? "Closes today" : "Closes in " + left + (left === 1 ? " day" : " days")));
     [j.program, j.type, j.term, j.region, j.pay ? "Pay: " + j.pay : "", j.deadline ? "Apply by " + nice(j.deadline) : "", industryName(j.industry)]
       .forEach(function (t) { if (t) chips.appendChild(el("span", "chip", t)); });
+    var elig = j.eligibility || {};
+    [["classStanding", elig.classStanding], ["enrollment", elig.enrollment], ["workAuthorization", elig.workAuthorization]].forEach(function (p) {
+      if (p[1] && p[1] !== "not-stated" && !(p[0] === "enrollment" && elig.classStanding && elig.classStanding !== "not-stated")) {
+        chips.appendChild(el("span", "chip", label(p[0], p[1])));
+      }
+    });
+    if (state.standing && (!elig.classStanding || elig.classStanding === "not-stated") && state.standing !== "graduate") {
+      chips.appendChild(el("span", "chip", "Class year not stated"));
+    }
     a.appendChild(chips);
     if (j.note) a.appendChild(el("p", "about", j.note));
     if (j.skills.length) {
@@ -224,7 +254,8 @@
   function count(test) { return D.jobs.filter(test).length; }
   function sync() {
     $("q").value = state.q;
-    ["type", "industry", "region", "skill", "sort"].forEach(function (k) { $(k).value = state[k]; });
+    SELECTS.forEach(function (k) { $(k).value = state[k]; });
+    $("nosponsor").checked = state.nosponsor === "1";
     Array.prototype.forEach.call($("program").children, function (b) { b.setAttribute("aria-pressed", String(b.value === state.program)); });
   }
   function controls() {
@@ -239,6 +270,10 @@
       .filter(function (it) { return !/\(0\)$/.test(it[1]); }));
     fill("region", "All regions", D.regions.map(function (r) { return [r, r + " (" + count(function (j) { return j.region === r; }) + ")"]; }));
     fill("skill", "Any skill", D.skills.map(function (s, i) { return [s.id, s.name + " (" + count(function (j) { return j.skills.indexOf(i) >= 0; }) + ")"]; }));
+    fill("cycle", "Any cycle", D.cycles.map(function (c) { return [c, c + " (" + count(function (j) { return j.cycle === c; }) + ")"]; }));
+    fill("standing", "Anyone", [["first-year", "First-year students"], ["sophomore", "Sophomores"], ["junior", "Juniors"],
+                                ["senior", "Seniors"], ["graduate", "Graduates"]]);
+    $("nosponsor").addEventListener("change", function () { state.nosponsor = $("nosponsor").checked ? "1" : ""; render(); });
     var sort = $("sort");
     [["new", "Newest first"], ["closing", "Closing soonest"], ["company", "Company A to Z"]].forEach(function (it) {
       var o = el("option", "", it[1]); o.value = it[0]; sort.appendChild(o);
@@ -263,7 +298,7 @@
   $("subtitle").textContent = D.audience + " Updated " + nice(D.date) + ".";
   $("notice").textContent = D.notice + " " + D.emphasis;
   D.jobs.forEach(function (j) {
-    j.text = [j.title, j.company, j.location, j.note, j.summary, j.duties, j.requirements, j.term, industryName(j.industry)]
+    j.text = [j.title, j.company, j.employer, j.location, j.note, j.summary, j.duties, j.requirements, j.term, j.cycle, industryName(j.industry)]
       .concat(j.skills.map(function (i) { return D.skills[i].name; })).join(" ").toLowerCase();
   });
   controls(); readUrl(); sync(); render();

@@ -12,6 +12,7 @@
   "location": "Medina, MN",
   "region": "Midwest",
   "pay": "$19.50–30.75/hr",
+  "payDetail": {"low": 19.5, "high": 30.75, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://polaris.wd5.myworkdayjobs.com/polarisjobs/job/Medina-MN-USA/Transportation-Industrial-Design-Intern_R31551",
   "source": "Watchlist · Physical Design Internships",

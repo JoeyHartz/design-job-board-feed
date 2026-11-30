@@ -12,6 +12,7 @@
   "location": "Vienna, Austria",
   "region": "International",
   "pay": "From €1,518/month (gross)",
+  "payDetail": {"low": 1518, "high": 1518, "period": "month", "currency": "EUR"},
   "deadline": "",
   "url": "https://woom.bamboohr.com/careers/181",
   "source": "leManoosh",

@@ -383,6 +383,28 @@ def industry_warnings(board: Board, d):
     return []
 
 
+def detail_warnings(board: Board, d):
+    """Problems with the optional cycle, pay, posted-date, employer and eligibility fields. Warnings only."""
+    import derive_fields
+    out = []
+    if "cycle" in d and not derive_fields.valid_cycle(d["cycle"]):
+        out.append(("cycle not understood", 'use "Summer 2027" (Winter, Spring, Summer or Fall and a year), "Full-time" or "Rolling"'))
+    if "payDetail" in d and not derive_fields.valid_pay_detail(d["payDetail"]):
+        out.append(("payDetail not understood", 'use {"low": 20, "high": 25, "period": "hour", "currency": "USD"}, or remove it'))
+    if "postedAt" in d and parse_date(d["postedAt"]) is None:
+        out.append(("postedAt is not a real YYYY-MM-DD date", "fix the date, or remove it if the posting shows none"))
+    if "employer" in d and blank(d["employer"]):
+        out.append(("employer is blank", "name the parent employer, or remove the line"))
+    if "eligibility" in d:
+        allowed = {k: {v[0] for v in vals} for k, vals in board.cfg.get("eligibility", {}).items()}
+        el = d["eligibility"]
+        bad = ["eligibility"] if not isinstance(el, dict) else sorted(
+            k for k, v in el.items() if allowed and (k not in allowed or v not in allowed[k]))
+        if bad:
+            out.append((f"eligibility not understood: {', '.join(bad)}", "use the values listed under eligibility in config/board.json"))
+    return out
+
+
 def skill_warnings(board: Board, d):
     """Problems with a posting's optional `skills` list. Warnings only, never errors."""
     if "newSkills" in d and not (isinstance(d["newSkills"], list)
@@ -416,6 +438,8 @@ def missing_skill_fields(d):
         missing.append("skills")
     if "industry" not in d:      # likewise, by industry_warnings
         missing.append("industry")
+    if "eligibility" not in d:
+        missing.append("eligibility")
     return missing
 
 
@@ -603,6 +627,7 @@ class Build:
                 rec.blank = [f for f in ("pay", "term") if blank(rec.data.get(f))]
                 rec.warnings += skill_warnings(b, rec.data)
                 rec.warnings += industry_warnings(b, rec.data)
+                rec.warnings += detail_warnings(b, rec.data)
 
         # Feed candidates, with duplicates merged.
         eligible = [r for r in valid_posts if self.feed_state(r.data) == "in feed"]
@@ -664,8 +689,8 @@ class Build:
                 missing = missing_skill_fields(rec.data)
                 if missing:
                     rec.warnings.append((f"no {' or '.join(missing)}",
-                                         "write up what the posting asks for, tag its skills and set its industry "
-                                         "(ROUTINE.md step 5)"))
+                                         "write up what the posting asks for and set its skills, industry and "
+                                         "eligibility (ROUTINE.md step 5)"))
                 for flag in self.scope_flags(rec.data):
                     rec.warnings.append((f"possible off-scope: {flag}",
                                          'check by hand; set status to "hidden" if it doesn\'t qualify'))

@@ -12,6 +12,7 @@
   "location": "Brooklyn, NY",
   "region": "Elsewhere in US",
   "pay": "$20/hr",
+  "payDetail": {"low": 20, "high": 20, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://jobs.lever.co/hush/6ca815d9-3477-4f62-82ab-6d2831b1bf0f",
   "source": "Lever",

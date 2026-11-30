@@ -123,6 +123,16 @@ def open_postings(root: Path, board: Board):
     return out
 
 
+def previous_gone_since(root: Path):
+    """{posting id: first day its link looked gone} from the last report, for postings still flagged then."""
+    try:
+        old = json.loads((root / "reports" / "links.json").read_text(encoding="utf-8"))
+        return {r["id"]: r.get("goneSince") or old.get("date", "") for r in old.get("postings", [])
+                if isinstance(r, dict) and r.get("result") == "gone" and r.get("id")}
+    except (OSError, ValueError, AttributeError, TypeError):
+        return {}
+
+
 def check_all(root: Path, now: dt.datetime, fetcher=fetch, workers=8):
     board = Board(root)
     skip = board.thresholds.get("recheckSkipHosts", [])
@@ -139,6 +149,13 @@ def check_all(root: Path, now: dt.datetime, fetcher=fetch, workers=8):
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
         rows = list(pool.map(one, posts))
+    # The first day in a row that a link looked gone. The routine uses it as the closing
+    # date when it confirms the job is gone, which is closer to the truth than the day
+    # the routine got round to checking. A link that loads again loses its date.
+    since = previous_gone_since(root)
+    for r in rows:
+        if r["result"] == "gone":
+            r["goneSince"] = since.get(r["id"]) or now.date().isoformat()
     return {"date": now.date().isoformat(), "generated": now.isoformat(timespec="minutes"), "postings": rows}
 
 
@@ -157,10 +174,10 @@ def to_markdown(report):
         if not sel:
             lines += ["None.", ""]
             continue
-        lines += ["| Posting | Company | Title | Detail | Link |", "|---|---|---|---|---|"]
+        lines += ["| Posting | Company | Title | Detail | Gone since | Link |", "|---|---|---|---|---|---|"]
         for r in sel:
             lines.append(f"| {md(r['id'])} | {md(r['company'])} | {md(r['title'])} | {md(r['detail'])} | "
-                         f"{md_link('link', r['url'])} |")
+                         f"{md(r.get('goneSince', ''))} | {md_link('link', r['url'])} |")
         lines.append("")
     return "\n".join(lines)
 

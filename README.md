@@ -22,6 +22,7 @@ This repo is the only source of data. Every posting and every watchlist entry is
 
 `scripts/build_site.py` builds the public site, and the **Publish site** Action (`.github/workflows/pages.yml`) publishes it with GitHub Pages after every feed build, daily maintenance run and skill approval. The pages are built fresh each time and are not saved in the repo. Only the built pages are published, nothing else from the repo.
 
+- **Filters on Jobs** include the hiring cycle, who the job is open to (first-year students through graduates) and a box to hide jobs that say they don't sponsor work visas. A job that doesn't state a class year stays in the list, marked "Class year not stated".
 - **Jobs** lists exactly the postings in `postings.json`, the published feed. Each job also shows its industry, its skills, and the board's own write-up of what the job involves and asks for, with a note that the employer's page is the authority. Pending, hidden and closed postings never appear.
 - **Sharing a view.** The page address changes as you search and filter, so "Copy link to this view" gives a link that opens the same list, for example industrial design internships in the Chicago area that ask for Rhino.
 - **Trends** holds the charts. Skills is the first tab.
@@ -90,6 +91,22 @@ Change the field, set `lastUpdated` to today, and commit. Allowed values:
 - `region`: `"Chicago area"`, `"Midwest"`, `"Remote"`, `"Elsewhere in US"` or `"International"`.
 - `deadline`: `YYYY-MM-DD`, or `""` if there's none.
 - `url`: must start with `http`.
+
+### Fields that describe timing, pay and who can apply
+
+These are optional on old postings and set by the routine on new ones. A wrong value is a warning in the build log, never an error.
+
+| Field | What it holds |
+|---|---|
+| `postedAt` | The date the employer posted the job, when the page shows one. `firstSeen` is when the board found it. |
+| `cycle` | The hiring cycle, from when the job starts: `"Summer 2027"`, `"Full-time"` or `"Rolling"`. `term` stays as the readable text. |
+| `payDetail` | `pay` as numbers: `{"low": 20, "high": 25, "period": "hour", "currency": "USD"}`, when one clear rate is stated. |
+| `employer` | The parent employer, when `company` is a division, brand or variant of one (company "Disney Consumer Products", employer "Disney"). |
+| `eligibility` | `classStanding` (the earliest year that can apply), `workAuthorization` and `enrollment`. The allowed values are in `eligibility` in `config/board.json`. `not-stated` means the posting was read and doesn't say; a posting with no `eligibility` hasn't been looked at yet. |
+
+`python3 scripts/derive_fields.py` shows which postings could get `cycle` and `payDetail` filled in from their `term` and `pay` text; `--write` adds them. It never changes a field that is already set. `python3 scripts/list_index.py employers` lists the employers and the company names under each.
+
+**Closing dates.** The daily link check records the first day each open link looked gone (`goneSince` in `reports/links.json`). When the routine confirms the job is gone, it uses that date as `closedAt`, so "how long a job stayed up" isn't inflated by how long the routine took to get to it. The link check still never closes anything.
 
 ### Add a job by hand
 

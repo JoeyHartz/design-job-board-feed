@@ -12,6 +12,7 @@
   "location": "New York, NY",
   "region": "Elsewhere in US",
   "pay": "$25/hr",
+  "payDetail": {"low": 25, "high": 25, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Men-s-Design-Intern-_R-101171",
   "source": "Watchlist · Physical Design Internships",

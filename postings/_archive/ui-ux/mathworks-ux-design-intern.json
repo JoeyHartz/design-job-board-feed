@@ -12,6 +12,7 @@
   "location": "Natick, MA",
   "region": "Elsewhere in US",
   "pay": "$40/hr",
+  "payDetail": {"low": 40, "high": 40, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4477344175/",
   "source": "LinkedIn",

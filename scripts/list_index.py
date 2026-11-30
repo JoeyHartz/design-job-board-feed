@@ -12,6 +12,7 @@ be spotted.
   python3 scripts/list_index.py searches     # the search entries to check today
   python3 scripts/list_index.py skills       # the skill ids to tag postings with
   python3 scripts/list_index.py industries   # the industry ids, and the rules for choosing one
+  python3 scripts/list_index.py employers    # employers already on the board, with the company names under each
 """
 
 import json
@@ -93,6 +94,10 @@ def fill_in(d):
         out.append("skills")
     if not d.get("industry"):
         out.append("industry")
+    if not isinstance(d.get("eligibility"), dict):
+        out.append("eligibility")
+    if not d.get("cycle") and not d.get("postedAt"):
+        out.append("cycle/postedAt")      # worth a look; either may still be unstated on the page
     return out
 
 
@@ -141,6 +146,19 @@ def industries():
         print(f"# RULE\t{clean(rule)}")
 
 
+def employers():
+    """One line per employer that groups more than one company name, then every other company name."""
+    names = {}
+    for rel, d in rows("postings"):
+        if d and d.get("company") and "_errors" not in rel:
+            names.setdefault(clean(d.get("employer") or d["company"]), set()).add(clean(d["company"]))
+    print("# EMPLOYERS\temployer\tcompany names filed under it")
+    for emp in sorted(names, key=str.casefold):
+        if names[emp] != {emp}:
+            print("\t".join(["E", emp, " | ".join(sorted(names[emp], key=str.casefold))]))
+    print("# OTHER COMPANIES (each is its own employer)\t" + "\t".join(sorted((e for e in names if names[e] == {e}), key=str.casefold)))
+
+
 def main(argv):
     which = argv[1] if len(argv) > 1 else "all"
     if which == "recheck":
@@ -154,6 +172,9 @@ def main(argv):
         return 0
     if which == "industries":
         industries()
+        return 0
+    if which == "employers":
+        employers()
         return 0
     if which in ("all", "postings"):
         cols = ["id", "status", "programs", "industry", "company", "title", "term", "deadline", "lastVerified", "url"]

@@ -12,6 +12,7 @@
   "location": "Chicago, IL",
   "region": "Chicago area",
   "pay": "$36/hr",
+  "payDetail": {"low": 36, "high": 36, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4483278014/",
   "source": "LinkedIn",

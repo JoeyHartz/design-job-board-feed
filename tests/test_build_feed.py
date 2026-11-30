@@ -718,6 +718,24 @@ class SkillsFieldTests(BoardTest):
         import re
         self.assertTrue(all(re.match(schema["properties"]["industry"]["pattern"], i) for i in ids))
 
+    def test_timing_pay_and_eligibility_problems_are_warnings(self):
+        self.posting(id="good", url="https://e.com/jobs/1", title="A")
+        self.posting(id="bad", url="https://e.com/jobs/2", title="B", cycle="Summer", postedAt="last week", employer=" ",
+                     payDetail={"low": 30, "high": 20, "period": "hour", "currency": "USD"},
+                     eligibility={"classStanding": "third-year", "workAuthorization": "not-stated", "visa": "x"})
+        self.posting(id="worse", url="https://e.com/jobs/3", title="C", eligibility="juniors", payDetail="$20")
+        b, code = self.build()
+        self.assertEqual((code, len(self.feed())), (0, 3))
+        got = sorted((p[1].split("/")[-1], p[0], p[2]) for p in b.problems() if p[1].split("/")[-1] in ("bad.json", "worse.json", "good.json"))
+        self.assertEqual(got, [
+            ("bad.json", "Warning", "cycle not understood"),
+            ("bad.json", "Warning", "eligibility not understood: classStanding, visa"),
+            ("bad.json", "Warning", "employer is blank"),
+            ("bad.json", "Warning", "payDetail not understood"),
+            ("bad.json", "Warning", "postedAt is not a real YYYY-MM-DD date"),
+            ("worse.json", "Warning", "eligibility not understood: eligibility"),
+            ("worse.json", "Warning", "payDetail not understood")])
+
     def test_schema_describes_skills(self):
         schema = json.loads((REPO / "schema" / "posting.schema.json").read_text(encoding="utf-8"))
         field = schema["properties"]["skills"]
@@ -732,7 +750,9 @@ class SkillsFieldTests(BoardTest):
 class ListIndexTests(unittest.TestCase):
     def test_fill_in_names_what_a_posting_lacks(self):
         import list_index
-        self.assertEqual(list_index.fill_in({"facts": {}}), ["requirements", "skills", "industry"])
-        self.assertEqual(list_index.fill_in({"facts": {"requirements": " "}, "skills": [], "industry": "other"}), ["requirements"])
-        self.assertEqual(list_index.fill_in({"facts": {"requirements": "Rhino."}, "industry": "other"}), ["skills"])
+        self.assertEqual(list_index.fill_in({"facts": {}}),
+                         ["requirements", "skills", "industry", "eligibility", "cycle/postedAt"])
+        done = {"industry": "other", "eligibility": {}, "cycle": "Rolling"}
+        self.assertEqual(list_index.fill_in({"facts": {"requirements": " "}, "skills": [], **done}), ["requirements"])
+        self.assertEqual(list_index.fill_in({"facts": {"requirements": "Rhino."}, **done}), ["skills"])
         self.assertEqual(list_index.fill_in(sample_posting()), [])

@@ -305,3 +305,40 @@ class DigestTests(Repo):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GoneSinceTests(Repo):
+    def run_check(self, results, when):
+        import datetime
+        fetch = fake(results)
+        return check_links.check_all(self.tmp, datetime.datetime(2026, 12, when, 5, 40), fetcher=fetch, workers=1)
+
+    def save(self, report):
+        (self.tmp / "reports").mkdir(exist_ok=True)
+        (self.tmp / "reports" / "links.json").write_text(json.dumps(report), encoding="utf-8")
+
+    def test_first_day_gone_is_kept_until_the_link_loads_again(self):
+        self.posting(id="a", url="https://e.com/jobs/1")
+        self.posting(id="b", url="https://e.com/jobs/2")
+        gone, ok = (404, "https://e.com/jobs/1", ""), (200, "https://e.com/jobs/2", "job")
+        day1 = self.run_check({"https://e.com/jobs/1": gone, "https://e.com/jobs/2": ok}, 1)
+        rows = {r["id"]: r for r in day1["postings"]}
+        self.assertEqual((rows["a"]["result"], rows["a"]["goneSince"]), ("gone", "2026-12-01"))
+        self.assertNotIn("goneSince", rows["b"])
+        self.save(day1)
+        day3 = self.run_check({"https://e.com/jobs/1": gone, "https://e.com/jobs/2": (404, "https://e.com/jobs/2", "")}, 3)
+        rows = {r["id"]: r for r in day3["postings"]}
+        self.assertEqual((rows["a"]["goneSince"], rows["b"]["goneSince"]), ("2026-12-01", "2026-12-03"))
+        self.assertIn("| 2026-12-01 |", check_links.to_markdown(day3))
+        self.save(day3)
+        day4 = self.run_check({"https://e.com/jobs/1": (200, "https://e.com/jobs/1", "job"), "https://e.com/jobs/2": gone}, 4)
+        self.assertNotIn("goneSince", {r["id"]: r for r in day4["postings"]}["a"])       # it loads again
+        self.save(day4)
+        day5 = self.run_check({"https://e.com/jobs/1": gone, "https://e.com/jobs/2": gone}, 5)
+        self.assertEqual({r["id"]: r["goneSince"] for r in day5["postings"]}, {"a": "2026-12-05", "b": "2026-12-03"})
+
+    def test_old_report_without_the_field_uses_its_date(self):
+        self.posting(id="a", url="https://e.com/jobs/1")
+        self.save({"date": "2026-11-28", "postings": [{"id": "a", "result": "gone"}]})
+        report = self.run_check({"https://e.com/jobs/1": (404, "https://e.com/jobs/1", "")}, 1)
+        self.assertEqual(report["postings"][0]["goneSince"], "2026-11-28")

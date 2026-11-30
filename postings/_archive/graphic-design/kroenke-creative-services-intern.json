@@ -12,6 +12,7 @@
   "location": "Centennial, CO",
   "region": "Elsewhere in US",
   "pay": "$19/hr",
+  "payDetail": {"low": 19, "high": 19, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4481271370/",
   "source": "LinkedIn",

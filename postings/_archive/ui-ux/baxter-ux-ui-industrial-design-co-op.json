@@ -12,6 +12,7 @@
   "location": "Batesville, IN (hybrid)",
   "region": "Midwest",
   "pay": "$21–25/hr",
+  "payDetail": {"low": 21, "high": 25, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/UX-UI-Industrial-Design-Co-op_JR-205594-1",
   "source": "Watchlist · Baxter",

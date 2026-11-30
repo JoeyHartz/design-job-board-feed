@@ -101,6 +101,27 @@
     "urlCheckSkipHosts": ["wayup.com"]
   },
   "approval": {"required": true, "issueLabel": "pending-approval", "approvers": ["JoeyHartz"], "staleAfterDays": 7},
+  "eligibility": {
+    "classStanding": [
+      ["first-year", "First-year students and up"],
+      ["sophomore", "Sophomores and up"],
+      ["junior", "Juniors and up"],
+      ["senior", "Seniors and up"],
+      ["recent-graduate", "Graduates only"],
+      ["not-stated", "Not stated"]
+    ],
+    "workAuthorization": [
+      ["sponsorship-available", "Sponsorship available"],
+      ["no-sponsorship", "No sponsorship"],
+      ["not-stated", "Not stated"]
+    ],
+    "enrollment": [
+      ["current-student", "Current students"],
+      ["graduate", "Graduates"],
+      ["either", "Students or graduates"],
+      ["not-stated", "Not stated"]
+    ]
+  },
   "site": {
     "audience": "For industrial design, graphic design and UI/UX students.",
     "emphasis": "Curated with a Chicago and Midwest emphasis, so the Region filter is built around that.",

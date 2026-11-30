@@ -30,6 +30,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import derive_fields  # noqa: E402
 import skills_report  # noqa: E402
 from build_feed import Board, parse_date  # noqa: E402
 
@@ -126,6 +127,14 @@ def posting_files(root: Path, board: Board):
     return out
 
 
+def cycle_order(cycle):
+    """Sort key: dated cycles in calendar order, then Full-time, then Rolling."""
+    parts = cycle.split(" ")
+    if len(parts) == 2 and parts[0] in derive_fields.SEASONS:
+        return (0, int(parts[1]), derive_fields.SEASONS.index(parts[0]))
+    return (1, derive_fields.OPEN_ENDED.index(cycle) if cycle in derive_fields.OPEN_ENDED else 9, 0)
+
+
 def jobs_data(root: Path, board: Board, today: dt.date):
     """Everything the Jobs page shows: the feed rows, each with its industry, skills and write-up."""
     try:
@@ -141,6 +150,7 @@ def jobs_data(root: Path, board: Board, today: dt.date):
     industries = skills_report.load_industries(root)
     industry_ids = {i["id"] for i in industries}
     names = {s["id"]: s["name"] for s in taxonomy["skills"]}
+    eligibility = board.cfg.get("eligibility", {})
 
     rows = []
     for r in feed:
@@ -157,6 +167,11 @@ def jobs_data(root: Path, board: Board, today: dt.date):
             "deadline": r.get("apply_by", "") if parse_date(r.get("apply_by")) else "",
             "found": r.get("found", ""), "note": r.get("note", ""), "url": r.get("link", ""),
             "industry": d.get("industry") if d.get("industry") in industry_ids else "",
+            "employer": d["employer"] if isinstance(d.get("employer"), str) and d["employer"] != r.get("company") else "",
+            "cycle": d["cycle"] if derive_fields.valid_cycle(d.get("cycle")) else "",
+            "eligibility": {k: v for k, v in (d.get("eligibility") or {}).items()
+                            if k in eligibility and v in {x[0] for x in eligibility[k]}}
+            if isinstance(d.get("eligibility"), dict) else None,
             "skillIds": sorted(found, key=lambda s: names[s].casefold()),
             "summary": skills_report.clean(facts.get("summary")), "duties": skills_report.clean(facts.get("duties")),
             "requirements": skills_report.clean(facts.get("requirements")),
@@ -173,7 +188,9 @@ def jobs_data(root: Path, board: Board, today: dt.date):
         "newDays": site.get("newDays", 7), "closingSoonDays": board.thresholds.get("closingSoonDays", 14),
         "programs": [{"id": p, "label": board.programs[p]["label"]} for p in board.program_order],
         "types": list(board.cfg.get("levels", [])), "regions": list(board.cfg.get("regions", [])),
-        "industries": industries, "skills": [{"id": s, "name": names[s]} for s in used], "jobs": rows,
+        "industries": industries, "skills": [{"id": s, "name": names[s]} for s in used],
+        "cycles": sorted({r["cycle"] for r in rows if r["cycle"]}, key=cycle_order), "eligibility": eligibility,
+        "jobs": rows,
     }
 
 

@@ -12,6 +12,7 @@
   "location": "Portland, OR",
   "region": "Elsewhere in US",
   "pay": "$21–29/hr",
+  "payDetail": {"low": 21, "high": 29, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4476086398/",
   "source": "LinkedIn",

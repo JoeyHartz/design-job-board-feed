@@ -12,6 +12,7 @@
   "location": "Long Beach, CA (hybrid)",
   "region": "Elsewhere in US",
   "pay": "$33/hr",
+  "payDetail": {"low": 33, "high": 33, "period": "hour", "currency": "USD"},
   "deadline": "",
   "url": "https://jobs.newbalance.com/global/en/apply?jobSeqNo=NEBAGLOBALR39666EXTERNALENGLOBAL&utm_medium=phenom-feeds&step=1&stepname=personalInformation",
   "source": "leManoosh",
