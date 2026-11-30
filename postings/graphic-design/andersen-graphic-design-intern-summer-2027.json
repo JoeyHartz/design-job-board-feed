@@ -4,6 +4,7 @@
   "title": "Graphic Design Intern",
   "company": "Andersen",
   "industry": "medical-industrial-building",
+  "skills": ["adobe-creative-cloud", "photoshop", "illustrator", "indesign", "premiere-pro", "after-effects", "typography", "layout", "marketing", "collaboration"],
   "programs": [
     "GD"
   ],
@@ -19,9 +20,10 @@
   "source": "Watchlist · Andersen Corporation",
   "note": "Windows and doors brand; summer intern cohort.",
   "status": "open",
+  "postedAt": "2026-09-14",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-10",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-27",
   "closedAt": "",
   "closedReason": "",

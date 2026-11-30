@@ -4,6 +4,8 @@
   "title": "User Experience (UX) Designer I",
   "company": "O'Reilly Auto Parts",
   "industry": "retail-consumer-brands",
+  "skills": ["layout", "prototyping", "user-research", "concept-development"],
+  "newSkills": ["A/B testing"],
   "programs": [
     "UX"
   ],
@@ -18,8 +20,9 @@
   "source": "Built In",
   "note": "Asks for about 7–12 months of experience; internships may count.",
   "status": "open",
+  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-12",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Bachelor's degree or equivalent plus roughly 7-12 months of experience. Asks for web structure and page layout skills, UI design software, customer and UX research with A/B testing, prototyping and concept visualization, and presentation software."},
   "previousStatus": "",
   "errorDetail": ""
 }

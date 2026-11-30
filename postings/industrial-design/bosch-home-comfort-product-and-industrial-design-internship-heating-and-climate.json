@@ -5,6 +5,7 @@
   "company": "Bosch Home Comfort",
   "employer": "Bosch",
   "industry": "medical-industrial-building",
+  "skills": ["hand-sketching", "adobe-creative-cloud", "illustrator", "photoshop", "rhino", "solidworks", "keyshot", "microsoft-office"],
   "programs": [
     "ID"
   ],
@@ -19,8 +20,9 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Requires very good German and English; posting is in German.",
   "status": "open",
+  "eligibility": {"classStanding": "junior", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-18",
   "closedAt": "",
   "closedReason": "",
@@ -31,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Enrolled industrial or product design student past the foundation stage of the degree, with product design experience and confident sketching and visualisation. Tools: Adobe CC (Illustrator, Photoshop), Rhino, SolidWorks, KeyShot, MS Office. Very good German and English."},
   "previousStatus": "",
   "errorDetail": ""
 }

@@ -4,6 +4,7 @@
   "title": "2027 Intern - Brand Creative",
   "company": "Adobe",
   "industry": "software-digital",
+  "skills": ["adobe-creative-cloud", "typography", "layout", "generative-ai-tools", "presentation-skills", "collaboration"],
   "programs": [
     "GD"
   ],
@@ -19,8 +20,9 @@
   "source": "Watchlist · Adobe",
   "note": "Brand creative internship; for full-time bachelor's students in graphic design, branding or visual design graduating Dec 2027–Jun 2028.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-11-09",
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-25",
   "closedAt": "",
   "closedReason": "",
@@ -37,6 +39,7 @@
     }
   ],
   "facts": {
+    "requirements": "Full-time student working toward a bachelor's in graphic design, branding, visual design or studio arts, free May to September. Wants fluency across Adobe Creative Cloud, solid typography, layout and image-making, hands-on generative AI work (Adobe Firefly), a portfolio, and good presenting and teamwork.",
     "summary": "Owns an internship-long brand project: concepts, mood boards, style frames, and creative deliverables with art directors."
   },
   "previousStatus": "",

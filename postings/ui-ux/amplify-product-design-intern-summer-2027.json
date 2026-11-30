@@ -4,6 +4,8 @@
   "title": "Summer 2027: Product Design Intern",
   "company": "Amplify",
   "industry": "software-digital",
+  "skills": ["figma", "sketch-app", "adobe-xd", "prototyping", "user-research", "usability-testing", "journey-mapping", "design-thinking", "accessibility", "design-systems", "motion-design", "html-css", "javascript"],
+  "newSkills": ["Card sorting"],
   "programs": [
     "UX"
   ],
@@ -21,7 +23,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-11-16",
-  "lastUpdated": "2026-11-16",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-16",
   "closedAt": "",
   "closedReason": "",

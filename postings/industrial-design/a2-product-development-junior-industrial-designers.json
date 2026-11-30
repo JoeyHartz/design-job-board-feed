@@ -4,6 +4,7 @@
   "title": "Junior Industrial Designers",
   "company": "A2 Product Development",
   "industry": "design-studios-agencies",
+  "skills": ["solidworks", "hand-sketching", "blender", "keyshot", "photoshop", "3d-printing", "vizcom", "generative-ai-tools", "marketing"],
   "programs": [
     "ID"
   ],
@@ -18,8 +19,9 @@
   "source": "Watchlist · Coroflot",
   "note": "Housewares and consumer products consultancy. Recent grads welcome; strong SolidWorks surfacing, sketching, KeyShot. Posted Sep 28.",
   "status": "open",
+  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-10-23",
   "lastCheckFailed": "2026-11-30",
   "closedAt": "",
@@ -31,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Recent graduates through three years of experience. Strong SolidWorks (surfacing, lofts, sweeps) is mandatory, with hand sketching, Blender, KeyShot, Photoshop and FDM/resin 3D printing. Pluses: Vizcom AI for concepts, social media and marketing flair. Non-US applicants need a valid US work visa."},
   "previousStatus": "",
   "errorDetail": ""
 }

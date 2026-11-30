@@ -4,6 +4,7 @@
   "title": "Internship, Graphic Design (Winter/Spring 2027)",
   "company": "Tesla",
   "industry": "transportation",
+  "skills": ["figma", "adobe-creative-cloud", "typography", "branding-identity", "storytelling", "motion-design", "illustration"],
   "programs": [
     "GD"
   ],
@@ -20,7 +21,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-11-18",
-  "lastUpdated": "2026-11-19",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-18",
   "closedAt": "",
   "closedReason": "",

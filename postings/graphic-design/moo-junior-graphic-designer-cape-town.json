@@ -4,6 +4,7 @@
   "title": "Junior Graphic Designer",
   "company": "MOO",
   "industry": "packaging-print-signage",
+  "skills": ["adobe-creative-cloud", "indesign", "illustrator", "photoshop", "typography", "layout", "print-production", "presentation-skills", "client-communication", "collaboration", "generative-ai-tools"],
   "programs": [
     "GD"
   ],
@@ -18,8 +19,9 @@
   "source": "Lever",
   "note": "Print and stationery company. Entry level; design degree expected.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-12",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +32,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Adobe Creative Cloud (InDesign, Illustrator, Photoshop), basic photo retouching and presentation skills, typography, and digital print experience including foil and UV. Design degree or equivalent artworking experience plus a portfolio; AI tool examples and customer service are pluses."},
   "previousStatus": "",
   "errorDetail": ""
 }

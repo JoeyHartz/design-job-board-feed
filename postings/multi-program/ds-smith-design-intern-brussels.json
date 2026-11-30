@@ -4,6 +4,7 @@
   "title": "Design Intern (Packaging)",
   "company": "DS Smith",
   "industry": "packaging-print-signage",
+  "skills": ["packaging", "hand-sketching", "cad-general", "adobe-creative-cloud", "illustrator", "photoshop", "rhino", "cinema-4d", "concept-development"],
   "programs": [
     "ID",
     "GD"
@@ -18,8 +19,9 @@
   "source": "leManoosh",
   "note": "Structural and graphic packaging design; open to industrial/product/packaging and graphic/digital design grads.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "either"},
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-11",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +32,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "For design students or graduates in industrial, product, packaging, graphic, digital media or interaction design with structural or graphic packaging ability, sketching and 3D modelling, Adobe CC, and 2D/3D CAD and visualization tools such as Illustrator, Photoshop, Rhinoceros and Cinema 4D; English required."},
   "previousStatus": "",
   "errorDetail": "",
   "lastCheckFailed": "2026-11-30"

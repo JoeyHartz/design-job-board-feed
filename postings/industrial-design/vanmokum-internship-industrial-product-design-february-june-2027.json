@@ -4,6 +4,8 @@
   "title": "Internship: Industrial Product Design (February–June 2027)",
   "company": "VANMOKUM",
   "industry": "furniture-lighting-interiors",
+  "skills": ["solidworks", "rhino", "indesign", "illustrator", "photoshop", "3d-printing", "prototyping"],
+  "newSkills": ["Arduino"],
   "programs": [
     "ID"
   ],
@@ -20,7 +22,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-11-12",
-  "lastUpdated": "2026-11-12",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-12",
   "closedAt": "",
   "closedReason": "",

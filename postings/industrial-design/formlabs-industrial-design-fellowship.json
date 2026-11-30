@@ -4,6 +4,7 @@
   "title": "Industrial Design Fellowship",
   "company": "Formlabs",
   "industry": "medical-industrial-building",
+  "skills": ["hand-sketching", "cad-general", "keyshot", "adobe-creative-cloud", "prototyping", "dfm"],
   "programs": [
     "ID"
   ],
@@ -18,8 +19,9 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Paid six-month fellowship suited to recent grads.",
   "status": "open",
+  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-23",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +32,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Finished Industrial Design degree (related design or engineering fields considered) and a portfolio. Asks for quick hand sketching, 3D CAD, Keyshot and Adobe CC, hands-on prototyping, and experience designing within engineering and manufacturing limits."},
   "previousStatus": "",
   "errorDetail": ""
 }

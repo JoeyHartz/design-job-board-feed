@@ -4,6 +4,8 @@
   "title": "Hardware Interaction Designer",
   "company": "Oura",
   "industry": "consumer-electronics",
+  "skills": ["figma", "cad-general", "prototyping", "generative-ai-tools", "collaboration", "fusion-360", "rhino", "solidworks", "blender"],
+  "newSkills": ["Arduino", "Raspberry Pi"],
   "programs": [
     "UX"
   ],
@@ -21,7 +23,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
   "firstSeen": "2026-11-16",
-  "lastUpdated": "2026-11-16",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-16",
   "closedAt": "",
   "closedReason": "",

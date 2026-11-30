@@ -4,6 +4,8 @@
   "title": "User Experience Intern",
   "company": "Sonos",
   "industry": "consumer-electronics",
+  "skills": ["figma", "prototyping", "user-research", "usability-testing", "after-effects", "motion-design", "design-systems", "accessibility"],
+  "newSkills": ["Information architecture", "ProtoPie", "Principle"],
   "programs": [
     "UX"
   ],
@@ -18,8 +20,9 @@
   "source": "Watchlist · Sonos",
   "note": "Audio product UX; for undergraduates in HCI, interaction or visual communication graduating Winter 2027 to Spring 2029. Portfolio and Figma required; no visa sponsorship.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
   "firstSeen": "2026-11-04",
-  "lastUpdated": "2026-11-04",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-20",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Enrolled undergraduate (HCI, interaction, visual communication or similar) graduating winter 2027/28 to spring 2028/29, with a portfolio, Figma and UX basics incl. information architecture. Preferred: mobile design, user research, ProtoPie, Principle or After Effects, design systems, accessibility. No visa sponsorship."},
   "previousStatus": "",
   "errorDetail": ""
 }

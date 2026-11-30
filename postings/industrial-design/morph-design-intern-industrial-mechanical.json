@@ -4,6 +4,8 @@
   "title": "Design Intern (Industrial / Mechanical)",
   "company": "Morph",
   "industry": "consumer-electronics",
+  "skills": ["hand-sketching", "cad-general", "prototyping", "usability-testing", "technical-drawings", "materials-knowledge", "dfm", "injection-molding"],
+  "newSkills": ["Sheet metal"],
   "programs": [
     "ID"
   ],
@@ -18,8 +20,9 @@
   "source": "Watchlist · leManoosh",
   "note": "Headset industrial design: fit, materials, enclosures and prototyping. Needs a portfolio of physical products you designed and built; rolling applications.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "either"},
   "firstSeen": "2026-11-03",
-  "lastUpdated": "2026-11-03",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-18",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Students, recent grads or others with a portfolio of self-built physical products: repeated sketch, CAD and prototype cycles, body-worn design, user testing, and a grasp of tolerances, materials and mechanisms. Pluses: DFM (injection molding, machining, sheet metal), electronics enclosures, soft goods, UI."},
   "previousStatus": "",
   "errorDetail": ""
 }

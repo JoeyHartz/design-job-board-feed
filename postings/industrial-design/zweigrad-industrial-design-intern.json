@@ -4,6 +4,7 @@
   "title": "Industrial Design Intern",
   "company": "zweigrad",
   "industry": "design-studios-agencies",
+  "skills": ["rhino", "solidworks", "keyshot", "adobe-creative-cloud", "hand-sketching", "generative-ai-tools"],
   "programs": [
     "ID"
   ],
@@ -18,8 +19,9 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Product design studio; for ID students in 4th semester or later; apply by emailing a portfolio to bewerbung@zweigrad.de.",
   "status": "open",
+  "eligibility": {"classStanding": "sophomore", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-28",
-  "lastUpdated": "2026-10-28",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-17",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +32,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Industrial Design student in at least the fourth semester, available full-time on site for six months (mandatory internship). Uses Rhino, Solidworks, Keyshot and Adobe CS, draws well on paper and digitally, and works AI tools into the workflow; portfolio required."},
   "previousStatus": "",
   "errorDetail": ""
 }

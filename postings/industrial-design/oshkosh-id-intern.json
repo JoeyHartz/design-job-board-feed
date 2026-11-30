@@ -4,6 +4,7 @@
   "title": "Industrial Design Intern",
   "company": "Oshkosh Corporation",
   "industry": "transportation",
+  "skills": ["hand-sketching", "photoshop", "illustrator", "sketchbook", "figma", "alias", "rhino", "maya", "v-ray", "blender", "keyshot", "rendering", "prototyping", "model-making", "dfm", "trend-research"],
   "programs": [
     "ID"
   ],
@@ -17,8 +18,9 @@
   "source": "leManoosh",
   "note": "Specialty vehicles and equipment.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-26",
   "closedAt": "",
   "closedReason": "",
@@ -29,7 +31,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Bachelor's student in industrial, product or transportation design with a 3.0+ GPA and a portfolio. Pluses: analog and digital sketching, Photoshop, Illustrator or SketchbookPro, Figma, 3D modeling and rendering (Alias, Rhinoceros, Maya/Vray, Blender, Keyshot), prototyping, manufacturing know-how, VR design tools."},
   "previousStatus": "",
   "errorDetail": ""
 }

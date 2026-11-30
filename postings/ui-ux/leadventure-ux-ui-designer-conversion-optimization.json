@@ -4,6 +4,8 @@
   "title": "UX/UI Designer (Conversion Optimization)",
   "company": "LeadVenture",
   "industry": "software-digital",
+  "skills": ["figma", "adobe-xd", "adobe-creative-cloud", "axure", "client-communication", "presentation-skills", "storytelling", "collaboration"],
+  "newSkills": ["A/B testing", "Google Analytics", "Hotjar"],
   "programs": [
     "UX"
   ],
@@ -18,8 +20,9 @@
   "source": "Built In",
   "note": "UX/UI, prototypes and A/B testing. Figma and Adobe XD required.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
   "firstSeen": "2026-11-03",
-  "lastUpdated": "2026-11-03",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-19",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Figma and Adobe XD experience (Adobe Creative Suite and Axure a plus), grounding in UX/UI, user flows and interaction design, client-facing communication, clear presenting of concepts, and using A/B testing, heatmap and analytics data (Google Analytics, Hotjar preferred) to guide design."},
   "previousStatus": "",
   "errorDetail": ""
 }

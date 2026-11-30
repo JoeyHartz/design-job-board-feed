@@ -4,6 +4,7 @@
   "title": "Summer 2027 Intern – Industrial Design, User Experience",
   "company": "Stryker",
   "industry": "medical-industrial-building",
+  "skills": ["hand-sketching", "model-making", "cad-general", "storytelling", "adobe-creative-cloud", "rhino", "solidworks", "creo"],
   "programs": [
     "UX"
   ],
@@ -19,8 +20,9 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Medical devices: product and interface design for acute care. Industrial design majors fit too; housing provided or stipend.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-13",
   "closedAt": "",
   "closedReason": "",
@@ -31,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Bachelor's students in Industrial or Product Design with a portfolio and basic sketching, model making, CAD and visual storytelling ability. Adobe Creative Suite proficiency needed; Rhino, SolidWorks or Creo experience preferred."},
   "previousStatus": "",
   "errorDetail": ""
 }

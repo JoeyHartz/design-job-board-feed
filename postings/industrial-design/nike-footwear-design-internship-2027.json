@@ -4,6 +4,7 @@
   "title": "NIKE, Inc. Footwear Design Internship",
   "company": "Nike",
   "industry": "fashion-footwear-accessories",
+  "skills": ["photoshop", "illustrator", "keynote", "microsoft-office", "acrobat", "hand-sketching", "illustration", "rendering", "technical-drawings", "materials-knowledge", "color-cmf", "concept-development"],
   "programs": [
     "ID"
   ],
@@ -19,7 +20,7 @@
   "status": "open",
   "eligibility": {"classStanding": "senior", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-11-16",
-  "lastUpdated": "2026-11-16",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-16",
   "closedAt": "",
   "closedReason": "",

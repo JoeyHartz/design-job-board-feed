@@ -4,6 +4,7 @@
   "title": "Summer 2027: Product Design Intern",
   "company": "Intuit",
   "industry": "software-digital",
+  "skills": ["figma", "adobe-creative-cloud", "prototyping", "generative-ai-tools"],
   "programs": [
     "UX"
   ],
@@ -19,8 +20,9 @@
   "source": "WayUp",
   "note": "12-week program in two cohorts (May or June start); online portfolio required; relocation stipend.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-12",
   "closedAt": "",
   "closedReason": "",
@@ -31,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Enrolled in an associate's, bachelor's or master's program and graduating after the internship, with US work authorization. Asks for an online portfolio, skill in Figma and Adobe Creative Suite, prototyping, familiarity with AI tools, and clear explanation of design decisions."},
   "previousStatus": "",
   "errorDetail": ""
 }

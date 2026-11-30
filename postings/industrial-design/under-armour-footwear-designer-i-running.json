@@ -4,6 +4,7 @@
   "title": "Footwear Designer I, Running",
   "company": "Under Armour",
   "industry": "fashion-footwear-accessories",
+  "skills": ["photoshop", "illustrator", "hand-sketching", "illustration", "rendering", "technical-drawings", "color-cmf", "materials-knowledge", "dfm", "concept-development", "cad-general", "prototyping", "keynote", "microsoft-office", "acrobat"],
   "programs": [
     "ID"
   ],
@@ -19,8 +20,9 @@
   "source": "Watchlist · Under Armour",
   "note": "Footwear design; asks for 1+ year of experience, and internships and school projects count. Apply link goes to Handshake; no visa sponsorship.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "not-stated"},
   "firstSeen": "2026-11-04",
-  "lastUpdated": "2026-11-04",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-20",
   "closedAt": "",
   "closedReason": "",
@@ -31,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "About a year of footwear or product design work (internships and school projects count); no degree needed. Photoshop and Illustrator, sketching, illustration, rendering, 2D technical drawings, Keynote/PowerPoint/Acrobat; 3D software and hand prototyping a plus. No visa sponsorship."},
   "previousStatus": "",
   "errorDetail": ""
 }

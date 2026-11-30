@@ -4,6 +4,8 @@
   "title": "UI/UX Design Intern (Summer 2027)",
   "company": "PTC (Arena)",
   "industry": "software-digital",
+  "skills": ["figma", "generative-ai-tools", "prototyping", "layout", "typography", "design-systems", "collaboration", "accessibility", "responsive-design", "motion-design", "illustration"],
+  "newSkills": ["Data visualization"],
   "programs": [
     "UX",
     "GD"
@@ -22,7 +24,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
   "firstSeen": "2026-11-26",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-26",
   "closedAt": "",
   "closedReason": "",

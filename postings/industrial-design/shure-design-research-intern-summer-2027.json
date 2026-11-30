@@ -4,6 +4,7 @@
   "title": "Design Research Intern",
   "company": "Shure",
   "industry": "consumer-electronics",
+  "skills": ["user-research", "storytelling", "collaboration"],
   "programs": [
     "ID"
   ],
@@ -19,8 +20,9 @@
   "source": "Watchlist · Shure",
   "note": "Design research for audio products and software; for design, cognitive science or research-related majors with user research experience. No visa sponsorship.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
   "firstSeen": "2026-11-04",
-  "lastUpdated": "2026-11-04",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-19",
   "closedAt": "",
   "closedReason": "",
@@ -31,7 +33,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Undergraduate or graduate student in design, cognitive science or a research field with user research experience on products or software, across several methods, who can turn findings into a persuasive story and work with cross-functional partners. Prior internship preferred; no visa sponsorship."},
   "previousStatus": "",
   "errorDetail": ""
 }

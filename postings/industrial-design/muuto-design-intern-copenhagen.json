@@ -4,6 +4,7 @@
   "title": "Design Intern",
   "company": "Muuto",
   "industry": "furniture-lighting-interiors",
+  "skills": ["adobe-creative-cloud", "photoshop", "illustrator", "indesign", "rhino", "solidworks", "keyshot", "rendering"],
   "programs": [
     "ID"
   ],
@@ -18,8 +19,9 @@
   "source": "Watchlist · leManoosh",
   "note": "Scandinavian furniture and home design; for students enrolled at a design university, fluent English required. Apply by emailing CV and cover letter to the address on the listing.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-11-05",
-  "lastUpdated": "2026-11-05",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-20",
   "closedAt": "",
   "closedReason": "",
@@ -30,7 +32,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "For students at a design university in the area. Asks for Adobe skills (Photoshop, Illustrator, InDesign), 3D modelling in Rhino or SolidWorks, rendering in KeyShot or similar, fluent English, and an organized, creative approach working both in a team and alone."},
   "previousStatus": "",
   "errorDetail": ""
 }

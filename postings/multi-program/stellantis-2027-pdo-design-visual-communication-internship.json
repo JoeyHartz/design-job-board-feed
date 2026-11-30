@@ -4,6 +4,7 @@
   "title": "2027 Product Design Office (PDO) – Design Visual Communication Internship",
   "company": "Stellantis",
   "industry": "transportation",
+  "skills": ["blender", "unreal-engine", "vred", "vizcom", "generative-ai-tools", "storytelling", "branding-identity", "rendering", "hand-sketching"],
   "programs": [
     "ID",
     "GD"
@@ -19,8 +20,10 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Visualization and communication for the design studio; open to communication and interaction design majors; PDF portfolio required.",
   "status": "open",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "postedAt": "2026-09-01",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-10-23",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-13",
   "closedAt": "",
   "closedReason": "",
@@ -31,7 +34,7 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {"requirements": "Visual storyteller with a grasp of brand identity who can produce sketches, storyboards, renderings, animation and video; works in Blender, Unreal Engine and VRED plus AI tools such as Midjourney and Vizcom. The saved page shows no separate qualifications or eligibility rules."},
   "previousStatus": "",
   "errorDetail": ""
 }

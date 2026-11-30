@@ -4,6 +4,7 @@
   "title": "Summer 2027 | UI Motion Artist Intern",
   "company": "Nex",
   "industry": "media-entertainment-hospitality",
+  "skills": ["motion-design", "unity", "prototyping", "after-effects", "photoshop", "illustrator"],
   "programs": [
     "GD"
   ],
@@ -20,7 +21,7 @@
   "status": "open",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-11-19",
-  "lastUpdated": "2026-11-19",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-19",
   "closedAt": "",
   "closedReason": "",

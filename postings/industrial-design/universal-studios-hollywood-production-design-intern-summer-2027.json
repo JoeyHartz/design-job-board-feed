@@ -5,6 +5,8 @@
   "company": "NBCUniversal (Universal Studios Hollywood)",
   "employer": "NBCUniversal",
   "industry": "media-entertainment-hospitality",
+  "skills": ["autocad", "sketchup", "adobe-creative-cloud", "cad-general", "rendering", "collaboration"],
+  "newSkills": ["Hand drafting"],
   "programs": [
     "ID"
   ],
@@ -22,7 +24,7 @@
   "status": "open",
   "eligibility": {"classStanding": "sophomore", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
   "firstSeen": "2026-11-25",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-25",
   "closedAt": "",
   "closedReason": "",

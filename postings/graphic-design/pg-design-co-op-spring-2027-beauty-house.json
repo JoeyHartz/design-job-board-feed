@@ -4,6 +4,7 @@
   "title": "Spring Design Co-op – Beauty House",
   "company": "Procter & Gamble",
   "industry": "retail-consumer-brands",
+  "skills": ["adobe-creative-cloud", "photoshop", "illustrator", "indesign", "acrobat", "microsoft-office", "branding-identity", "storytelling", "design-thinking", "prototyping", "presentation-skills", "collaboration", "generative-ai-tools"],
   "programs": [
     "GD"
   ],
@@ -19,9 +20,10 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Graphic design co-op in P&G's beauty design studio for students pursuing a BA/BS in Graphic Design; no immigration sponsorship.",
   "status": "open",
+  "postedAt": "2026-11-16",
   "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
   "firstSeen": "2026-11-23",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-23",
   "closedAt": "",
   "closedReason": "",

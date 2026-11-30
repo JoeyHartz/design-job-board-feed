@@ -4,6 +4,7 @@
   "title": "Product Designer Intern (Stage Designer Produit F/H)",
   "company": "Groupe SEB",
   "industry": "consumer-products",
+  "skills": ["rhino", "illustrator", "photoshop", "trend-research"],
   "programs": [
     "ID"
   ],
@@ -19,7 +20,7 @@
   "status": "open",
   "eligibility": {"classStanding": "senior", "workAuthorization": "not-stated", "enrollment": "current-student"},
   "firstSeen": "2026-11-16",
-  "lastUpdated": "2026-11-16",
+  "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-16",
   "closedAt": "",
   "closedReason": "",
