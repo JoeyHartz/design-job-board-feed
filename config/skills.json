@@ -659,6 +659,13 @@
       "category": "Making and craft",
       "programs": ["ID"],
       "match": ["woodworking"]
+    },
+    {
+      "id": "vizcom",
+      "name": "Vizcom",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["vizcom"]
     }
   ]
 }

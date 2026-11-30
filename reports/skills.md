@@ -136,7 +136,7 @@ By the month each posting was first found. With only a few months of data, treat
 
 Skills and tools the routine saw a posting ask for that have no entry in `config/skills.json` yet (number of postings in brackets). Add or reject them by ticking boxes in the "Skills to review" GitHub issue; see "Adding skills as new ones appear" in `README.md`. A name drops off this list once it is added or rejected.
 
-CNC milling (1), FigJam (1), Gouache (1), Iterable (1), Mold making (1), PLM software (1), Python (1), React (1), Service blueprints (1), Sketchbook (1), SQL (1), Vizcom (1)
+CNC milling (1), FigJam (1), Gouache (1), Iterable (1), Mold making (1), PLM software (1), Python (1), React (1), Service blueprints (1), Sketchbook (1), SQL (1)
 
 ## Unmatched terms
 
