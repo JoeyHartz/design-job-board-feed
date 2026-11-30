@@ -739,6 +739,13 @@
       "programs": ["GD"],
       "match": [],
       "matchCase": ["Jira"]
+    },
+    {
+      "id": "figjam",
+      "name": "FigJam",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["figjam"]
     }
   ]
 }
