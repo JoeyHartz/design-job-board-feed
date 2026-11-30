@@ -631,6 +631,13 @@
       "category": "Making and craft",
       "programs": ["ID"],
       "match": ["silversmithing"]
+    },
+    {
+      "id": "angular",
+      "name": "Angular",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["angular"]
     }
   ]
 }
