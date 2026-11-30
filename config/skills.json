@@ -681,6 +681,13 @@
       "category": "Making and craft",
       "programs": ["ID"],
       "match": ["sketchbook"]
+    },
+    {
+      "id": "service-blueprints",
+      "name": "Service blueprints",
+      "category": "Research and strategy",
+      "programs": ["UX"],
+      "match": ["service blueprints"]
     }
   ]
 }
