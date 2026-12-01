@@ -17,13 +17,17 @@
   "url": "https://electrolux.wd3.myworkdayjobs.com/ElectroluxCareerSite/job/Curitiba/Jr-Industrial-Designer_JR82494",
   "source": "Watchlist · Just ID Jobs",
   "note": "Junior appliance industrial design role in Brazil. It asks for intermediate English and a portfolio, and applications close November 30.",
-  "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-18",
-  "lastUpdated": "2026-11-19",
+  "lastUpdated": "2026-12-01",
   "lastVerified": "2026-11-18",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-01",
+  "closedReason": "deadline passed (2026-11-30)",
   "statusHistory": [
     {
       "date": "2026-11-18",
@@ -34,6 +38,11 @@
       "date": "2026-11-19",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "closed",
+      "reason": "deadline passed (2026-11-30)"
     }
   ],
   "facts": {

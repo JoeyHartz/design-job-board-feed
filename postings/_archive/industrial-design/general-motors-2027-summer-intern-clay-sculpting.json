@@ -13,22 +13,32 @@
   "location": "Warren, MI",
   "region": "Midwest",
   "pay": "$6,100/month",
-  "payDetail": {"low": 6100, "high": 6100, "period": "month", "currency": "USD"},
+  "payDetail": {
+    "low": 6100,
+    "high": 6100,
+    "period": "month",
+    "currency": "USD"
+  },
   "deadline": "2026-11-30",
   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Clay-Sculpting_JR-202619287",
   "source": "Watchlist · Physical Design Internships",
   "note": "",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
+  "lastUpdated": "2026-12-01",
   "lastVerified": "2026-11-24",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-01",
+  "closedReason": "deadline passed (2026-11-30)",
   "statusHistory": [
     {
       "date": "2026-11-05",
       "status": "open",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "closed",
+      "reason": "deadline passed (2026-11-30)"
     }
   ],
   "facts": {},

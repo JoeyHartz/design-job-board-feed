@@ -4,7 +4,14 @@
   "title": "Industrial Design Intern",
   "company": "zweigrad",
   "industry": "design-studios-agencies",
-  "skills": ["rhino", "solidworks", "keyshot", "adobe-creative-cloud", "hand-sketching", "generative-ai-tools"],
+  "skills": [
+    "rhino",
+    "solidworks",
+    "keyshot",
+    "adobe-creative-cloud",
+    "hand-sketching",
+    "generative-ai-tools"
+  ],
   "programs": [
     "ID"
   ],
@@ -18,21 +25,32 @@
   "url": "https://zweigrad.de/job/industrial-design-intern-ab-01-09-2025/",
   "source": "Watchlist · Physical Design Internships",
   "note": "Product design studio; for ID students in 4th semester or later; apply by emailing a portfolio to bewerbung@zweigrad.de.",
-  "status": "open",
-  "eligibility": {"classStanding": "sophomore", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "sophomore",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-10-28",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "lastVerified": "2026-11-17",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-01",
+  "closedReason": "deadline passed (2026-11-30)",
   "statusHistory": [
     {
       "date": "2026-11-05",
       "status": "open",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "closed",
+      "reason": "deadline passed (2026-11-30)"
     }
   ],
-  "facts": {"requirements": "Industrial Design student in at least the fourth semester, available full-time on site for six months (mandatory internship). Uses Rhino, Solidworks, Keyshot and Adobe CS, draws well on paper and digitally, and works AI tools into the workflow; portfolio required."},
+  "facts": {
+    "requirements": "Industrial Design student in at least the fourth semester, available full-time on site for six months (mandatory internship). Uses Rhino, Solidworks, Keyshot and Adobe CS, draws well on paper and digitally, and works AI tools into the workflow; portfolio required."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }
