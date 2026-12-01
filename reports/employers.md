@@ -4,10 +4,10 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 
 | | Count |
 |---|---:|
-| Employers with at least one posting | 322 |
-| …of which are on the watchlist | 322 |
-| …found outside the watchlist | 0 |
-| Watchlist companies with no qualifying posting yet | 143 |
+| Employers with at least one posting | 324 |
+| …of which are on the watchlist | 323 |
+| …found outside the watchlist | 1 |
+| Watchlist companies with no qualifying posting yet | 142 |
 | Job boards on the watchlist | 4 |
 
 "Posted in" and "Time up" leave out postings brought in when the board was first set up and closures made for housekeeping. The same list is in `reports/employers.csv` for a spreadsheet.
@@ -16,28 +16,32 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 
 | Employer | On watchlist | Jobs | Programs | Industry | Hires for | Posted in | Time up | Last new job |
 |---|---|---|---|---|---|---|---|---|
-| Disney | yes | 4 open of 16 | ID, GD, UX | Consumer products, Fashion, footwear and accessories, Media, entertainment and hospitality, Toys, sports and outdoor | Winter 2027, Spring 2027, Summer 2027 | Oct 2026, Nov 2026 | 12 days (2 closed) | Nov 2026 |
+| Disney | yes | 2 open of 16 | ID, GD, UX | Consumer products, Fashion, footwear and accessories, Media, entertainment and hospitality, Toys, sports and outdoor | Winter 2027, Spring 2027, Summer 2027 | Oct 2026, Nov 2026 | 12 days (4 closed) | Nov 2026 |
 | SharkNinja | yes | 6 open of 8 | ID, UX | Consumer products | Spring 2027, Summer 2027 | Nov 2026 |  | Nov 2026 |
-| Crown Equipment | yes | 6 open of 7 | ID, GD, UX | Medical, industrial and building products | Spring 2027, Summer 2027 | Nov 2026 |  | Nov 2026 |
-| General Motors | yes | 4 open of 6 | ID, GD | Transportation | Summer 2027 | Nov 2026 | 6 days (1 closed) | Nov 2026 |
-| Milwaukee Tool | yes | 6 open of 6 | ID | Medical, industrial and building products | Summer 2027, Fall 2027, Full-time | Nov 2026 |  | Nov 2026 |
+| Crown Equipment | yes | 5 open of 7 | ID, GD, UX | Medical, industrial and building products | Spring 2027, Summer 2027 | Nov 2026 | 19 days (1 closed) | Nov 2026 |
+| General Motors | yes | 4 open of 6 | ID, GD | Transportation | Summer 2027 | Sep 2026, Nov 2026 | 6 days (1 closed) | Nov 2026 |
+| Milwaukee Tool | yes | 6 open of 6 | ID | Medical, industrial and building products | Spring 2027, Summer 2027, Fall 2027, Full-time | Nov 2026 |  | Nov 2026 |
 | TEAMS Design | yes | 6 open of 6 | ID, GD, UX | Design studios and agencies | Spring 2027 | Nov 2026 |  | Nov 2026 |
 | Tesla | yes | 6 open of 6 | ID, GD | Transportation | Spring 2027 | Nov 2026 |  | Nov 2026 |
 | Under Armour | yes | 6 open of 6 | ID | Fashion, footwear and accessories | Summer 2027, Full-time | Nov 2026 |  | Nov 2026 |
 | David Yurman | yes | 3 open of 5 | ID | Fashion, footwear and accessories | Summer 2027 | Nov 2026 | 19 days (1 closed) | Nov 2026 |
-| Menasha | yes | 4 open of 5 | ID, GD | Packaging, print and signage | Spring 2027, Summer 2027 | Oct 2026, Nov 2026 | 22 days (1 closed) | Nov 2026 |
-| Polaris | yes | 5 open of 5 | ID, GD, UX | Transportation |  | Nov 2026 |  | Nov 2026 |
-| PUMA | yes | 4 open of 5 | ID, GD | Fashion, footwear and accessories | Spring 2027, Full-time | Nov 2026 |  | Nov 2026 |
-| Stellantis | yes | 3 open of 5 | ID, GD, UX | Transportation | Summer 2027 | Oct 2026, Nov 2026 | 13 days (1 closed) | Nov 2026 |
+| Menasha | yes | 4 open of 5 | ID, GD | Packaging, print and signage | Spring 2027, Summer 2027 | Sep 2026, Oct 2026, Nov 2026 | 22 days (1 closed) | Nov 2026 |
+| Polaris | yes | 5 open of 5 | ID, GD, UX | Transportation |  | Oct 2026, Nov 2026 |  | Nov 2026 |
+| PUMA | yes | 4 open of 5 | ID, GD | Fashion, footwear and accessories | Spring 2027, Full-time | Oct 2026, Nov 2026 |  | Nov 2026 |
+| Stellantis | yes | 3 open of 5 | ID, GD, UX | Transportation | Summer 2027 | Sep 2026, Oct 2026, Nov 2026 | 13 days (1 closed) | Nov 2026 |
+| Bosch | yes | 4 open of 4 | ID, GD, UX | Medical, industrial and building products, Software and digital | Spring 2027, Summer 2027 | Nov 2026 |  | Nov 2026 |
 | Ford | yes | 2 open of 4 | ID | Transportation | Full-time | Nov 2026 |  | Nov 2026 |
-| Haworth | yes | 3 open of 4 | ID, GD | Furniture, lighting and interiors | Summer 2027 | Nov 2026 |  | Nov 2026 |
+| Haworth | yes | 3 open of 4 | ID, GD | Furniture, lighting and interiors | Summer 2027 | Oct 2026, Nov 2026 |  | Nov 2026 |
 | NBCUniversal | yes | 3 open of 4 | ID, GD | Media, entertainment and hospitality | Summer 2027 | Nov 2026 |  | Nov 2026 |
 | Nike | yes | 3 open of 4 | ID, GD | Fashion, footwear and accessories |  | Nov 2026 |  | Nov 2026 |
 | Stanley Black & Decker | yes | 4 open of 4 | ID, UX | Medical, industrial and building products | Summer 2027, Full-time | Nov 2026 |  | Nov 2026 |
-| Williams-Sonoma | yes | 1 open of 4 | ID | Consumer products, Furniture, lighting and interiors | Summer 2027, Full-time | Nov 2026 |  | Nov 2026 |
-| 3M | yes | 3 open of 3 | ID, GD, UX | Medical, industrial and building products | Summer 2027 | Nov 2026 |  | Nov 2026 |
+| Target | yes | 4 open of 4 | ID, GD, UX | Consumer products, Furniture, lighting and interiors, Retail and consumer brands | Summer 2027, Full-time | Oct 2026, Nov 2026 |  | Nov 2026 |
+| Williams-Sonoma | yes | 1 open of 4 | ID | Consumer products, Furniture, lighting and interiors | Summer 2027, Full-time | Sep 2026 |  | Nov 2026 |
+| 3M | yes | 3 open of 3 | ID, GD, UX | Medical, industrial and building products | Summer 2027 | Oct 2026, Nov 2026 |  | Nov 2026 |
+| Above | yes | 2 open of 3 | ID, UX | Design studios and agencies | Spring 2027 | Nov 2026 |  | Nov 2026 |
+| Anduril Industries | yes | 2 open of 3 | UX | Software and digital | Summer 2027, Full-time | Oct 2026 |  | Nov 2026 |
 | Brunswick | yes | 2 open of 3 | ID, UX | Transportation | Summer 2027 | Nov 2026 |  | Nov 2026 |
-| Centric Brands | yes | 1 open of 3 | ID, GD | Fashion, footwear and accessories | Full-time | Nov 2026 |  | Nov 2026 |
+| Centric Brands | yes | 0 open of 3 | ID, GD | Fashion, footwear and accessories | Full-time | Nov 2026 | 18 days (1 closed) | Nov 2026 |
 | Chanel | yes | 3 open of 3 | ID, UX | Fashion, footwear and accessories | Spring 2027 | Nov 2026 |  | Nov 2026 |
 | Daimler Truck North America | yes | 0 open of 3 | ID, UX | Transportation | Summer 2027 | Oct 2026, Nov 2026 | 2 days (1 closed) | Nov 2026 |
 | Dimensional Innovations | yes | 3 open of 3 | ID, GD, UX | Design studios and agencies | Summer 2027 | Nov 2026 |  | Nov 2026 |
@@ -46,50 +50,54 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | Fossil | yes | 2 open of 3 | ID, GD | Fashion, footwear and accessories | Summer 2027 | Nov 2026 |  | Nov 2026 |
 | Garmin | yes | 0 open of 3 | ID | Consumer electronics | Spring 2027, Full-time | Nov 2026 | 20 days (2 closed) | Nov 2026 |
 | Italdesign | yes | 2 open of 3 | ID | Design studios and agencies |  | Nov 2026 |  | Nov 2026 |
+| Procter & Gamble | yes | 3 open of 3 | ID, GD | Retail and consumer brands | Spring 2027, Summer 2027, Full-time | Oct 2026, Nov 2026 |  | Nov 2026 |
 | Shure | yes | 3 open of 3 | ID, UX | Consumer electronics | Summer 2027 | Nov 2026 |  | Nov 2026 |
+| SpaceX | yes | 3 open of 3 | ID, GD | Consumer electronics | Full-time | May 2026, Nov 2026 |  | Nov 2026 |
 | Steelcase | yes | 0 open of 3 | ID | Furniture, lighting and interiors | Spring 2027, Summer 2027 | Nov 2026 | 20 days (1 closed) | Nov 2026 |
 | Stryker | yes | 2 open of 3 | ID, UX | Medical, industrial and building products | Summer 2027 | Nov 2026 |  | Nov 2026 |
-| Target | yes | 3 open of 3 | ID, GD, UX | Consumer products, Furniture, lighting and interiors, Retail and consumer brands | Summer 2027, Full-time | Oct 2026, Nov 2026 |  | Nov 2026 |
 | Uline | yes | 2 open of 3 | GD, UX | Packaging, print and signage, Software and digital | Summer 2027 | Nov 2026 |  | Nov 2026 |
-| Above | yes | 1 open of 2 | ID | Design studios and agencies |  | Nov 2026 |  | Nov 2026 |
+| Zoox | yes | 3 open of 3 | ID, UX | Transportation | Summer 2027 | Nov 2026 |  | Nov 2026 |
 | Airbus | yes | 0 open of 2 | ID | Transportation | Spring 2027 | Oct 2026, Nov 2026 | 16 days (2 closed) | Nov 2026 |
 | Allegion | yes | 1 open of 2 | ID, UX | Medical, industrial and building products | Spring 2027, Summer 2027 | Nov 2026 |  | Nov 2026 |
+| Allied Solutions | yes | 1 open of 2 | UX | Corporate and institutions | Summer 2027 | Sep 2026 |  | Nov 2026 |
+| Alpinestars | yes | 2 open of 2 | GD | Fashion, footwear and accessories | Full-time | Nov 2026 |  | Nov 2026 |
 | Amazon | yes | 1 open of 2 | GD, UX | Retail and consumer brands, Software and digital | Summer 2027 | Nov 2026 |  | Nov 2026 |
-| Andersen | yes | 2 open of 2 | ID, GD | Medical, industrial and building products | Summer 2027 | Nov 2026 |  | Nov 2026 |
+| Andersen | yes | 2 open of 2 | ID, GD | Medical, industrial and building products | Summer 2027 | Sep 2026 |  | Nov 2026 |
 | Arteriors Home | yes | 1 open of 2 | ID | Furniture, lighting and interiors | Full-time | Nov 2026 |  | Nov 2026 |
-| Athena Global Advisors | yes | 1 open of 2 | GD | Design studios and agencies | Summer 2027 | Nov 2026 | 4 days (1 closed) | Nov 2026 |
+| Athena Global Advisors | yes | 0 open of 2 | GD | Design studios and agencies | Summer 2027 | Nov 2026 | 4 days (1 closed) | Nov 2026 |
 | Bass Pro Shops | yes | 0 open of 2 | ID | Transportation | Full-time | Nov 2026 | 4 days (1 closed) | Nov 2026 |
 | BAT | yes | 1 open of 2 | ID | Retail and consumer brands | Fall 2027 | Nov 2026 |  | Nov 2026 |
-| Bosch | yes | 2 open of 2 | ID | Medical, industrial and building products | Spring 2027 | Nov 2026 |  | Nov 2026 |
 | BSH Home Appliances Group | yes | 2 open of 2 | ID, UX | Consumer products | Spring 2027 | Nov 2026 |  | Nov 2026 |
-| Chaumet | yes | 1 open of 2 | ID | Fashion, footwear and accessories | Spring 2027 | Nov 2026 |  | Nov 2026 |
+| Chaumet | yes | 1 open of 2 | ID | Fashion, footwear and accessories | Spring 2027 | Aug 2026 |  | Nov 2026 |
 | Databricks | yes | 2 open of 2 | UX | Software and digital | Summer 2027, Full-time | Oct 2026 |  | Oct 2026 |
-| DICK'S Sporting Goods | yes | 1 open of 2 | GD, UX | Fashion, footwear and accessories, Retail and consumer brands | Summer 2027, Full-time | Oct 2026 |  | Oct 2026 |
+| DICK'S Sporting Goods | yes | 1 open of 2 | GD, UX | Fashion, footwear and accessories, Retail and consumer brands | Summer 2027, Full-time | Sep 2026 |  | Oct 2026 |
 | Field Museum | yes | 1 open of 2 | GD | Media, entertainment and hospitality |  | Nov 2026 |  | Nov 2026 |
 | Figma | yes | 1 open of 2 | UX | Software and digital | Summer 2027, Full-time | Nov 2026 |  | Nov 2026 |
-| FOCO | yes | 1 open of 2 | ID | Fashion, footwear and accessories, Toys, sports and outdoor | Full-time | Nov 2026 | 4 days (1 closed) | Nov 2026 |
+| FOCO | yes | 0 open of 2 | ID | Fashion, footwear and accessories, Toys, sports and outdoor | Full-time | Nov 2026 | 14 days (2 closed) | Nov 2026 |
 | FOX Corporation | yes | 1 open of 2 | GD | Media, entertainment and hospitality | Spring 2027, Summer 2027 | Oct 2026 | 27 days (1 closed) | Oct 2026 |
+| GE Appliances | yes | 2 open of 2 | ID, UX | Consumer products |  | Nov 2026 |  | Nov 2026 |
 | Gemini | yes | 1 open of 2 | GD, UX | Software and digital | Spring 2027 |  |  | Oct 2026 |
-| HARMAN | yes | 2 open of 2 | ID | Consumer electronics |  |  |  | Oct 2026 |
+| HARMAN | yes | 2 open of 2 | ID | Consumer electronics |  | Aug 2026, Sep 2026 |  | Oct 2026 |
 | Henkel | yes | 2 open of 2 | ID | Consumer products | Spring 2027, Summer 2027 |  |  | Oct 2026 |
 | JLL | yes | 1 open of 2 | GD | Corporate and institutions, Packaging, print and signage | Summer 2027, Full-time | Nov 2026 |  | Nov 2026 |
 | Key Tech | yes | 1 open of 2 | ID | Design studios and agencies | Spring 2027, Full-time | Nov 2026 |  | Nov 2026 |
+| KISKA | yes | 2 open of 2 | ID, UX | Design studios and agencies |  | Nov 2026 |  | Nov 2026 |
 | Kohl's | yes | 1 open of 2 | ID, GD | Consumer products, Retail and consumer brands | Summer 2027 |  |  | Oct 2026 |
 | Lasko Products | yes | 1 open of 2 | ID | Consumer products | Full-time | Nov 2026 |  | Nov 2026 |
 | LEGO | yes | 0 open of 2 | ID | Toys, sports and outdoor | Spring 2027 |  |  | Oct 2026 |
 | Longchamp | yes | 1 open of 2 | ID | Fashion, footwear and accessories | Full-time | Nov 2026 |  | Nov 2026 |
 | Meijer | yes | 0 open of 2 | ID, GD, UX | Retail and consumer brands | Summer 2027 | Oct 2026 | 12 days (1 closed) | Oct 2026 |
 | Munchkin | yes | 1 open of 2 | ID | Toys, sports and outdoor | Full-time | Nov 2026 | 15 days (1 closed) | Nov 2026 |
-| Naked Wolfe | yes | 2 open of 2 | ID | Fashion, footwear and accessories | Full-time | Nov 2026 |  | Nov 2026 |
+| Naked Wolfe | yes | 2 open of 2 | ID | Fashion, footwear and accessories | Full-time | Oct 2026, Nov 2026 |  | Nov 2026 |
 | New Balance | yes | 1 open of 2 | ID | Fashion, footwear and accessories | Full-time | Nov 2026 |  | Nov 2026 |
 | Newell Brands | yes | 2 open of 2 | ID, GD | Consumer products | Summer 2027 | Nov 2026 |  | Nov 2026 |
 | Nex | yes | 2 open of 2 | GD | Media, entertainment and hospitality | Summer 2027 | Nov 2026 |  | Nov 2026 |
 | Ogilvy | yes | 2 open of 2 | GD | Design studios and agencies | Summer 2027 | Nov 2026 |  | Nov 2026 |
-| Philips | yes | 1 open of 2 | ID | Consumer products, Medical, industrial and building products | Summer 2027 | Nov 2026 | 17 days (1 closed) | Nov 2026 |
-| Procter & Gamble | yes | 2 open of 2 | ID, GD | Retail and consumer brands | Spring 2027, Summer 2027 | Nov 2026 |  | Nov 2026 |
+| Philips | yes | 1 open of 2 | ID | Consumer products, Medical, industrial and building products | Summer 2027 | Oct 2026, Nov 2026 | 17 days (1 closed) | Nov 2026 |
 | Rawlings Sporting Goods | yes | 2 open of 2 | ID | Toys, sports and outdoor | Spring 2027, Summer 2027 | Oct 2026 |  | Oct 2026 |
 | Rogue Fitness | yes | 1 open of 2 | ID, GD | Toys, sports and outdoor | Summer 2027, Full-time | Nov 2026 |  | Nov 2026 |
 | Sonos | yes | 1 open of 2 | GD, UX | Consumer electronics | Summer 2027 | Nov 2026 | 17 days (1 closed) | Nov 2026 |
+| Specialized | yes | 2 open of 2 | ID, GD | Transportation | Full-time | Nov 2026 |  | Nov 2026 |
 | Steve Madden | yes | 1 open of 2 | ID | Fashion, footwear and accessories | Full-time | Oct 2026, Nov 2026 |  | Nov 2026 |
 | STIHL | yes | 2 open of 2 | ID | Medical, industrial and building products | Spring 2027 |  |  | Oct 2026 |
 | Tecovas | yes | 2 open of 2 | ID | Fashion, footwear and accessories | Full-time | Nov 2026 |  | Nov 2026 |
@@ -97,24 +105,21 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | URBN | yes | 0 open of 2 | ID | Furniture, lighting and interiors | Summer 2027 |  |  | Oct 2026 |
 | Weave Robotics | yes | 2 open of 2 | ID | Consumer electronics | Spring 2027 | Nov 2026 |  | Nov 2026 |
 | Wilson | yes | 2 open of 2 | ID, GD | Toys, sports and outdoor | Summer 2027 | Nov 2026 |  | Nov 2026 |
-| Zoox | yes | 2 open of 2 | ID, UX | Transportation | Summer 2027 | Nov 2026 |  | Nov 2026 |
 | A2 Product Development | yes | 1 open of 1 | ID | Design studios and agencies | Full-time |  |  | Oct 2026 |
-| Abercrombie & Fitch Co. | yes | 1 open of 1 | GD | Fashion, footwear and accessories | Full-time | Oct 2026 |  | Oct 2026 |
+| Abercrombie & Fitch Co. | yes | 1 open of 1 | GD | Fashion, footwear and accessories | Full-time | Aug 2026 |  | Oct 2026 |
 | Accuknox | yes | 1 open of 1 | UX | Software and digital | Full-time | Nov 2026 |  | Nov 2026 |
 | adidas | yes | 0 open of 1 | ID | Fashion, footwear and accessories | Spring 2027 |  |  | Oct 2026 |
 | Adobe | yes | 1 open of 1 | GD | Software and digital | Summer 2027 | Nov 2026 |  | Nov 2026 |
 | AFL | yes | 0 open of 1 | GD | Medical, industrial and building products | Spring 2027 |  |  | Oct 2026 |
-| Allied Solutions | yes | 0 open of 1 | UX | Corporate and institutions |  |  |  | Oct 2026 |
-| Alpinestars | yes | 1 open of 1 | GD | Fashion, footwear and accessories | Full-time |  |  | Oct 2026 |
 | ALSKAR DESIGN | yes | 1 open of 1 | ID | Design studios and agencies |  |  |  | Oct 2026 |
 | American Electric Power | yes | 0 open of 1 | UX | Corporate and institutions |  |  |  | Oct 2026 |
 | American Honda | yes | 0 open of 1 | ID | Transportation | Summer 2027 |  |  | Oct 2026 |
 | Amplify | yes | 1 open of 1 | UX | Software and digital | Summer 2027 | Nov 2026 |  | Nov 2026 |
-| Anduril Industries | yes | 0 open of 1 | UX | Software and digital | Full-time |  |  | Oct 2026 |
 | Apparatus | yes | 1 open of 1 | ID | Furniture, lighting and interiors | Full-time | Nov 2026 |  | Nov 2026 |
 | Aptiv | yes | 1 open of 1 | GD | Transportation |  |  |  | Oct 2026 |
 | Arc'teryx | yes | 1 open of 1 | ID | Fashion, footwear and accessories | Full-time | Nov 2026 |  | Nov 2026 |
 | ART-KON-TOR | yes | 1 open of 1 | ID | Design studios and agencies |  |  |  | Oct 2026 |
+| ARTEFAKT Design | no | 1 open of 1 | ID | Design studios and agencies | Spring 2027 | Nov 2026 |  | Nov 2026 |
 | Arthrex | yes | 0 open of 1 | GD | Medical, industrial and building products |  |  |  | Oct 2026 |
 | Article Student Living | yes | 0 open of 1 | GD | Corporate and institutions | Summer 2027 |  |  | Oct 2026 |
 | Baird | yes | 0 open of 1 | GD | Corporate and institutions | Rolling | Oct 2026 |  | Oct 2026 |
@@ -138,12 +143,12 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | CannonDesign | yes | 0 open of 1 | GD | Design studios and agencies | Full-time |  |  | Oct 2026 |
 | CapTech | yes | 0 open of 1 | UX | Software and digital | Summer 2027 |  |  | Oct 2026 |
 | CHAMPRO Sports | yes | 1 open of 1 | GD | Toys, sports and outdoor | Full-time | Nov 2026 |  | Nov 2026 |
-| Chicago Fire FC | yes | 1 open of 1 | GD | Media, entertainment and hospitality | Full-time | Nov 2026 |  | Nov 2026 |
+| Chicago Fire FC | yes | 0 open of 1 | GD | Media, entertainment and hospitality | Full-time | Nov 2026 | 12 days (1 closed) | Nov 2026 |
 | Children's Hospital Colorado | yes | 0 open of 1 | GD | Corporate and institutions |  | Oct 2026 |  | Oct 2026 |
 | Cinmar / Grandin Road (QVC Group) | yes | 1 open of 1 | ID | Furniture, lighting and interiors | Full-time | Nov 2026 |  | Nov 2026 |
 | Claire's | yes | 0 open of 1 | ID, GD | Fashion, footwear and accessories | Summer 2027 |  |  | Oct 2026 |
 | Coinbase | yes | 0 open of 1 | UX | Software and digital |  |  |  | Oct 2026 |
-| Cotton Citizen | yes | 1 open of 1 | GD | Fashion, footwear and accessories | Full-time | Nov 2026 |  | Nov 2026 |
+| Cotton Citizen | yes | 0 open of 1 | GD | Fashion, footwear and accessories | Full-time | Nov 2026 | 25 days (1 closed) | Nov 2026 |
 | Crate & Barrel | yes | 1 open of 1 | ID | Furniture, lighting and interiors | Full-time | Nov 2026 |  | Nov 2026 |
 | Cresco Labs | yes | 0 open of 1 | GD | Retail and consumer brands | Full-time |  |  | Oct 2026 |
 | Criador Labs | yes | 1 open of 1 | ID | Design studios and agencies |  | Nov 2026 |  | Nov 2026 |
@@ -212,7 +217,6 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | KeyBank | yes | 0 open of 1 | GD | Corporate and institutions | Summer 2027 |  |  | Oct 2026 |
 | Kia (Hyundai America Technical Center) | yes | 1 open of 1 | ID | Transportation | Full-time | Nov 2026 |  | Nov 2026 |
 | Kimley-Horn | yes | 0 open of 1 | GD | Corporate and institutions |  |  |  | Oct 2026 |
-| KISKA | yes | 1 open of 1 | ID | Design studios and agencies |  |  |  | Oct 2026 |
 | Klein Tools | yes | 0 open of 1 | ID | Consumer products |  |  |  | Oct 2026 |
 | KnowBe4 | yes | 0 open of 1 | GD | Software and digital |  |  |  | Oct 2026 |
 | Kohler | yes | 0 open of 1 | ID | Consumer products | Summer 2027 |  |  | Oct 2026 |
@@ -249,7 +253,7 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | MODYN | yes | 0 open of 1 | ID | Design studios and agencies | Spring 2027 |  |  | Oct 2026 |
 | MOO | yes | 1 open of 1 | GD | Packaging, print and signage | Full-time |  |  | Oct 2026 |
 | Morph | yes | 1 open of 1 | ID | Consumer electronics |  | Nov 2026 |  | Nov 2026 |
-| Mortenson | yes | 1 open of 1 | GD | Corporate and institutions | Summer 2027 |  |  | Oct 2026 |
+| Mortenson | yes | 0 open of 1 | GD | Corporate and institutions | Summer 2027 |  |  | Oct 2026 |
 | Mous | yes | 1 open of 1 | ID | Consumer electronics | Full-time | Nov 2026 |  | Nov 2026 |
 | Mulberry | yes | 1 open of 1 | ID | Fashion, footwear and accessories | Full-time | Nov 2026 |  | Nov 2026 |
 | Muuto | yes | 1 open of 1 | ID | Furniture, lighting and interiors | Spring 2027 | Nov 2026 |  | Nov 2026 |
@@ -260,7 +264,7 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | Noto | yes | 1 open of 1 | ID | Design studios and agencies | Spring 2027 | Nov 2026 |  | Nov 2026 |
 | Now Studio | yes | 1 open of 1 | ID | Design studios and agencies |  | Oct 2026 |  | Oct 2026 |
 | npk – strategic product innovation | yes | 0 open of 1 | ID | Design studios and agencies | Full-time |  |  | Oct 2026 |
-| Nyker | yes | 1 open of 1 | ID | Design studios and agencies | Full-time |  |  | Oct 2026 |
+| Nyker | yes | 0 open of 1 | ID | Design studios and agencies | Full-time |  |  | Oct 2026 |
 | O'Reilly Auto Parts | yes | 1 open of 1 | UX | Retail and consumer brands | Full-time |  |  | Oct 2026 |
 | OluKai | yes | 0 open of 1 | GD | Fashion, footwear and accessories | Full-time | Oct 2026 |  | Oct 2026 |
 | Oshkosh Corporation | yes | 1 open of 1 | ID | Transportation |  |  |  | Oct 2026 |
@@ -273,7 +277,7 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | Pernod Ricard | yes | 0 open of 1 | GD | Retail and consumer brands | Spring 2027 | Nov 2026 | 15 days (1 closed) | Nov 2026 |
 | Pilotfish | yes | 1 open of 1 | ID | Design studios and agencies |  |  |  | Oct 2026 |
 | Plexus | yes | 1 open of 1 | ID | Medical, industrial and building products | Summer 2027 |  |  | Oct 2026 |
-| Pratt Industries | yes | 1 open of 1 | ID | Packaging, print and signage | Spring 2027 | Nov 2026 |  | Nov 2026 |
+| Pratt Industries | yes | 1 open of 1 | ID | Packaging, print and signage | Spring 2027 | Oct 2026 |  | Nov 2026 |
 | PriestmanGoode | yes | 1 open of 1 | ID | Design studios and agencies |  | Nov 2026 |  | Nov 2026 |
 | Priority Designs | yes | 1 open of 1 | ID | Design studios and agencies | Spring 2027 |  |  | Oct 2026 |
 | PTC (Arena) | yes | 1 open of 1 | GD, UX | Software and digital | Summer 2027 | Nov 2026 |  | Nov 2026 |
@@ -296,10 +300,8 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | ServiceNow | yes | 1 open of 1 | UX | Software and digital | Summer 2027 | Oct 2026 |  | Oct 2026 |
 | Shield Pharmaceuticals | yes | 0 open of 1 | GD | Other |  |  |  | Oct 2026 |
 | Simon Property Group | yes | 0 open of 1 | UX | Corporate and institutions |  |  |  | Oct 2026 |
-| Smurfit Westrock | yes | 1 open of 1 | ID | Packaging, print and signage | Full-time | Nov 2026 |  | Nov 2026 |
+| Smurfit Westrock | yes | 0 open of 1 | ID | Packaging, print and signage | Full-time | Nov 2026 | 27 days (1 closed) | Nov 2026 |
 | Solace | yes | 0 open of 1 | UX | Software and digital | Summer 2027 |  |  | Oct 2026 |
-| SpaceX | yes | 1 open of 1 | ID | Consumer electronics | Full-time | Nov 2026 |  | Nov 2026 |
-| Specialized | yes | 1 open of 1 | ID | Transportation | Full-time | Nov 2026 |  | Nov 2026 |
 | SPX Technologies | yes | 0 open of 1 | GD | Medical, industrial and building products |  |  |  | Oct 2026 |
 | SRS Acquiom | yes | 0 open of 1 | UX | Software and digital | Full-time |  |  | Oct 2026 |
 | Starz | yes | 0 open of 1 | GD | Media, entertainment and hospitality | Full-time | Oct 2026 |  | Oct 2026 |
@@ -320,7 +322,7 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | Toshiba Global Commerce Solutions | yes | 0 open of 1 | ID | Medical, industrial and building products | Spring 2027 | Nov 2026 | 15 days (1 closed) | Nov 2026 |
 | Trek | yes | 0 open of 1 | ID | Transportation | Summer 2027 | Oct 2026 |  | Oct 2026 |
 | Trig | yes | 1 open of 1 | ID | Design studios and agencies |  |  |  | Oct 2026 |
-| Trope Publishing Co. | yes | 1 open of 1 | GD | Media, entertainment and hospitality | Full-time | Nov 2026 |  | Nov 2026 |
+| Trope Publishing Co. | yes | 0 open of 1 | GD | Media, entertainment and hospitality | Full-time | Nov 2026 | 25 days (1 closed) | Nov 2026 |
 | Tuniform | yes | 0 open of 1 | UX | Software and digital | Full-time | Nov 2026 | 16 days (1 closed) | Nov 2026 |
 | Union Home Mortgage | yes | 0 open of 1 | GD | Corporate and institutions |  |  |  | Oct 2026 |
 | University of Illinois Chicago | yes | 0 open of 1 | GD | Corporate and institutions | Full-time | Oct 2026 |  | Oct 2026 |
@@ -330,7 +332,7 @@ A working list for the board's owner. It is kept in the repo and is **not** publ
 | Viget | yes | 1 open of 1 | UX | Design studios and agencies | Summer 2027 | Nov 2026 |  | Nov 2026 |
 | W.C. Bradley Co. (Char-Broil) | yes | 1 open of 1 | ID | Consumer products | Full-time | Nov 2026 |  | Nov 2026 |
 | Warrior Sports | yes | 1 open of 1 | ID | Toys, sports and outdoor | Full-time | Nov 2026 |  | Nov 2026 |
-| Weber Blackstone | yes | 1 open of 1 | GD | Consumer products | Full-time | Nov 2026 |  | Nov 2026 |
+| Weber Blackstone | yes | 1 open of 1 | GD | Consumer products | Full-time | Oct 2026 |  | Nov 2026 |
 | WellSky | yes | 0 open of 1 | UX | Software and digital | Full-time | Nov 2026 | 5 days (1 closed) | Nov 2026 |
 | Western National Insurance | yes | 0 open of 1 | UX | Corporate and institutions |  |  |  | Oct 2026 |
 | Whipsaw | yes | 1 open of 1 | UX | Design studios and agencies | Full-time | Nov 2026 |  | Nov 2026 |
@@ -400,7 +402,6 @@ Companies the routine checks that have not produced a posting the board kept. So
 | Freeman | ID, GD | Event and exhibit design | web search | 2026-11-29 | [link](https://www.freeman.com/about-us/careers/) |
 | frog | ID, UX | Design consultancy | careers page | 2026-11-30 | [link](https://www.frog.co/careers) |
 | Fuzzy Math | UX | UX consultancy, Chicago | web search | 2026-11-29 | [link](https://fuzzymath.com/about/careers/) |
-| GE | ID | Appliances and manufacturing | workday | 2026-11-30 | [link](https://careers.geappliances.com/) |
 | Gensler | GD | Brand and environmental graphics | web search | 2026-11-20 | [link](https://www.gensler.com/careers) |
 | Gentex Corporation | ID | Automotive and electronics | workday | 2026-11-30 | [link](https://careers.gentex.com/) |
 | Georgia-Pacific | ID | Packaging and consumer products | web search | 2026-11-20 | [link](https://www.gp.com/careers) |
@@ -495,7 +496,7 @@ Companies the routine checks that have not produced a posting the board kept. So
 |---|---:|---:|---|
 | Coroflot (also IDSA and Core77 job boards) (inactive) | 5 | 5 | 2026-10-30 |
 | Just ID Jobs | 49 | 40 | 2026-11-30 |
-| leManoosh | 16 | 16 | 2026-11-30 |
+| leManoosh | 17 | 17 | 2026-11-30 |
 | Physical Design Internships (job board) | 117 | 82 | 2026-11-30 |
 
 ## Found outside the watchlist
