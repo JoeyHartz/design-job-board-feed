@@ -2,15 +2,15 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**267 open jobs** · updated Nov 30, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**261 open jobs** · updated Dec 1, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
-- [Closing soon](#closing-soon) (10)
-- [New this week](#new-this-week) (30)
-- **[Industrial Design](#industrial-design)** (165): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (38) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (77) · [International](#industrial-design--international) (44)
+- [Closing soon](#closing-soon) (4)
+- [New this week](#new-this-week) (28)
+- **[Industrial Design](#industrial-design)** (159): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (77) · [International](#industrial-design--international) (42)
 - **[Graphic Design](#graphic-design)** (43): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (14) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (20) · [International](#graphic-design--international) (2)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (51): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (28) · [International](#uiux--digital-product--international) (6)
 - **[ID + GD](#id--gd)** (8): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
@@ -22,12 +22,6 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 
 | Apply by | Job | Company | Program |
 |---|---|---|---|
-| Nov 30 | [Jr Industrial Designer](https://electrolux.wd3.myworkdayjobs.com/ElectroluxCareerSite/job/Curitiba/Jr-Industrial-Designer_JR82494) | Electrolux Group | Industrial Design |
-| Nov 30 | [2027 Summer Intern – Clay Sculpting](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Clay-Sculpting_JR-202619287) | General Motors | Industrial Design |
-| Nov 30 | [2027 Summer Intern – Digital Sculpting](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Sculpting_JR-202619286) | General Motors | Industrial Design |
-| Nov 30 | [Summer 2027 Intern – Computational Design](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Summer-2027-Intern---Computational-Design-Intern_JR-202621454) | General Motors | Industrial Design |
-| Nov 30 | [Summer Intern 2027 – Industrial Design 3D Surfacing](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Valley-City-OH-United-States/Summer-Intern-2027---Industrial-Design-3D-Surfacing_REQ-1000052790) | Stanley Black & Decker | Industrial Design |
-| Nov 30 | [Industrial Design Intern](https://zweigrad.de/job/industrial-design-intern-ab-01-09-2025/) | zweigrad | Industrial Design |
 | Dec 1 | [Intern – User Experience (Summer 2027)](https://www.wayup.com/i-Technology-j-Intern-User-Experience-Nintendo-261939568301719/) | Nintendo of America | UI/UX & Digital Product |
 | Dec 4 | [Franchise, Products & Partnerships: Creative and Product Design & Development Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161161787) | NBCUniversal | ID + GD |
 | Dec 4 | [NBC News Creative & Digital Design Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161096049) | NBCUniversal (NBC News) | Graphic Design |
@@ -179,21 +173,11 @@ NBCUniversal (Universal Studios Hollywood) · Industrial Design · Internship ·
 Universal City, CA (on-site) · Pay: $22.00–$25.00 per hour · **Apply by Dec 18, 2026** · Found Nov 25  
 _Themed-entertainment design for live theme park events; Industrial Design is a named major, and applicants must be enrolled students (sophomore or above) authorized to work in the US without sponsorship._
 
-**[Design Intern](https://careers.bat.com/en/job/southampton/design-intern/1045/45418113472)**  
-BAT · Industrial Design · Internship · 12 months from September 2027  
-Southampton, United Kingdom · Pay: Paid (rate not listed) · **Apply by Dec 31, 2026** · Found Nov 24  
-_Year-long UK packaging design placement for current design undergraduates; the posting does not state UK right-to-work rules and may close before 31 December._
-
-**[UX Intern](https://jobs.mcdonalds.com/job/Chicago-UX-Intern-IL-60607/1453120800/)**  
-McDonald's · UI/UX & Digital Product · Internship · Summer 2027 (June to August, about 10 weeks)  
-Chicago, IL (hybrid) · Pay: $32/hour (expected) · Found Nov 24  
-_Experience design internship in McDonald's Global Technology program for rising college seniors; Visual/Graphic Design majors are named and a portfolio is required._
-
 [Back to top](#design-job-board)
 
 ## Industrial Design
 
-165 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (38) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (77) · [International](#industrial-design--international) (44)
+159 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (77) · [International](#industrial-design--international) (42)
 
 ### Industrial Design · Chicago area
 
@@ -335,22 +319,10 @@ Dimensional Innovations · Internship · Summer 2027
 Overland Park, KS · Pay: Hourly (amount not listed) · Found Oct 22  
 _Prototyping and emerging-tech experiences; for rising seniors, recent grads and master's students._
 
-**[2027 Summer Intern – Clay Sculpting](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Clay-Sculpting_JR-202619287)**  
-General Motors · Internship · Summer 2027  
-Warren, MI · Pay: $6,100/month · **Apply by Nov 30, 2026** · Found Oct 22
-
 **[2027 Summer Intern – Creative Design (Interior/Exterior)](https://search-careers.gm.com/en/jobs/jr-202619314/2027-summer-intern-creative-design-interior-exterior/)**  
 General Motors · Internship · Summer 2027 (May/June start)  
 Warren, MI or Pasadena, CA · Pay: $6,100/month · Found Oct 22  
 _Vehicle interior and exterior design studio._
-
-**[2027 Summer Intern – Digital Sculpting](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Sculpting_JR-202619286)**  
-General Motors · Internship · Summer 2027  
-Warren, MI · Pay: $6,100/month · **Apply by Nov 30, 2026** · Found Oct 22
-
-**[Summer 2027 Intern – Computational Design](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Summer-2027-Intern---Computational-Design-Intern_JR-202621454)**  
-General Motors · Internship · Summer 2027  
-Warren, MI · Pay: not listed · **Apply by Nov 30, 2026** · Found Oct 22
 
 **[Home Product Design Intern](https://careers.kohls.com/internships/design-art-creative)**  
 Kohl's · Internship · 2027  
@@ -401,11 +373,6 @@ _Clay and digital sculpting for powersports vehicles._
 Priority Designs · Co-op · Jan 11 – Apr 23, 2027  
 Columbus, OH · Pay: $20–25/hr · Found Oct 22  
 _Product design consultancy; in person._
-
-**[Summer Intern 2027 – Industrial Design 3D Surfacing](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Valley-City-OH-United-States/Summer-Intern-2027---Industrial-Design-3D-Surfacing_REQ-1000052790)**  
-Stanley Black & Decker · Internship · Summer 2027  
-Valley City, OH · Pay: $22–27/hr · **Apply by Nov 30, 2026** · Found Oct 22  
-_Tools; CAD surfacing._
 
 **[2027 Product Design Office (PDO) – Auto Design Internship](https://careers.stellantis.com/job/23787233/2027-product-design-office-pdo-auto-design-internship-auburn-hills-mi/)**  
 Stellantis · Internship · May – Aug 2027  
@@ -846,11 +813,6 @@ LIGANOVA GmbH · Internship · From February or March 2027 (full-time)
 Amsterdam, Netherlands (on-site) · Pay: €800/month · Found Nov 20  
 _Retail and campaign display design internship in English; only for product or industrial design students whose program includes a 5–9 month compulsory internship, and a portfolio is required._
 
-**[Jr Industrial Designer](https://electrolux.wd3.myworkdayjobs.com/ElectroluxCareerSite/job/Curitiba/Jr-Industrial-Designer_JR82494)**  
-Electrolux Group · Entry-level · Full-time  
-Curitiba, PR, Brazil (Guabirotuba plant; flexible/hybrid 4x1) · Pay: not listed · **Apply by Nov 30, 2026** · Found Nov 18  
-_Junior appliance industrial design role in Brazil. It asks for intermediate English and a portfolio, and applications close November 30._
-
 **[Product Designer Intern (Stage Designer Produit F/H)](https://groupeseb.referrals.selectminds.com/jobs/stage-designer-produit-f-h-7873)**  
 Groupe SEB · Internship · Six months (start not stated)  
 Rumilly (Annecy area), France · hybrid · Pay: 17,484 per year as listed (currency not stated) · Found Nov 16  
@@ -955,11 +917,6 @@ _Product design studio; must be a mandatory part of your studies, with universit
 Salomon · Internship · Six months from January/February 2027  
 Annecy, France · Pay: €700/month gross (through bachelor's level) plus €300 housing assistance · Found Nov 4  
 _Outdoor footwear and gear CMF; for CMF, textile or fashion design students. Requires a school internship agreement, and non-EU applicants need a visa for it._
-
-**[Industrial Design Intern](https://zweigrad.de/job/industrial-design-intern-ab-01-09-2025/)**  
-zweigrad · Internship · 6 months from March 2027  
-Hamburg, Germany (on-site) · Pay: not listed · **Apply by Nov 30, 2026** · Found Oct 28  
-_Product design studio; for ID students in 4th semester or later; apply by emailing a portfolio to bewerbung@zweigrad.de._
 
 **[Industrial Design Intern](https://lemanoosh.com/jobs/industrial-design-intern-33/)**  
 KISKA · Internship · Six months  

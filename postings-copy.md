@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**267 open jobs** · updated Nov 30, 2026 · [readable version](postings.md)
+**261 open jobs** · updated Dec 1, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (30) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (43) · [UI/UX & Digital Product](#uiux--digital-product) (51) · [ID + GD](#id--gd) (8)
+Jump to: [New this week](#new-this-week) (28) · [Industrial Design](#industrial-design) (159) · [Graphic Design](#graphic-design) (43) · [UI/UX & Digital Product](#uiux--digital-product) (51) · [ID + GD](#id--gd) (8)
 
 ## New this week
 
@@ -206,20 +206,6 @@ Universal City, CA (on-site)
 https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904
 ````
 
-````text
-BAT
-Design Intern
-Southampton, United Kingdom
-https://careers.bat.com/en/job/southampton/design-intern/1045/45418113472
-````
-
-````text
-McDonald's
-UX Intern
-Chicago, IL (hybrid)
-https://jobs.mcdonalds.com/job/Chicago-UX-Intern-IL-60607/1453120800/
-````
-
 [Back to top](#copy-and-paste-job-list)
 
 ## Industrial Design
@@ -378,13 +364,6 @@ Wilson (EvoShield)
 EvoShield Design Intern
 Chicago, IL (hybrid)
 https://careers-wilson.icims.com/jobs/5232/evoshield-design-intern/job
-````
-
-````text
-Electrolux Group
-Jr Industrial Designer
-Curitiba, PR, Brazil (Guabirotuba plant; flexible/hybrid 4x1)
-https://electrolux.wd3.myworkdayjobs.com/ElectroluxCareerSite/job/Curitiba/Jr-Industrial-Designer_JR82494
 ````
 
 ````text
@@ -969,13 +948,6 @@ https://www.tandem-design.com/jobs
 ````
 
 ````text
-zweigrad
-Industrial Design Intern
-Hamburg, Germany (on-site)
-https://zweigrad.de/job/industrial-design-intern-ab-01-09-2025/
-````
-
-````text
 Now Studio
 Industrial Design Internship
 San Francisco, CA
@@ -1131,30 +1103,9 @@ https://careers.formlabs.com/job/8172232/apply/
 
 ````text
 General Motors
-2027 Summer Intern – Clay Sculpting
-Warren, MI
-https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Clay-Sculpting_JR-202619287
-````
-
-````text
-General Motors
 2027 Summer Intern – Creative Design (Interior/Exterior)
 Warren, MI or Pasadena, CA
 https://search-careers.gm.com/en/jobs/jr-202619314/2027-summer-intern-creative-design-interior-exterior/
-````
-
-````text
-General Motors
-2027 Summer Intern – Digital Sculpting
-Warren, MI
-https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Sculpting_JR-202619286
-````
-
-````text
-General Motors
-Summer 2027 Intern – Computational Design
-Warren, MI
-https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Summer-2027-Intern---Computational-Design-Intern_JR-202621454
 ````
 
 ````text
@@ -1309,13 +1260,6 @@ Shure
 Industrial Design Intern (Summer 2027)
 Niles, IL · hybrid
 https://careersus-shure.icims.com/jobs/4991/industrial-design-intern/job
-````
-
-````text
-Stanley Black & Decker
-Summer Intern 2027 – Industrial Design 3D Surfacing
-Valley City, OH
-https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Valley-City-OH-United-States/Summer-Intern-2027---Industrial-Design-3D-Surfacing_REQ-1000052790
 ````
 
 ````text
