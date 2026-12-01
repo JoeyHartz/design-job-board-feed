@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "duolingo-product-designer-thrive-intern-2027",
+  "title": "Product Designer, Thrive Intern",
+  "company": "Duolingo",
+  "industry": "software-digital",
+  "skills": [
+    "figma",
+    "adobe-xd",
+    "sketch-app",
+    "collaboration"
+  ],
+  "newSkills": [
+    "Origami Studio"
+  ],
+  "newSkillCategories": {
+    "Origami Studio": "Software"
+  },
+  "programs": [
+    "UX"
+  ],
+  "level": "Internship",
+  "term": "Summer 2027 (10 weeks, June–August)",
+  "cycle": "Summer 2027",
+  "location": "Pittsburgh, PA",
+  "region": "Elsewhere in US",
+  "pay": "$43–45/hour",
+  "payDetail": {
+    "low": 43,
+    "high": 45,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "2026-12-09",
+  "postedAt": "2026-11-09",
+  "url": "https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002",
+  "source": "Watchlist · Duolingo",
+  "note": "Early-career product design internship for second-year undergrads (graduating Fall 2028 to Summer 2029); transcript and portfolio required.",
+  "eligibility": {
+    "classStanding": "sophomore",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "facts": {
+    "summary": "Thrive program: small-group real-world product design project with mentorship.",
+    "duties": "Work in a small team on a real project, attend workshops and talks, get coaching from a Duolingo product designer.",
+    "requirements": "Second-year undergraduate in design, HCI or a related field graduating Fall 2028–Summer 2029; at least two college design courses (transcript); screen design in Figma, Adobe XD, Origami or Sketch; portfolio of one or two self-driven projects.",
+    "apply": "Apply on Duolingo's careers site (Greenhouse) by Dec 9, 2026."
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-01",
+  "lastUpdated": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-01",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

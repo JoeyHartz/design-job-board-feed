@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "slimdesign-industrial-design-internship-amsterdam",
+  "title": "Industrial Design Internship",
+  "company": "SLIMDESIGN",
+  "industry": "design-studios-agencies",
+  "skills": [
+    "hand-sketching",
+    "rendering",
+    "solidworks",
+    "keyshot",
+    "adobe-creative-cloud",
+    "dfm"
+  ],
+  "programs": [
+    "ID"
+  ],
+  "level": "Internship",
+  "term": "",
+  "location": "Amsterdam, Netherlands",
+  "region": "International",
+  "pay": "€500/month",
+  "payDetail": {
+    "low": 500,
+    "high": 500,
+    "period": "month",
+    "currency": "EUR"
+  },
+  "deadline": "",
+  "url": "https://lemanoosh.com/jobs/industrial-design-internship-amsterdam-5/",
+  "source": "Watchlist · leManoosh",
+  "note": "Product design studio internship for third-year or later ID students; apply by email with a portfolio via the leManoosh listing.",
+  "eligibility": {
+    "classStanding": "junior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "facts": {
+    "summary": "Internship at an Amsterdam studio designing consumer electronics, appliances and IoT products.",
+    "duties": "Sketching, visualization and 3D CAD on client product projects.",
+    "requirements": "Third-year or later industrial design student; fluent English; hand and digital sketching and strong renders; understanding of mechanics and production methods; 3D CAD (SolidWorks preferred), KeyShot and Adobe Suite.",
+    "apply": "Email a portfolio using the Apply button on leManoosh."
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-01",
+  "lastUpdated": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-01",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

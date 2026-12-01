@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**261 open jobs** · updated Dec 1, 2026 · [readable version](postings.md)
+**259 open jobs** · updated Dec 1, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (28) · [Industrial Design](#industrial-design) (159) · [Graphic Design](#graphic-design) (43) · [UI/UX & Digital Product](#uiux--digital-product) (51) · [ID + GD](#id--gd) (8)
+Jump to: [New this week](#new-this-week) (28) · [Industrial Design](#industrial-design) (157) · [Graphic Design](#graphic-design) (43) · [UI/UX & Digital Product](#uiux--digital-product) (51) · [ID + GD](#id--gd) (8)
 
 ## New this week
 
@@ -648,6 +648,13 @@ https://keytechinc.hire.trakstar.com/jobs/fk0hb45/
 
 ````text
 Naked Wolfe
+Footwear & Accessories Designer
+London, UK · on-site
+https://apply.workable.com/naked-wolfe/jobs/view/9654AD3C19
+````
+
+````text
+Naked Wolfe
 Junior Footwear Designer & Product Developer
 Los Angeles (West Hollywood), CA · on-site
 https://apply.workable.com/naked-wolfe/jobs/view/A50EE1AB83
@@ -658,20 +665,6 @@ PA Consulting (Essential Design)
 2027 Graduate Industrial Designer
 Bray, Co. Wicklow, Ireland · on-site
 https://jobs.smartrecruiters.com/PAConsulting/744000157847011
-````
-
-````text
-PUMA
-Junior Designer Color & Materials – CORE Footwear (14-month contract)
-Herzogenaurach, Germany · on-site (PUMA Way HQ)
-https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Designer-Color---Materials--CORE-Footwear--limited-for-14-months-_R43332-1
-````
-
-````text
-PUMA
-Junior Designer Color & Materials, Kids Footwear
-Herzogenaurach, Germany (PUMA Way HQ)
-https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Designer-Color---Materials-Kids-Footwear_R44011
 ````
 
 ````text
@@ -700,13 +693,6 @@ The Toro Company (Ditch Witch)
 Industrial Designer I – Ditch Witch
 Perry, OK · on-site
 https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Perry-OK/Industrial-Designer---Ditch-Witch_JR17347
-````
-
-````text
-W.C. Bradley Co. (Char-Broil)
-Industrial Designer
-Columbus, GA · on-site
-https://jobs.wcbradley.com/job/Columbus-Industrial-Designer-GA-31829/1435019000/
 ````
 
 ````text

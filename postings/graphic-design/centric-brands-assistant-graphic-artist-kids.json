@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "centric-brands-assistant-graphic-artist-kids",
+  "title": "Assistant, Graphic Artist (Kids)",
+  "company": "Centric Brands",
+  "industry": "fashion-footwear-accessories",
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "illustration",
+    "print-production",
+    "plm-software"
+  ],
+  "newSkills": [
+    "Pointcarré"
+  ],
+  "newSkillCategories": {
+    "Pointcarré": "Software"
+  },
+  "programs": [
+    "GD"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "New York, NY · hybrid",
+  "region": "Elsewhere in US",
+  "pay": "$60,000–65,000/year",
+  "payDetail": {
+    "low": 60000,
+    "high": 65000,
+    "period": "year",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "url": "https://careers-centricbrands.icims.com/jobs/23732/assistant%2c-graphic-artist/job",
+  "source": "Watchlist · Centric Brands",
+  "note": "Apparel graphics role for kids' licensed clothing; asks for 1–2 years of apparel graphic or print design experience.",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
+  "facts": {
+    "summary": "Assistant graphic artist creating and preparing apparel artwork for the kids business.",
+    "duties": "Create and revise artwork and print repeats, index and color-separate art, prepare print-ready files, build art charts for tech packs, keep PLM and art libraries organized.",
+    "requirements": "Bachelor's in graphic design, illustration, fine arts or similar; 1–2 years of apparel graphics or print design; Illustrator and Photoshop; drawing skills; knowledge of printing processes and color separation; Pointcarré and PLM a plus.",
+    "apply": "Apply on Centric Brands' iCIMS site."
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-01",
+  "lastUpdated": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-01",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

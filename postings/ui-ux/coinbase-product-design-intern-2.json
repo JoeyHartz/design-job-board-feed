@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "coinbase-product-design-intern-2",
+  "title": "Product Design Intern",
+  "company": "Coinbase",
+  "industry": "software-digital",
+  "skills": [
+    "figma",
+    "prototyping",
+    "wireframing",
+    "generative-ai-tools",
+    "presentation-skills"
+  ],
+  "newSkills": [
+    "Cursor"
+  ],
+  "newSkillCategories": {
+    "Cursor": "Software"
+  },
+  "programs": [
+    "UX"
+  ],
+  "level": "Internship",
+  "term": "Summer 2027 (12 weeks)",
+  "cycle": "Summer 2027",
+  "location": "San Francisco, CA · hybrid (US remote zone also listed)",
+  "region": "Elsewhere in US",
+  "pay": "$60/hour",
+  "payDetail": {
+    "low": 60,
+    "high": 60,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "postedAt": "2026-09-08",
+  "url": "https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339",
+  "source": "Watchlist · Coinbase",
+  "note": "Summer product design internship on Coinbase's app and wallet teams; replaces the earlier LinkedIn copy of this role.",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
+  "facts": {
+    "summary": "12-week product design internship embedded on a product team.",
+    "duties": "Own a design project end to end across mobile/web, present in critiques, build Figma prototypes, ship front-end changes with engineers using AI coding tools.",
+    "requirements": "Portfolio showing user flows, wireframes or visual design in tools like Figma or Cursor; at least one end-to-end design project; basic interest in crypto; responsible use of generative AI.",
+    "apply": "Apply on Coinbase's careers site."
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-01",
+  "lastUpdated": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-01",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

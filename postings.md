@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**261 open jobs** · updated Dec 1, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**259 open jobs** · updated Dec 1, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -10,7 +10,7 @@ Open internships, co-ops and entry-level jobs for industrial design, graphic des
 
 - [Closing soon](#closing-soon) (4)
 - [New this week](#new-this-week) (28)
-- **[Industrial Design](#industrial-design)** (159): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (77) · [International](#industrial-design--international) (42)
+- **[Industrial Design](#industrial-design)** (157): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (76) · [International](#industrial-design--international) (41)
 - **[Graphic Design](#graphic-design)** (43): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (14) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (20) · [International](#graphic-design--international) (2)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (51): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (28) · [International](#uiux--digital-product--international) (6)
 - **[ID + GD](#id--gd)** (8): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
@@ -177,7 +177,7 @@ _Themed-entertainment design for live theme park events; Industrial Design is a 
 
 ## Industrial Design
 
-159 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (77) · [International](#industrial-design--international) (42)
+157 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (76) · [International](#industrial-design--international) (41)
 
 ### Industrial Design · Chicago area
 
@@ -552,11 +552,6 @@ The Toro Company (Ditch Witch) · Entry-level · Full-time
 Perry, OK · on-site · Pay: not listed · Found Nov 11  
 _Level-I industrial designer for underground construction equipment; no visa sponsorship._
 
-**[Industrial Designer](https://jobs.wcbradley.com/job/Columbus-Industrial-Designer-GA-31829/1435019000/)**  
-W.C. Bradley Co. (Char-Broil) · Entry-level · Full-time  
-Columbus, GA · on-site · Pay: not listed · Found Nov 11  
-_Grill and outdoor-cooking product design at Char-Broil's parent company; asks for 1–3 years of experience._
-
 **[Colour Designer 1, Footwear](https://jobs.lever.co/arcteryx.com/d13eb8f4-c1a1-42a5-b27c-6326ac92a8a5)**  
 Arc'teryx · Entry-level · Full-time  
 Portland, OR (on-site) · Pay: $70,000–$92,000 a year · Found Nov 10  
@@ -883,20 +878,15 @@ Italdesign · Internship · 6 months
 Moncalieri (Turin), Italy · on-site · Pay: not listed · Found Nov 11  
 _Six-month internship in Italdesign's Industrial Design Department for new graduates; fluent Italian and English (B2+) required._
 
+**[Footwear & Accessories Designer](https://apply.workable.com/naked-wolfe/jobs/view/9654AD3C19)**  
+Naked Wolfe · Entry-level · Full-time  
+London, UK · on-site · Pay: £35,000–£45,000 per year · Found Nov 11  
+_London version of the junior footwear role; asks for 1–2 years or a strong footwear-focused graduate portfolio, on-site five days a week._
+
 **[2027 Graduate Industrial Designer](https://jobs.smartrecruiters.com/PAConsulting/744000157847011)**  
 PA Consulting (Essential Design) · Entry-level · Full-time, 2027 graduate start  
 Bray, Co. Wicklow, Ireland · on-site · Pay: not listed · Found Nov 11  
 _Graduate-level role at PA's Irish design studio near Dublin; a bachelor's in industrial design (or one underway) is required._
-
-**[Junior Designer Color & Materials – CORE Footwear (14-month contract)](https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Designer-Color---Materials--CORE-Footwear--limited-for-14-months-_R43332-1)**  
-PUMA · Entry-level · 14-month fixed term  
-Herzogenaurach, Germany · on-site (PUMA Way HQ) · Pay: not listed · Found Nov 11  
-_CMF-focused junior footwear role on Sportstyle/CORE footwear, limited to 14 months; portfolio required._
-
-**[Junior Designer Color & Materials, Kids Footwear](https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Designer-Color---Materials-Kids-Footwear_R44011)**  
-PUMA · Entry-level · Full-time or part-time  
-Herzogenaurach, Germany (PUMA Way HQ) · Pay: not listed · Found Nov 11  
-_Junior CMF role on PUMA's kids footwear team at the German headquarters; portfolio and CV required._
 
 **[Junior Designer Training Footwear](https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Designer-Training-Footwear_R43784)**  
 PUMA · Entry-level · Full-time (or part-time)  
