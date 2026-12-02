@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**258 open jobs** · updated Dec 2, 2026 · [readable version](postings.md)
+**256 open jobs** · updated Dec 2, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (27) · [Industrial Design](#industrial-design) (157) · [Graphic Design](#graphic-design) (43) · [UI/UX & Digital Product](#uiux--digital-product) (50) · [ID + GD](#id--gd) (8)
+Jump to: [New this week](#new-this-week) (27) · [Industrial Design](#industrial-design) (156) · [Graphic Design](#graphic-design) (42) · [UI/UX & Digital Product](#uiux--digital-product) (50) · [ID + GD](#id--gd) (8)
 
 ## New this week
 
@@ -935,13 +935,6 @@ https://lemanoosh.com/jobs/industrial-design-internship-31/
 
 ````text
 Rawlings Sporting Goods
-2027 Industrial Design Co-op (January–August)
-Dardenne Prairie / O'Fallon, MO
-https://www.jobtarget.com/jobs/jt-64pvgmavyi/2027-industrial-design-co-op-dardenne-prairie-missouri
-````
-
-````text
-Rawlings Sporting Goods
 2027 Industrial Design Co-op (May–December)
 Dardenne Prairie / O'Fallon, MO
 https://www.jobtarget.com/jobs/jt-2sai18p9nh/2027-industrial-design-co-op-dardenne-prairie-missouri
@@ -1462,13 +1455,6 @@ Nike
 NIKE, Inc. Product Graphics Design Internship
 Beaverton, OR · on-site
 https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE--Inc-Product-Graphics-Design-Internship_R-97437
-````
-
-````text
-Haworth
-Graphic Design Intern (Washington, DC)
-Washington, DC · hybrid (about 3 days in showroom)
-https://careers.haworth.com/job/Washington%2C-DC-Graphic-Design-Intern-DC-20007/1441964100/
 ````
 
 ````text

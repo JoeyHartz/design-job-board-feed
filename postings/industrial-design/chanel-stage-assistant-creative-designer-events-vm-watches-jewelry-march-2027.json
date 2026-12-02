@@ -4,7 +4,14 @@
   "title": "Assistant Creative Designer Intern, Events & Visual Merchandising – Watches & Fine Jewelry (Stage)",
   "company": "Chanel",
   "industry": "fashion-footwear-accessories",
-  "skills": ["adobe-creative-cloud", "rhino", "v-ray", "keyshot", "blender", "rendering"],
+  "skills": [
+    "adobe-creative-cloud",
+    "rhino",
+    "v-ray",
+    "keyshot",
+    "blender",
+    "rendering"
+  ],
   "programs": [
     "ID"
   ],
@@ -19,7 +26,11 @@
   "source": "Watchlist · Chanel",
   "note": "Window display and event design for Chanel watches and fine jewelry; aimed at 4th/5th-year art, design or interior architecture students; posting is in French.",
   "status": "open",
-  "eligibility": {"classStanding": "senior", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "senior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-13",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-13",
@@ -44,5 +55,6 @@
     "apply": "Apply on Chanel's careers site."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-02"
 }

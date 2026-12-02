@@ -4,8 +4,19 @@
   "title": "Internship: Industrial Product Design (February–June 2027)",
   "company": "VANMOKUM",
   "industry": "furniture-lighting-interiors",
-  "skills": ["solidworks", "rhino", "indesign", "illustrator", "photoshop", "3d-printing", "prototyping", "arduino"],
-  "newSkills": ["Arduino"],
+  "skills": [
+    "solidworks",
+    "rhino",
+    "indesign",
+    "illustrator",
+    "photoshop",
+    "3d-printing",
+    "prototyping",
+    "arduino"
+  ],
+  "newSkills": [
+    "Arduino"
+  ],
   "programs": [
     "ID"
   ],
@@ -20,10 +31,14 @@
   "source": "Web search",
   "note": "Full-time, 40-hour internship at a Dutch lighting and furniture design house; open to industrial product design students (not a graduation internship), English required.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-12",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-12",
+  "lastVerified": "2026-12-02",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

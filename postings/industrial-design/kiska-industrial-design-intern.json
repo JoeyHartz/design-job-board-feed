@@ -4,7 +4,9 @@
   "title": "Industrial Design Intern",
   "company": "KISKA",
   "industry": "design-studios-agencies",
-  "skills": ["collaboration"],
+  "skills": [
+    "collaboration"
+  ],
   "programs": [
     "ID"
   ],
@@ -18,10 +20,14 @@
   "source": "leManoosh",
   "note": "Design agency; open to students or recent grads in product/industrial design; fluent English required.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "either"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "either"
+  },
   "firstSeen": "2026-10-23",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-13",
+  "lastVerified": "2026-12-02",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -31,7 +37,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Open to students or recent graduates of product or industrial design who can commit six months and are fluent in English. Wants creativity, drive, a collaborative attitude across disciplines and ideally an interest in interaction design. No software is named."},
+  "facts": {
+    "requirements": "Open to students or recent graduates of product or industrial design who can commit six months and are fluent in English. Wants creativity, drive, a collaborative attitude across disciplines and ideally an interest in interaction design. No software is named."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "hubbell-marketing-design-intern-summer-2027",
+  "title": "2027 Summer Intern: Marketing - Design",
+  "company": "Hubbell",
+  "industry": "medical-industrial-building",
+  "skills": [
+    "wireframing",
+    "information-architecture",
+    "adobe-creative-cloud",
+    "microsoft-office",
+    "presentation-skills"
+  ],
+  "newSkills": [
+    "SharePoint",
+    "Lucid"
+  ],
+  "newSkillCategories": {
+    "SharePoint": "Software",
+    "Lucid": "Software"
+  },
+  "programs": [
+    "UX"
+  ],
+  "level": "Internship",
+  "term": "Summer 2027 (10–12 weeks)",
+  "cycle": "Summer 2027",
+  "location": "Farmington, CT",
+  "region": "Elsewhere in US",
+  "pay": "$22.50–$29.00/hour",
+  "payDetail": {
+    "low": 22.5,
+    "high": 29,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "postedAt": "2026-11-05",
+  "url": "https://careers.hubbell.com/job/Farmington-2027-Summer-Intern-Marketing-Design-CT-06032/1427560800/",
+  "source": "Watchlist · Hubbell",
+  "note": "Digital design and UX internship on Hubbell's marketing team; needs full-time enrollment and a 3.0 GPA, with pay set by academic standing.",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "facts": {
+    "summary": "Summer internship supporting digital design and user experience work for an electrical products maker.",
+    "duties": "Work on design projects from concept to handoff, including wireframes and design execution, improve information architecture and documentation in SharePoint and Lucid, and present to local management at the end.",
+    "requirements": "Full-time bachelor's or master's student in a related field with at least a 3.0 GPA; Microsoft Office and Adobe Creative tools preferred; able to manage several projects independently.",
+    "apply": "Apply online through the Hubbell careers page."
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-02",
+  "lastUpdated": "2026-12-02",
+  "lastVerified": "2026-12-02",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-02",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

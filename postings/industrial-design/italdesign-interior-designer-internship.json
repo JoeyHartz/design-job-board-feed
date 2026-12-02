@@ -4,7 +4,18 @@
   "title": "Interior Designer Internship",
   "company": "Italdesign",
   "industry": "design-studios-agencies",
-  "skills": ["photoshop", "blender", "alias", "keyshot", "microsoft-office", "hand-sketching", "rendering", "storytelling", "concept-development", "collaboration"],
+  "skills": [
+    "photoshop",
+    "blender",
+    "alias",
+    "keyshot",
+    "microsoft-office",
+    "hand-sketching",
+    "rendering",
+    "storytelling",
+    "concept-development",
+    "collaboration"
+  ],
   "programs": [
     "ID"
   ],
@@ -18,10 +29,14 @@
   "source": "Watchlist · Italdesign",
   "note": "Automotive interior design traineeship; Italian and English at B2 or above required.",
   "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-13",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-13",
+  "lastVerified": "2026-12-02",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

@@ -17,13 +17,17 @@
   "url": "https://careers.haworth.com/job/Washington%2C-DC-Graphic-Design-Intern-DC-20007/1441964100/",
   "source": "Watchlist · Haworth",
   "note": "Makes branded sales collateral with the Client Engagement Studio; portfolio required; junior standing by Fall 2027.",
-  "status": "open",
-  "eligibility": {"classStanding": "junior", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "junior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-13",
-  "lastUpdated": "2026-11-13",
+  "lastUpdated": "2026-12-02",
   "lastVerified": "2026-11-13",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-02",
+  "closedReason": "no longer listed (re-checked 2026-12-02)",
   "statusHistory": [
     {
       "date": "2026-11-13",
@@ -34,6 +38,11 @@
       "date": "2026-11-13",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-02",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-02)"
     }
   ],
   "facts": {

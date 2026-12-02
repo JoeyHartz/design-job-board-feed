@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**258 open jobs** · updated Dec 2, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**256 open jobs** · updated Dec 2, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -10,8 +10,8 @@ Open internships, co-ops and entry-level jobs for industrial design, graphic des
 
 - [Closing soon](#closing-soon) (3)
 - [New this week](#new-this-week) (27)
-- **[Industrial Design](#industrial-design)** (157): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (76) · [International](#industrial-design--international) (41)
-- **[Graphic Design](#graphic-design)** (43): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (14) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (20) · [International](#graphic-design--international) (2)
+- **[Industrial Design](#industrial-design)** (156): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (76) · [International](#industrial-design--international) (41)
+- **[Graphic Design](#graphic-design)** (42): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (14) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (2)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (50): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (27) · [International](#uiux--digital-product--international) (6)
 - **[ID + GD](#id--gd)** (8): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
@@ -171,7 +171,7 @@ _Visual and UI design for Arena's cloud product software; Graphic Design, Visual
 
 ## Industrial Design
 
-157 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (76) · [International](#industrial-design--international) (41)
+156 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (76) · [International](#industrial-design--international) (41)
 
 ### Industrial Design · Chicago area
 
@@ -278,11 +278,6 @@ _Power tools; concept through CAD and mock-ups under a mentor. BS, BA or BFA in 
 Polaris · Internship  
 Medina, MN (on-site) · Pay: $19.50–30.75/hr · Found Nov 3  
 _Powersports CMF and graphics: renders, decals, vinyl prototyping. For bachelor's students in ID, graphic design, CMF or transportation design; apply on Polaris's careers site._
-
-**[2027 Industrial Design Co-op (January–August)](https://www.jobtarget.com/jobs/jt-64pvgmavyi/2027-industrial-design-co-op-dardenne-prairie-missouri)**  
-Rawlings Sporting Goods · Co-op · January–August 2027  
-Dardenne Prairie / O'Fallon, MO · Pay: not listed · Found Oct 26  
-_Sporting goods design; for enrolled Industrial Design students, junior standing or higher preferred; housing not provided._
 
 **[2027 Industrial Design Co-op (May–December)](https://www.jobtarget.com/jobs/jt-2sai18p9nh/2027-industrial-design-co-op-dardenne-prairie-missouri)**  
 Rawlings Sporting Goods · Co-op · May–December 2027  
@@ -976,7 +971,7 @@ _Power tools and outdoor equipment; posting is in German._
 
 ## Graphic Design
 
-43 jobs: [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (14) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (20) · [International](#graphic-design--international) (2)
+42 jobs: [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (14) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (2)
 
 ### Graphic Design · Chicago area
 
@@ -1151,11 +1146,6 @@ _Packaging and digital brand graphics in Newell's 12-week CAMP intern program; n
 Nike · Internship · 10 weeks (2027)  
 Beaverton, OR · on-site · Pay: Paid (rate not listed) · Found Nov 16  
 _Apparel graphics internship for final-year Graphic Design, Apparel Design or Product Design students graduating in 2027; includes relocation assistance._
-
-**[Graphic Design Intern (Washington, DC)](https://careers.haworth.com/job/Washington%2C-DC-Graphic-Design-Intern-DC-20007/1441964100/)**  
-Haworth · Internship · Summer 2027 (12 weeks, May–Aug)  
-Washington, DC · hybrid (about 3 days in showroom) · Pay: Paid (rate not listed) · Found Nov 13  
-_Makes branded sales collateral with the Client Engagement Studio; portfolio required; junior standing by Fall 2027._
 
 **[Graphic Design Intern (Summer 2027)](https://builtin.com/job/graphic-design-intern/11658786)**  
 Fossil Group · Internship · Summer 2027, 10 weeks  

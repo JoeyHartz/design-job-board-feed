@@ -4,7 +4,16 @@
   "title": "Summer 2027 Intern – Industrial Design, User Experience",
   "company": "Stryker",
   "industry": "medical-industrial-building",
-  "skills": ["hand-sketching", "model-making", "cad-general", "storytelling", "adobe-creative-cloud", "rhino", "solidworks", "creo"],
+  "skills": [
+    "hand-sketching",
+    "model-making",
+    "cad-general",
+    "storytelling",
+    "adobe-creative-cloud",
+    "rhino",
+    "solidworks",
+    "creo"
+  ],
   "programs": [
     "UX"
   ],
@@ -14,13 +23,22 @@
   "location": "Portage, MI (on-site)",
   "region": "Midwest",
   "pay": "$20–35/hr + sign-on bonus",
-  "payDetail": {"low": 20, "high": 35, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 20,
+    "high": 35,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Product-Interaction-Design-Intern---Portage--MI_R572833",
   "source": "Watchlist · Physical Design Internships",
   "note": "Medical devices: product and interface design for acute care. Industrial design majors fit too; housing provided or stipend.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-10-23",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-13",
@@ -33,7 +51,10 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Bachelor's students in Industrial or Product Design with a portfolio and basic sketching, model making, CAD and visual storytelling ability. Adobe Creative Suite proficiency needed; Rhino, SolidWorks or Creo experience preferred."},
+  "facts": {
+    "requirements": "Bachelor's students in Industrial or Product Design with a portfolio and basic sketching, model making, CAD and visual storytelling ability. Adobe Creative Suite proficiency needed; Rhino, SolidWorks or Creo experience preferred."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-02"
 }

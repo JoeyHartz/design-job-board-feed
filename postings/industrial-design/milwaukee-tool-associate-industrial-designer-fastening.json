@@ -4,8 +4,15 @@
   "title": "Associate Industrial Designer (Fastening)",
   "company": "Milwaukee Tool",
   "industry": "medical-industrial-building",
-  "skills": ["prototyping", "dfm", "collaboration", "ergonomics"],
-  "newSkills": ["Ergonomics"],
+  "skills": [
+    "prototyping",
+    "dfm",
+    "collaboration",
+    "ergonomics"
+  ],
+  "newSkills": [
+    "Ergonomics"
+  ],
   "programs": [
     "ID"
   ],
@@ -20,10 +27,14 @@
   "source": "Watchlist · Just ID Jobs",
   "note": "Entry-level ID role on the Fastening tools category, separate from Milwaukee's 2027 new-grad associate program; portfolio required.",
   "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-12",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-12",
+  "lastVerified": "2026-12-02",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
