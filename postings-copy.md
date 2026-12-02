@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**259 open jobs** · updated Dec 1, 2026 · [readable version](postings.md)
+**258 open jobs** · updated Dec 2, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (28) · [Industrial Design](#industrial-design) (157) · [Graphic Design](#graphic-design) (43) · [UI/UX & Digital Product](#uiux--digital-product) (51) · [ID + GD](#id--gd) (8)
+Jump to: [New this week](#new-this-week) (27) · [Industrial Design](#industrial-design) (157) · [Graphic Design](#graphic-design) (43) · [UI/UX & Digital Product](#uiux--digital-product) (50) · [ID + GD](#id--gd) (8)
 
 ## New this week
 
@@ -197,13 +197,6 @@ PTC (Arena)
 UI/UX Design Intern (Summer 2027)
 San Mateo, CA
 https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-San-Mateo-CA/UI-UX-Designer-Intern--Summer-2027-_JR112956
-````
-
-````text
-NBCUniversal (Universal Studios Hollywood)
-Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027
-Universal City, CA (on-site)
-https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -1944,13 +1937,6 @@ Intuit
 Summer 2027: Product Design Intern
 Mountain View, CA (hybrid)
 https://www.wayup.com/i-Accounting-j-Summer-2027-Product-Design-Intern-Intuit-223728577167752/
-````
-
-````text
-Nintendo of America
-Intern – User Experience (Summer 2027)
-Redmond, WA (on-site)
-https://www.wayup.com/i-Technology-j-Intern-User-Experience-Nintendo-261939568301719/
 ````
 
 ````text

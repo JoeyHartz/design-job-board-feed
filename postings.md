@@ -2,17 +2,17 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**259 open jobs** · updated Dec 1, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**258 open jobs** · updated Dec 2, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
-- [Closing soon](#closing-soon) (4)
-- [New this week](#new-this-week) (28)
+- [Closing soon](#closing-soon) (3)
+- [New this week](#new-this-week) (27)
 - **[Industrial Design](#industrial-design)** (157): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (76) · [International](#industrial-design--international) (41)
 - **[Graphic Design](#graphic-design)** (43): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (14) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (20) · [International](#graphic-design--international) (2)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (51): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (28) · [International](#uiux--digital-product--international) (6)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (50): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (27) · [International](#uiux--digital-product--international) (6)
 - **[ID + GD](#id--gd)** (8): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -22,7 +22,6 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 
 | Apply by | Job | Company | Program |
 |---|---|---|---|
-| Dec 1 | [Intern – User Experience (Summer 2027)](https://www.wayup.com/i-Technology-j-Intern-User-Experience-Nintendo-261939568301719/) | Nintendo of America | UI/UX & Digital Product |
 | Dec 4 | [Franchise, Products & Partnerships: Creative and Product Design & Development Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161161787) | NBCUniversal | ID + GD |
 | Dec 4 | [NBC News Creative & Digital Design Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161096049) | NBCUniversal (NBC News) | Graphic Design |
 | Dec 7 | [Product Design Internship](https://lemanoosh.com/jobs/product-design-internship-f-m-d-near-cologne/) | Noto | Industrial Design |
@@ -167,11 +166,6 @@ _New York-based requisition of the Spring 2027 ID co-op (the Needham, MA one is 
 PTC (Arena) · UI/UX & Digital Product · Internship · Summer 2027 (10 weeks)  
 San Mateo, CA · Pay: $32–$36 per hour · Found Nov 26  
 _Visual and UI design for Arena's cloud product software; Graphic Design, Visual Design and UI/UX are named majors, and applicants need US work authorization without sponsorship._
-
-**[Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904)**  
-NBCUniversal (Universal Studios Hollywood) · Industrial Design · Internship · Summer 2027 (Jun 7 – Aug 13 for semester schools; Jun 21 – Aug 27 for quarter schools)  
-Universal City, CA (on-site) · Pay: $22.00–$25.00 per hour · **Apply by Dec 18, 2026** · Found Nov 25  
-_Themed-entertainment design for live theme park events; Industrial Design is a named major, and applicants must be enrolled students (sophomore or above) authorized to work in the US without sponsorship._
 
 [Back to top](#design-job-board)
 
@@ -1221,7 +1215,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-51 jobs: [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (28) · [International](#uiux--digital-product--international) (6)
+50 jobs: [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (27) · [International](#uiux--digital-product--international) (6)
 
 ### UI/UX & Digital Product · Chicago area
 
@@ -1451,11 +1445,6 @@ _Digital product design. Open to graphic and industrial design majors._
 Intuit · Internship · Summer 2027  
 Mountain View, CA (hybrid) · Pay: $32.41–70.70/hr · Found Oct 23  
 _12-week program in two cohorts (May or June start); online portfolio required; relocation stipend._
-
-**[Intern – User Experience (Summer 2027)](https://www.wayup.com/i-Technology-j-Intern-User-Experience-Nintendo-261939568301719/)**  
-Nintendo of America · Internship · June 14–Aug 20, 2027  
-Redmond, WA (on-site) · Pay: $35/hr · **Apply by Dec 1, 2026** · Found Oct 23  
-_Graphic design and digital media majors welcome. Graduating May 2027–June 2028, 3.0 GPA._
 
 **[Product Design Intern – Summer 2027](https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849)**  
 Patreon · Internship · 12 weeks, Summer 2027  
