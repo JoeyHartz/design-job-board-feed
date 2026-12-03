@@ -13,15 +13,20 @@
   "location": "Niles, IL (remote, onsite or hybrid)",
   "region": "Chicago area",
   "pay": "$23–$43/hr (varies by job function and school year)",
-  "payDetail": {"low": 23, "high": 43, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 23,
+    "high": 43,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://careersus-shure.icims.com/jobs/5003/user-experience-design-%28ux%29-intern/job",
   "source": "Shure Careers",
   "note": "12-week program designing software for Shure audio products; undergrad and grad students; housing stipend if relocating.",
   "status": "open",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-11-18",
-  "lastVerified": "2026-11-18",
+  "lastUpdated": "2026-12-03",
+  "lastVerified": "2026-12-03",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -31,7 +36,34 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Student working toward a BA or MA in HCI or a related field with UX concepting, wireframing, UI architecture and systems-thinking skills, a portfolio and a strong visual sense; Adobe CC, Figma, Abstract, HTML5/CSS, JavaScript and AngularJS, plus familiarity with Material Design, iOS and Bootstrap; audio or AV/IT product experience preferred; US work authorization, no sponsorship."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "adobe-creative-cloud",
+    "figma",
+    "html-css",
+    "javascript",
+    "angular",
+    "wireframing",
+    "prototyping",
+    "usability-testing",
+    "presentation-skills",
+    "collaboration"
+  ],
+  "newSkills": [
+    "Abstract",
+    "Bootstrap"
+  ],
+  "newSkillCategories": {
+    "Abstract": "Software",
+    "Bootstrap": "Software"
+  },
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  }
 }

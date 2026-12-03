@@ -4,7 +4,15 @@
   "title": "Industrial Designer (Part-Time, Entry-Level)",
   "company": "Tandem Design",
   "industry": "design-studios-agencies",
-  "skills": ["hand-sketching", "cad-general", "keyshot", "adobe-creative-cloud", "rendering", "prototyping", "color-cmf"],
+  "skills": [
+    "hand-sketching",
+    "cad-general",
+    "keyshot",
+    "adobe-creative-cloud",
+    "rendering",
+    "prototyping",
+    "color-cmf"
+  ],
   "programs": [
     "ID"
   ],
@@ -18,10 +26,14 @@
   "source": "Tandem Design",
   "note": "Product design consultancy role suited to recent grads; email portfolio, resume and a short note to jobs@tandem-design.com.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-11-02",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-17",
+  "lastVerified": "2026-12-03",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -31,7 +43,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Excellent sketching and form visualization, strong 3D CAD modeling, and experience with solid CAD, KeyShot or Adobe Creative Suite, shown in a portfolio of sketches, CAD and renderings. Must be local to Orange County/LA. Prototyping, manufacturing or CMF experience is a plus."},
+  "facts": {
+    "requirements": "Excellent sketching and form visualization, strong 3D CAD modeling, and experience with solid CAD, KeyShot or Adobe Creative Suite, shown in a portfolio of sketches, CAD and renderings. Must be local to Orange County/LA. Prototyping, manufacturing or CMF experience is a plus."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

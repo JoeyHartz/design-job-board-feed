@@ -4,8 +4,15 @@
   "title": "NIKE, Inc. Apparel Design Internship",
   "company": "Nike",
   "industry": "fashion-footwear-accessories",
-  "skills": ["adobe-creative-cloud", "illustrator", "clo-3d", "miro"],
-  "newSkills": ["Smartsheet"],
+  "skills": [
+    "adobe-creative-cloud",
+    "illustrator",
+    "clo-3d",
+    "miro"
+  ],
+  "newSkills": [
+    "Smartsheet"
+  ],
   "programs": [
     "ID"
   ],
@@ -19,7 +26,11 @@
   "source": "Watchlist · Nike",
   "note": "Soft-goods apparel design internship across Global Sports Apparel for final-year students graduating in 2027; includes relocation assistance.",
   "status": "open",
-  "eligibility": {"classStanding": "senior", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "senior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-16",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-16",
@@ -44,5 +55,6 @@
     "apply": "Apply online through Nike's Workday careers posting with portfolio."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-03"
 }

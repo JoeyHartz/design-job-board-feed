@@ -2,15 +2,15 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**256 open jobs** · updated Dec 2, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**250 open jobs** · updated Dec 3, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (3)
-- [New this week](#new-this-week) (27)
-- **[Industrial Design](#industrial-design)** (156): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (76) · [International](#industrial-design--international) (41)
+- [New this week](#new-this-week) (26)
+- **[Industrial Design](#industrial-design)** (150): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (31) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (73) · [International](#industrial-design--international) (40)
 - **[Graphic Design](#graphic-design)** (42): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (14) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (19) · [International](#graphic-design--international) (2)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (50): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (3) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (27) · [International](#uiux--digital-product--international) (6)
 - **[ID + GD](#id--gd)** (8): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
@@ -162,16 +162,11 @@ SharkNinja · Industrial Design · Co-op · January–June 2027
 New York, NY · on-site 5 days a week · Pay: $30–$36/hour · Found Nov 27  
 _New York-based requisition of the Spring 2027 ID co-op (the Needham, MA one is listed separately); one line in the posting still says Needham, so confirm the location with the recruiter._
 
-**[UI/UX Design Intern (Summer 2027)](https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-San-Mateo-CA/UI-UX-Designer-Intern--Summer-2027-_JR112956)**  
-PTC (Arena) · UI/UX & Digital Product · Internship · Summer 2027 (10 weeks)  
-San Mateo, CA · Pay: $32–$36 per hour · Found Nov 26  
-_Visual and UI design for Arena's cloud product software; Graphic Design, Visual Design and UI/UX are named majors, and applicants need US work authorization without sponsorship._
-
 [Back to top](#design-job-board)
 
 ## Industrial Design
 
-156 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (76) · [International](#industrial-design--international) (41)
+150 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (31) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (73) · [International](#industrial-design--international) (40)
 
 ### Industrial Design · Chicago area
 
@@ -204,11 +199,6 @@ _Audio products; undergrad and grad students, portfolio required._
 
 ### Industrial Design · Midwest
 
-**[Intern, Design (2027 Internship Program)](https://job-boards.greenhouse.io/scoutmotors/jobs/5287121007)**  
-Scout Motors · Internship · Summer 2027 (June 7 – August 13, 10 weeks)  
-Novi, MI (on-site) · Pay: $25/hour · Found Nov 20  
-_Vehicle design studio internship open to industrial, transportation and UX design majors; no housing, relocation or visa sponsorship, and the form asks about living in the local market._
-
 **[Associate Product Designer - Furniture and Lighting](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Associate-Product-Designer--Furniture-and-Lighting_R0000480769)**  
 Target · Entry-level · Full-time  
 Minneapolis, MN (on-site 4 days a week) · Pay: $58,100–$104,600/year · Found Nov 19  
@@ -223,11 +213,6 @@ _Developmental home-goods design role for Grandin Road focused on color, print a
 LF Studios (LifeFormations) · Internship · Spring 2027  
 Cincinnati, OH · on-site · Pay: $16–$22/hour · Found Nov 16  
 _Animatronics studio internship designing exterior skins and surfaces in 3D; the title says Spring 2027 though the body text mentions Fall, so confirm timing when applying._
-
-**[2027 Product Design Office (PDO) – CAD Design Engineer Internship](https://careers.stellantis.com/job/23787234/2027-product-design-office-pdo-cad-design-engineer-internship-auburn-hills-mi/)**  
-Stellantis · Internship · Summer 2027 (May – Aug)  
-Auburn Hills, MI · on-site · Pay: Paid (rate not listed) · Found Nov 16  
-_Digital modeling role in the design studio open to transportation, industrial and automotive design students who finished freshman year; no visa sponsorship._
 
 **[Associate Industrial Designer (Fastening)](https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Associate-Industrial-Designer_R79384)**  
 Milwaukee Tool · Entry-level · Full-time  
@@ -546,20 +531,10 @@ Arc'teryx · Entry-level · Full-time
 Portland, OR (on-site) · Pay: $70,000–$92,000 a year · Found Nov 10  
 _Footwear color and materials (CMF) for outdoor footwear._
 
-**[Associate Designer, Cook & Dine](https://earthbound.bamboohr.com/careers/281)**  
-Earthbound Brands · Entry-level · Full-time  
-New York, NY (hybrid) · Pay: $60,000–$70,000 a year · Found Nov 10  
-_Housewares design for retail private-label brands; 1–2 years of experience._
-
 **[Junior Designer](https://apply.ford.com/en/sites/CX_1/job/70670/apply/email)**  
 Ford · Entry-level · Full-time  
 Long Beach, CA · hybrid (4+ days on-site) · Pay: not listed · Found Nov 10  
 _Customer-experience concepts and prototypes; degree in industrial or transportation design plus some internship or entry-level experience._
-
-**[Industrial Designer - Entry Level](https://careers.formlabs.com/job/8249032/apply/?gh_jid=8249032)**  
-Formlabs · Entry-level · Full-time  
-Boston, MA · Pay: $90,000–$120,000 a year plus equity · Found Nov 10  
-_3D printer hardware; needs an ID degree and a portfolio._
 
 **[Associate Designer Hardgoods](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Associate-Designer-Hardgoods_JR11239)**  
 L.L.Bean · Entry-level · Full-time  
@@ -615,11 +590,6 @@ _Footwear and apparel design internship; applications reviewed on a rolling basi
 Under Armour · Entry-level · Full-time  
 Baltimore, MD (hybrid) · Pay: $65,000–$90,000 a year · Found Nov 10  
 _Basketball footwear design; 1+ years of experience._
-
-**[Footwear Design Intern (Summer 2027)](https://job-boards.greenhouse.io/keenfootwear/jobs/4751551005)**  
-KEEN Footwear · Internship · Summer 2027 (June 14–August 20)  
-Portland, OR (on-site) · Pay: $22 per hour · Found Nov 9  
-_For students in industrial design or related fields; must be eligible to work in the US without sponsorship._
 
 **[Design Intern](https://www.m3design.com/careers/)**  
 M3 Design · Internship  
@@ -786,11 +756,6 @@ _Phone cases, tech accessories and soft goods; aimed at early-career designers. 
 PriestmanGoode · Internship · Year-long placement, 2027/28  
 London, United Kingdom · Pay: Paid (London Living Wage; rate not listed) · **Apply by Mar 1, 2027** · Found Nov 27  
 _Year-long paid placement in London with three tracks (Industrial Design, CMF, Transportation Design); apply by email with CV and portfolio using the subject line given on the page. No visa information is stated._
-
-**[Design Intern](https://careers.bat.com/en/job/southampton/design-intern/1045/45418113472)**  
-BAT · Internship · 12 months from September 2027  
-Southampton, United Kingdom · Pay: Paid (rate not listed) · **Apply by Dec 31, 2026** · Found Nov 24  
-_Year-long UK packaging design placement for current design undergraduates; the posting does not state UK right-to-work rules and may close before 31 December._
 
 **[Internship Retail Design (Feb/March 2027)](https://join.com/companies/liganova/16798700-internship-retail-design-all-genders-feb-march-2027)**  
 LIGANOVA GmbH · Internship · From February or March 2027 (full-time)  

@@ -4,8 +4,24 @@
   "title": "Junior Leather Goods Designer",
   "company": "Mulberry",
   "industry": "fashion-footwear-accessories",
-  "skills": ["adobe-creative-cloud", "photoshop", "illustrator", "indesign", "hand-sketching", "rendering", "prototyping", "model-making", "technical-drawings", "materials-knowledge", "cad-general", "collaboration", "pattern-cutting"],
-  "newSkills": ["Pattern cutting"],
+  "skills": [
+    "adobe-creative-cloud",
+    "photoshop",
+    "illustrator",
+    "indesign",
+    "hand-sketching",
+    "rendering",
+    "prototyping",
+    "model-making",
+    "technical-drawings",
+    "materials-knowledge",
+    "cad-general",
+    "collaboration",
+    "pattern-cutting"
+  ],
+  "newSkills": [
+    "Pattern cutting"
+  ],
   "programs": [
     "ID"
   ],
@@ -20,10 +36,14 @@
   "source": "Watchlist · Just ID Jobs",
   "note": "Soft goods role covering handbags, small leather goods and accessories; UK-based permanent position (visa sponsorship not stated).",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-11-16",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-16",
+  "lastVerified": "2026-12-03",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

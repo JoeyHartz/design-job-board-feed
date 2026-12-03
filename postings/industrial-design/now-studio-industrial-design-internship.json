@@ -18,8 +18,8 @@
   "note": "Industrial design consultancy; apply by emailing portfolio and resume to hiring@now-studio.com with the subject \"leManoosh - Industrial Design Internship\".",
   "status": "open",
   "firstSeen": "2026-10-27",
-  "lastUpdated": "2026-10-27",
-  "lastVerified": "2026-11-16",
+  "lastUpdated": "2026-12-03",
+  "lastVerified": "2026-12-03",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -29,7 +29,15 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "None stated in the posting."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [],
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  }
 }

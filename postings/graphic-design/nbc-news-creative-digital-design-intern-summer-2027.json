@@ -5,7 +5,12 @@
   "company": "NBCUniversal (NBC News)",
   "employer": "NBCUniversal",
   "industry": "media-entertainment-hospitality",
-  "skills": ["adobe-creative-cloud", "cinema-4d", "photoshop", "illustrator"],
+  "skills": [
+    "adobe-creative-cloud",
+    "cinema-4d",
+    "photoshop",
+    "illustrator"
+  ],
   "programs": [
     "GD"
   ],
@@ -15,16 +20,25 @@
   "location": "New York, NY · on-site",
   "region": "Elsewhere in US",
   "pay": "$19/hour",
-  "payDetail": {"low": 19, "high": 19, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 19,
+    "high": 19,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "2026-12-04",
   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000161096049",
   "source": "EntertainmentCareers.net",
   "note": "Paid 40-hour/week summer program with Artworks (on-air graphics) and Digital Art & Photo tracks; sophomores and up, Spring 2027 grads not eligible; may close early.",
   "status": "open",
-  "eligibility": {"classStanding": "sophomore", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "sophomore",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-17",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-17",
+  "lastVerified": "2026-12-03",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

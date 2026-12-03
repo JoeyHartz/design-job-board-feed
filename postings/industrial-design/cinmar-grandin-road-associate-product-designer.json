@@ -4,7 +4,12 @@
   "title": "Associate Product Designer (Cinmar) – Color, Print & Pattern",
   "company": "Cinmar / Grandin Road (QVC Group)",
   "industry": "furniture-lighting-interiors",
-  "skills": ["color-cmf", "trend-research", "collaboration", "presentation-skills"],
+  "skills": [
+    "color-cmf",
+    "trend-research",
+    "collaboration",
+    "presentation-skills"
+  ],
   "programs": [
     "ID"
   ],
@@ -19,7 +24,11 @@
   "source": "Watchlist · Just ID Jobs",
   "note": "Developmental home-goods design role for Grandin Road focused on color, print and pattern; home product design experience is expected.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-11-16",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-16",
@@ -44,5 +53,6 @@
     "apply": "Apply through QVC Group's Workday careers posting."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-03"
 }

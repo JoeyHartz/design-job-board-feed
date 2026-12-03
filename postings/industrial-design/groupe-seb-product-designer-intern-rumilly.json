@@ -4,7 +4,12 @@
   "title": "Product Designer Intern (Stage Designer Produit F/H)",
   "company": "Groupe SEB",
   "industry": "consumer-products",
-  "skills": ["rhino", "illustrator", "photoshop", "trend-research"],
+  "skills": [
+    "rhino",
+    "illustrator",
+    "photoshop",
+    "trend-research"
+  ],
   "programs": [
     "ID"
   ],
@@ -18,10 +23,14 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Posting in French; for industrial design students in their 4th or 5th year of study, fluent English required.",
   "status": "open",
-  "eligibility": {"classStanding": "senior", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "senior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-16",
-  "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-16",
+  "lastUpdated": "2026-12-03",
+  "lastVerified": "2026-12-03",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -43,5 +52,6 @@
     "apply": "Apply online via the Groupe SEB careers posting."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "postedAt": "2026-11-02"
 }

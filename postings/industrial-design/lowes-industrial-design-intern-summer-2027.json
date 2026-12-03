@@ -20,7 +20,11 @@
   "note": "For Industrial Design (or Product / Human-Centered Design) bachelor's students graduating Dec 2027 or May 2028; housing benefit eligible.",
   "status": "open",
   "postedAt": "2026-11-10",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-16",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-16",
@@ -45,5 +49,6 @@
     "apply": "Apply online through Lowe's Workday posting (posting is scheduled to stay up until about Jan 10, 2027)."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-03"
 }

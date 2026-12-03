@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "mathworks-user-experience-intern-undergrad-natick",
+  "title": "User Experience Intern - Undergrad Students",
+  "company": "MathWorks",
+  "industry": "software-digital",
+  "skills": [
+    "hand-sketching",
+    "wireframing",
+    "prototyping",
+    "usability-testing",
+    "accessibility",
+    "user-research",
+    "card-sorting",
+    "collaboration",
+    "generative-ai-tools"
+  ],
+  "programs": [
+    "UX"
+  ],
+  "level": "Internship",
+  "term": "3 months, full-time",
+  "location": "Natick, MA",
+  "region": "Elsewhere in US",
+  "pay": "$40–42/hour",
+  "payDetail": {
+    "low": 40,
+    "high": 42,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "url": "https://www.mathworks.com/company/jobs/opportunities/24887-user-experience-intern-undergrad-students",
+  "source": "Watchlist · MathWorks",
+  "note": "UX design or UX research internship for undergraduates in technical fields, HCI included; portfolio for the design track; no visa sponsorship.",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
+  "facts": {
+    "summary": "Three-month UX internship on MathWorks' engineering development team, on either a design or a research project.",
+    "duties": "Design track: turn sketches into wireframes and prototypes, test for usability and accessibility, and work with developers and marketing. Research track: run interviews, surveys, usability tests and card sorts.",
+    "requirements": "Undergraduate in a technical field such as HCI, CS, engineering or psychology with UX knowledge; design portfolio and some programming (MATLAB, Python, JavaScript or similar) preferred; US work authorization without sponsorship.",
+    "apply": "Apply on MathWorks' careers site."
+  },
+  "deadline": "",
+  "status": "pending",
+  "firstSeen": "2026-12-03",
+  "lastUpdated": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-03",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

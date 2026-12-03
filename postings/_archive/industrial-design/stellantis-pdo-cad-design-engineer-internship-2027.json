@@ -17,13 +17,17 @@
   "url": "https://careers.stellantis.com/job/23787234/2027-product-design-office-pdo-cad-design-engineer-internship-auburn-hills-mi/",
   "source": "Watchlist · Physical Design Internships",
   "note": "Digital modeling role in the design studio open to transportation, industrial and automotive design students who finished freshman year; no visa sponsorship.",
-  "status": "open",
-  "eligibility": {"classStanding": "sophomore", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "sophomore",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-16",
-  "lastUpdated": "2026-11-16",
+  "lastUpdated": "2026-12-03",
   "lastVerified": "2026-11-16",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-01",
+  "closedReason": "no longer listed (link gone since 2026-12-01, confirmed 2026-12-03: redirects to job-not-found)",
   "statusHistory": [
     {
       "date": "2026-11-16",
@@ -34,6 +38,11 @@
       "date": "2026-11-16",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-03",
+      "status": "closed",
+      "reason": "no longer listed (link gone since 2026-12-01, confirmed 2026-12-03: redirects to job-not-found)"
     }
   ],
   "facts": {

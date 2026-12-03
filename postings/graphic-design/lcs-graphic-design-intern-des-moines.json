@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "lcs-graphic-design-intern-des-moines",
+  "title": "Graphic Design Intern",
+  "company": "LCS",
+  "industry": "corporate-institutions",
+  "skills": [
+    "adobe-creative-cloud",
+    "microsoft-office",
+    "typography",
+    "layout",
+    "branding-identity",
+    "html-css",
+    "after-effects",
+    "motion-design",
+    "accessibility",
+    "responsive-design",
+    "presentation-skills",
+    "concept-development"
+  ],
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "term": "Summer (12 weeks, May–August)",
+  "location": "Des Moines, IA",
+  "region": "Midwest",
+  "pay": "$22.50/hour",
+  "payDetail": {
+    "low": 22.5,
+    "high": 22.5,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "postedAt": "2026-10-16",
+  "url": "https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS/job/40993",
+  "source": "Watchlist · LCS",
+  "note": "Paid full-time summer internship on a senior-living company's marketing team; sophomores and up; ends with a presentation to leadership.",
+  "eligibility": {
+    "classStanding": "sophomore",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "facts": {
+    "summary": "12-week marketing design internship covering print, digital, presentation and email work.",
+    "duties": "Design marketing pieces, presentations and guides, prep web and email imagery, help build responsive HTML emails, and present concepts to the team.",
+    "requirements": "Bachelor's student (sophomore, junior or senior) in graphic or visual communication design or related major with a portfolio; Adobe Creative Cloud and Microsoft Office; HTML/CSS for email, After Effects/motion and accessible responsive design preferred.",
+    "apply": "Apply on LCS's Oracle careers site."
+  },
+  "deadline": "",
+  "status": "pending",
+  "firstSeen": "2026-12-03",
+  "lastUpdated": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-03",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

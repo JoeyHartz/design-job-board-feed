@@ -4,7 +4,14 @@
   "title": "Design Intern",
   "company": "BAT",
   "industry": "retail-consumer-brands",
-  "skills": ["illustrator", "photoshop", "rhino", "keyshot", "figma", "collaboration"],
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "rhino",
+    "keyshot",
+    "figma",
+    "collaboration"
+  ],
   "programs": [
     "ID"
   ],
@@ -18,13 +25,17 @@
   "url": "https://careers.bat.com/en/job/southampton/design-intern/1045/45418113472",
   "source": "Watchlist · BAT",
   "note": "Year-long UK packaging design placement for current design undergraduates; the posting does not state UK right-to-work rules and may close before 31 December.",
-  "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-24",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-03",
   "lastVerified": "2026-11-24",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-01",
+  "closedReason": "no longer listed (link gone since 2026-12-01, confirmed 2026-12-03: HTTP 404)",
   "statusHistory": [
     {
       "date": "2026-11-24",
@@ -35,6 +46,11 @@
       "date": "2026-11-29",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-03",
+      "status": "closed",
+      "reason": "no longer listed (link gone since 2026-12-01, confirmed 2026-12-03: HTTP 404)"
     }
   ],
   "facts": {

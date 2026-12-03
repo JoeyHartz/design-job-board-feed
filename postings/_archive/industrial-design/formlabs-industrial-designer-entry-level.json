@@ -13,18 +13,27 @@
   "location": "Boston, MA",
   "region": "Elsewhere in US",
   "pay": "$90,000–$120,000 a year plus equity",
-  "payDetail": {"low": 90000, "high": 120000, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 90000,
+    "high": 120000,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://careers.formlabs.com/job/8249032/apply/?gh_jid=8249032",
   "source": "Watchlist · Formlabs",
   "note": "3D printer hardware; needs an ID degree and a portfolio.",
-  "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-03",
   "lastVerified": "2026-11-29",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-02",
+  "closedReason": "no longer listed (link gone since 2026-12-02, confirmed 2026-12-03: Greenhouse job 404)",
   "statusHistory": [
     {
       "date": "2026-11-10",
@@ -35,6 +44,11 @@
       "date": "2026-11-10",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-03",
+      "status": "closed",
+      "reason": "no longer listed (link gone since 2026-12-02, confirmed 2026-12-03: Greenhouse job 404)"
     }
   ],
   "facts": {

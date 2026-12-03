@@ -4,7 +4,19 @@
   "title": "Designer Maroquinerie Junior (Junior Leather Goods Designer)",
   "company": "Longchamp",
   "industry": "fashion-footwear-accessories",
-  "skills": ["adobe-creative-cloud", "photoshop", "illustrator", "indesign", "hand-sketching", "procreate", "technical-drawings", "materials-knowledge", "rhino", "keyshot", "clo-3d"],
+  "skills": [
+    "adobe-creative-cloud",
+    "photoshop",
+    "illustrator",
+    "indesign",
+    "hand-sketching",
+    "procreate",
+    "technical-drawings",
+    "materials-knowledge",
+    "rhino",
+    "keyshot",
+    "clo-3d"
+  ],
   "programs": [
     "ID"
   ],
@@ -20,7 +32,11 @@
   "note": "Junior role in the leather goods studio focused on accessories like belts, straps and key rings; posting is in French and asks for design-school graduates.",
   "status": "open",
   "postedAt": "2026-11-15",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-16",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-16",
@@ -45,5 +61,6 @@
     "apply": "Apply online through Longchamp's Workday careers posting."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-03"
 }

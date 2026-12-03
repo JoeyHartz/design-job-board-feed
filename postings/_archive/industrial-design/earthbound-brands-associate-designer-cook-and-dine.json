@@ -13,18 +13,27 @@
   "location": "New York, NY (hybrid)",
   "region": "Elsewhere in US",
   "pay": "$60,000–$70,000 a year",
-  "payDetail": {"low": 60000, "high": 70000, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 60000,
+    "high": 70000,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://earthbound.bamboohr.com/careers/281",
   "source": "Watchlist · Just ID Jobs",
   "note": "Housewares design for retail private-label brands; 1–2 years of experience.",
-  "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-03",
   "lastVerified": "2026-11-29",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-01",
+  "closedReason": "no longer listed (link gone since 2026-12-01, confirmed 2026-12-03: job 281 missing from the BambooHR list)",
   "statusHistory": [
     {
       "date": "2026-11-10",
@@ -35,6 +44,11 @@
       "date": "2026-11-10",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-03",
+      "status": "closed",
+      "reason": "no longer listed (link gone since 2026-12-01, confirmed 2026-12-03: job 281 missing from the BambooHR list)"
     }
   ],
   "facts": {

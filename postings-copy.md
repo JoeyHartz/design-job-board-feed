@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**256 open jobs** · updated Dec 2, 2026 · [readable version](postings.md)
+**250 open jobs** · updated Dec 3, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (27) · [Industrial Design](#industrial-design) (156) · [Graphic Design](#graphic-design) (42) · [UI/UX & Digital Product](#uiux--digital-product) (50) · [ID + GD](#id--gd) (8)
+Jump to: [New this week](#new-this-week) (26) · [Industrial Design](#industrial-design) (150) · [Graphic Design](#graphic-design) (42) · [UI/UX & Digital Product](#uiux--digital-product) (50) · [ID + GD](#id--gd) (8)
 
 ## New this week
 
@@ -192,13 +192,6 @@ New York, NY · on-site 5 days a week
 https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006
 ````
 
-````text
-PTC (Arena)
-UI/UX Design Intern (Summer 2027)
-San Mateo, CA
-https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-San-Mateo-CA/UI-UX-Designer-Intern--Summer-2027-_JR112956
-````
-
 [Back to top](#copy-and-paste-job-list)
 
 ## Industrial Design
@@ -276,13 +269,6 @@ https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904
 ````
 
 ````text
-BAT
-Design Intern
-Southampton, United Kingdom
-https://careers.bat.com/en/job/southampton/design-intern/1045/45418113472
-````
-
-````text
 Crate & Barrel
 Assistant Designer, Crate&Barrel Kids
 Northbrook, IL (on-site Monday–Thursday, remote Fridays)
@@ -322,13 +308,6 @@ LIGANOVA GmbH
 Internship Retail Design (Feb/March 2027)
 Amsterdam, Netherlands (on-site)
 https://join.com/companies/liganova/16798700-internship-retail-design-all-genders-feb-march-2027
-````
-
-````text
-Scout Motors
-Intern, Design (2027 Internship Program)
-Novi, MI (on-site)
-https://job-boards.greenhouse.io/scoutmotors/jobs/5287121007
 ````
 
 ````text
@@ -434,13 +413,6 @@ Nike
 NIKE, Inc. Footwear Design Internship
 Beaverton, OR · on-site
 https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE--Inc-Footwear-Design-Internship_R-97436
-````
-
-````text
-Stellantis
-2027 Product Design Office (PDO) – CAD Design Engineer Internship
-Auburn Hills, MI · on-site
-https://careers.stellantis.com/job/23787234/2027-product-design-office-pdo-cad-design-engineer-internship-auburn-hills-mi/
 ````
 
 ````text
@@ -703,24 +675,10 @@ https://designcentral.com/careers
 ````
 
 ````text
-Earthbound Brands
-Associate Designer, Cook & Dine
-New York, NY (hybrid)
-https://earthbound.bamboohr.com/careers/281
-````
-
-````text
 Ford
 Junior Designer
 Long Beach, CA · hybrid (4+ days on-site)
 https://apply.ford.com/en/sites/CX_1/job/70670/apply/email
-````
-
-````text
-Formlabs
-Industrial Designer - Entry Level
-Boston, MA
-https://careers.formlabs.com/job/8249032/apply/?gh_jid=8249032
 ````
 
 ````text
@@ -805,13 +763,6 @@ Warrior Sports
 Associate Industrial Designer - Lacrosse
 Shelby Township, MI
 https://newbalance.wd1.myworkdayjobs.com/Warrior_Careers/job/Shelby-Township-MI---Warrior-Headquarters/Associate-Industrial-Designer--Lacrosse_R41397
-````
-
-````text
-KEEN Footwear
-Footwear Design Intern (Summer 2027)
-Portland, OR (on-site)
-https://job-boards.greenhouse.io/keenfootwear/jobs/4751551005
 ````
 
 ````text
