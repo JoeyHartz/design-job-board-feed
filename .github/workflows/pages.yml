@@ -8,9 +8,10 @@ name: Publish site
 
 on:
   workflow_run:
-    # Every workflow that changes what the pages show. Their commits are made by
-    # the Actions bot, which never starts other workflows on its own.
-    workflows: ["Build feed", "Daily maintenance", "Skill approvals"]
+    # Workflows that change what the pages show. Their commits are made by the
+    # Actions bot, which never starts other workflows on its own. Build feed is
+    # not listed: it starts this workflow itself as its last step (workflow_dispatch).
+    workflows: ["Daily maintenance", "Skill approvals"]
     types: [completed]
   push:
     branches: [main]
