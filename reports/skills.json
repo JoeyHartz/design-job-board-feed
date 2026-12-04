@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-04",
   "taxonomyVersion": 1,
   "smallSampleBelow": 20,
   "postings": {
@@ -96,16 +96,16 @@
   },
   "coverage": {
     "overall": {
-      "count": 276,
+      "count": 278,
       "of": 509,
-      "share": 0.5422,
+      "share": 0.5462,
       "smallSample": false
     },
     "byProgram": {
       "ID": {
-        "count": 165,
+        "count": 166,
         "of": 286,
-        "share": 0.5769,
+        "share": 0.5804,
         "smallSample": false
       },
       "GD": {
@@ -115,17 +115,17 @@
         "smallSample": false
       },
       "UX": {
-        "count": 59,
+        "count": 60,
         "of": 97,
-        "share": 0.6082,
+        "share": 0.6186,
         "smallSample": false
       }
     },
     "byMonth": {
       "2026-10": {
-        "count": 86,
+        "count": 88,
         "of": 288,
-        "share": 0.2986,
+        "share": 0.3056,
         "smallSample": false
       },
       "2026-11": {
@@ -143,9 +143,9 @@
         "smallSample": false
       },
       "consumer-electronics": {
-        "count": 14,
+        "count": 15,
         "of": 20,
-        "share": 0.7,
+        "share": 0.75,
         "smallSample": false
       },
       "transportation": {
@@ -179,9 +179,9 @@
         "smallSample": false
       },
       "design-studios-agencies": {
-        "count": 43,
+        "count": 44,
         "of": 70,
-        "share": 0.6143,
+        "share": 0.6286,
         "smallSample": false
       },
       "software-digital": {
@@ -224,9 +224,9 @@
   },
   "withAnySkill": {
     "overall": {
-      "count": 350,
+      "count": 351,
       "of": 509,
-      "share": 0.6876,
+      "share": 0.6896,
       "smallSample": false
     },
     "byProgram": {
@@ -243,17 +243,17 @@
         "smallSample": false
       },
       "UX": {
-        "count": 64,
+        "count": 65,
         "of": 97,
-        "share": 0.6598,
+        "share": 0.6701,
         "smallSample": false
       }
     },
     "byMonth": {
       "2026-10": {
-        "count": 143,
+        "count": 144,
         "of": 288,
-        "share": 0.4965,
+        "share": 0.5,
         "smallSample": false
       },
       "2026-11": {
@@ -271,9 +271,9 @@
         "smallSample": false
       },
       "consumer-electronics": {
-        "count": 15,
+        "count": 16,
         "of": 20,
-        "share": 0.75,
+        "share": 0.8,
         "smallSample": false
       },
       "transportation": {
@@ -353,42 +353,42 @@
   "sources": {
     "skillTags": {
       "overall": {
-        "count": 246,
+        "count": 249,
         "of": 509,
-        "share": 0.4833,
+        "share": 0.4892,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 144,
+          "count": 146,
           "of": 286,
-          "share": 0.5035,
+          "share": 0.5105,
           "smallSample": false
         },
         "GD": {
-          "count": 54,
+          "count": 55,
           "of": 144,
-          "share": 0.375,
+          "share": 0.3819,
           "smallSample": false
         },
         "UX": {
-          "count": 55,
+          "count": 56,
           "of": 97,
-          "share": 0.567,
+          "share": 0.5773,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 86,
+          "count": 88,
           "of": 288,
-          "share": 0.2986,
+          "share": 0.3056,
           "smallSample": false
         },
         "2026-11": {
-          "count": 160,
+          "count": 161,
           "of": 221,
-          "share": 0.724,
+          "share": 0.7285,
           "smallSample": false
         }
       },
@@ -400,9 +400,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 12,
+          "count": 13,
           "of": 20,
-          "share": 0.6,
+          "share": 0.65,
           "smallSample": false
         },
         "transportation": {
@@ -418,9 +418,9 @@
           "smallSample": false
         },
         "furniture-lighting-interiors": {
-          "count": 9,
+          "count": 10,
           "of": 24,
-          "share": 0.375,
+          "share": 0.4167,
           "smallSample": false
         },
         "toys-sports-outdoor": {
@@ -436,9 +436,9 @@
           "smallSample": false
         },
         "design-studios-agencies": {
-          "count": 41,
+          "count": 42,
           "of": 70,
-          "share": 0.5857,
+          "share": 0.6,
           "smallSample": false
         },
         "software-digital": {
@@ -481,9 +481,9 @@
     },
     "keywordMatch": {
       "overall": {
-        "count": 349,
+        "count": 350,
         "of": 509,
-        "share": 0.6857,
+        "share": 0.6876,
         "smallSample": false
       },
       "byProgram": {
@@ -500,17 +500,17 @@
           "smallSample": false
         },
         "UX": {
-          "count": 64,
+          "count": 65,
           "of": 97,
-          "share": 0.6598,
+          "share": 0.6701,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 142,
+          "count": 143,
           "of": 288,
-          "share": 0.4931,
+          "share": 0.4965,
           "smallSample": false
         },
         "2026-11": {
@@ -528,9 +528,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 15,
+          "count": 16,
           "of": 20,
-          "share": 0.75,
+          "share": 0.8,
           "smallSample": false
         },
         "transportation": {
@@ -609,42 +609,42 @@
     },
     "both": {
       "overall": {
-        "count": 239,
+        "count": 241,
         "of": 509,
-        "share": 0.4695,
+        "share": 0.4735,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 140,
+          "count": 141,
           "of": 286,
-          "share": 0.4895,
+          "share": 0.493,
           "smallSample": false
         },
         "GD": {
-          "count": 51,
+          "count": 52,
           "of": 144,
-          "share": 0.3542,
+          "share": 0.3611,
           "smallSample": false
         },
         "UX": {
-          "count": 55,
+          "count": 56,
           "of": 97,
-          "share": 0.567,
+          "share": 0.5773,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 82,
+          "count": 83,
           "of": 288,
-          "share": 0.2847,
+          "share": 0.2882,
           "smallSample": false
         },
         "2026-11": {
-          "count": 157,
+          "count": 158,
           "of": 221,
-          "share": 0.7104,
+          "share": 0.7149,
           "smallSample": false
         }
       },
@@ -656,9 +656,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 12,
+          "count": 13,
           "of": 20,
-          "share": 0.6,
+          "share": 0.65,
           "smallSample": false
         },
         "transportation": {
@@ -674,9 +674,9 @@
           "smallSample": false
         },
         "furniture-lighting-interiors": {
-          "count": 9,
+          "count": 10,
           "of": 24,
-          "share": 0.375,
+          "share": 0.4167,
           "smallSample": false
         },
         "toys-sports-outdoor": {
@@ -737,16 +737,16 @@
     },
     "neither": {
       "overall": {
-        "count": 153,
+        "count": 151,
         "of": 509,
-        "share": 0.3006,
+        "share": 0.2967,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 94,
+          "count": 93,
           "of": 286,
-          "share": 0.3287,
+          "share": 0.3252,
           "smallSample": false
         },
         "GD": {
@@ -756,17 +756,17 @@
           "smallSample": false
         },
         "UX": {
-          "count": 33,
+          "count": 32,
           "of": 97,
-          "share": 0.3402,
+          "share": 0.3299,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 142,
+          "count": 140,
           "of": 288,
-          "share": 0.4931,
+          "share": 0.4861,
           "smallSample": false
         },
         "2026-11": {
@@ -784,9 +784,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 5,
+          "count": 4,
           "of": 20,
-          "share": 0.25,
+          "share": 0.2,
           "smallSample": false
         },
         "transportation": {
@@ -820,9 +820,9 @@
           "smallSample": false
         },
         "design-studios-agencies": {
-          "count": 16,
+          "count": 15,
           "of": 70,
-          "share": 0.2286,
+          "share": 0.2143,
           "smallSample": false
         },
         "software-digital": {
@@ -876,9 +876,9 @@
         "UX"
       ],
       "overall": {
-        "count": 116,
+        "count": 117,
         "of": 509,
-        "share": 0.2279,
+        "share": 0.2299,
         "smallSample": false
       },
       "byProgram": {
@@ -895,17 +895,17 @@
           "smallSample": false
         },
         "UX": {
-          "count": 19,
+          "count": 20,
           "of": 97,
-          "share": 0.1959,
+          "share": 0.2062,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 37,
+          "count": 38,
           "of": 288,
-          "share": 0.1285,
+          "share": 0.1319,
           "smallSample": false
         },
         "2026-11": {
@@ -923,9 +923,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 5,
+          "count": 6,
           "of": 20,
-          "share": 0.25,
+          "share": 0.3,
           "smallSample": false
         },
         "transportation": {
@@ -1032,15 +1032,194 @@
         },
         "UX": {
           "2026-10": {
-            "count": 5,
+            "count": 6,
             "of": 57,
-            "share": 0.0877,
+            "share": 0.1053,
             "smallSample": false
           },
           "2026-11": {
             "count": 14,
             "of": 40,
             "share": 0.35,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "prototyping",
+      "name": "Prototyping",
+      "category": "Making and craft",
+      "programs": [
+        "ID",
+        "UX"
+      ],
+      "overall": {
+        "count": 116,
+        "of": 509,
+        "share": 0.2279,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 64,
+          "of": 286,
+          "share": 0.2238,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 11,
+          "of": 144,
+          "share": 0.0764,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 45,
+          "of": 97,
+          "share": 0.4639,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 31,
+          "of": 288,
+          "share": 0.1076,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 85,
+          "of": 221,
+          "share": 0.3846,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 17,
+          "of": 41,
+          "share": 0.4146,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 9,
+          "of": 20,
+          "share": 0.45,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 9,
+          "of": 57,
+          "share": 0.1579,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 11,
+          "of": 63,
+          "share": 0.1746,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 2,
+          "of": 24,
+          "share": 0.0833,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 5,
+          "of": 22,
+          "share": 0.2273,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 17,
+          "of": 53,
+          "share": 0.3208,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 16,
+          "of": 70,
+          "share": 0.2286,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 17,
+          "of": 50,
+          "share": 0.34,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 3,
+          "of": 35,
+          "share": 0.0857,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 5,
+          "of": 25,
+          "share": 0.2,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 2,
+          "of": 23,
+          "share": 0.087,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 3,
+          "of": 24,
+          "share": 0.125,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 15,
+            "of": 155,
+            "share": 0.0968,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 49,
+            "of": 131,
+            "share": 0.374,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 4,
+            "of": 87,
+            "share": 0.046,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 7,
+            "of": 57,
+            "share": 0.1228,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 13,
+            "of": 57,
+            "share": 0.2281,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 32,
+            "of": 40,
+            "share": 0.8,
             "smallSample": false
           }
         }
@@ -1220,185 +1399,6 @@
             "count": 4,
             "of": 40,
             "share": 0.1,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "prototyping",
-      "name": "Prototyping",
-      "category": "Making and craft",
-      "programs": [
-        "ID",
-        "UX"
-      ],
-      "overall": {
-        "count": 115,
-        "of": 509,
-        "share": 0.2259,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 64,
-          "of": 286,
-          "share": 0.2238,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 11,
-          "of": 144,
-          "share": 0.0764,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 44,
-          "of": 97,
-          "share": 0.4536,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 30,
-          "of": 288,
-          "share": 0.1042,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 85,
-          "of": 221,
-          "share": 0.3846,
-          "smallSample": false
-        }
-      },
-      "byIndustry": {
-        "consumer-products": {
-          "count": 17,
-          "of": 41,
-          "share": 0.4146,
-          "smallSample": false
-        },
-        "consumer-electronics": {
-          "count": 8,
-          "of": 20,
-          "share": 0.4,
-          "smallSample": false
-        },
-        "transportation": {
-          "count": 9,
-          "of": 57,
-          "share": 0.1579,
-          "smallSample": false
-        },
-        "fashion-footwear-accessories": {
-          "count": 11,
-          "of": 63,
-          "share": 0.1746,
-          "smallSample": false
-        },
-        "furniture-lighting-interiors": {
-          "count": 2,
-          "of": 24,
-          "share": 0.0833,
-          "smallSample": false
-        },
-        "toys-sports-outdoor": {
-          "count": 5,
-          "of": 22,
-          "share": 0.2273,
-          "smallSample": false
-        },
-        "medical-industrial-building": {
-          "count": 17,
-          "of": 53,
-          "share": 0.3208,
-          "smallSample": false
-        },
-        "design-studios-agencies": {
-          "count": 16,
-          "of": 70,
-          "share": 0.2286,
-          "smallSample": false
-        },
-        "software-digital": {
-          "count": 17,
-          "of": 50,
-          "share": 0.34,
-          "smallSample": false
-        },
-        "media-entertainment-hospitality": {
-          "count": 3,
-          "of": 35,
-          "share": 0.0857,
-          "smallSample": false
-        },
-        "retail-consumer-brands": {
-          "count": 5,
-          "of": 25,
-          "share": 0.2,
-          "smallSample": false
-        },
-        "packaging-print-signage": {
-          "count": 2,
-          "of": 23,
-          "share": 0.087,
-          "smallSample": false
-        },
-        "corporate-institutions": {
-          "count": 3,
-          "of": 24,
-          "share": 0.125,
-          "smallSample": false
-        },
-        "other": {
-          "count": 0,
-          "of": 2,
-          "share": null,
-          "smallSample": true
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 15,
-            "of": 155,
-            "share": 0.0968,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 49,
-            "of": 131,
-            "share": 0.374,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 4,
-            "of": 87,
-            "share": 0.046,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 7,
-            "of": 57,
-            "share": 0.1228,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 12,
-            "of": 57,
-            "share": 0.2105,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 32,
-            "of": 40,
-            "share": 0.8,
             "smallSample": false
           }
         }
@@ -1771,9 +1771,9 @@
         "UX"
       ],
       "overall": {
-        "count": 102,
+        "count": 103,
         "of": 509,
-        "share": 0.2004,
+        "share": 0.2024,
         "smallSample": false
       },
       "byProgram": {
@@ -1790,17 +1790,17 @@
           "smallSample": false
         },
         "UX": {
-          "count": 25,
+          "count": 26,
           "of": 97,
-          "share": 0.2577,
+          "share": 0.268,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 29,
+          "count": 30,
           "of": 288,
-          "share": 0.1007,
+          "share": 0.1042,
           "smallSample": false
         },
         "2026-11": {
@@ -1818,9 +1818,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 7,
+          "count": 8,
           "of": 20,
-          "share": 0.35,
+          "share": 0.4,
           "smallSample": false
         },
         "transportation": {
@@ -1927,9 +1927,9 @@
         },
         "UX": {
           "2026-10": {
-            "count": 6,
+            "count": 7,
             "of": 57,
-            "share": 0.1053,
+            "share": 0.1228,
             "smallSample": false
           },
           "2026-11": {
@@ -2129,9 +2129,9 @@
         "UX"
       ],
       "overall": {
-        "count": 94,
+        "count": 95,
         "of": 509,
-        "share": 0.1847,
+        "share": 0.1866,
         "smallSample": false
       },
       "byProgram": {
@@ -2148,17 +2148,17 @@
           "smallSample": false
         },
         "UX": {
-          "count": 17,
+          "count": 18,
           "of": 97,
-          "share": 0.1753,
+          "share": 0.1856,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 19,
+          "count": 20,
           "of": 288,
-          "share": 0.066,
+          "share": 0.0694,
           "smallSample": false
         },
         "2026-11": {
@@ -2176,9 +2176,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 5,
+          "count": 6,
           "of": 20,
-          "share": 0.25,
+          "share": 0.3,
           "smallSample": false
         },
         "transportation": {
@@ -2285,9 +2285,9 @@
         },
         "UX": {
           "2026-10": {
-            "count": 4,
+            "count": 5,
             "of": 57,
-            "share": 0.0702,
+            "share": 0.0877,
             "smallSample": false
           },
           "2026-11": {
@@ -2664,9 +2664,9 @@
         "UX"
       ],
       "overall": {
-        "count": 65,
+        "count": 66,
         "of": 509,
-        "share": 0.1277,
+        "share": 0.1297,
         "smallSample": false
       },
       "byProgram": {
@@ -2683,17 +2683,17 @@
           "smallSample": false
         },
         "UX": {
-          "count": 45,
+          "count": 46,
           "of": 97,
-          "share": 0.4639,
+          "share": 0.4742,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 19,
+          "count": 20,
           "of": 288,
-          "share": 0.066,
+          "share": 0.0694,
           "smallSample": false
         },
         "2026-11": {
@@ -2711,9 +2711,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 3,
+          "count": 4,
           "of": 20,
-          "share": 0.15,
+          "share": 0.2,
           "smallSample": false
         },
         "transportation": {
@@ -2820,9 +2820,9 @@
         },
         "UX": {
           "2026-10": {
-            "count": 12,
+            "count": 13,
             "of": 57,
-            "share": 0.2105,
+            "share": 0.2281,
             "smallSample": false
           },
           "2026-11": {
@@ -3913,22 +3913,22 @@
         "UX"
       ],
       "overall": {
-        "count": 44,
+        "count": 45,
         "of": 509,
-        "share": 0.0864,
+        "share": 0.0884,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 26,
+          "count": 27,
           "of": 286,
-          "share": 0.0909,
+          "share": 0.0944,
           "smallSample": false
         },
         "GD": {
-          "count": 11,
+          "count": 12,
           "of": 144,
-          "share": 0.0764,
+          "share": 0.0833,
           "smallSample": false
         },
         "UX": {
@@ -3946,9 +3946,9 @@
           "smallSample": false
         },
         "2026-11": {
-          "count": 28,
+          "count": 29,
           "of": 221,
-          "share": 0.1267,
+          "share": 0.1312,
           "smallSample": false
         }
       },
@@ -3978,9 +3978,9 @@
           "smallSample": false
         },
         "furniture-lighting-interiors": {
-          "count": 1,
+          "count": 2,
           "of": 24,
-          "share": 0.0417,
+          "share": 0.0833,
           "smallSample": false
         },
         "toys-sports-outdoor": {
@@ -4047,9 +4047,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 18,
+            "count": 19,
             "of": 131,
-            "share": 0.1374,
+            "share": 0.145,
             "smallSample": false
           }
         },
@@ -4061,9 +4061,9 @@
             "smallSample": false
           },
           "2026-11": {
-            "count": 7,
+            "count": 8,
             "of": 57,
-            "share": 0.1228,
+            "share": 0.1404,
             "smallSample": false
           }
         },
@@ -6590,9 +6590,9 @@
         "UX"
       ],
       "overall": {
-        "count": 27,
+        "count": 28,
         "of": 509,
-        "share": 0.053,
+        "share": 0.055,
         "smallSample": false
       },
       "byProgram": {
@@ -6609,17 +6609,17 @@
           "smallSample": false
         },
         "UX": {
-          "count": 20,
+          "count": 21,
           "of": 97,
-          "share": 0.2062,
+          "share": 0.2165,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 5,
+          "count": 6,
           "of": 288,
-          "share": 0.0174,
+          "share": 0.0208,
           "smallSample": false
         },
         "2026-11": {
@@ -6637,9 +6637,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 4,
+          "count": 5,
           "of": 20,
-          "share": 0.2,
+          "share": 0.25,
           "smallSample": false
         },
         "transportation": {
@@ -6746,9 +6746,9 @@
         },
         "UX": {
           "2026-10": {
-            "count": 4,
+            "count": 5,
             "of": 57,
-            "share": 0.0702,
+            "share": 0.0877,
             "smallSample": false
           },
           "2026-11": {
@@ -7829,6 +7829,184 @@
       }
     },
     {
+      "id": "html-css",
+      "name": "HTML/CSS",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 12,
+        "of": 509,
+        "share": 0.0236,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 286,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 2,
+          "of": 144,
+          "share": 0.0139,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 10,
+          "of": 97,
+          "share": 0.1031,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 5,
+          "of": 288,
+          "share": 0.0174,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 7,
+          "of": 221,
+          "share": 0.0317,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 1,
+          "of": 41,
+          "share": 0.0244,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 1,
+          "of": 20,
+          "share": 0.05,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 57,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 2,
+          "of": 22,
+          "share": 0.0909,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 0,
+          "of": 53,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 2,
+          "of": 70,
+          "share": 0.0286,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 6,
+          "of": 50,
+          "share": 0.12,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 25,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 57,
+            "share": 0.0351,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 5,
+            "of": 57,
+            "share": 0.0877,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 5,
+            "of": 40,
+            "share": 0.125,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "photography",
       "name": "Photography",
       "category": "Making and craft",
@@ -8543,184 +8721,6 @@
       }
     },
     {
-      "id": "html-css",
-      "name": "HTML/CSS",
-      "category": "Software",
-      "programs": [
-        "UX"
-      ],
-      "overall": {
-        "count": 11,
-        "of": 509,
-        "share": 0.0216,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 0,
-          "of": 286,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 2,
-          "of": 144,
-          "share": 0.0139,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 9,
-          "of": 97,
-          "share": 0.0928,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 4,
-          "of": 288,
-          "share": 0.0139,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 7,
-          "of": 221,
-          "share": 0.0317,
-          "smallSample": false
-        }
-      },
-      "byIndustry": {
-        "consumer-products": {
-          "count": 1,
-          "of": 41,
-          "share": 0.0244,
-          "smallSample": false
-        },
-        "consumer-electronics": {
-          "count": 0,
-          "of": 20,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "transportation": {
-          "count": 0,
-          "of": 57,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "fashion-footwear-accessories": {
-          "count": 0,
-          "of": 63,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "furniture-lighting-interiors": {
-          "count": 0,
-          "of": 24,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "toys-sports-outdoor": {
-          "count": 2,
-          "of": 22,
-          "share": 0.0909,
-          "smallSample": false
-        },
-        "medical-industrial-building": {
-          "count": 0,
-          "of": 53,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "design-studios-agencies": {
-          "count": 2,
-          "of": 70,
-          "share": 0.0286,
-          "smallSample": false
-        },
-        "software-digital": {
-          "count": 6,
-          "of": 50,
-          "share": 0.12,
-          "smallSample": false
-        },
-        "media-entertainment-hospitality": {
-          "count": 0,
-          "of": 35,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "retail-consumer-brands": {
-          "count": 0,
-          "of": 25,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "packaging-print-signage": {
-          "count": 0,
-          "of": 23,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "corporate-institutions": {
-          "count": 0,
-          "of": 24,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "other": {
-          "count": 0,
-          "of": 2,
-          "share": null,
-          "smallSample": true
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 131,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 2,
-            "of": 57,
-            "share": 0.0351,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 4,
-            "of": 57,
-            "share": 0.0702,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 5,
-            "of": 40,
-            "share": 0.125,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
       "id": "production-prepress",
       "name": "Production/prepress",
       "category": "Engineering and production",
@@ -9250,6 +9250,186 @@
             "count": 3,
             "of": 40,
             "share": 0.075,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "project-management",
+      "name": "Project management",
+      "category": "Business and communication",
+      "programs": [
+        "ID",
+        "GD",
+        "UX"
+      ],
+      "overall": {
+        "count": 10,
+        "of": 509,
+        "share": 0.0196,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 3,
+          "of": 286,
+          "share": 0.0105,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 7,
+          "of": 144,
+          "share": 0.0486,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 97,
+          "share": 0.0103,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 4,
+          "of": 288,
+          "share": 0.0139,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 6,
+          "of": 221,
+          "share": 0.0271,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 2,
+          "of": 41,
+          "share": 0.0488,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 0,
+          "of": 20,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 1,
+          "of": 57,
+          "share": 0.0175,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 2,
+          "of": 24,
+          "share": 0.0833,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 1,
+          "of": 53,
+          "share": 0.0189,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 0,
+          "of": 70,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 1,
+          "of": 50,
+          "share": 0.02,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 1,
+          "of": 35,
+          "share": 0.0286,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 1,
+          "of": 25,
+          "share": 0.04,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 1,
+          "of": 24,
+          "share": 0.0417,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 1,
+            "of": 155,
+            "share": 0.0065,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 131,
+            "share": 0.0153,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 2,
+            "of": 87,
+            "share": 0.023,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 5,
+            "of": 57,
+            "share": 0.0877,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 1,
+            "of": 57,
+            "share": 0.0175,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 40,
+            "share": 0.0,
             "smallSample": false
           }
         }
@@ -9791,12 +9971,10 @@
       }
     },
     {
-      "id": "project-management",
-      "name": "Project management",
-      "category": "Business and communication",
+      "id": "wireframing",
+      "name": "Wireframing",
+      "category": "Making and craft",
       "programs": [
-        "ID",
-        "GD",
         "UX"
       ],
       "overall": {
@@ -9807,21 +9985,21 @@
       },
       "byProgram": {
         "ID": {
-          "count": 2,
+          "count": 0,
           "of": 286,
-          "share": 0.007,
+          "share": 0.0,
           "smallSample": false
         },
         "GD": {
-          "count": 6,
+          "count": 0,
           "of": 144,
-          "share": 0.0417,
+          "share": 0.0,
           "smallSample": false
         },
         "UX": {
-          "count": 1,
+          "count": 9,
           "of": 97,
-          "share": 0.0103,
+          "share": 0.0928,
           "smallSample": false
         }
       },
@@ -9841,21 +10019,21 @@
       },
       "byIndustry": {
         "consumer-products": {
-          "count": 2,
+          "count": 1,
           "of": 41,
-          "share": 0.0488,
+          "share": 0.0244,
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 0,
+          "count": 1,
           "of": 20,
-          "share": 0.0,
+          "share": 0.05,
           "smallSample": false
         },
         "transportation": {
-          "count": 1,
+          "count": 0,
           "of": 57,
-          "share": 0.0175,
+          "share": 0.0,
           "smallSample": false
         },
         "fashion-footwear-accessories": {
@@ -9865,9 +10043,9 @@
           "smallSample": false
         },
         "furniture-lighting-interiors": {
-          "count": 1,
+          "count": 0,
           "of": 24,
-          "share": 0.0417,
+          "share": 0.0,
           "smallSample": false
         },
         "toys-sports-outdoor": {
@@ -9877,9 +10055,9 @@
           "smallSample": false
         },
         "medical-industrial-building": {
-          "count": 1,
+          "count": 3,
           "of": 53,
-          "share": 0.0189,
+          "share": 0.0566,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -9889,9 +10067,9 @@
           "smallSample": false
         },
         "software-digital": {
-          "count": 1,
+          "count": 2,
           "of": 50,
-          "share": 0.02,
+          "share": 0.04,
           "smallSample": false
         },
         "media-entertainment-hospitality": {
@@ -9913,9 +10091,9 @@
           "smallSample": false
         },
         "corporate-institutions": {
-          "count": 1,
+          "count": 0,
           "of": 24,
-          "share": 0.0417,
+          "share": 0.0,
           "smallSample": false
         },
         "other": {
@@ -9928,43 +10106,43 @@
       "byProgramMonth": {
         "ID": {
           "2026-10": {
-            "count": 1,
+            "count": 0,
             "of": 155,
-            "share": 0.0065,
+            "share": 0.0,
             "smallSample": false
           },
           "2026-11": {
-            "count": 1,
+            "count": 0,
             "of": 131,
-            "share": 0.0076,
+            "share": 0.0,
             "smallSample": false
           }
         },
         "GD": {
           "2026-10": {
-            "count": 2,
+            "count": 0,
             "of": 87,
-            "share": 0.023,
+            "share": 0.0,
             "smallSample": false
           },
           "2026-11": {
-            "count": 4,
+            "count": 0,
             "of": 57,
-            "share": 0.0702,
+            "share": 0.0,
             "smallSample": false
           }
         },
         "UX": {
           "2026-10": {
-            "count": 1,
+            "count": 4,
             "of": 57,
-            "share": 0.0175,
+            "share": 0.0702,
             "smallSample": false
           },
           "2026-11": {
-            "count": 0,
+            "count": 5,
             "of": 40,
-            "share": 0.0,
+            "share": 0.125,
             "smallSample": false
           }
         }
@@ -10149,6 +10327,184 @@
       }
     },
     {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 8,
+        "of": 509,
+        "share": 0.0157,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 286,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 1,
+          "of": 144,
+          "share": 0.0069,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 7,
+          "of": 97,
+          "share": 0.0722,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 4,
+          "of": 288,
+          "share": 0.0139,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 4,
+          "of": 221,
+          "share": 0.0181,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 1,
+          "of": 41,
+          "share": 0.0244,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 1,
+          "of": 20,
+          "share": 0.05,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 57,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 1,
+          "of": 53,
+          "share": 0.0189,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 1,
+          "of": 70,
+          "share": 0.0143,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 4,
+          "of": 50,
+          "share": 0.08,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 25,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 57,
+            "share": 0.0175,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 4,
+            "of": 57,
+            "share": 0.0702,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 3,
+            "of": 40,
+            "share": 0.075,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "journey-mapping",
       "name": "Journey mapping",
       "category": "Research and strategy",
@@ -10321,362 +10677,6 @@
             "count": 6,
             "of": 40,
             "share": 0.15,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "wireframing",
-      "name": "Wireframing",
-      "category": "Making and craft",
-      "programs": [
-        "UX"
-      ],
-      "overall": {
-        "count": 8,
-        "of": 509,
-        "share": 0.0157,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 0,
-          "of": 286,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 0,
-          "of": 144,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 8,
-          "of": 97,
-          "share": 0.0825,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 3,
-          "of": 288,
-          "share": 0.0104,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 5,
-          "of": 221,
-          "share": 0.0226,
-          "smallSample": false
-        }
-      },
-      "byIndustry": {
-        "consumer-products": {
-          "count": 1,
-          "of": 41,
-          "share": 0.0244,
-          "smallSample": false
-        },
-        "consumer-electronics": {
-          "count": 0,
-          "of": 20,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "transportation": {
-          "count": 0,
-          "of": 57,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "fashion-footwear-accessories": {
-          "count": 0,
-          "of": 63,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "furniture-lighting-interiors": {
-          "count": 0,
-          "of": 24,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "toys-sports-outdoor": {
-          "count": 0,
-          "of": 22,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "medical-industrial-building": {
-          "count": 3,
-          "of": 53,
-          "share": 0.0566,
-          "smallSample": false
-        },
-        "design-studios-agencies": {
-          "count": 0,
-          "of": 70,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "software-digital": {
-          "count": 2,
-          "of": 50,
-          "share": 0.04,
-          "smallSample": false
-        },
-        "media-entertainment-hospitality": {
-          "count": 1,
-          "of": 35,
-          "share": 0.0286,
-          "smallSample": false
-        },
-        "retail-consumer-brands": {
-          "count": 1,
-          "of": 25,
-          "share": 0.04,
-          "smallSample": false
-        },
-        "packaging-print-signage": {
-          "count": 0,
-          "of": 23,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "corporate-institutions": {
-          "count": 0,
-          "of": 24,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "other": {
-          "count": 0,
-          "of": 2,
-          "share": null,
-          "smallSample": true
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 131,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 3,
-            "of": 57,
-            "share": 0.0526,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 5,
-            "of": 40,
-            "share": 0.125,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
-      "id": "javascript",
-      "name": "JavaScript",
-      "category": "Software",
-      "programs": [
-        "UX"
-      ],
-      "overall": {
-        "count": 7,
-        "of": 509,
-        "share": 0.0138,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 0,
-          "of": 286,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 1,
-          "of": 144,
-          "share": 0.0069,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 6,
-          "of": 97,
-          "share": 0.0619,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 3,
-          "of": 288,
-          "share": 0.0104,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 4,
-          "of": 221,
-          "share": 0.0181,
-          "smallSample": false
-        }
-      },
-      "byIndustry": {
-        "consumer-products": {
-          "count": 1,
-          "of": 41,
-          "share": 0.0244,
-          "smallSample": false
-        },
-        "consumer-electronics": {
-          "count": 0,
-          "of": 20,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "transportation": {
-          "count": 0,
-          "of": 57,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "fashion-footwear-accessories": {
-          "count": 0,
-          "of": 63,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "furniture-lighting-interiors": {
-          "count": 0,
-          "of": 24,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "toys-sports-outdoor": {
-          "count": 0,
-          "of": 22,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "medical-industrial-building": {
-          "count": 1,
-          "of": 53,
-          "share": 0.0189,
-          "smallSample": false
-        },
-        "design-studios-agencies": {
-          "count": 1,
-          "of": 70,
-          "share": 0.0143,
-          "smallSample": false
-        },
-        "software-digital": {
-          "count": 4,
-          "of": 50,
-          "share": 0.08,
-          "smallSample": false
-        },
-        "media-entertainment-hospitality": {
-          "count": 0,
-          "of": 35,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "retail-consumer-brands": {
-          "count": 0,
-          "of": 25,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "packaging-print-signage": {
-          "count": 0,
-          "of": 23,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "corporate-institutions": {
-          "count": 0,
-          "of": 24,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "other": {
-          "count": 0,
-          "of": 2,
-          "share": null,
-          "smallSample": true
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 131,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 0,
-            "of": 87,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 1,
-            "of": 57,
-            "share": 0.0175,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 3,
-            "of": 57,
-            "share": 0.0526,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 3,
-            "of": 40,
-            "share": 0.075,
             "smallSample": false
           }
         }
@@ -16207,6 +16207,362 @@
       }
     },
     {
+      "id": "adobe-firefly",
+      "name": "Adobe Firefly",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 2,
+        "of": 509,
+        "share": 0.0039,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 286,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 2,
+          "of": 144,
+          "share": 0.0139,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 97,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 2,
+          "of": 221,
+          "share": 0.009,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 0,
+          "of": 41,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 0,
+          "of": 20,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 57,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 1,
+          "of": 53,
+          "share": 0.0189,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 0,
+          "of": 70,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 1,
+          "of": 50,
+          "share": 0.02,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 25,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 2,
+            "of": 57,
+            "share": 0.0351,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 40,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "angular",
+      "name": "Angular",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 2,
+        "of": 509,
+        "share": 0.0039,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 286,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 144,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 2,
+          "of": 97,
+          "share": 0.0206,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 2,
+          "of": 288,
+          "share": 0.0069,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 0,
+          "of": 221,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 0,
+          "of": 41,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 1,
+          "of": 20,
+          "share": 0.05,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 57,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 0,
+          "of": 53,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 0,
+          "of": 70,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 1,
+          "of": 50,
+          "share": 0.02,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 25,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 2,
+            "of": 57,
+            "share": 0.0351,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 40,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "arduino",
       "name": "Arduino",
       "category": "Software",
@@ -18523,8 +18879,8 @@
       }
     },
     {
-      "id": "angular",
-      "name": "Angular",
+      "id": "abstract",
+      "name": "Abstract",
       "category": "Software",
       "programs": [
         "UX"
@@ -18577,9 +18933,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 0,
+          "count": 1,
           "of": 20,
-          "share": 0.0,
+          "share": 0.05,
           "smallSample": false
         },
         "transportation": {
@@ -18619,9 +18975,187 @@
           "smallSample": false
         },
         "software-digital": {
-          "count": 1,
+          "count": 0,
           "of": 50,
-          "share": 0.02,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 25,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 1,
+            "of": 57,
+            "share": 0.0175,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 40,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "bootstrap",
+      "name": "Bootstrap",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 1,
+        "of": 509,
+        "share": 0.002,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 286,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 144,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 1,
+          "of": 97,
+          "share": 0.0103,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 1,
+          "of": 288,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 0,
+          "of": 221,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 0,
+          "of": 41,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 1,
+          "of": 20,
+          "share": 0.05,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 57,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 0,
+          "of": 53,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 0,
+          "of": 70,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 0,
+          "of": 50,
+          "share": 0.0,
           "smallSample": false
         },
         "media-entertainment-hospitality": {
@@ -25289,11 +25823,723 @@
       }
     },
     {
+      "id": "canva",
+      "name": "Canva",
+      "category": "Software",
+      "programs": [
+        "GD"
+      ],
+      "overall": {
+        "count": 0,
+        "of": 509,
+        "share": 0.0,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 286,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 144,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 97,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 0,
+          "of": 221,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 0,
+          "of": 41,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 0,
+          "of": 20,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 57,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 0,
+          "of": 53,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 0,
+          "of": 70,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 0,
+          "of": 50,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 25,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 40,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "coreldraw",
+      "name": "CorelDRAW",
+      "category": "Software",
+      "programs": [
+        "ID"
+      ],
+      "overall": {
+        "count": 0,
+        "of": 509,
+        "share": 0.0,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 286,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 144,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 97,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 0,
+          "of": 221,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 0,
+          "of": 41,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 0,
+          "of": 20,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 57,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 0,
+          "of": 53,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 0,
+          "of": 70,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 0,
+          "of": 50,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 25,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 40,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 0,
+        "of": 509,
+        "share": 0.0,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 286,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 144,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 97,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 0,
+          "of": 221,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 0,
+          "of": 41,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 0,
+          "of": 20,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 57,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 0,
+          "of": 53,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 0,
+          "of": 70,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 0,
+          "of": 50,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 25,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 40,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "ethnography",
       "name": "Ethnography",
       "category": "Research and strategy",
       "programs": [
         "ID",
+        "UX"
+      ],
+      "overall": {
+        "count": 0,
+        "of": 509,
+        "share": 0.0,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 286,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 144,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 97,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 0,
+          "of": 221,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 0,
+          "of": 41,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 0,
+          "of": 20,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 57,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 0,
+          "of": 53,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 0,
+          "of": 70,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 0,
+          "of": 50,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 25,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 40,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "lucid",
+      "name": "Lucid",
+      "category": "Software",
+      "programs": [
         "UX"
       ],
       "overall": {
@@ -25644,16 +26890,550 @@
           }
         }
       }
+    },
+    {
+      "id": "origami-studio",
+      "name": "Origami Studio",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 0,
+        "of": 509,
+        "share": 0.0,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 286,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 144,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 97,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 0,
+          "of": 221,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 0,
+          "of": 41,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 0,
+          "of": 20,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 57,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 0,
+          "of": 53,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 0,
+          "of": 70,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 0,
+          "of": 50,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 25,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 40,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "pointcarr",
+      "name": "Pointcarré",
+      "category": "Software",
+      "programs": [
+        "GD"
+      ],
+      "overall": {
+        "count": 0,
+        "of": 509,
+        "share": 0.0,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 286,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 144,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 97,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 0,
+          "of": 221,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 0,
+          "of": 41,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 0,
+          "of": 20,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 57,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 0,
+          "of": 53,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 0,
+          "of": 70,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 0,
+          "of": 50,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 25,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 40,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
+      "id": "sharepoint",
+      "name": "SharePoint",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 0,
+        "of": 509,
+        "share": 0.0,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 286,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 0,
+          "of": 144,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 0,
+          "of": 97,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 0,
+          "of": 288,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 0,
+          "of": 221,
+          "share": 0.0,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 0,
+          "of": 41,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 0,
+          "of": 20,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 0,
+          "of": 57,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 63,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 0,
+          "of": 22,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 0,
+          "of": 53,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 0,
+          "of": 70,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 0,
+          "of": 50,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 35,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 0,
+          "of": 25,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 24,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 155,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 0,
+            "of": 87,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 57,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 40,
+            "share": 0.0,
+            "smallSample": false
+          }
+        }
+      }
     }
   ],
   "categories": [
     {
       "name": "Software",
-      "skills": 76,
+      "skills": 86,
       "overall": {
-        "count": 242,
+        "count": 243,
         "of": 509,
-        "share": 0.4754,
+        "share": 0.4774,
         "smallSample": false
       },
       "byProgram": {
@@ -25670,17 +27450,17 @@
           "smallSample": false
         },
         "UX": {
-          "count": 51,
+          "count": 52,
           "of": 97,
-          "share": 0.5258,
+          "share": 0.5361,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 73,
+          "count": 74,
           "of": 288,
-          "share": 0.2535,
+          "share": 0.2569,
           "smallSample": false
         },
         "2026-11": {
@@ -25698,9 +27478,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 12,
+          "count": 13,
           "of": 20,
-          "share": 0.6,
+          "share": 0.65,
           "smallSample": false
         },
         "transportation": {
@@ -25781,9 +27561,9 @@
       "name": "Making and craft",
       "skills": 34,
       "overall": {
-        "count": 300,
+        "count": 301,
         "of": 509,
-        "share": 0.5894,
+        "share": 0.5914,
         "smallSample": false
       },
       "byProgram": {
@@ -25800,17 +27580,17 @@
           "smallSample": false
         },
         "UX": {
-          "count": 55,
+          "count": 56,
           "of": 97,
-          "share": 0.567,
+          "share": 0.5773,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 111,
+          "count": 112,
           "of": 288,
-          "share": 0.3854,
+          "share": 0.3889,
           "smallSample": false
         },
         "2026-11": {
@@ -25828,9 +27608,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 14,
+          "count": 15,
           "of": 20,
-          "share": 0.7,
+          "share": 0.75,
           "smallSample": false
         },
         "transportation": {
@@ -25911,9 +27691,9 @@
       "name": "Research and strategy",
       "skills": 13,
       "overall": {
-        "count": 155,
+        "count": 156,
         "of": 509,
-        "share": 0.3045,
+        "share": 0.3065,
         "smallSample": false
       },
       "byProgram": {
@@ -25930,17 +27710,17 @@
           "smallSample": false
         },
         "UX": {
-          "count": 43,
+          "count": 44,
           "of": 97,
-          "share": 0.4433,
+          "share": 0.4536,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 38,
+          "count": 39,
           "of": 288,
-          "share": 0.1319,
+          "share": 0.1354,
           "smallSample": false
         },
         "2026-11": {
@@ -25958,9 +27738,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 10,
+          "count": 11,
           "of": 20,
-          "share": 0.5,
+          "share": 0.55,
           "smallSample": false
         },
         "transportation": {
@@ -26041,42 +27821,42 @@
       "name": "Business and communication",
       "skills": 7,
       "overall": {
-        "count": 197,
+        "count": 199,
         "of": 509,
-        "share": 0.387,
+        "share": 0.391,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 94,
+          "count": 95,
           "of": 286,
-          "share": 0.3287,
+          "share": 0.3322,
           "smallSample": false
         },
         "GD": {
-          "count": 68,
+          "count": 69,
           "of": 144,
-          "share": 0.4722,
+          "share": 0.4792,
           "smallSample": false
         },
         "UX": {
-          "count": 43,
+          "count": 44,
           "of": 97,
-          "share": 0.4433,
+          "share": 0.4536,
           "smallSample": false
         }
       },
       "byMonth": {
         "2026-10": {
-          "count": 67,
+          "count": 68,
           "of": 288,
-          "share": 0.2326,
+          "share": 0.2361,
           "smallSample": false
         },
         "2026-11": {
-          "count": 130,
+          "count": 131,
           "of": 221,
-          "share": 0.5882,
+          "share": 0.5928,
           "smallSample": false
         }
       },
@@ -26088,9 +27868,9 @@
           "smallSample": false
         },
         "consumer-electronics": {
-          "count": 7,
+          "count": 8,
           "of": 20,
-          "share": 0.35,
+          "share": 0.4,
           "smallSample": false
         },
         "transportation": {
@@ -26106,9 +27886,9 @@
           "smallSample": false
         },
         "furniture-lighting-interiors": {
-          "count": 8,
+          "count": 9,
           "of": 24,
-          "share": 0.3333,
+          "share": 0.375,
           "smallSample": false
         },
         "toys-sports-outdoor": {
@@ -26421,7 +28201,6 @@
     "sharkninja-product-development-design-intern",
     "shield-pharma-graphic-design-intern",
     "shure-industrial-design-intern-summer-2027",
-    "shure-ux-design-intern-summer-2027",
     "simon-property-ux-design-intern",
     "solace-associate-product-designer-college-grad-2027",
     "spx-graphic-design-intern",
@@ -26502,10 +28281,6 @@
       "count": 3
     },
     {
-      "term": "Adobe Firefly",
-      "count": 2
-    },
-    {
       "term": "Austin",
       "count": 2
     },
@@ -26558,6 +28333,10 @@
       "count": 2
     },
     {
+      "term": "None",
+      "count": 2
+    },
+    {
       "term": "PLM",
       "count": 2
     },
@@ -26598,7 +28377,15 @@
       "count": 1
     },
     {
+      "term": "AngularJS",
+      "count": 1
+    },
+    {
       "term": "Ashlar Vellum",
+      "count": 1
+    },
+    {
+      "term": "AV",
       "count": 1
     },
     {
@@ -26611,14 +28398,6 @@
     },
     {
       "term": "Baseline",
-      "count": 1
-    },
-    {
-      "term": "Beverly Hills",
-      "count": 1
-    },
-    {
-      "term": "BID",
       "count": 1
     }
   ]

@@ -994,6 +994,78 @@
       "category": "Software",
       "programs": ["UX"],
       "match": ["webflow"]
+    },
+    {
+      "id": "abstract",
+      "name": "Abstract",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["abstract"]
+    },
+    {
+      "id": "adobe-firefly",
+      "name": "Adobe Firefly",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["adobe firefly"]
+    },
+    {
+      "id": "bootstrap",
+      "name": "Bootstrap",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["bootstrap"]
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": [],
+      "matchCase": ["Canva"]
+    },
+    {
+      "id": "coreldraw",
+      "name": "CorelDRAW",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["coreldraw"]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["cursor"]
+    },
+    {
+      "id": "lucid",
+      "name": "Lucid",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": [],
+      "matchCase": ["Lucid"]
+    },
+    {
+      "id": "origami-studio",
+      "name": "Origami Studio",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["origami studio"]
+    },
+    {
+      "id": "pointcarr",
+      "name": "Pointcarré",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["pointcarré"]
+    },
+    {
+      "id": "sharepoint",
+      "name": "SharePoint",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["sharepoint"]
     }
   ]
 }
