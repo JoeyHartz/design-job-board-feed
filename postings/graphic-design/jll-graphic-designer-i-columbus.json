@@ -4,8 +4,19 @@
   "title": "Graphic Designer I",
   "company": "JLL",
   "industry": "packaging-print-signage",
-  "skills": ["layout", "typography", "illustrator", "photoshop", "indesign", "figma", "print-production", "pantone-color-matching"],
-  "newSkills": ["Pantone color matching"],
+  "skills": [
+    "layout",
+    "typography",
+    "illustrator",
+    "photoshop",
+    "indesign",
+    "figma",
+    "print-production",
+    "pantone-color-matching"
+  ],
+  "newSkills": [
+    "Pantone color matching"
+  ],
   "programs": [
     "GD"
   ],
@@ -20,7 +31,11 @@
   "source": "Watchlist · JLL",
   "note": "Entry-level role designing retail signage, in-store and large-format environmental graphics, with mentoring from senior designers.",
   "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-19",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-19",
@@ -44,5 +59,6 @@
     "apply": "Apply on JLL's Workday careers site, requisition REQ548890."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-04"
 }

@@ -4,7 +4,10 @@
   "title": "UX Design Internship – Minneapolis, MN (Summer 2027)",
   "company": "Target",
   "industry": "retail-consumer-brands",
-  "skills": ["accessibility", "presentation-skills"],
+  "skills": [
+    "accessibility",
+    "presentation-skills"
+  ],
   "programs": [
     "UX"
   ],
@@ -14,13 +17,22 @@
   "location": "Minneapolis, MN (hybrid/flex)",
   "region": "Midwest",
   "pay": "$34/hr",
-  "payDetail": {"low": 34, "high": 34, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 34,
+    "high": 34,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Design-Internship---Minneapolis--MN--Starting-Summer--2027-_R0000451077",
   "source": "designproject.io",
   "note": "10-week paid internship for students working toward a 4-year degree in HCI, design, psychology, computer science or related.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-10-30",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-18",
@@ -33,7 +45,10 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Open to current students on a four-year degree. Wants some user-centered design experience and skill in at least one of interaction design, visual design and information architecture, a developing grasp of accessibility guidelines, and basic communication and presenting ability. No software is named."},
+  "facts": {
+    "requirements": "Open to current students on a four-year degree. Wants some user-centered design experience and skill in at least one of interaction design, visual design and information architecture, a developing grasp of accessibility guidelines, and basic communication and presenting ability. No software is named."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-04"
 }

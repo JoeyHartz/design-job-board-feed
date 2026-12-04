@@ -1,11 +1,24 @@
 {
   "schemaVersion": 1,
   "id": "stanley-black-and-decker-ux-ui-designer-towson",
-  "title": "UX/UI Designer",
+  "title": "Industrial UX/UI Designer",
   "company": "Stanley Black & Decker",
   "industry": "medical-industrial-building",
-  "skills": ["figma", "adobe-xd", "adobe-creative-cloud", "solidworks", "rhino", "keyshot", "design-thinking", "injection-molding", "dfm", "ergonomics"],
-  "newSkills": ["Ergonomics"],
+  "skills": [
+    "figma",
+    "adobe-xd",
+    "adobe-creative-cloud",
+    "solidworks",
+    "rhino",
+    "keyshot",
+    "design-thinking",
+    "injection-molding",
+    "dfm",
+    "ergonomics"
+  ],
+  "newSkills": [
+    "Ergonomics"
+  ],
   "programs": [
     "UX"
   ],
@@ -15,16 +28,25 @@
   "location": "Towson, MD (hybrid, 3 days a week on site)",
   "region": "Elsewhere in US",
   "pay": "$72,000–$115,900 per year",
-  "payDetail": {"low": 72000, "high": 115900, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 72000,
+    "high": 115900,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/UX-UI-Designer_REQ-1000053714-1",
   "source": "Watchlist · Stanley Black & Decker",
   "note": "Designs on-tool displays and interfaces for power tools and connected devices, and is open to industrial design and interaction design grads with 0–3 years.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-11-18",
-  "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-18",
+  "lastUpdated": "2026-12-04",
+  "lastVerified": "2026-12-04",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

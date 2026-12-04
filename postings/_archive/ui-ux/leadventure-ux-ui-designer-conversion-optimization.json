@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "leadventure-ux-ui-designer-conversion-optimization",
+  "title": "UX/UI Designer (Conversion Optimization)",
+  "company": "LeadVenture",
+  "industry": "software-digital",
+  "skills": [
+    "figma",
+    "adobe-xd",
+    "adobe-creative-cloud",
+    "axure",
+    "client-communication",
+    "presentation-skills",
+    "storytelling",
+    "collaboration",
+    "a-b-testing",
+    "google-analytics",
+    "hotjar"
+  ],
+  "newSkills": [
+    "A/B testing",
+    "Google Analytics",
+    "Hotjar"
+  ],
+  "programs": [
+    "UX"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Remote (US)",
+  "region": "Remote",
+  "pay": "",
+  "deadline": "",
+  "url": "https://builtin.com/job/ux-ui-designer-conversion-optimization/11471332",
+  "source": "Built In",
+  "note": "UX/UI, prototypes and A/B testing. Figma and Adobe XD required.",
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
+  "firstSeen": "2026-11-03",
+  "lastUpdated": "2026-12-04",
+  "lastVerified": "2026-11-19",
+  "closedAt": "2026-12-04",
+  "closedReason": "no longer listed (re-checked 2026-12-04: Built In says job removed 2026-12-02)",
+  "statusHistory": [
+    {
+      "date": "2026-11-05",
+      "status": "open",
+      "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-04: Built In says job removed 2026-12-02)"
+    }
+  ],
+  "facts": {
+    "requirements": "Figma and Adobe XD experience (Adobe Creative Suite and Axure a plus), grounding in UX/UI, user flows and interaction design, client-facing communication, clear presenting of concepts, and using A/B testing, heatmap and analytics data (Google Analytics, Hotjar preferred) to guide design."
+  },
+  "previousStatus": "",
+  "errorDetail": ""
+}

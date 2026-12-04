@@ -4,7 +4,14 @@
   "title": "CGI Imaging Internship - Summer 2027",
   "company": "Uline",
   "industry": "packaging-print-signage",
-  "skills": ["3ds-max", "blender", "maya", "adobe-creative-cloud", "photoshop", "rendering"],
+  "skills": [
+    "3ds-max",
+    "blender",
+    "maya",
+    "adobe-creative-cloud",
+    "photoshop",
+    "rendering"
+  ],
   "programs": [
     "GD"
   ],
@@ -19,10 +26,14 @@
   "source": "Watchlist · Uline",
   "note": "3D product-rendering intern on Uline's Imaging team; open to junior-status students, and housing is provided for out-of-town interns.",
   "status": "open",
-  "eligibility": {"classStanding": "junior", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "junior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-18",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-18",
+  "lastVerified": "2026-12-04",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

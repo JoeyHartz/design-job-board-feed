@@ -4,8 +4,19 @@
   "title": "Internship – CMF Designer",
   "company": "Salomon",
   "industry": "toys-sports-outdoor",
-  "skills": ["photoshop", "illustrator", "adobe-creative-cloud", "clo-3d", "color-cmf", "materials-knowledge", "collaboration", "substance-3d"],
-  "newSkills": ["Substance"],
+  "skills": [
+    "photoshop",
+    "illustrator",
+    "adobe-creative-cloud",
+    "clo-3d",
+    "color-cmf",
+    "materials-knowledge",
+    "collaboration",
+    "substance-3d"
+  ],
+  "newSkills": [
+    "Substance"
+  ],
   "programs": [
     "ID"
   ],
@@ -15,16 +26,25 @@
   "location": "Annecy, France",
   "region": "International",
   "pay": "€700/month gross (through bachelor's level) plus €300 housing assistance",
-  "payDetail": {"low": 700, "high": 700, "period": "month", "currency": "EUR"},
+  "payDetail": {
+    "low": 700,
+    "high": 700,
+    "period": "month",
+    "currency": "EUR"
+  },
   "deadline": "",
   "url": "https://lemanoosh.com/jobs/internship-cmf-designer-m-f-x/",
   "source": "Watchlist · leManoosh",
   "note": "Outdoor footwear and gear CMF; for CMF, textile or fashion design students. Requires a school internship agreement, and non-EU applicants need a visa for it.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-04",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-19",
+  "lastVerified": "2026-12-04",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -34,7 +54,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Student in CMF, textile or fashion design (school internship agreement required) with a strong eye for color and pattern and proficiency in Photoshop and Illustrator; Clo3D, Substance or other 3D CMF tools and materials/manufacturing knowledge are pluses. English at B2/C1; non-EU applicants need a valid French permit."},
+  "facts": {
+    "requirements": "Student in CMF, textile or fashion design (school internship agreement required) with a strong eye for color and pattern and proficiency in Photoshop and Illustrator; Clo3D, Substance or other 3D CMF tools and materials/manufacturing knowledge are pluses. English at B2/C1; non-EU applicants need a valid French permit."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

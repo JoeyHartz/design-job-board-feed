@@ -18,13 +18,17 @@
   "url": "https://ats.rippling.com/krewe/jobs/0dde8a06-ac8e-4307-87c7-6c2fc44978bb",
   "source": "Web search",
   "note": "On-site eyewear design role at a New Orleans eyewear brand; eyewear design experience from school or an internship counts, with about four NYC trips a year.",
-  "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-11-12",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-01",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-03",
+  "closedReason": "no longer listed (link gone since 2026-12-03, confirmed 2026-12-04: Rippling redirects to job_not_found)",
   "statusHistory": [
     {
       "date": "2026-11-12",
@@ -35,6 +39,11 @@
       "date": "2026-11-12",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "closed",
+      "reason": "no longer listed (link gone since 2026-12-03, confirmed 2026-12-04: Rippling redirects to job_not_found)"
     }
   ],
   "facts": {

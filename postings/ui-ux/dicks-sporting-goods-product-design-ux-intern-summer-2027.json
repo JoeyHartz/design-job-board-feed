@@ -4,7 +4,11 @@
   "title": "Product Design (UX) – Summer 2027 Corporate Internship",
   "company": "DICK'S Sporting Goods",
   "industry": "retail-consumer-brands",
-  "skills": ["user-research", "microsoft-office", "collaboration"],
+  "skills": [
+    "user-research",
+    "microsoft-office",
+    "collaboration"
+  ],
   "programs": [
     "UX"
   ],
@@ -19,7 +23,11 @@
   "source": "Watchlist · DICK'S Sporting Goods",
   "note": "Sporting goods retailer; for design or technology majors graduating Dec 2027–May 2028, portfolio required.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "postedAt": "2026-09-08",
   "firstSeen": "2026-10-29",
   "lastUpdated": "2026-11-30",
@@ -33,7 +41,10 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Bachelor's student in design, technology or a similar major, graduating between Dec 2027 and May 2028, with a digital portfolio showing user-centered research and design. Wants strong written and verbal communication across teams and Microsoft Office (Outlook, Excel, PowerPoint, Word)."},
+  "facts": {
+    "requirements": "Bachelor's student in design, technology or a similar major, graduating between Dec 2027 and May 2028, with a digital portfolio showing user-centered research and design. Wants strong written and verbal communication across teams and Microsoft Office (Outlook, Excel, PowerPoint, Word)."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-04"
 }

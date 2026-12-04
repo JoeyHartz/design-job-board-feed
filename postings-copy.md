@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**250 open jobs** · updated Dec 3, 2026 · [readable version](postings.md)
+**246 open jobs** · updated Dec 4, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (26) · [Industrial Design](#industrial-design) (150) · [Graphic Design](#graphic-design) (42) · [UI/UX & Digital Product](#uiux--digital-product) (50) · [ID + GD](#id--gd) (8)
+Jump to: [New this week](#new-this-week) (23) · [Industrial Design](#industrial-design) (149) · [Graphic Design](#graphic-design) (40) · [UI/UX & Digital Product](#uiux--digital-product) (49) · [ID + GD](#id--gd) (8)
 
 ## New this week
 
@@ -169,27 +169,6 @@ SharkNinja
 Summer 2027: HW UX/UI Design Intern (May through August)
 Needham, MA · on-site
 https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721309006
-````
-
-````text
-Crown Equipment
-Industrial Design Co-op – Summer 2027 (Kinston, NC)
-Kinston, NC
-https://us-careers.crown.com/job/Kinston-Industrial-Design-Co-op-Summer-2027-NC-28504/1453150700/
-````
-
-````text
-PriestmanGoode
-Internships 2027/28 – Industrial Design / CMF / Transportation Design (Year Placement)
-London, United Kingdom
-https://www.priestmangoode.com/work-with-us/internships-2027-28/
-````
-
-````text
-SharkNinja
-Spring 2027: Industrial Design Co-op (January through June) – New York, NY
-New York, NY · on-site 5 days a week
-https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -490,13 +469,6 @@ Hatch Duo
 Industrial Designer
 United States · remote/hybrid (primarily remote)
 https://hatchduo.com/careers#Career-ID
-````
-
-````text
-KREWE
-Eyewear Designer
-New Orleans, LA · on-site
-https://ats.rippling.com/krewe/jobs/0dde8a06-ac8e-4307-87c7-6c2fc44978bb
 ````
 
 ````text
@@ -1318,13 +1290,6 @@ https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Design-Co-o
 ````
 
 ````text
-Field Museum
-Junior Graphic Designer
-Chicago, IL (on-site)
-https://www.builtinchicago.org/job/junior-graphic-designer/12327494
-````
-
-````text
 JLL
 Graphic Designer I
 Columbus, OH
@@ -1500,13 +1465,6 @@ https://www.entertainmentcareers.net/bubba-s-la/spring-paid-intern-motion-design
 ````
 
 ````text
-Qualtrics
-Graphic Designer
-Provo, UT (hybrid, 3 office days a week)
-https://builtin.com/job/graphic-designer/11469404
-````
-
-````text
 Abercrombie & Fitch Co.
 Assistant Graphic Designer, Creative Marketing – A&F Co. (Remote)
 Remote (US)
@@ -1661,7 +1619,7 @@ https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93
 
 ````text
 Stanley Black & Decker
-UX/UI Designer
+Industrial UX/UI Designer
 Towson, MD (hybrid, 3 days a week on site)
 https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/UX-UI-Designer_REQ-1000053714-1
 ````
@@ -1783,13 +1741,6 @@ Sonos
 User Experience Intern
 Seattle, WA (in office at least 4 days a week)
 https://www.builtinseattle.com/job/user-experience-intern/11947251
-````
-
-````text
-LeadVenture
-UX/UI Designer (Conversion Optimization)
-Remote (US)
-https://builtin.com/job/ux-ui-designer-conversion-optimization/11471332
 ````
 
 ````text

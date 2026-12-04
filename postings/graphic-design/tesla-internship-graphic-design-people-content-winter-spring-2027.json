@@ -4,7 +4,15 @@
   "title": "Internship, Graphic Design (Winter/Spring 2027)",
   "company": "Tesla",
   "industry": "transportation",
-  "skills": ["figma", "adobe-creative-cloud", "typography", "branding-identity", "storytelling", "motion-design", "illustration"],
+  "skills": [
+    "figma",
+    "adobe-creative-cloud",
+    "typography",
+    "branding-identity",
+    "storytelling",
+    "motion-design",
+    "illustration"
+  ],
   "programs": [
     "GD"
   ],
@@ -19,10 +27,14 @@
   "source": "Watchlist · Tesla",
   "note": "Graphic design intern on Tesla's People Content creative team making HR and recruiting visuals; portfolio required.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-18",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-18",
+  "lastVerified": "2026-12-04",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

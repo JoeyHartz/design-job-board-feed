@@ -4,7 +4,16 @@
   "title": "Junior Graphic Designer",
   "company": "Field Museum",
   "industry": "media-entertainment-hospitality",
-  "skills": ["adobe-creative-cloud", "indesign", "illustrator", "photoshop", "print-production", "illustration", "technical-drawings", "collaboration"],
+  "skills": [
+    "adobe-creative-cloud",
+    "indesign",
+    "illustrator",
+    "photoshop",
+    "print-production",
+    "illustration",
+    "technical-drawings",
+    "collaboration"
+  ],
   "programs": [
     "GD"
   ],
@@ -13,18 +22,27 @@
   "location": "Chicago, IL (on-site)",
   "region": "Chicago area",
   "pay": "$23.50/hr",
-  "payDetail": {"low": 23.5, "high": 23.5, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 23.5,
+    "high": 23.5,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://www.builtinchicago.org/job/junior-graphic-designer/12327494",
   "source": "Watchlist · Field Museum",
   "note": "Part-time union role in the Exhibitions department designing exhibition graphics and signage.",
-  "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-19",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-11-19",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-04",
+  "closedReason": "no longer listed (re-checked 2026-12-04: Built In says job removed 2026-11-30)",
   "statusHistory": [
     {
       "date": "2026-11-19",
@@ -35,6 +53,11 @@
       "date": "2026-11-19",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-04: Built In says job removed 2026-11-30)"
     }
   ],
   "facts": {

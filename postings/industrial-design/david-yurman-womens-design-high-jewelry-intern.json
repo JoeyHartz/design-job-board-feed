@@ -13,7 +13,12 @@
   "location": "New York, NY (on-site, 5 days a week)",
   "region": "Elsewhere in US",
   "pay": "$25/hr",
-  "payDetail": {"low": 25, "high": 25, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 25,
+    "high": 25,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Women-s-Design-Intern--High-Jewelry_R-101128",
   "source": "Watchlist · Physical Design Internships",
@@ -33,5 +38,6 @@
   ],
   "facts": {},
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-04"
 }

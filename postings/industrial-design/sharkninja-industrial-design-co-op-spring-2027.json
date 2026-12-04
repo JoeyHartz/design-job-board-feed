@@ -4,7 +4,13 @@
   "title": "Spring 2027: Industrial Design Co-op (January through June)",
   "company": "SharkNinja",
   "industry": "consumer-products",
-  "skills": ["solidworks", "rhino", "keyshot", "rendering", "collaboration"],
+  "skills": [
+    "solidworks",
+    "rhino",
+    "keyshot",
+    "rendering",
+    "collaboration"
+  ],
   "programs": [
     "ID"
   ],
@@ -14,16 +20,25 @@
   "location": "Needham, MA (on-site, 5 days a week)",
   "region": "Elsewhere in US",
   "pay": "$26–35/hr",
-  "payDetail": {"low": 26, "high": 35, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 26,
+    "high": 35,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006",
   "source": "SharkNinja careers",
   "note": "Home appliances; supports ID and CMF leads. For current students or grads within the past year; portfolio required, no relocation help. Also posted for New York at $30–40/hr.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "either"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "either"
+  },
   "firstSeen": "2026-11-03",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-19",
+  "lastVerified": "2026-12-04",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -33,7 +48,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Current bachelor's or master's student in a related field, or a graduate of the past year, able to work full-time onsite in Needham. Needs SolidWorks or Rhino modeling, KeyShot rendering, a process-driven portfolio, some mechanical/part design familiarity, and a collaborative, detail-focused approach."},
+  "facts": {
+    "requirements": "Current bachelor's or master's student in a related field, or a graduate of the past year, able to work full-time onsite in Needham. Needs SolidWorks or Rhino modeling, KeyShot rendering, a process-driven portfolio, some mechanical/part design familiarity, and a collaborative, detail-focused approach."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

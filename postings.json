@@ -630,21 +630,6 @@
   "link": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93"
  },
  {
-  "id": "field-museum-junior-graphic-designer",
-  "program": "Graphic Design",
-  "title": "Junior Graphic Designer",
-  "company": "Field Museum",
-  "type": "Entry-level",
-  "term": "Part-time (19 hours/week)",
-  "location": "Chicago, IL (on-site)",
-  "region": "Chicago area",
-  "pay": "$23.50/hr",
-  "apply_by": "",
-  "found": "2026-11-19",
-  "note": "Part-time union role in the Exhibitions department designing exhibition graphics and signage.",
-  "link": "https://www.builtinchicago.org/job/junior-graphic-designer/12327494"
- },
- {
   "id": "jll-graphic-designer-i-columbus",
   "program": "Graphic Design",
   "title": "Graphic Designer I",
@@ -797,7 +782,7 @@
  {
   "id": "stanley-black-and-decker-ux-ui-designer-towson",
   "program": "UI/UX & Digital Product",
-  "title": "UX/UI Designer",
+  "title": "Industrial UX/UI Designer",
   "company": "Stanley Black & Decker",
   "type": "Entry-level",
   "term": "Full-time",
@@ -1288,21 +1273,6 @@
   "found": "2026-11-12",
   "note": "Open to recent grads with internship experience (or 1-3 years); apply by email with portfolio, cover letter and resume; US work authorization required.",
   "link": "https://hatchduo.com/careers#Career-ID"
- },
- {
-  "id": "krewe-eyewear-designer",
-  "program": "Industrial Design",
-  "title": "Eyewear Designer",
-  "company": "KREWE",
-  "type": "Entry-level",
-  "term": "Full-time",
-  "location": "New Orleans, LA · on-site",
-  "region": "Elsewhere in US",
-  "pay": "Paid (rate not listed)",
-  "apply_by": "",
-  "found": "2026-11-12",
-  "note": "On-site eyewear design role at a New Orleans eyewear brand; eyewear design experience from school or an internship counts, with about four NYC trips a year.",
-  "link": "https://ats.rippling.com/krewe/jobs/0dde8a06-ac8e-4307-87c7-6c2fc44978bb"
  },
  {
   "id": "madewell-assistant-designer-footwear",
@@ -2460,21 +2430,6 @@
   "link": "https://careercentral.pitt.edu/jobs/under-armour-footwear-designer-i-running-baltimore/"
  },
  {
-  "id": "leadventure-ux-ui-designer-conversion-optimization",
-  "program": "UI/UX & Digital Product",
-  "title": "UX/UI Designer (Conversion Optimization)",
-  "company": "LeadVenture",
-  "type": "Entry-level",
-  "term": "Full-time",
-  "location": "Remote (US)",
-  "region": "Remote",
-  "pay": "",
-  "apply_by": "",
-  "found": "2026-11-03",
-  "note": "UX/UI, prototypes and A/B testing. Figma and Adobe XD required.",
-  "link": "https://builtin.com/job/ux-ui-designer-conversion-optimization/11471332"
- },
- {
   "id": "milwaukee-tool-associate-industrial-designer-2027",
   "program": "Industrial Design",
   "title": "Associate Industrial Designer (2027)",
@@ -2533,21 +2488,6 @@
   "found": "2026-11-03",
   "note": "Powersports CMF and graphics: renders, decals, vinyl prototyping. For bachelor's students in ID, graphic design, CMF or transportation design; apply on Polaris's careers site.",
   "link": "https://www.careerbuilder.com/job-details/cmf-graphics-intern-advanced-digital-material-focus-medina-mn--19a324c4-9ab9-4ece-8427-8b65f51143b4"
- },
- {
-  "id": "qualtrics-graphic-designer",
-  "program": "Graphic Design",
-  "title": "Graphic Designer",
-  "company": "Qualtrics",
-  "type": "Entry-level",
-  "term": "Full-time",
-  "location": "Provo, UT (hybrid, 3 office days a week)",
-  "region": "Elsewhere in US",
-  "pay": "",
-  "apply_by": "",
-  "found": "2026-11-03",
-  "note": "Brand and visual assets at a software company. Curated portfolio, Adobe CC and Figma required.",
-  "link": "https://builtin.com/job/graphic-designer/11469404"
  },
  {
   "id": "sharkninja-industrial-design-co-op-spring-2027",
