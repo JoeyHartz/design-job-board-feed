@@ -20,6 +20,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write    # to start Publish site
 
 concurrency:
   group: build-feed
@@ -78,6 +79,16 @@ jobs:
           done
           echo "Push failed after 3 tries." >&2
           exit 1
+
+      # Started here, not by Publish site watching for this run to finish: when
+      # this run was itself started by the Approvals workflow, GitHub did not
+      # always pass that on, and the site stayed a step behind the feed.
+      - name: Publish the site
+        if: success()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.actions.createWorkflowDispatch({ ...context.repo, workflow_id: 'pages.yml', ref: 'main' });
 
       - name: Refresh the approval list
         if: always() && steps.tests.outcome == 'success'
