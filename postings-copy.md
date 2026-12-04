@@ -1,14 +1,252 @@
 # Copy-and-paste job list
 
-**246 open jobs** · updated Dec 4, 2026 · [readable version](postings.md)
+**280 open jobs** · updated Dec 4, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (23) · [Industrial Design](#industrial-design) (149) · [Graphic Design](#graphic-design) (40) · [UI/UX & Digital Product](#uiux--digital-product) (49) · [ID + GD](#id--gd) (8)
+Jump to: [New this week](#new-this-week) (57) · [Industrial Design](#industrial-design) (164) · [Graphic Design](#graphic-design) (45) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (9)
 
 ## New this week
 
 Added in the last 7 days, newest first.
+
+````text
+Crocs
+CMG & Trend Footwear Design Intern
+Westwood, MA (hybrid, about 4 days a week in office)
+https://careers-crocsinc.jobs.hr.cloud.sap/job/Westwood-CMG-&-Trend-Footwear-Design-Intern-MA-02090/1455779200/
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+GDC Exterior Design Intern (Summer 2027)
+El Segundo, CA
+https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-Exterior-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1455676400/
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+HDC Color, Material, and Finish Intern (Summer 2027)
+Irvine, CA
+https://careers-americas.hyundai.com/hatci/job/Irvine-HDC-Color%2C-Material%2C-and-Finish-Intern-%28Internship-Summer-2027%29-CA-92618/1455676300/
+````
+
+````text
+National Life Group
+Graphic Design Intern – Summer 2027
+Montpelier, VT or Addison, TX (on-site Mon–Thu, remote Fri)
+https://job-boards.greenhouse.io/nlginterns/jobs/4404977009
+````
+
+````text
+Nebo Agency
+User Experience (UX) Designer Internship
+Atlanta, GA (hybrid or remote)
+https://www.neboagency.com/careers/user-experience-ux-designer-internship/
+````
+
+````text
+Nominal
+Product Designer – New Grad (Summer 2027)
+New York, NY; Los Angeles, CA; or Austin, TX (in office)
+https://jobs.gem.com/nominal/am9icG9zdDry9kV7vE_-FGiPtGinvtOT
+````
+
+````text
+simplehuman
+Industrial Designer / Model Maker Intern
+Torrance, CA (on-site, full-time)
+https://simplehuman.bamboohr.com/careers/184
+````
+
+````text
+Bosch Sicherheitssysteme GmbH (Bosch Building Technologies)
+Praktikum im Bereich UI/UX - Design (UI/UX Design Internship)
+Munich, Germany
+https://jobs.smartrecruiters.com/BoschGroup/744000164822636
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+Hyundai Design Center - Interior Designer I
+Irvine, CA (on-site)
+https://careers-americas.hyundai.com/hatci/job/Irvine-Hyundai-Design-Center-Interior-Designer-I-CA-92618/1381053500/
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+HDCA Integrated Solutions Design Intern (Summer 2027)
+Irvine, CA
+https://careers-americas.hyundai.com/hatci/job/Irvine-HDCA-Integrated-Solutions-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1455175600/
+````
+
+````text
+Igloo Products (Dometic)
+Intern - Industrial Design (Industrial Design AI Intern)
+Katy, TX (4 days in office, 1 remote)
+https://edometic.rec.pro.ukg.net/DOM1500DOCO/JobBoard/259a411f-7310-4bb9-8028-2a0ef1ea43ac/OpportunityDetail?opportunityId=f3812a83-208b-42f3-b093-1364c83a5f04
+````
+
+````text
+Konrad Group
+Associate UI/UX Designer
+New York, NY (hybrid)
+https://www.konrad.com/careers/job/associate-ui-ux-designer_8219872003
+````
+
+````text
+LCS
+Graphic Design Intern
+Des Moines, IA
+https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS/job/40993
+````
+
+````text
+Lucid Motors
+Intern, Automotive Interior Design, Summer 2027
+Newark, CA (fully on-site)
+https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007
+````
+
+````text
+Marshall Group
+Junior Industrial Designer
+Stockholm, Sweden (hybrid)
+https://careers.marshall.com/jobs/8815577-junior-industrial-designer
+````
+
+````text
+MathWorks
+User Experience Intern - Undergrad Students
+Natick, MA
+https://www.mathworks.com/company/jobs/opportunities/24887-user-experience-intern-undergrad-students
+````
+
+````text
+Matic Robots
+Product Design Intern
+Menlo Park, CA (on-site)
+https://jobs.ashbyhq.com/MaticRobots/655f8bb2-26f0-4324-acd6-f9c0d0d24f6b
+````
+
+````text
+Crocs
+Footwear Design Intern
+Broomfield, CO (hybrid, 4 office days a week)
+https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Footwear-Design-Intern-CO-80021/1455049900/
+````
+
+````text
+Crocs
+Personalization Design Intern
+Broomfield, CO (hybrid, 4 office days a week)
+https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Personalization-Design-Intern-CO-80021/1455048800/
+````
+
+````text
+fuseproject
+Industrial Design Intern
+San Francisco, CA (in person)
+https://lemanoosh.com/jobs/industrial-design-intern-40/
+````
+
+````text
+Garmin
+CMF Designer Intern
+Olathe, KS (Kansas City area headquarters)
+https://careers.garmin.com/jobs/19918?lang=en-us
+````
+
+````text
+Hubbell
+2027 Summer Intern: Marketing - Design
+Farmington, CT
+https://careers.hubbell.com/job/Farmington-2027-Summer-Intern-Marketing-Design-CT-06032/1427560800/
+````
+
+````text
+Adobe
+2027 Intern – Experience Design
+San Francisco or San Jose, CA
+https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804
+````
+
+````text
+Bosch eBike Systems (Robert Bosch GmbH)
+Mandatory Internship UX/UI Design and Prototyping for Connected Products
+Reutlingen, Germany · on-site
+https://jobs.smartrecruiters.com/BoschGroup/744000164546883
+````
+
+````text
+CapTech
+Consulting Internship: UX/Product Design (Summer 2027)
+Richmond, VA · on-site
+https://jobs.smartrecruiters.com/CapTechConsulting/744000159182656
+````
+
+````text
+Centric Brands
+Assistant, Graphic Artist (Kids)
+New York, NY · hybrid
+https://careers-centricbrands.icims.com/jobs/23732/assistant%2c-graphic-artist/job
+````
+
+````text
+Coinbase
+Product Design Intern
+San Francisco, CA · hybrid (US remote zone also listed)
+https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339
+````
+
+````text
+Duolingo
+Product Designer, Thrive Intern
+Pittsburgh, PA
+https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002
+````
+
+````text
+EBizCharge
+Graphic Designer I
+Irvine, CA
+https://ats.rippling.com/ebizcharge/jobs/7413e1ae-6d98-4a26-b478-e1bc2f67ba82
+````
+
+````text
+FLUID Design
+Internship Experience Design (March 2027)
+Munich, Germany · on-site
+https://join.com/companies/fluid/16926959-internship-experience-design-march-2027-m-f-d
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+CAS Design Intern (Summer 2027)
+Irvine, CA
+https://careers-americas.hyundai.com/hatci/job/Irvine-CAS-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1454604100/
+````
+
+````text
+SLIMDESIGN
+Industrial Design Internship
+Amsterdam, Netherlands
+https://lemanoosh.com/jobs/industrial-design-internship-amsterdam-5/
+````
+
+````text
+Stellantis
+2027 Product Design Office (PDO) – Color and Material Internship
+Auburn Hills, MI · on-site
+https://careers.stellantis.com/job/23787235/2027-product-design-office-pdo-color-and-material-internship/
+````
+
+````text
+Stellantis
+2027 Product Design Office (PDO) – Digital and Animation Design Internship
+Auburn Hills, MI · on-site
+https://careers.stellantis.com/job/23787239/2027-product-design-office-pdo-digital-and-animation-design-internship-auburn-hills-mi/
+````
 
 ````text
 Above
@@ -176,6 +414,111 @@ https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721309006
 ## Industrial Design
 
 Newest first.
+
+````text
+Crocs
+CMG & Trend Footwear Design Intern
+Westwood, MA (hybrid, about 4 days a week in office)
+https://careers-crocsinc.jobs.hr.cloud.sap/job/Westwood-CMG-&-Trend-Footwear-Design-Intern-MA-02090/1455779200/
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+GDC Exterior Design Intern (Summer 2027)
+El Segundo, CA
+https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-Exterior-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1455676400/
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+HDC Color, Material, and Finish Intern (Summer 2027)
+Irvine, CA
+https://careers-americas.hyundai.com/hatci/job/Irvine-HDC-Color%2C-Material%2C-and-Finish-Intern-%28Internship-Summer-2027%29-CA-92618/1455676300/
+````
+
+````text
+simplehuman
+Industrial Designer / Model Maker Intern
+Torrance, CA (on-site, full-time)
+https://simplehuman.bamboohr.com/careers/184
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+Hyundai Design Center - Interior Designer I
+Irvine, CA (on-site)
+https://careers-americas.hyundai.com/hatci/job/Irvine-Hyundai-Design-Center-Interior-Designer-I-CA-92618/1381053500/
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+HDCA Integrated Solutions Design Intern (Summer 2027)
+Irvine, CA
+https://careers-americas.hyundai.com/hatci/job/Irvine-HDCA-Integrated-Solutions-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1455175600/
+````
+
+````text
+Igloo Products (Dometic)
+Intern - Industrial Design (Industrial Design AI Intern)
+Katy, TX (4 days in office, 1 remote)
+https://edometic.rec.pro.ukg.net/DOM1500DOCO/JobBoard/259a411f-7310-4bb9-8028-2a0ef1ea43ac/OpportunityDetail?opportunityId=f3812a83-208b-42f3-b093-1364c83a5f04
+````
+
+````text
+Lucid Motors
+Intern, Automotive Interior Design, Summer 2027
+Newark, CA (fully on-site)
+https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007
+````
+
+````text
+Marshall Group
+Junior Industrial Designer
+Stockholm, Sweden (hybrid)
+https://careers.marshall.com/jobs/8815577-junior-industrial-designer
+````
+
+````text
+Crocs
+Footwear Design Intern
+Broomfield, CO (hybrid, 4 office days a week)
+https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Footwear-Design-Intern-CO-80021/1455049900/
+````
+
+````text
+fuseproject
+Industrial Design Intern
+San Francisco, CA (in person)
+https://lemanoosh.com/jobs/industrial-design-intern-40/
+````
+
+````text
+Garmin
+CMF Designer Intern
+Olathe, KS (Kansas City area headquarters)
+https://careers.garmin.com/jobs/19918?lang=en-us
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+CAS Design Intern (Summer 2027)
+Irvine, CA
+https://careers-americas.hyundai.com/hatci/job/Irvine-CAS-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1454604100/
+````
+
+````text
+SLIMDESIGN
+Industrial Design Internship
+Amsterdam, Netherlands
+https://lemanoosh.com/jobs/industrial-design-internship-amsterdam-5/
+````
+
+````text
+Stellantis
+2027 Product Design Office (PDO) – Color and Material Internship
+Auburn Hills, MI · on-site
+https://careers.stellantis.com/job/23787235/2027-product-design-office-pdo-color-and-material-internship/
+````
 
 ````text
 ARTEFAKT Design
@@ -1227,6 +1570,41 @@ https://www.trig.com/careers/industrial-design-internship-design-development-tea
 Newest first.
 
 ````text
+National Life Group
+Graphic Design Intern – Summer 2027
+Montpelier, VT or Addison, TX (on-site Mon–Thu, remote Fri)
+https://job-boards.greenhouse.io/nlginterns/jobs/4404977009
+````
+
+````text
+LCS
+Graphic Design Intern
+Des Moines, IA
+https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS/job/40993
+````
+
+````text
+Centric Brands
+Assistant, Graphic Artist (Kids)
+New York, NY · hybrid
+https://careers-centricbrands.icims.com/jobs/23732/assistant%2c-graphic-artist/job
+````
+
+````text
+EBizCharge
+Graphic Designer I
+Irvine, CA
+https://ats.rippling.com/ebizcharge/jobs/7413e1ae-6d98-4a26-b478-e1bc2f67ba82
+````
+
+````text
+Stellantis
+2027 Product Design Office (PDO) – Digital and Animation Design Internship
+Auburn Hills, MI · on-site
+https://careers.stellantis.com/job/23787239/2027-product-design-office-pdo-digital-and-animation-design-internship-auburn-hills-mi/
+````
+
+````text
 Alpinestars
 Junior Production Designer
 Torrance, CA (on-site)
@@ -1511,6 +1889,97 @@ https://jobs.lever.co/moo/f4614e24-4e9b-4c76-9373-39bbe2c9b34a
 ## UI/UX & Digital Product
 
 Newest first.
+
+````text
+Nebo Agency
+User Experience (UX) Designer Internship
+Atlanta, GA (hybrid or remote)
+https://www.neboagency.com/careers/user-experience-ux-designer-internship/
+````
+
+````text
+Nominal
+Product Designer – New Grad (Summer 2027)
+New York, NY; Los Angeles, CA; or Austin, TX (in office)
+https://jobs.gem.com/nominal/am9icG9zdDry9kV7vE_-FGiPtGinvtOT
+````
+
+````text
+Bosch Sicherheitssysteme GmbH (Bosch Building Technologies)
+Praktikum im Bereich UI/UX - Design (UI/UX Design Internship)
+Munich, Germany
+https://jobs.smartrecruiters.com/BoschGroup/744000164822636
+````
+
+````text
+Konrad Group
+Associate UI/UX Designer
+New York, NY (hybrid)
+https://www.konrad.com/careers/job/associate-ui-ux-designer_8219872003
+````
+
+````text
+MathWorks
+User Experience Intern - Undergrad Students
+Natick, MA
+https://www.mathworks.com/company/jobs/opportunities/24887-user-experience-intern-undergrad-students
+````
+
+````text
+Matic Robots
+Product Design Intern
+Menlo Park, CA (on-site)
+https://jobs.ashbyhq.com/MaticRobots/655f8bb2-26f0-4324-acd6-f9c0d0d24f6b
+````
+
+````text
+Hubbell
+2027 Summer Intern: Marketing - Design
+Farmington, CT
+https://careers.hubbell.com/job/Farmington-2027-Summer-Intern-Marketing-Design-CT-06032/1427560800/
+````
+
+````text
+Adobe
+2027 Intern – Experience Design
+San Francisco or San Jose, CA
+https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804
+````
+
+````text
+Bosch eBike Systems (Robert Bosch GmbH)
+Mandatory Internship UX/UI Design and Prototyping for Connected Products
+Reutlingen, Germany · on-site
+https://jobs.smartrecruiters.com/BoschGroup/744000164546883
+````
+
+````text
+CapTech
+Consulting Internship: UX/Product Design (Summer 2027)
+Richmond, VA · on-site
+https://jobs.smartrecruiters.com/CapTechConsulting/744000159182656
+````
+
+````text
+Coinbase
+Product Design Intern
+San Francisco, CA · hybrid (US remote zone also listed)
+https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339
+````
+
+````text
+Duolingo
+Product Designer, Thrive Intern
+Pittsburgh, PA
+https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002
+````
+
+````text
+FLUID Design
+Internship Experience Design (March 2027)
+Munich, Germany · on-site
+https://join.com/companies/fluid/16926959-internship-experience-design-march-2027-m-f-d
+````
 
 ````text
 Above
@@ -1860,6 +2329,13 @@ https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Produc
 ## ID + GD
 
 Newest first.
+
+````text
+Crocs
+Personalization Design Intern
+Broomfield, CO (hybrid, 4 office days a week)
+https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Personalization-Design-Intern-CO-80021/1455048800/
+````
 
 ````text
 Wilson
