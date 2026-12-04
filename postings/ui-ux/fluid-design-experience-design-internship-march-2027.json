@@ -38,9 +38,9 @@
     "requirements": "Enrolled design student whose curriculum requires a 5–6 month internship; visual design and prototyping tools such as Figma and Adobe Creative Cloud; strong concept skills; good English; interest in Arduino, sensors and AR/VR a plus.",
     "apply": "Apply on JOIN with CV and portfolio."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-01",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-01",
   "closedAt": "",
   "closedReason": "",
@@ -49,6 +49,11 @@
       "date": "2026-12-01",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

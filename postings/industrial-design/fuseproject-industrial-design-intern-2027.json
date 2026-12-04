@@ -40,9 +40,9 @@
     "requirements": "Senior-level industrial design student or recent graduate; strong hand sketching, model making and functional mock-ups; working knowledge of 3D software such as Alias, SolidWorks or Rhino, plus Illustrator and Photoshop; multilingual skills a plus.",
     "apply": "Email a portfolio and/or résumé using the address on the leManoosh listing, with the subject line it gives."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-02",
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-02",
   "closedAt": "",
   "closedReason": "",
@@ -51,6 +51,11 @@
       "date": "2026-12-02",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

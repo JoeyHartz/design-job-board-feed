@@ -49,9 +49,9 @@
     "requirements": "Portfolio showing user flows, wireframes or visual design in tools like Figma or Cursor; at least one end-to-end design project; basic interest in crypto; responsible use of generative AI.",
     "apply": "Apply on Coinbase's careers site."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-01",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-01",
   "closedAt": "",
   "closedReason": "",
@@ -60,6 +60,11 @@
       "date": "2026-12-01",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

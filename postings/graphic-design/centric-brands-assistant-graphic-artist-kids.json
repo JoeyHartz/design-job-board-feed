@@ -48,9 +48,9 @@
     "requirements": "Bachelor's in graphic design, illustration, fine arts or similar; 1–2 years of apparel graphics or print design; Illustrator and Photoshop; drawing skills; knowledge of printing processes and color separation; Pointcarré and PLM a plus.",
     "apply": "Apply on Centric Brands' iCIMS site."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-01",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-01",
   "closedAt": "",
   "closedReason": "",
@@ -59,6 +59,11 @@
       "date": "2026-12-01",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

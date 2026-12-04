@@ -40,9 +40,9 @@
     "requirements": "Full-time bachelor's or master's student in interaction, product or new media design, HCI or similar, graduating Dec 2027–Jun 2028; some UX/UI experience; portfolio showing visual and interaction design and prototyping; understanding of design systems and user-centered methods.",
     "apply": "Apply on Adobe's Workday site."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-01",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-01",
   "closedAt": "",
   "closedReason": "",
@@ -51,6 +51,11 @@
       "date": "2026-12-01",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

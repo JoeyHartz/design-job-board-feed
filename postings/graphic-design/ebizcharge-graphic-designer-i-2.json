@@ -42,9 +42,9 @@
     "requirements": "Bachelor's in graphic design, visual communication, fine arts, marketing or similar; 0–3 years; Figma and Adobe Creative Suite (Photoshop, Illustrator, InDesign, XD); color, layout and typography; print and digital specs; basic HTML/CSS/JavaScript, video editing or motion graphics a plus; portfolio required.",
     "apply": "Apply on Rippling."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-01",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-01",
   "closedAt": "",
   "closedReason": "",
@@ -53,6 +53,11 @@
       "date": "2026-12-01",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

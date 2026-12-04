@@ -55,7 +55,7 @@
     "apply": "Apply on National Life's Greenhouse intern board."
   },
   "deadline": "",
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-04",
   "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-04",
@@ -66,6 +66,11 @@
       "date": "2026-12-04",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

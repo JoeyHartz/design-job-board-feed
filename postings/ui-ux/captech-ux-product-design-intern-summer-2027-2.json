@@ -46,9 +46,9 @@
     "requirements": "Undergraduate juniors graduating Winter 2027–Spring 2028; portfolio required; Figma and Adobe CC experience strongly desired, accessibility knowledge a plus; exposure to design systems and UX research; AI prototyping tools a plus; US work authorization without sponsorship.",
     "apply": "Apply on CapTech's SmartRecruiters page."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-01",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-01",
   "closedAt": "",
   "closedReason": "",
@@ -57,6 +57,11 @@
       "date": "2026-12-01",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

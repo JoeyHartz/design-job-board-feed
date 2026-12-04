@@ -44,9 +44,9 @@
     "requirements": "Pursuing a degree in industrial design, product design or a related field with about a 3.0 GPA or better; Adobe Creative Suite, CorelDRAW and KeyShot; knowledge of materials and processes such as plastics, silicone, metals and coatings; strong presentation and communication skills; a portfolio of school projects is preferred.",
     "apply": "Apply online through the Garmin careers page."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-02",
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-02",
   "closedAt": "",
   "closedReason": "",
@@ -55,6 +55,11 @@
       "date": "2026-12-02",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

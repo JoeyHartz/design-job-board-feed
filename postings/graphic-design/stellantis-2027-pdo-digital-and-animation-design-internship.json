@@ -40,9 +40,9 @@
     "requirements": "Bachelor's student in transportation, visual communication, graphic, UX or animation design past freshman year; basic visualization, animation or 3D skills with VRED, Maya, Unreal Engine, Photoshop, After Effects or Premiere; Microsoft Office; PDF portfolio; US work authorization without sponsorship.",
     "apply": "Apply through Stellantis careers (ADP)."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-01",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-01",
   "closedAt": "",
   "closedReason": "",
@@ -51,6 +51,11 @@
       "date": "2026-12-01",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

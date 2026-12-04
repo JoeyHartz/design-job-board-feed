@@ -52,9 +52,9 @@
     "requirements": "Full-time bachelor's or master's student in a related field with at least a 3.0 GPA; Microsoft Office and Adobe Creative tools preferred; able to manage several projects independently.",
     "apply": "Apply online through the Hubbell careers page."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-02",
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-02",
   "closedAt": "",
   "closedReason": "",
@@ -63,6 +63,11 @@
       "date": "2026-12-02",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

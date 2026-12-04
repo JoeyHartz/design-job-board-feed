@@ -42,9 +42,9 @@
     "requirements": "Current student in industrial, graphic, product or a related design field, ideally graduating between May 2027 and May 2028; basic Adobe Creative Cloud skills (Photoshop, Illustrator); a portfolio (student work is fine); must permanently live and work in the US and be willing to relocate to Broomfield, CO or Westwood, MA for a possible full-time role.",
     "apply": "Apply online through the Crocs careers page; the posting stays up for about 45 days or until filled."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-02",
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-02",
   "closedAt": "",
   "closedReason": "",
@@ -53,6 +53,11 @@
       "date": "2026-12-02",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

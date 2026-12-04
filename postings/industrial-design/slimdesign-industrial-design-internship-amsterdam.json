@@ -41,9 +41,9 @@
     "requirements": "Third-year or later industrial design student; fluent English; hand and digital sketching and strong renders; understanding of mechanics and production methods; 3D CAD (SolidWorks preferred), KeyShot and Adobe Suite.",
     "apply": "Email a portfolio using the Apply button on leManoosh."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-01",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-01",
   "closedAt": "",
   "closedReason": "",
@@ -52,6 +52,11 @@
       "date": "2026-12-01",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

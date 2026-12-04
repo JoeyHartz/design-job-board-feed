@@ -41,9 +41,9 @@
     "requirements": "Bachelor's or master's student in automotive, transportation or industrial design with a 3.0+ GPA; coursework or projects in CAD, 3D and surface modeling preferred; grasp of technical drawings and manufacturing limits; US work authorization, no sponsorship.",
     "apply": "Apply on Hyundai's careers site."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-01",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-04",
   "lastVerified": "2026-12-01",
   "closedAt": "",
   "closedReason": "",
@@ -52,6 +52,11 @@
       "date": "2026-12-01",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-04",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",
