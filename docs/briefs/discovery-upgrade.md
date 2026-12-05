@@ -99,6 +99,8 @@ Port career-ops `providers/builtin.mjs` as method `builtin`, scoped to `builtinc
 - Candidates go through `matches()` like every other source. The routine still finds the employer's own posting and uses the Built In single-job page only when the employer page can't be read (criteria (a)).
 - `source` is "Watchlist · Built In Chicago".
 
+**Outcome (Dec 5, 2026): not built.** Built In's [Community Terms of Use](https://builtin.com/legal/community-terms-of-use) (May 23, 2025), which cover every Built In site including builtinchicago.org, forbid accessing or copying the site "through the use of bots, spiders, scrapers, web crawlers, indexing agents, or other automated devices or mechanisms" (section 3(f)). robots.txt also blocks the filtered listings (`/jobs*?f*`) and pages past 3 on builtinchicago.org, and `/jobs*chicago` on builtin.com. There is no `builtin` method; the routine keeps using web search for Built In. Instead, `discover_ats.py` now finds the employers' own job systems: it reads an entry's own careers page for links to a job system, never reads Built In, never takes a Built In link for the employer's site, and lists entries whose only link is on Built In for follow-up.
+
 ### WP7. Smaller improvements
 
 - **Old-posting flag.** Add `"old": true` to candidates whose employer posting date is more than `thresholds.oldPostingDays` (default 90) ago. The routine opens these last. A flag only; see the guardrails.

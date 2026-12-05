@@ -283,6 +283,76 @@ class Identity(Repo):
         self.assertEqual(sorted(self.by_id(report)), ["a"])
 
 
+class EmployerCareersPage(Repo):
+    """Step 6: Built In's terms forbid automated reading, so boards are found through the
+    employer's own careers page instead, and a Built In link is never read or trusted."""
+
+    WD = "https://acme.wd5.myworkdayjobs.com/Acme_Careers"
+
+    def test_careers_page_link_to_a_board_is_proof(self):
+        self.entry("acme", "Acme", careers="https://www.acme.example/careers", method="page")
+        page = ('<a href="https://acme.wd5.myworkdayjobs.com/en-US/Acme_Careers?jobFamilyGroup=1">Jobs</a>'
+                '<a href="https://acme.wd5.myworkdayjobs.com/Acme_Careers/introduceYourself">Sign up</a>')
+        boards = Boards(jobs={self.WD: [("Industrial Design Intern", "https://acme.wd5.myworkdayjobs.com/x/1")]},
+                        pages={"https://www.acme.example/careers": page})
+        kind, p = self.by_id(self.discover(boards))["acme"]
+        self.assertEqual((kind, p["method"], p["sourceUrl"], p["verdict"], p["via"]),
+                         ("proposal", "workday", self.WD, "verified", "careers page"))
+        self.assertIn("link: the employer's careers page https://www.acme.example/careers links to it", p["evidence"])
+
+    def test_careers_page_is_read_only_when_nothing_else_is_usable(self):
+        self.entry("acme", "Acme", careers="https://www.acme.example/careers")
+        self.posting("acme-1", "Acme", "https://job-boards.greenhouse.io/acme/jobs/1")
+        boards = Boards(jobs={GH.format("acme"): [("Designer", "https://job-boards.greenhouse.io/acme/jobs/1")]})
+        pages = []
+        orig = boards.get_page
+        boards.get_page = lambda url: (pages.append(url), orig(url))[1]
+        self.discover(boards)
+        self.assertEqual(pages, [])
+
+    def test_careers_page_that_cant_be_read_falls_through_to_the_probe(self):
+        self.entry("acme", "Acme Studio", careers="https://www.acme.example/careers")
+        boards = Boards(jobs={GH.format("acme-studio"): [("Designer", "https://job-boards.greenhouse.io/x/jobs/1")]},
+                        names={"https://boards-api.greenhouse.io/v1/boards/acme-studio": "Acme Studio"})
+        kind, p = self.by_id(self.discover(boards))["acme"]
+        self.assertEqual((kind, p["via"]), ("proposal", "probe"))
+
+    def test_built_in_is_never_read_or_taken_for_the_employer(self):
+        for url in ("https://www.builtinchicago.org/company/acme/jobs", "https://builtin.com/job/designer/1",
+                    "https://www.builtinseattle.com/job/x/2", "https://builtinlondon.uk/job/x/3"):
+            with self.subTest(url=url):
+                self.assertTrue(da.is_job_board(url))
+                self.assertEqual(da.domain_of(url), "")
+        self.entry("acme", "Acme", careers="https://www.builtinchicago.org/company/acme/jobs", method="page")
+        self.posting("acme-1", "Acme", "https://www.builtinseattle.com/job/designer/9")
+        boards = Boards()
+        read = []
+        boards.get_page = lambda url: (read.append(url), Boards.get_page(boards, url))[1]
+        kind, f = self.by_id(self.discover(boards))["acme"]
+        self.assertEqual(kind, "followUp")
+        self.assertFalse([u for u in read if "builtin" in u], read)
+        self.assertIn("Built In", f["reason"])
+        self.assertIn("employer's own careers link", f["reason"])
+
+    def test_page_entry_reads_its_own_source_url_when_it_is_the_employer_site(self):
+        self.entry("acme", "Acme", careers="https://www.builtinchicago.org/company/acme/jobs", method="page")
+        path = self.root / "watchlist" / "graphic-design" / "acme.json"
+        d = json.loads(path.read_text(encoding="utf-8"))
+        d["sourceUrl"] = "https://acme.example/jobs"
+        write_json(path, d)
+        boards = Boards(jobs={GH.format("acme"): [("Designer", "https://job-boards.greenhouse.io/acme/jobs/1")]},
+                        pages={"https://acme.example/jobs": '<iframe src="https://boards.greenhouse.io/embed/job_board?for=acme">'})
+        kind, p = self.by_id(self.discover(boards, probe=False))["acme"]
+        self.assertEqual((kind, p["method"], p["via"]), ("proposal", "greenhouse", "careers page"))
+
+    def test_icims_hosts_with_a_region_prefix(self):
+        self.assertEqual(da.link_board("https://careersus-shure.icims.com/jobs/search?ss=1"),
+                         ("icims", "https://careersus-shure.icims.com/jobs/search?ss=1"))
+        self.assertEqual(da.link_board("https://uscareers-acme.icims.com/jobs/12/x/job"),
+                         ("icims", "https://uscareers-acme.icims.com/jobs/search?ss=1"))
+        self.assertIsNone(da.link_board("https://www.icims.com/products"))
+
+
 class Output(Repo):
     def test_report_has_titles_only_and_changes_nothing_else(self):
         self.entry("acme", "Acme", careers="https://job-boards.greenhouse.io/acme")

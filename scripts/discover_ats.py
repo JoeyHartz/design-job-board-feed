@@ -23,8 +23,17 @@ Where candidate boards come from, for each entry:
   2. The pinned career-ops registry in data/registry/ (scripts/refresh_registry.py):
      rows whose employer name matches the entry's (same name_key() as the employer
      report), and rows whose website is one of the entry's own domains.
-  3. Only when 1 and 2 give nothing usable: a live probe of Greenhouse, Lever, Ashby
+  3. Only when 1 and 2 give nothing usable: the employer's own careers page (the
+     entry's careersUrl, and a page entry's sourceUrl, when it is on the employer's own
+     site). One read each, through fetch_jobs.get_page() (robots.txt, pacing, User-Agent).
+     A job-system board it links to counts as a link (L below).
+  4. Only when 1 to 3 give nothing usable: a live probe of Greenhouse, Lever, Ashby
      and SmartRecruiters with slugs built from the name.
+
+Built In (builtin.com, builtinchicago.org and its other city sites) is never read: its
+terms of use forbid bots and scrapers. A Built In link never counts as the employer's
+domain. An entry whose only link is on Built In is listed for follow-up, asking for the
+employer's own careers link.
 
 Every candidate board is read through fetch_jobs.run(), the one dispatcher (G2). Then
 it is checked against the entry, because names collide (the registry has "AFL" on
@@ -68,7 +77,7 @@ import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_jobs  # noqa: E402
@@ -92,6 +101,11 @@ ATS_SUFFIXES = ("greenhouse.io", "lever.co", "ashbyhq.com", "smartrecruiters.com
                 "sapsf.com", "sapsf.eu", "hr.cloud.sap", "paylocity.com", "ultipro.com", "ukg.com", "adp.com",
                 "taleo.net", "dayforcehcm.com", "brassring.com", "paycomonline.net", "hirebridge.com",
                 "linkedin.com", "indeed.com", "glassdoor.com")
+# Job boards that list many employers' jobs: a link there never says which employer's domain,
+# and is never read. Built In's terms of use forbid automated reading (checked Dec 5, 2026).
+JOB_BOARD_DOMAINS = ("builtin.com", "builtinchicago.org", "builtinnyc.com", "builtinsf.com", "builtinseattle.com",
+                     "builtinboston.com", "builtinaustin.com", "builtincolorado.com", "builtinla.com",
+                     "builtinlondon.uk")
 RESERVED_LABELS = {"www", "app", "api", "jobs", "careers", "help", "support", "static", "cdn", "feeds", "blog"}
 # Board systems on the employer's own domain: the board's host is the employer's domain.
 OWN_DOMAIN = ("successfactors", "phenom")
@@ -103,7 +117,8 @@ NAME_EXTRAS = {"technologies", "technology", "tech", "labs", "holdings", "intern
                "se", "careers", "jobs", "us", "america"}
 TITLE_DECOR = re.compile(r"\b(?:current |job |open )?(?:jobs?|careers?|openings?|positions?|opportunities)\b"
                          r"|\b(?:career (?:page|site)|work with us|join (?:us|our team)|home|search|at|with)\b", re.I)
-VIA_RANK = {"link": 0, "registry": 1, "probe": 2}
+VIA_RANK = {"link": 0, "careers page": 0, "registry": 1, "probe": 2}
+HREF = re.compile(r"""(?:href|src|data-href|data-url)\s*=\s*["']([^"'<>\s]+)["']""", re.I)
 
 
 # --------------------------------------------------------------------------------------
@@ -160,7 +175,7 @@ def link_board(url):
     m = re.fullmatch(r"([a-z0-9-]+)\.jobs\.personio\.(de|com)", host)
     if m and _label(m.group(1)):
         return "personio", f"https://{host}"
-    m = re.fullmatch(r"careers-([a-z0-9-]+)\.icims\.com", host)
+    m = re.fullmatch(r"(?:[a-z]{2,3})?careers(?:[a-z]{2,3})?-([a-z0-9-]+)\.icims\.com", host)
     if m:
         return "icims", f"https://{host}/jobs/search?ss=1"
     m = re.fullmatch(r"[a-z0-9-]+\.fa\.(?:[a-z0-9-]+\.)?(?:ocs\.)?oraclecloud\d{0,2}\.com", host)
@@ -220,8 +235,17 @@ def is_ats_host(host):
     return any(host == s or host.endswith("." + s) for s in ATS_SUFFIXES)
 
 
+def is_job_board(url):
+    """True for a link on a job board in JOB_BOARD_DOMAINS (Built In): never read, never the employer."""
+    try:
+        host = (urlsplit((url or "").strip()).hostname or "").lower()
+    except ValueError:
+        return False
+    return registrable(host) in JOB_BOARD_DOMAINS
+
+
 def domain_of(url, shared=()):
-    """The employer domain a link is on, or "" for a job system, a shared job board or no link."""
+    """The employer domain a link is on, or "" for a job system, a job board or no link."""
     try:
         host = (urlsplit((url or "").strip()).hostname or "").lower().removeprefix("www.")
     except ValueError:
@@ -229,7 +253,31 @@ def domain_of(url, shared=()):
     if not host or is_ats_host(host):
         return ""
     dom = registrable(host)
-    return "" if not dom or dom in shared else dom
+    return "" if not dom or dom in shared or dom in JOB_BOARD_DOMAINS else dom
+
+
+def careers_pages(entry, shared=()):
+    """The entry's own careers pages on the employer's site: its careersUrl, and a page
+    entry's sourceUrl. Never a job system, a job board or a Built In page."""
+    urls = [entry.get("careersUrl", "")]
+    if entry.get("method") == "page":
+        urls.append(entry.get("sourceUrl", ""))
+    out = []
+    for u in (x.strip() for x in urls if x):
+        if u.startswith("https://") and domain_of(u, shared) and not link_board(u) and u not in out:
+            out.append(u)
+    return out
+
+
+def page_boards(text, base):
+    """[(method, sourceUrl)] for every job-system board a page links to, in page order."""
+    out, seen = [], set()
+    for raw in HREF.findall(text or ""):
+        found = link_board(urljoin(base, html.unescape(raw)))
+        if found and board_key(*found) not in seen:
+            seen.add(board_key(*found))
+            out.append(found)
+    return out
 
 
 # --------------------------------------------------------------------------------------
@@ -530,6 +578,24 @@ def resolve(path, entry, env, probe=True):
                                  registryWebsite=r.get("website", ""))
     checked = [check_candidate(c, ctx) for c in cands.values() if (entry["id"], c["board"]) not in env["rejected"]]
     rejected = [c for c in cands.values() if (entry["id"], c["board"]) in env["rejected"]]
+    pages = careers_pages(entry, env["shared"])
+    if not any(c["verdict"] in ("verified", "name-only") for c in checked):
+        for page in pages:
+            try:
+                text, _ = fetch_jobs.get_page(page)
+            except fetch_jobs.FETCH_ERRORS:
+                continue                       # a careers page that can't be read is not a board
+            for found in page_boards(text, page):
+                k = board_key(*found)
+                if (entry["id"], k) in env["rejected"]:
+                    if k not in cands:
+                        cands[k] = candidate(*found, "careers page")
+                        rejected.append(cands[k])
+                    continue
+                boards.setdefault(k, f"the employer's careers page {page} links to it")
+                c = check_candidate(candidate(*found, "careers page"), ctx)
+                cands[k] = c
+                checked = [x for x in checked if x["board"] != k] + [c]
     probed = 0
     if probe and not any(c["verdict"] in ("verified", "name-only") for c in checked):
         for slug in slugs(entry.get("company", "")):
@@ -581,6 +647,9 @@ def resolve(path, entry, env, probe=True):
         reason = "the only board found was rejected earlier"
     elif unreadable:
         reason = "the registry lists a board on a job system this repo doesn't read"
+    elif not pages and any(is_job_board(u) for u in (entry.get("careersUrl"), entry.get("sourceUrl"))):
+        reason = ("the entry's only link is a Built In page, which no script may read (Built In's terms of use): "
+                  "add the employer's own careers link so its job system can be found")
     else:
         reason = "no job system found: keep it as a web search or careers-page entry"
     follow = dict(base, reason=reason, candidates=[summary(c) for c in clean], probed=probed)
