@@ -6,8 +6,8 @@
     "ID"
   ],
   "status": "active",
-  "method": "page",
-  "sourceUrl": "https://careers.underarmour.com/go/Corporate/8749200/",
+  "method": "successfactors",
+  "sourceUrl": "https://careers.underarmour.com",
   "careersUrl": "https://careers.underarmour.com/go/Corporate/8749200/",
   "segment": "Footwear and apparel",
   "lastChecked": "2026-12-05",
@@ -22,6 +22,12 @@
       "date": "2026-11-06",
       "status": "active",
       "reason": "method changed from search to page: reads its careers page directly"
+    },
+    {
+      "date": "2026-12-05",
+      "at": "2026-12-05T16:40-06:00",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from page to successfactors (https://careers.underarmour.com); verified by link, domain (found via registry)"
     }
   ]
 }

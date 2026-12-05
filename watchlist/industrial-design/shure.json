@@ -6,8 +6,8 @@
     "ID"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "icims",
+  "sourceUrl": "https://careersus-shure.icims.com/jobs/search?ss=1",
   "careersUrl": "https://careersus-shure.icims.com/jobs/search?ss=1",
   "segment": "In-house ID",
   "lastChecked": "2026-11-25",
@@ -17,6 +17,12 @@
       "date": "2026-11-05",
       "status": "active",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-05",
+      "at": "2026-12-05T16:40-06:00",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to icims (https://careersus-shure.icims.com/jobs/search?ss=1); verified by link, name (found via link)"
     }
   ]
 }

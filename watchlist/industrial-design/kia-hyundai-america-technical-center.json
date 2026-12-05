@@ -6,8 +6,8 @@
     "ID"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "successfactors",
+  "sourceUrl": "https://careers.hmgics.com",
   "careersUrl": "https://careers-americas.hyundai.com/",
   "segment": "Transportation",
   "lastChecked": "2026-12-03",
@@ -17,6 +17,12 @@
       "date": "2026-11-30",
       "status": "active",
       "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; checked by web search"
+    },
+    {
+      "date": "2026-12-05",
+      "at": "2026-12-05T16:40-06:00",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to successfactors (https://careers.hmgics.com); verified by domain (found via registry)"
     }
   ]
 }

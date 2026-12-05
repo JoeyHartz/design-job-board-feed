@@ -6,8 +6,8 @@
     "ID"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "successfactors",
+  "sourceUrl": "https://jobs.harley-davidson.com",
   "careersUrl": "https://www.harley-davidson.com/us/en/about-us/careers.html",
   "segment": "Motorcycles",
   "lastChecked": "2026-11-29",
@@ -17,6 +17,12 @@
       "date": "2026-11-10",
       "status": "active",
       "reason": "added at Joey's request"
+    },
+    {
+      "date": "2026-12-05",
+      "at": "2026-12-05T16:40-06:00",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to successfactors (https://jobs.harley-davidson.com); verified by domain, name (found via registry)"
     }
   ]
 }

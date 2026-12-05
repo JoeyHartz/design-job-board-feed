@@ -6,8 +6,8 @@
     "ID"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "oraclecloud",
+  "sourceUrl": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "careersUrl": "https://www.corsair.com/us/en/careers",
   "segment": "Consumer electronics",
   "lastChecked": "2026-11-20",
@@ -17,6 +17,12 @@
       "date": "2026-11-05",
       "status": "active",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-05",
+      "at": "2026-12-05T16:40-06:00",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to oraclecloud (https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1); verified by link (found via careers page)"
     }
   ]
 }

@@ -6,8 +6,8 @@
     "UX"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "jobvite",
+  "sourceUrl": "https://jobs.jobvite.com/genpactexperience",
   "careersUrl": "https://www.genpact.com/careers/experience",
   "segment": "Digital agency, Chicago",
   "lastChecked": "2026-11-17",
@@ -17,6 +17,12 @@
       "date": "2026-11-10",
       "status": "active",
       "reason": "added at Joey's request"
+    },
+    {
+      "date": "2026-12-05",
+      "at": "2026-12-05T16:40-06:00",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to jobvite (https://jobs.jobvite.com/genpactexperience); verified by link (found via careers page)"
     }
   ]
 }
