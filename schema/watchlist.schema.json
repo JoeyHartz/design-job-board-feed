@@ -29,6 +29,7 @@
         "required": ["date", "status", "reason"],
         "properties": {
           "date": {"type": "string"},
+          "at": {"type": "string", "description": "When it was written (ISO 8601 with offset), for approvals from Dec 5, 2026."},
           "status": {"type": "string"},
           "reason": {"type": "string"}
         }

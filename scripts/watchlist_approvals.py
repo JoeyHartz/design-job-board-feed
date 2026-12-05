@@ -46,8 +46,9 @@ Safety:
   - Only active entries still checked by search or page are changed. A new employer is
     added only while no entry has its id or its board.
   - The next batch opens only after the routine has run once on the last one: after an
-    approval, the issue shows no boxes until a collection log dated later than that
-    approval exists in logs/.
+    approval, the issue shows no boxes until a collection log timed later than that
+    approval exists in logs/. Approvals carry their time ("at"); one recorded with a
+    date only counts as the end of that day, so it waits for a run on a later day.
 """
 
 from __future__ import annotations
@@ -77,7 +78,7 @@ ID = r"[A-Za-z0-9_\-.~:@+]+"
 ITEM_RE = re.compile(rf"^\s*[-*]\s+\[([ xX])\]\s+(Approve|Reject|Decide later)\s+`({ID})`\s+→\s+`([^`\s]+)`", re.M)
 ALL_RE = re.compile(r"^\s*[-*]\s+\[[xX]\]\s+\*\*Approve all verified\*\*", re.M)
 APPLY_RE = re.compile(r"^\s*[-*]\s+\[[xX]\]\s+\*\*Apply my choices\*\*", re.M)
-LOG_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})_.*_collection\.md$")
+LOG_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})_(?:(\d{2})(\d{2})-CT)?.*_collection\.md$")
 
 
 def read_list(path: Path):
@@ -108,24 +109,42 @@ def watchlist(root: Path):
     return out
 
 
-def last_approval(entries):
-    """The latest date a feed proposal was approved, from the entries' statusHistory."""
-    dates = [parse_date(h.get("date")) for _, d in entries.values() for h in d.get("statusHistory") or []
+def approval_time(h, tz):
+    """When a statusHistory line was written: its "at" time, or the end of its date when it
+    has none (approvals before Dec 5, 2026 carry a date only), or None."""
+    try:
+        at = dt.datetime.fromisoformat(h.get("at") or "")
+        return at if at.tzinfo else at.replace(tzinfo=tz)
+    except (TypeError, ValueError):
+        day = parse_date(h.get("date"))
+        return dt.datetime.combine(day, dt.time(23, 59, 59), tz) if day else None
+
+
+def last_approval(entries, tz):
+    """The latest time a proposal was approved, from the entries' statusHistory."""
+    times = [approval_time(h, tz) for _, d in entries.values() for h in d.get("statusHistory") or []
              if isinstance(h, dict) and str(h.get("reason", "")).startswith((APPROVED_PREFIX, NEW_PREFIX))]
-    dates = [x for x in dates if x]
-    return max(dates) if dates else None
+    times = [x for x in times if x]
+    return max(times) if times else None
 
 
-def routine_ran_after(root: Path, day):
-    """True when a collection log dated after `day` exists."""
+def log_time(name, tz):
+    """The time in a collection log's name (2026-12-05_1629-CT_collection.md, Chicago time),
+    or the start of its day when the name has no time; None for any other file."""
+    m = LOG_RE.match(name)
+    day = parse_date(m.group(1)) if m else None
+    if not day:
+        return None
+    hh, mm = (int(m.group(2)), int(m.group(3))) if m.group(2) else (0, 0)
+    return dt.datetime.combine(day, dt.time(hh, mm), tz)
+
+
+def routine_ran_after(root: Path, when, tz):
+    """True when a collection log timed after `when` exists."""
     logs = root / "logs"
     if not logs.is_dir():
         return False
-    for p in logs.rglob("*_collection.md"):
-        m = LOG_RE.match(p.name)
-        if m and parse_date(m.group(1)) and parse_date(m.group(1)) > day:
-            return True
-    return False
+    return any((t := log_time(p.name, tz)) and t > when for p in logs.rglob("*_collection.md"))
 
 
 def entry_boards(entries):
@@ -171,8 +190,9 @@ def state(root: Path):
         rank = (3, later[0], i) if later and later[1] == p["board"] else (2, "", i)
         queue.append((rank, p))
     queue = [p for _, p in sorted(queue, key=lambda x: x[0])]
-    last = last_approval(entries)
-    if last and not routine_ran_after(root, last):
+    tz = Board(root).tz
+    last = last_approval(entries, tz)
+    if last and not routine_ran_after(root, last, tz):
         return [], len(queue), last
     return queue[:BATCH], len(queue), None
 
@@ -181,7 +201,9 @@ def render(root: Path, repo_url: str = ""):
     batch, total, waiting = state(root)
     lines = [MARKER, ""]
     if waiting:
-        lines += [f"**Waiting for the routine.** A batch was approved on {waiting}. The next batch opens after the "
+        when = (f"{waiting:%Y-%m-%d}" if (waiting.hour, waiting.minute) == (23, 59)
+                else f"{waiting:%Y-%m-%d} at {waiting:%H:%M} CT")
+        lines += [f"**Waiting for the routine.** A batch was approved on {when}. The next batch opens after the "
                   "daily routine has run once on it, so its new job lists are reviewed before more are added. "
                   f"{total} proposal{'s' if total != 1 else ''} waiting.", ""]
         return "\n".join(lines), 0
@@ -264,14 +286,14 @@ def render_new(p):
     return out
 
 
-def new_entry(p, approver, stamp):
+def new_entry(p, approver, stamp, timed=None):
     """The watchlist entry an approved new-employer proposal becomes."""
     progs = [x for x in ("ID", "GD", "UX") if x in (p.get("programs") or [])] or ["ID", "GD", "UX"]
     where = f"{p['method']} ({p['sourceUrl']})" if p.get("sourceUrl") else p.get("method", "search")
     return {"schemaVersion": 1, "id": p["id"], "company": p.get("company") or p["id"], "programs": progs,
             "status": "active", "method": p.get("method") or "search", "sourceUrl": p.get("sourceUrl", ""),
             "careersUrl": p.get("careersUrl", ""), "segment": p.get("segment", ""), "lastChecked": "", "found": 0,
-            "statusHistory": [{"date": stamp, "status": "active",
+            "statusHistory": [{"date": stamp, **(timed or {}), "status": "active",
                                "reason": f"{NEW_PREFIX} by {approver} in the watchlist review: found by "
                                          f"{p.get('via', 'discovery')}, checked by {where}; {evidence_note(p)}"}]}
 
@@ -294,7 +316,7 @@ def evidence_note(p):
     return f"{p.get('verdict')} by {', '.join(checks) or 'nothing'} (found via {p.get('via')})"
 
 
-def apply(root: Path, body: str, today: dt.date, approver: str = "a person"):
+def apply(root: Path, body: str, today: dt.date, approver: str = "a person", at=None):
     done = {"approved": [], "added": [], "rejected": [], "deferred": [], "conflicts": [], "notInBatch": [],
             "skipped": []}
     ticks, _, approve_all, go = parse(body)
@@ -321,6 +343,7 @@ def apply(root: Path, body: str, today: dt.date, approver: str = "a person"):
                 choice[pid] = "Approve"
     entries = watchlist(root)
     stamp = today.isoformat()
+    timed = {"at": at.isoformat(timespec="minutes")} if at else {}
     rejected, deferred = read_list(root / REJECTED), read_list(root / DEFERRED)
     for pid in sorted(choice):
         p, action = in_batch[pid], choice[pid]
@@ -328,7 +351,7 @@ def apply(root: Path, body: str, today: dt.date, approver: str = "a person"):
             if pid in entries or p["board"] in entry_boards(entries):
                 done["skipped"].append(pid)
                 continue
-            d = new_entry(p, approver, stamp)
+            d = new_entry(p, approver, stamp, timed)
             path = root / Board(root).target_dir("watchlist", d) / f"{pid}.json"
             if path.exists():
                 done["skipped"].append(pid)
@@ -347,7 +370,7 @@ def apply(root: Path, body: str, today: dt.date, approver: str = "a person"):
             old = d.get("method")
             d["method"], d["sourceUrl"] = p["method"], p["sourceUrl"]
             d.setdefault("statusHistory", []).append({
-                "date": stamp, "status": d.get("status", "active"),
+                "date": stamp, **timed, "status": d.get("status", "active"),
                 "reason": f"{APPROVED_PREFIX} by {approver} in the watchlist review: method changed from {old} "
                           f"to {p['method']} ({p['sourceUrl']}); {evidence_note(p)}"})
             path.write_text(dump_json(d), encoding="utf-8")
@@ -389,9 +412,10 @@ def main(argv=None):
         print(n)
     else:
         board = Board(root)
-        today = parse_date(a.today) if a.today else dt.datetime.now(board.tz).date()
+        now = dt.datetime.now(board.tz)
+        today = parse_date(a.today) if a.today else now.date()
         body = Path(a.body_file).read_text(encoding="utf-8")
-        print(json.dumps(apply(root, body, today, a.approver)))
+        print(json.dumps(apply(root, body, today, a.approver, at=None if a.today else now)))
     return 0
 
 
