@@ -1066,6 +1066,27 @@
       "category": "Software",
       "programs": ["UX"],
       "match": ["sharepoint"]
+    },
+    {
+      "id": "artioscad",
+      "name": "ArtiosCAD",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["artioscad"]
+    },
+    {
+      "id": "enscape",
+      "name": "Enscape",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": ["enscape"]
+    },
+    {
+      "id": "machine-shop",
+      "name": "Machine shop",
+      "category": "Making and craft",
+      "programs": ["ID"],
+      "match": ["machine shop"]
     }
   ]
 }

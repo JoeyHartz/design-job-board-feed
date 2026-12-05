@@ -44,7 +44,8 @@
     "packaging",
     "cad-general",
     "prototyping",
-    "microsoft-office"
+    "microsoft-office",
+    "artioscad"
   ],
   "newSkills": [
     "ArtiosCAD"
