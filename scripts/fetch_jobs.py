@@ -20,7 +20,7 @@ exact error. Exit code 0 on success, 1 on error.
 
 Design-related means the title contains a word or phrase from config/board.json
 "jobKeywords" (design, designer, CMF, UX, graphic, packaging, ...) and no word
-from "jobExcludeWords" (engineer, engineering). Level
+from "jobExcludeWords" (engineer, engineering, brand representative). Level
 (intern, co-op, entry-level) is not filtered here: qualify each job with
 config/criteria.md, and use --all if a list may hide design roles under other titles.
 

@@ -46,6 +46,15 @@ class KnownJobTests(unittest.TestCase):
         self.assertTrue(a & b)
 
 
+class ExcludeWordsTests(unittest.TestCase):
+    def test_brand_representative_is_excluded_but_brand_design_is_not(self):
+        words = fetch_jobs.keywords()
+        self.assertFalse(fetch_jobs.matches("Conseiller de Vente (Brand Representative)- Westfield Les 4 Temps, Hollister", words))
+        self.assertFalse(fetch_jobs.matches("Brand Representative, Part-Time", words))
+        self.assertTrue(fetch_jobs.matches("Brand Designer", words))
+        self.assertTrue(fetch_jobs.matches("Junior Brand Design Intern", words))
+
+
 class WorkdayTests(unittest.TestCase):
     def test_paging_and_urls(self):
         pages = [
