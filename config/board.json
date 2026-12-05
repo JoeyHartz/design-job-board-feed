@@ -144,7 +144,7 @@
   "skillApproval": {"issueLabel": "skills-to-review", "notifyAtPostings": 2},
   "blockedUrlHosts": ["linkedin.com"],
   "jobKeywords": ["design", "designer", "designers", "cmf", "ux", "ui", "graphic", "visual", "creative", "art director", "illustrator", "illustration", "motion", "animation", "animator", "packaging", "industrial design", "sculpt", "sculptor", "sculpting", "model maker", "modeler", "3d artist", "production artist", "brand"],
-  "jobExcludeWords": ["engineer", "engineering", "engineers"],
+  "jobExcludeWords": ["engineer", "engineering", "engineers", "brand representative"],
   "routineChecks": {
     "fetchedMethods": ["greenhouse", "lever", "ashby", "bamboohr", "smartrecruiters", "workday", "workable", "recruitee", "breezy", "rippling", "personio", "teamtailor", "jazzhr", "applicantpro", "icims", "jobvite", "successfactors", "phenom", "oraclecloud", "eightfold", "justidjobs", "page", "board"],
     "searchEntriesPerRun": 24,

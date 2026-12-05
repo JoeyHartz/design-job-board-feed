@@ -220,7 +220,7 @@ PINNED_BOARD_KEYS = {
     "approval": "09bb111102970e57eee373712eafbb79616c1d4bda89e6c009961eeef23d584b",
     "scopeFlags": "75739cc3d0e50279edd845133e5ab32666a39956217b3a5da6ada790f0d10c1d",
     "jobKeywords": "290c369e2f645218fe45d2046c4d7fda686843be9c961057e2c649db60743eb6",
-    "jobExcludeWords": "49252cadbc73f03d6867b5a4569654ec4d91dcbd3a90e093b0c2a8924abd0aba",
+    "jobExcludeWords": "85074365770d02a5c56c1fe699bb9467175f9767f2440ee587b3d8f6059201d9",   # + "brand representative", signed off by Joey Dec 5, 2026
     "blockedUrlHosts": "2be6567c1ef97c48fc60e516dd8786cb7d7d5511d1dd806a15e07744a7e40293",
 }
 SIGN_OFF = " changed. This is a vetting rule (guardrail G1): it needs Joey's explicit sign-off in the PR."
