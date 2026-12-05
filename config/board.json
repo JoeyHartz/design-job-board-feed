@@ -88,7 +88,11 @@
     "closingSoonDays": 14,
     "recheckPerRun": 25,
     "recheckMinimum": 20,
-    "recheckSkipHosts": ["linkedin.com"]
+    "recheckSkipHosts": ["linkedin.com"],
+    "oldPostingDays": 90,
+    "reopenAfterDays": 30,
+    "repostWindowDays": 90,
+    "repostSimilarity": 0.92
   },
   "logKinds": ["collection", "edit", "daily", "import"],
   "alwaysLogKinds": ["collection", "daily", "import"],

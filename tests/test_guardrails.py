@@ -11,7 +11,10 @@ the recorded responses in tests/samples/guardrails/.
   G4  No such script changes a watchlist entry's method, sourceUrl or status.
   G5  No candidate carries a link on a blockedUrlHosts host (LinkedIn).
   G6  No job description text is written to disk.
-  G7  Every candidate first listed since the last run is added or skipped with a reason.
+  G7  Every candidate first listed since the last run is added or skipped with a reason
+      (a "reopened" candidate counts as added only once its closed posting is reopened).
+
+The WP7 flags (old, reopened, possibleRepost) are flags, never filters: see tests/test_flags.py.
 """
 
 import contextlib
@@ -41,6 +44,7 @@ import collect_candidates  # noqa: E402
 import discover_ats  # noqa: E402
 import employers_report  # noqa: E402
 import fetch_jobs  # noqa: E402
+import fingerprint  # noqa: E402
 import list_index  # noqa: E402
 import refresh_registry  # noqa: E402
 import skills_report  # noqa: E402
@@ -392,6 +396,8 @@ SCRIPT_RUNS = {
     "list_index.py": run_list_index,
     "refresh_registry.py": run_refresh_registry,
     "discover_ats.py": lambda r: run_main(discover_ats.main, "--root", str(r), "--workers", "1"),
+    # A library with no command: hashing a description returns a string and writes nothing.
+    "fingerprint.py": lambda r: fingerprint.fingerprint(SENTINEL + " design intern " * 40) and "",
 }
 
 
@@ -514,7 +520,8 @@ class G6NoDescriptionsOnDisk(RepoTest):
         self.assertIn(SENTINEL, rows[0].text)
 
     def test_no_script_writes_or_prints_description_text(self):
-        with offline():
+        # The fixture descriptions are short; fingerprint them anyway so the hash path is exercised.
+        with offline(), mock.patch.object(fingerprint, "MIN_TEXT", 10):
             printed = "".join(run(self.tmp) for run in SCRIPT_RUNS.values())
         self.assertNotIn(SENTINEL, printed)
         for p in self.tmp.rglob("*"):
@@ -523,6 +530,14 @@ class G6NoDescriptionsOnDisk(RepoTest):
         report = json.loads((self.tmp / "reports" / "candidates.json").read_text(encoding="utf-8"))
         tagged = [j for e in report["entries"] for j in e["jobs"] if j.get("suggestedSkills") is not None]
         self.assertTrue(tagged, "descriptions were read for skill suggestions")
+        # WP7 fingerprints: a 64-bit hash per description, and nothing else from it.
+        prints = [j["fingerprint"] for e in report["entries"] for j in e["jobs"] if "fingerprint" in j]
+        prints += [h["fingerprint"] for h in report.get("fingerprints", [])]
+        self.assertTrue(prints, "descriptions were fingerprinted")
+        for fp in prints:
+            self.assertRegex(fp, r"^[0-9a-f]{16}$")
+        for h in report["fingerprints"]:
+            self.assertEqual(sorted(h), ["company", "date", "entry", "fingerprint", "url"])
 
 
 # --------------------------------------------------------------------------------------
@@ -602,6 +617,26 @@ class G7CandidatesAccountedFor(RepoTest):
         (self.tmp / "logs/2026/12/2026-12-05_0700-CT_collection.md").write_text("# earlier today\n", encoding="utf-8")
         ok, detail = self.check({"skipped": []})
         self.assertIn("since 2026-12-03", detail)
+
+    def test_reopened_candidate_needs_its_posting_reopened(self):
+        # WP7: a reopened job matches its closed posting by design; that match alone is not "added".
+        closed = "acme-greenhouse-ux-design-intern"
+        path = next((self.tmp / "postings").rglob(f"{closed}.json"))
+        d = json.loads(path.read_text(encoding="utf-8"))
+        url = d["url"]
+        if d["status"] != "closed":
+            d.update(status="closed", closedAt="2026-10-01", closedReason="no longer listed")
+            path.write_text(json.dumps(d, indent=2), encoding="utf-8")
+        report = json.loads((self.tmp / "reports" / "candidates.json").read_text(encoding="utf-8"))
+        report["entries"][0]["jobs"].append({"title": KNOWN_TITLE, "url": url, "firstListed": "2026-12-05",
+                                             "reopened": closed})
+        write_json(self.tmp / "reports" / "candidates.json", report)
+        skipped = [{"url": u, "reason": "x"} for u in (self.A, self.C, self.WD)]
+        ok, detail = self.check({"skipped": skipped})
+        self.assertFalse(ok)
+        self.assertIn(f"reopened {closed} still closed", detail)
+        ok, detail = self.check({"skipped": skipped + [{"url": url, "reason": "now a senior role"}]})
+        self.assertTrue(ok, detail)
 
     def test_check_shows_in_the_log(self):
         self.check({"skipped": []})

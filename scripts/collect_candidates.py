@@ -24,6 +24,20 @@ found in the description. The description itself is only ever held in memory:
 it is never written to a file or printed. Just ID Jobs has no descriptions but
 tags jobs with skill names, which are matched the same way.
 
+Flags (WP7). These mark candidates for the routine; they never remove one:
+  "old": true          the employer's posting date is more than
+                       thresholds.oldPostingDays (90) ago. The routine opens these last.
+  "reopened": "<id>"   the job matches a posting closed more than
+                       thresholds.reopenAfterDays (30) ago, so it is shown again
+                       instead of being hidden as already known. "hidden" postings
+                       never come back.
+  "possibleRepost"     the description nearly matches another employer's within
+                       thresholds.repostWindowDays (90): often an agency repost.
+                       Each job with a readable description carries its
+                       "fingerprint", a 64-bit SimHash (scripts/fingerprint.py);
+                       the report's "fingerprints" list keeps them for the window.
+                       Only the hash is stored, never the text.
+
   python3 scripts/collect_candidates.py
 """
 
@@ -39,6 +53,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_jobs  # noqa: E402
+import fingerprint  # noqa: E402
 import skills_report  # noqa: E402
 from build_feed import Board, md, md_link  # noqa: E402
 
@@ -65,37 +80,58 @@ class Tagger:
         return [i for i in self.order if i in found]
 
 
-def suggest_skills(entry, rows, tagger, carried, detail=None):
-    """{job url: [skill ids]} for the rows whose description could be read.
+def describe(entry, rows, tagger, carried, detail=None, carried_prints=None):
+    """({job url: [skill ids]}, {job url: fingerprint}) for the rows whose description
+    could be read.
 
-    `carried` is {url: ids} from the last report, used only for job systems
-    that need a call per job, so each job is fetched once. A job whose
-    description can't be read is simply left out.
+    `carried` is {url: ids} and `carried_prints` {url: fingerprint} from the last
+    report, used only for job systems that need a call per job, so each job is
+    fetched once. A job whose description can't be read is simply left out. The
+    description is held in memory only: what leaves this function is skill ids and
+    a 64-bit hash (guardrail G6).
     """
-    out = {}
-    if tagger is None or tagger.matcher is None:
-        return out
+    skills, prints = {}, {}
+    carried, carried_prints = carried or {}, carried_prints or {}
+    tagging = tagger is not None and tagger.matcher is not None
     method, calls = entry["method"], 0
     detail = fetch_jobs.DETAIL.get(method) if detail is None else detail.get(method)
+
+    def read(url, text):
+        if tagging:
+            skills[url] = tagger.ids(text)
+        fp = fingerprint.fingerprint(text)
+        if fp:
+            prints[url] = fp
+
     for r in rows:
         url = r[3]
         text = getattr(r, "text", "")
         if method in fetch_jobs.TEXT_IN_LIST:
             if text:
-                out[url] = tagger.ids(text)
+                read(url, text)
         elif detail is not None:
-            if url in carried:
-                out[url] = carried[url]
-            elif calls < DETAIL_CALLS_PER_ENTRY:
+            if url in carried_prints:
+                prints[url] = carried_prints[url]
+            if tagging and url in carried:
+                skills[url] = carried[url]
+            # One read per job: read again only what the last report doesn't carry. A job whose
+            # description was too short to fingerprint keeps its skills and isn't read again.
+            need = url not in carried if tagging else url not in carried_prints
+            if need and calls < DETAIL_CALLS_PER_ENTRY:
                 calls += 1
                 try:
                     text = detail(entry.get("sourceUrl", ""), url)
                 except fetch_jobs.FETCH_ERRORS:
                     continue
                 if text:
-                    out[url] = tagger.ids(text)
+                    read(url, text)
         del text
-    return out
+    return skills, prints
+
+
+def suggest_skills(entry, rows, tagger, carried, detail=None):
+    """{job url: [skill ids]} for the rows whose description could be read."""
+    return describe(entry, rows, tagger, carried, detail)[0]
 
 
 def entries(root: Path):
@@ -110,7 +146,7 @@ def entries(root: Path):
     return out
 
 
-def check(entry, known, fetcher=None, tagger=None, carried=None, detail=None):
+def check(entry, known, fetcher=None, tagger=None, carried=None, detail=None, carried_prints=None):
     fetcher = fetcher or fetch_jobs.new_jobs
     base = {"id": entry["id"], "company": entry.get("company", ""), "method": entry["method"],
             "sourceUrl": entry.get("sourceUrl", "")}
@@ -119,7 +155,7 @@ def check(entry, known, fetcher=None, tagger=None, carried=None, detail=None):
     except fetch_jobs.FETCH_ERRORS as exc:
         return {**base, "status": "failed", "error": f"{type(exc).__name__}: {exc}", "total": 0,
                 "hiddenKnown": 0, "jobs": []}
-    skills = suggest_skills(entry, rows, tagger, carried or {}, detail)
+    skills, prints = describe(entry, rows, tagger, carried or {}, detail, carried_prints or {})
     jobs = []
     for r in rows:
         t, loc, posted, url = r
@@ -128,6 +164,8 @@ def check(entry, known, fetcher=None, tagger=None, carried=None, detail=None):
             job["_alias"] = r.alias     # in memory only: dropped before the report is written
         if url in skills:
             job["suggestedSkills"] = skills[url]
+        if url in prints:
+            job["fingerprint"] = prints[url]
         jobs.append(job)
     return {**base, "status": "ok", "error": "", "total": total, "hiddenKnown": hidden, "jobs": jobs}
 
@@ -169,23 +207,103 @@ def previous_suggestions(root: Path, version):
     return out
 
 
+def previous_report(root: Path):
+    try:
+        old = json.loads((root / "reports" / "candidates.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return old if isinstance(old, dict) else {}
+
+
+def previous_fingerprints(root: Path):
+    """(entry id -> {url: fingerprint} from the last report's jobs, and its "fingerprints" history)."""
+    old = previous_report(root)
+    by_entry = {}
+    for e in old.get("entries", []) if isinstance(old.get("entries"), list) else []:
+        for j in e.get("jobs", []) if isinstance(e, dict) else []:
+            if isinstance(j, dict) and j.get("url") and fingerprint.FINGERPRINT_RE.match(j.get("fingerprint") or ""):
+                by_entry.setdefault(e.get("id", ""), {})[j["url"]] = j["fingerprint"]
+    history = [h for h in old.get("fingerprints", []) if isinstance(h, dict)] \
+        if isinstance(old.get("fingerprints"), list) else []
+    return by_entry, history
+
+
+def thresholds(root: Path):
+    try:
+        return fetch_jobs.board_config(root).get("thresholds", {})
+    except (OSError, ValueError):
+        return {}
+
+
+def flag_reposts(results, history, today: dt.date, t):
+    """Mark candidates whose description nearly matches another employer's within the
+    window ("possibleRepost"), and return the updated fingerprint history.
+
+    The history keeps one row per job url: its fingerprint, entry, company and the last
+    date it was seen, pruned to the window. It is what lets a job added to the board
+    (and so gone from the candidates) still be matched against later. A flag only."""
+    window = t.get("repostWindowDays", fingerprint.WINDOW_DAYS)
+    threshold = t.get("repostSimilarity", fingerprint.THRESHOLD)
+    stamp = today.isoformat()
+    cutoff = (today - dt.timedelta(days=window)).isoformat()
+    rows = {}
+    for h in history:
+        if fingerprint.FINGERPRINT_RE.match(h.get("fingerprint") or "") and str(h.get("date") or "") >= cutoff \
+                and h.get("url"):
+            rows[h["url"]] = {k: h.get(k, "") for k in ("fingerprint", "entry", "company", "url", "date")}
+    offers = []
+    for e in results:
+        for j in e["jobs"]:
+            if j.get("fingerprint"):
+                offer = {"fingerprint": j["fingerprint"], "entry": e["id"], "company": e.get("company", ""),
+                         "url": j["url"], "date": stamp, "job": j}
+                offers.append(offer)
+                rows[j["url"]] = {k: offer[k] for k in ("fingerprint", "entry", "company", "url", "date")}
+    for offer, row, score in fingerprint.cross_listings(offers, list(rows.values()), today, threshold, window):
+        j = offer["job"]
+        if "possibleRepost" not in j:          # best match first
+            j["possibleRepost"] = {"company": row.get("company", ""), "entry": row.get("entry", ""),
+                                   "url": row.get("url", ""), "similarity": round(score, 3)}
+    return sorted(rows.values(), key=lambda r: (r["date"], r["url"]), reverse=True)
+
+
 def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=4, known=None, detail=None):
-    known = fetch_jobs.known_keys(root) if known is None else known
+    t = thresholds(root)
+    reopen = fetch_jobs.reopenable(root, today, t.get("reopenAfterDays", 30))
+    known = fetch_jobs.known_keys(root, skip=reopen) if known is None else known
     seen = previous_first_listed(root)
     tagger = Tagger(root)
     carried = previous_suggestions(root, tagger.version)
+    carried_prints, history = previous_fingerprints(root)
     todo = entries(root)
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        results = list(pool.map(lambda e: check(e, known, fetcher, tagger, carried.get(e["id"]), detail), todo))
+        results = list(pool.map(lambda e: check(e, known, fetcher, tagger, carried.get(e["id"]), detail,
+                                                carried_prints.get(e["id"])), todo))
+    old_days = t.get("oldPostingDays", 90)
     for e in results:
         dates = seen.get(e["id"], {})
         for j in e["jobs"]:
             alias = j.pop("_alias", "")
             j["firstListed"] = dates.get(j["url"]) or dates.get(alias) or today.isoformat()
+            j.update(fetch_jobs.flags(j["posted"], j["url"], reopen, today, old_days))
         if e["status"] == "failed" and dates:
             e["carriedFirstListed"] = dates
+    history = flag_reposts(results, history, today, t)
     return {"date": today.isoformat(), "generated": now.isoformat(timespec="minutes"),
-            "skillsTaxonomy": tagger.version, "entries": results}
+            "skillsTaxonomy": tagger.version, "oldPostingDays": old_days, "entries": results,
+            "fingerprints": history}
+
+
+def flag_text(job):
+    out = []
+    if job.get("old"):
+        out.append("old")
+    if job.get("reopened"):
+        out.append(f"reopened: {md(job['reopened'])}")
+    rp = job.get("possibleRepost")
+    if isinstance(rp, dict):
+        out.append(f"possible repost of {md(rp.get('company', ''))} ({md_link('link', rp.get('url', ''))})")
+    return "; ".join(out)
 
 
 def to_markdown(report, tz_label="CT"):
@@ -198,7 +316,11 @@ def to_markdown(report, tz_label="CT"):
              f"{len(entries_)} job lists checked, {len(failed)} failed, {n_jobs} design-titled jobs "
              f"not yet on the board, **{n_new} first listed today**. Titles are only a first filter: the routine "
              "qualifies each one, starting with jobs first listed since its last run. Suggested skills are "
-             "keyword matches from the job's description, for the routine to check, not a final list.", "",
+             "keyword matches from the job's description, for the routine to check, not a final list. "
+             "Flags never remove a job: **old** means the employer posted it more than "
+             f"{report.get('oldPostingDays', 90)} days ago (open these last), **reopened** names a closed posting "
+             "listed again (re-vet it and reopen that file), and **possible repost** means its description "
+             "nearly matches another employer's (often an agency).", "",
              "| Entry | Company | Result | New jobs | Already on board |", "|---|---|---|---:|---:|"]
     for e in entries_:
         result = "ok" if e["status"] == "ok" else f"failed: {e['error']}"
@@ -208,12 +330,13 @@ def to_markdown(report, tz_label="CT"):
         if not e["jobs"]:
             continue
         lines += [f"## {md(e['company'])} ({md(e['id'])})", "",
-                  "| Title | Location | Posted | First listed | Link | Suggested skills |", "|---|---|---|---|---|---|"]
+                  "| Title | Location | Posted | First listed | Link | Flags | Suggested skills |",
+                  "|---|---|---|---|---|---|---|"]
         for j in sorted(e["jobs"], key=lambda j: j.get("firstListed", ""), reverse=True):
             fl = j.get("firstListed", "")
             lines.append(f"| {md(j['title'])} | {md(j['location'])} | {md(j['posted'])} | "
                          f"{'**' + fl + '**' if fl == report['date'] else md(fl)} | {md_link('link', j['url'])} | "
-                         f"{md(', '.join(j.get('suggestedSkills', [])))} |")
+                         f"{flag_text(j)} | {md(', '.join(j.get('suggestedSkills', [])))} |")
         lines.append("")
     return "\n".join(lines)
 

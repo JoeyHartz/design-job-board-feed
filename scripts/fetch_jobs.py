@@ -11,7 +11,10 @@ summarizes long lists.
   python3 scripts/fetch_jobs.py <watchlist id> --all      # every job, on the board or not
   python3 scripts/fetch_jobs.py --method workday --url <sourceUrl> [--all]
 
-Output is tab-separated: title, location, posted date (if given), URL.
+Output is tab-separated: title, location, posted date (if given), URL, and a fifth
+column only when the job carries a flag: "old" (posted more than
+thresholds.oldPostingDays ago) and/or "reopened:<posting id>" (a posting closed
+more than thresholds.reopenAfterDays ago, listed again). Flags never hide a job.
 The last line starts with "# " and gives the counts, or "# ERROR " and the
 exact error. Exit code 0 on success, 1 on error.
 
@@ -60,6 +63,7 @@ never shown, for any method.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import html
 import json
 import re
@@ -1170,16 +1174,76 @@ def matches(title, words):
     return any(f" {w} " in t for w in include) and not any(f" {w} " in t for w in exclude)
 
 
-def known_keys(root=None):
-    """Keys for every posting already in the repo (any status), to hide jobs already on the board."""
-    keys = set()
-    for p in ((root or ROOT) / "postings").rglob("*.json"):
+def posting_files(root=None):
+    """(id, data) for every readable posting file, in any status."""
+    for p in sorted(((root or ROOT) / "postings").rglob("*.json")):
         try:
-            u = json.loads(p.read_text(encoding="utf-8")).get("url") or ""
-        except (ValueError, UnicodeDecodeError, AttributeError):
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except (ValueError, UnicodeDecodeError):
             continue
-        keys.update(job_keys(u))
+        if isinstance(d, dict):
+            yield str(d.get("id") or p.stem), d
+
+
+def known_keys(root=None, skip=()):
+    """Keys for every posting already in the repo (any status), to hide jobs already on the board.
+
+    `skip` names postings left out: only the closed postings reopenable() returns,
+    so a closed job listed again comes back as a reopened candidate."""
+    keys = set()
+    for pid, d in posting_files(root):
+        if pid not in skip:
+            keys.update(job_keys(str(d.get("url") or "")))
     return keys
+
+
+def reopenable(root=None, today=None, after_days=None):
+    """{posting id: its job keys} for closed postings whose closedAt is more than
+    thresholds.reopenAfterDays (default 30) before today.
+
+    A job listed again under one of these keys is shown with "reopened": <id> (a flag:
+    the routine re-vets it and reopens that same file as pending). Postings in any other
+    status never come back: "hidden" is a job a person rejected or hid."""
+    if after_days is None:
+        after_days = board_config(root).get("thresholds", {}).get("reopenAfterDays", 30)
+    today = today or dt.date.today()
+    out = {}
+    for pid, d in posting_files(root):
+        if d.get("status") != "closed" or not d.get("url"):
+            continue
+        try:
+            closed = dt.date.fromisoformat(str(d.get("closedAt") or "")[:10])
+        except ValueError:
+            continue                    # no closing date: can't tell, so it stays hidden
+        if (today - closed).days > after_days:
+            out[pid] = job_keys(str(d["url"]))
+    return out
+
+
+def flags(posted, url, reopen, today, old_days):
+    """The flags a candidate job carries. Flags only: they never hide or drop a job.
+
+      "old": true          the employer's posting date is more than old_days ago
+      "reopened": "<id>"   the job is a closed posting from reopenable(), listed again"""
+    out = {}
+    days = posted_days_ago(posted, today)
+    if days is not None and days > old_days:
+        out["old"] = True
+    keys = job_keys(url)
+    for pid, pkeys in sorted(reopen.items()):
+        if keys & pkeys:
+            out["reopened"] = pid
+            break
+    return out
+
+
+def posted_days_ago(posted, today):
+    """Days since the employer's posting date, or None when the job gives no real date
+    ("Posted 30+ Days Ago" and the like are not dates, and are never guessed from)."""
+    try:
+        return (today - dt.date.fromisoformat(str(posted or "")[:10])).days
+    except ValueError:
+        return None
 
 
 def job_keys(url):
@@ -1260,17 +1324,23 @@ def main(argv=None):
     if not method or not url:
         print("# ERROR need a watchlist id, or --method and --url")
         return 1
+    today = dt.date.today()
+    reopen = reopenable(today=today)
+    old_days = board_config().get("thresholds", {}).get("oldPostingDays", 90)
     try:
         if a.all or a.known:
             shown, total = run(method, url, a.all)
             hidden = 0
         else:
-            shown, total, hidden = new_jobs(method, url)
+            shown, total, hidden = new_jobs(method, url, known_keys(skip=reopen))
     except FETCH_ERRORS as exc:
         print(f"# ERROR {type(exc).__name__}: {exc}")
         return 1
     for title, where, posted, link in shown:
-        print("\t".join(str(x).replace("\t", " ").replace("\n", " ") for x in (title, where, posted, link)))
+        f = flags(posted, link, reopen, today, old_days)
+        note = " ".join((["old"] if f.get("old") else []) + ([f"reopened:{f['reopened']}"] if "reopened" in f else []))
+        cols = (title, where, posted, link) + ((note,) if note else ())
+        print("\t".join(str(x).replace("\t", " ").replace("\n", " ") for x in cols))
     scope = "jobs found by design searches" if method == "workday" and not a.all else "jobs in the list"
     note = f", {hidden} already on the board hidden" if hidden else ""
     print(f"# {len(shown)} shown{note}, of {total} {scope} ({method} {url})")

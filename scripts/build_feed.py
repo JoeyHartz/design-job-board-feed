@@ -886,6 +886,12 @@ class Build:
             not_pending = [r.id for r in self.added if r.data.get("status") != "pending"]
             rows.append(("New postings are saved as pending (approval required)", not not_pending,
                          ", ".join(not_pending) if not_pending else f"{len(self.added)} new, all pending"))
+        if b.cfg.get("approval", {}).get("required"):
+            # A reopened role (a "reopened" candidate) goes back to pending, never straight to open.
+            reopened_open = [r.id for r in self.postings if r.valid and r.data.get("status") == "open"
+                             and self.base_posts.get(r.id, {}).get("status") == "closed"]
+            rows.append(("Reopened postings are saved as pending (approval required)", not reopened_open,
+                         ", ".join(reopened_open) if reopened_open else "none reopened as open"))
         rows.append(("New postings use the exact source label", not bad_src,
                      "; ".join(bad_src) if bad_src else f"{len(self.added)} new"))
 
@@ -927,6 +933,7 @@ class Build:
     def candidates_accounted(self):
         """G7: every job in reports/candidates.json first listed since the last run was added
         (a posting has its link or requisition number) or is in "skipped" with its link.
+        A "reopened" candidate counts as added only when its closed posting was reopened.
 
         A posting added under another link than the candidate's (for example the employer's
         page for a Just ID Jobs row) is matched through "fromCandidates" in run/pending.json:
@@ -942,7 +949,14 @@ class Build:
         import fetch_jobs  # same folder; imported here to keep build_feed's own imports small
         since = self.last_collection_date() or str(report.get("date", ""))
         p = self.pending or {}
-        keys = fetch_jobs.known_keys(self.root)
+        jobs = [(e, j) for e in (report.get("entries", []) if isinstance(report.get("entries"), list) else [])
+                if isinstance(e, dict) for j in (e.get("jobs", []) if isinstance(e.get("jobs"), list) else [])
+                if isinstance(j, dict)]
+        # A reopened candidate matches a closed posting by design. It counts as added only once
+        # the routine has reopened that posting (it is no longer "closed"), or when skipped.
+        still_closed = {r.id for r in self.postings if r.valid and r.data.get("status") == "closed"}
+        keys = fetch_jobs.known_keys(self.root, skip={str(j["reopened"]) for _, j in jobs
+                                                      if j.get("reopened")} & still_closed)
         for s in p.get("skipped") if isinstance(p.get("skipped"), list) else []:
             if isinstance(s, dict) and s.get("url") and str(s.get("reason", "")).strip():
                 keys |= fetch_jobs.job_keys(str(s["url"]))
@@ -952,13 +966,13 @@ class Build:
             if str(pid) in ids:
                 keys |= fetch_jobs.job_keys(str(cand_url))
         due, missing = 0, []
-        for e in report.get("entries", []) if isinstance(report.get("entries"), list) else []:
-            for j in e.get("jobs", []) if isinstance(e, dict) else []:
-                if not isinstance(j, dict) or str(j.get("firstListed", "")) < since:
-                    continue
-                due += 1
-                if not (fetch_jobs.job_keys(str(j.get("url", ""))) & keys):
-                    missing.append(f"{e.get('id')}: {j.get('title')} ({j.get('url')})")
+        for e, j in jobs:
+            if str(j.get("firstListed", "")) < since:
+                continue
+            due += 1
+            if not (fetch_jobs.job_keys(str(j.get("url", ""))) & keys):
+                note = f", reopened {j['reopened']} still closed" if j.get("reopened") else ""
+                missing.append(f"{e.get('id')}: {j.get('title')} ({j.get('url')}{note})")
         detail = f"{due - len(missing)} of {due} first listed since {since or 'the report date'} accounted for"
         if missing:
             more = f"; and {len(missing) - 10} more" if len(missing) > 10 else ""

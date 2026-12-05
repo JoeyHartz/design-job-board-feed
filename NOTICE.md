@@ -4,7 +4,7 @@ This repository's own code and data are maintained by Joey Hartz. Parts of it co
 
 ## career-ops code (MIT)
 
-The job system readers in `scripts/fetch_jobs.py` from `workable` on (Workable, Recruitee, Breezy, Rippling, Personio, Teamtailor, JazzHR, ApplicantPro, iCIMS, Jobvite, SuccessFactors, Phenom, Oracle Cloud and Eightfold) are Python ports of the matching `providers/<ats>.mjs` files in [career-ops](https://github.com/career-ops-hq/career-ops), at commit `dab4bd1`. Their paging, completeness ("a partial read is a failed read") and parsing rules follow those files. No career-ops code is run or included here.
+The job system readers in `scripts/fetch_jobs.py` from `workable` on (Workable, Recruitee, Breezy, Rippling, Personio, Teamtailor, JazzHR, ApplicantPro, iCIMS, Jobvite, SuccessFactors, Phenom, Oracle Cloud and Eightfold) are Python ports of the matching `providers/<ats>.mjs` files in [career-ops](https://github.com/career-ops-hq/career-ops), at commit `dab4bd1`. Their paging, completeness ("a partial read is a failed read") and parsing rules follow those files. `scripts/fingerprint.py` is a Python port of career-ops `fingerprint-core.mjs` at the same commit: the 64-bit SimHash over 3-word shingles, the 200-character minimum, the 0.92 similarity threshold, the 90-day window and the "different employer" key. No career-ops code is run or included here.
 
 ```
 MIT License
