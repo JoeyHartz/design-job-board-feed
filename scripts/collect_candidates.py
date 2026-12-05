@@ -3,7 +3,8 @@
 
 Standard library only. Run by the daily maintenance Action, overnight before
 the routine. For every active watchlist entry whose method is a job system
-(greenhouse, lever, ashby, bamboohr, smartrecruiters, workday) it runs
+fetch_jobs.py reads (fetch_jobs.METHODS: greenhouse, lever, ashby, workday,
+workable, icims and the rest) it runs
 fetch_jobs.py's "new jobs" check: design-titled jobs whose link or requisition
 number isn't already on the board.
 
@@ -16,9 +17,9 @@ It writes:
 The routine still decides whether each job qualifies. A failed list is recorded
 with its exact error, and the routine checks that entry itself.
 
-Where a job system gives the job's description (greenhouse, lever and ashby in
-the same response; smartrecruiters and bamboohr with one extra call per new
-job), each candidate also gets "suggestedSkills": ids from config/skills.json
+Where a job system gives the job's description (in the same response for
+fetch_jobs.TEXT_IN_LIST; with one extra call per new job, at most 15 per list a
+day, for fetch_jobs.DETAIL), each candidate also gets "suggestedSkills": ids from config/skills.json
 found in the description. The description itself is only ever held in memory:
 it is never written to a file or printed. Just ID Jobs has no descriptions but
 tags jobs with skill names, which are matched the same way.

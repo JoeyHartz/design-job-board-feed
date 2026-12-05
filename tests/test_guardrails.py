@@ -66,6 +66,20 @@ SOURCES = {
     "smartrecruiters": "https://api.smartrecruiters.com/v1/companies/acme/postings",
     "workday": "https://acme.wd5.myworkdayjobs.com/Careers",
     "justidjobs": "https://justidjobs.com/jobs?level=internship",
+    "workable": "https://apply.workable.com/acme",
+    "recruitee": "https://acme.recruitee.com",
+    "breezy": "https://acme.breezy.hr",
+    "rippling": "https://ats.rippling.com/acme/jobs",
+    "personio": "https://acme.jobs.personio.de",
+    "teamtailor": "https://acme.teamtailor.com",
+    "jazzhr": "https://acme.applytojob.com/apply",
+    "applicantpro": "https://acme.applicantpro.com/jobs/",
+    "icims": "https://careers-acme.icims.com/jobs/search?ss=1",
+    "jobvite": "https://jobs.jobvite.com/acme",
+    "successfactors": "https://jobs.acme.example",
+    "phenom": "https://careers.acme.example/us/en",
+    "oraclecloud": "https://acme.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+    "eightfold": "https://acme.eightfold.ai/careers?domain=acme.example",
 }
 # The link of the "UX Design Intern" job in each provider's fixture.
 KNOWN_URLS = {
@@ -76,24 +90,48 @@ KNOWN_URLS = {
     "smartrecruiters": "https://jobs.smartrecruiters.com/acme/3002",
     "workday": "https://acme.wd5.myworkdayjobs.com/Careers/job/Chicago/UX-Design-Intern_JR-400002",
     "justidjobs": "https://careers.example.org/jobs/502",
+    "workable": "https://apply.workable.com/j/WK2",
+    "recruitee": "https://acme.recruitee.com/o/recruitee-2",
+    "breezy": "https://acme.breezy.hr/p/breezy-2",
+    "rippling": "https://ats.rippling.com/acme/jobs/rippling-2",
+    "personio": "https://acme.jobs.personio.de/job/802",
+    "teamtailor": "https://acme.teamtailor.com/jobs/502-job",
+    "jazzhr": "https://acme.applytojob.com/apply/JZ2/Job-2",
+    "applicantpro": "https://acme.applicantpro.com/jobs/602",
+    "icims": "https://careers-acme.icims.com/jobs/4002/job-2/job",
+    "jobvite": "https://jobs.jobvite.com/acme/job/jv2",
+    "successfactors": "https://jobs.acme.example/job/Chicago-Job-2/5002/",
+    "phenom": "https://careers.acme.example/us/en/job/PH2/UX-Design-Intern",
+    "oraclecloud": "https://acme.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/902",
+    "eightfold": "https://acme.eightfold.ai/careers/job/1443000002",
 }
 # Providers whose fixture gives the job's link as data, so it can be a LinkedIn link.
-LINK_FROM_DATA = ("greenhouse", "lever", "ashby")
+LINK_FROM_DATA = ("greenhouse", "lever", "ashby", "workable", "recruitee", "breezy", "rippling", "teamtailor",
+                  "oraclecloud", "eightfold")
 
 FEEDS = json.loads((FIXTURES / "feeds.json").read_text(encoding="utf-8"))
 JUSTIDJOBS_HTML = (FIXTURES / "justidjobs.html").read_text(encoding="utf-8")
+# XML and HTML job lists, keyed by full URL, or by URL without its query.
+PAGES = json.loads((FIXTURES / "pages.json").read_text(encoding="utf-8"))
 
 
 def fake_http(url, data=None):
     key = url.split("?")[0]
     if key not in FEEDS:
         raise urllib.error.URLError(f"no fixture for {url}")
+    if isinstance(FEEDS[key], dict) and "__http_error__" in FEEDS[key]:
+        raise urllib.error.HTTPError(url, FEEDS[key]["__http_error__"], "fixture error", {}, None)
     return copy.deepcopy(FEEDS[key])
 
 
 def fake_http_text(url):
     if url.startswith("https://justidjobs.com/"):
         return JUSTIDJOBS_HTML
+    if url.endswith("/robots.txt"):
+        return ""                                   # no robots.txt rules: everything allowed
+    for key in (url, url.split("?")[0]):
+        if key in PAGES:
+            return PAGES[key]
     raise urllib.error.URLError(f"no fixture for {url}")
 
 
@@ -102,6 +140,8 @@ def offline():
     """Serve every job list from the recorded fixtures; any other request fails."""
     with mock.patch.object(fetch_jobs, "http", fake_http), \
             mock.patch.object(fetch_jobs, "http_text", fake_http_text), \
+            mock.patch.object(fetch_jobs, "http_page", lambda url: (fake_http_text(url), url)), \
+            mock.patch.dict(fetch_jobs.ROBOTS, clear=True), \
             mock.patch.object(check_links, "fetch", lambda url: (200, url, "")):
         yield
 

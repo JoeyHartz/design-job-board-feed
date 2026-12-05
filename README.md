@@ -127,13 +127,38 @@ To fix it, open the file in `_errors/`, correct the problem named in `errorDetai
 
 ### Change a watchlist entry
 
-Each entry has a `method` that tells the routine how to check it: `greenhouse`, `lever`, `ashby`, `bamboohr`, `smartrecruiters` or `workday` (a company job system with a public job list in `sourceUrl`, read by `scripts/fetch_jobs.py`; for Workday, `sourceUrl` is the careers site root such as `https://generalmotors.wd5.myworkdayjobs.com/Careers_GM`), `justidjobs` (the Just ID Jobs board, whose page carries its job data; read by `scripts/fetch_jobs.py`, keeping the levels named in the link; where the board's apply link is LinkedIn, the job's justidjobs.com page is listed instead), `page` (a careers page in `sourceUrl`), `board` (a job board with its own steps in `ROUTINE.md`), or `search` (a web search by company name).
+Each entry has a `method` that tells the routine how to check it: a company job system with a public job list in `sourceUrl`, read by `scripts/fetch_jobs.py` (`greenhouse`, `lever`, `ashby`, `bamboohr`, `smartrecruiters`, `workday`, `workable`, `recruitee`, `breezy`, `rippling`, `personio`, `teamtailor`, `jazzhr`, `applicantpro`, `icims`, `jobvite`, `successfactors`, `phenom`, `oraclecloud` or `eightfold`; the `sourceUrl` format for each is in the table below; for Workday it is the careers site root such as `https://generalmotors.wd5.myworkdayjobs.com/Careers_GM`), `justidjobs` (the Just ID Jobs board, whose page carries its job data; read by `scripts/fetch_jobs.py`, keeping the levels named in the link; where the board's apply link is LinkedIn, the job's justidjobs.com page is listed instead), `page` (a careers page in `sourceUrl`), `board` (a job board with its own steps in `ROUTINE.md`), or `search` (a web search by company name).
 
 - **Turn an entry off:** set `"status": "inactive"` and add a `statusHistory` line with the reason. The build moves it to `_inactive/`. Set `"active"` to turn it back on.
 - **Change how it's checked:** edit `method`, `sourceUrl` or `careersUrl`.
 - **Add a company:** copy `tests/samples/watchlist.json` into `watchlist/`, rename it, and fill it in.
 
 The daily routine never adds, removes, renames or changes the status of watchlist entries. Only you do.
+
+#### Job systems added from career-ops
+
+These fourteen were ported from [career-ops](https://github.com/career-ops-hq/career-ops) (MIT, commit `dab4bd1`; see `NOTICE.md`). Each reads only the public list, checks the host's `robots.txt` first (a list it disallows is reported as an error and never read), and treats a list that stops before its end (a page failed, or fewer jobs came back than the list says it has) as a failed read, so the routine checks that entry itself.
+
+| Method | `sourceUrl` | Descriptions for skills |
+| --- | --- | --- |
+| `workable` | `https://apply.workable.com/<account>` | in the list |
+| `recruitee` | `https://<company>.recruitee.com` | in the list |
+| `breezy` | `https://<company>.breezy.hr` | one call per job |
+| `rippling` | `https://ats.rippling.com/<board>/jobs` | none |
+| `personio` | `https://<company>.jobs.personio.de` (or `.com`) | in the list |
+| `teamtailor` | `https://<company>.teamtailor.com` | in the list |
+| `jazzhr` | `https://<company>.applytojob.com/apply` | one call per job |
+| `applicantpro` | `https://<company>.applicantpro.com/jobs/` | one call per job |
+| `icims` | `https://careers-<company>.icims.com/jobs/search?ss=1` | one call per job |
+| `jobvite` | `https://jobs.jobvite.com/<company>` | in the list |
+| `successfactors` | the employer's SuccessFactors career site, e.g. `https://jobs.<company>.com` | one call per job |
+| `phenom` | the employer's Phenom career site with its country and language, e.g. `https://careers.<company>.com/us/en` | one call per job |
+| `oraclecloud` | `https://<pod>.fa.<region>.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1` | none |
+| `eightfold` | `https://<company>.eightfold.ai/careers?domain=<company>.com` | one call per job |
+
+"One call per job" means at most 15 extra requests per list per day, as for SmartRecruiters. Workday and Eightfold are searched for "design", "intern" and "co-op" (up to 100 results each) instead of read whole; every other list is read whole.
+
+Not supported, by their own `robots.txt`: **Pinpoint** (every tenant site disallows all paths) and SuccessFactors **Career Site Builder** sites (their job API under `/services/` is disallowed; the older tile list on most SuccessFactors sites is allowed and is what `successfactors` reads). Those employers stay `page` or `search` entries.
 
 ## How the build works
 
@@ -165,7 +190,7 @@ Program labels in the feed: both ID and GD → "ID + GD" (even if UX is also lis
 `.github/workflows/maintenance.yml` is scheduled every day for 02:10 UTC, which is about 8 PM Chicago time the evening before the 7:35 AM routine. It is that early on purpose: GitHub often starts scheduled workflows hours late (about eight hours late in late November 2026, which had it running after the routine instead of before). Eight hours late, it still finishes around 4 AM. The routine treats its reports as current if they were generated within the last 16 hours, so an evening run counts and a run from the previous afternoon doesn't. What it does:
 
 1. **Closes postings whose deadline has passed** (`scripts/close_expired.py`), with `closedReason` "deadline passed (date)". Hidden postings are never touched.
-2. **Collects candidate jobs** (`scripts/collect_candidates.py`): reads every watchlist entry that has a public job list and writes `reports/candidates.md` (and `.json`): design-titled jobs not yet on the board, with the date each was first listed. The routine reviews these instead of fetching the lists itself. Where the job system gives the job's description, each job also gets `suggestedSkills`: ids from `config/skills.json` matched in the description, which the routine checks and copies into the posting's `skills`. The description is read in memory only and never saved. Greenhouse, Lever and Ashby send descriptions with the list; SmartRecruiters and BambooHR need one extra request per job, so each new job is read once, at most 15 per job list per day; Just ID Jobs supplies its own skill tags; Workday jobs get none.
+2. **Collects candidate jobs** (`scripts/collect_candidates.py`): reads every watchlist entry that has a public job list and writes `reports/candidates.md` (and `.json`): design-titled jobs not yet on the board, with the date each was first listed. The routine reviews these instead of fetching the lists itself. Where the job system gives the job's description, each job also gets `suggestedSkills`: ids from `config/skills.json` matched in the description, which the routine checks and copies into the posting's `skills`. The description is read in memory only and never saved. Greenhouse, Lever, Ashby, Workable, Recruitee, Personio, Teamtailor and Jobvite send descriptions with the list; SmartRecruiters, BambooHR and the systems marked "one call per job" in the table above need one extra request per job, so each new job is read once, at most 15 per job list per day; Just ID Jobs supplies its own skill tags; Workday, Rippling and Oracle Cloud jobs get none.
 3. **Checks links** (`scripts/check_links.py`): opens every open posting's link (LinkedIn skipped) and writes `reports/links.md` (and `.json`) listing the ones that look gone. It never closes anything: the routine confirms each one first, because some sites answer scripts differently.
 4. **Rebuilds the feed** and commits.
 

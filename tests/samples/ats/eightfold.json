@@ -1,0 +1,1233 @@
+{
+ "method": "eightfold",
+ "sourceUrl": "https://autodesk.eightfold.ai/careers?domain=autodesk.com",
+ "recorded": "2026-12-05",
+ "note": "Live responses; description text replaced, long lists trimmed (totals adjusted). The first response (403) is the old API's live answer, which the recorder doesn't capture.",
+ "responses": [
+  {
+   "url": "https://autodesk.eightfold.ai/api/apply/v2/jobs?start=0&domain=autodesk.com&query=design&num=10",
+   "error": 403,
+   "body": {
+    "message": "Not authorized for PCSX"
+   }
+  },
+  {
+   "url": "https://autodesk.eightfold.ai/api/pcsx/search?start=0&domain=autodesk.com&query=design",
+   "json": {
+    "status": 200,
+    "error": {
+     "message": "",
+     "body": ""
+    },
+    "data": {
+     "positions": [
+      {
+       "id": 1443154034919,
+       "displayJobId": "26WD101631",
+       "name": "PhD Researcher, Predictive Agentic Systems for Building Design",
+       "locations": [
+        "AMER - United States - New York - Remote",
+        "New York, USA - Remote",
+        "Boston, MA, USA"
+       ],
+       "standardizedLocations": [
+        "New York, NY, US",
+        "New York, NY, US",
+        "Boston, MA, US"
+       ],
+       "postedTs": 1794182400,
+       "solrScore": null,
+       "stars": 0,
+       "department": "Canada - Time Tracking",
+       "creationTs": 1792540800,
+       "isHot": 0,
+       "workLocationOption": "remote_local",
+       "locationFlexibility": null,
+       "atsJobId": "26WD101631",
+       "positionUrl": "/careers/job/1443154034919"
+      },
+      {
+       "id": 1443152975013,
+       "displayJobId": "26WD99348",
+       "name": "Director, Forma Design Industry Strategy",
+       "locations": [
+        "EMEA - Norway - Oslo - Tjuvholmen Alle",
+        "Norway - Oslo",
+        "United Kingdom - Remote",
+        "Germany - Remote",
+        "EMEA - Netherlands - Remote",
+        "Amsterdam, NLD",
+        "Belgium - Remote",
+        "EMEA - Ireland - Dublin - Windmill",
+        "EMEA - Sweden - Stockholm - Gravlingen",
+        "EMEA - Poland - Kraków - Lubomirskiego",
+        "EMEA - Spain - Barcelona - Tower B2"
+       ],
+       "standardizedLocations": [
+        "Oslo, Oslo, NO",
+        "Oslo, Oslo, NO",
+        "GB",
+        "DE",
+        "NL",
+        "Amsterdam, NH, NL",
+        "BE",
+        "Dublin, D, IE",
+        "Stockholm, Stockholm County, SE",
+        "Kraków, Województwo małopolskie, PL",
+        "Barcelona, CT, ES"
+       ],
+       "postedTs": 1794182400,
+       "solrScore": null,
+       "stars": 0,
+       "department": "Strategic Business Development",
+       "creationTs": 1782259200,
+       "isHot": 0,
+       "workLocationOption": "onsite",
+       "locationFlexibility": null,
+       "atsJobId": "26WD99348",
+       "positionUrl": "/careers/job/1443152975013"
+      },
+      {
+       "id": 1443154467960,
+       "displayJobId": "26WD102134",
+       "name": "Customer Success Advisor, Design & Manufacturing",
+       "locations": [
+        "AMER - United States - Colorado - Denver - Wewatta",
+        "Toronto, ON, CAN",
+        "Montreal, QC, CAN"
+       ],
+       "standardizedLocations": [
+        "Denver, CO, US",
+        "Toronto, ON, CA",
+        "Montreal, QC, CA"
+       ],
+       "postedTs": 1794787200,
+       "solrScore": null,
+       "stars": 0,
+       "department": "Customer Experience",
+       "creationTs": 1793923200,
+       "isHot": 0,
+       "workLocationOption": "onsite",
+       "locationFlexibility": null,
+       "atsJobId": "26WD102134",
+       "positionUrl": "/careers/job/1443154467960"
+      },
+      {
+       "id": 1443154587784,
+       "displayJobId": "26WD102265",
+       "name": "Director, Experience Design, AIR",
+       "locations": [
+        "AMER - United States - Oregon - Portland",
+        "Michigan, USA - Remote",
+        "Vancouver, BC, CAN",
+        "AMER - Canada - Ontario - Toronto - University Ave"
+       ],
+       "standardizedLocations": [
+        "Portland, OR, US",
+        "MI,US",
+        "Vancouver, BC, CA",
+        "Toronto, ON, CA"
+       ],
+       "postedTs": 1795564800,
+       "solrScore": null,
+       "stars": 0,
+       "department": "Non-Commission",
+       "creationTs": 1794528000,
+       "isHot": 0,
+       "workLocationOption": "remote_local",
+       "locationFlexibility": null,
+       "atsJobId": "26WD102265",
+       "positionUrl": "/careers/job/1443154587784"
+      },
+      {
+       "id": 1443154581596,
+       "displayJobId": "26WD102269",
+       "name": "Head of Insights and Operations, Forma Design Apps",
+       "locations": [
+        "EMEA - Norway - Oslo - Tjuvholmen Alle",
+        "Norway - Oslo"
+       ],
+       "standardizedLocations": [
+        "Oslo, Oslo, NO",
+        "Oslo, Oslo, NO"
+       ],
+       "postedTs": 1795392000,
+       "solrScore": null,
+       "stars": 0,
+       "department": "Product Management",
+       "creationTs": 1794700800,
+       "isHot": 0,
+       "workLocationOption": "hybrid",
+       "locationFlexibility": null,
+       "atsJobId": "26WD102269",
+       "positionUrl": "/careers/job/1443154581596"
+      },
+      {
+       "id": 1443154731714,
+       "displayJobId": "26WD102339",
+       "name": "Vice President, Experience Design and Research",
+       "locations": [
+        "AMER - United States - California - San Francisco - One Market"
+       ],
+       "standardizedLocations": [
+        "San Francisco, CA, US"
+       ],
+       "postedTs": 1795392000,
+       "solrScore": null,
+       "stars": 0,
+       "department": "Non-Commission",
+       "creationTs": 1795392000,
+       "isHot": 0,
+       "workLocationOption": "hybrid",
+       "locationFlexibility": null,
+       "atsJobId": "26WD102339",
+       "positionUrl": "/careers/job/1443154731714"
+      },
+      {
+       "id": 1443154808190,
+       "displayJobId": "26WD102510",
+       "name": "Tech Sales - Design (Polish/Czech with English)",
+       "locations": [
+        "EMEA - Ireland - Dublin - Windmill",
+        "Dublin, IRL"
+       ],
+       "standardizedLocations": [
+        "Dublin, D, IE",
+        "Dublin, D, IE"
+       ],
+       "postedTs": 1795996800,
+       "solrScore": null,
+       "stars": 0,
+       "department": "Commission",
+       "creationTs": 1795478400,
+       "isHot": 0,
+       "workLocationOption": "onsite",
+       "locationFlexibility": null,
+       "atsJobId": "26WD102510",
+       "positionUrl": "/careers/job/1443154808190"
+      },
+      {
+       "id": 1443154492429,
+       "displayJobId": "26WD102143",
+       "name": "Principal Experience Designer",
+       "locations": [
+        "AMER - Canada - Ontario - Toronto - University Ave"
+       ],
+       "standardizedLocations": [
+        "Toronto, ON, CA"
+       ],
+       "postedTs": 1794528000,
+       "solrScore": null,
+       "stars": 0,
+       "department": "Non-Commission",
+       "creationTs": 1794528000,
+       "isHot": 0,
+       "workLocationOption": "hybrid",
+       "locationFlexibility": null,
+       "atsJobId": "26WD102143",
+       "positionUrl": "/careers/job/1443154492429"
+      },
+      {
+       "id": 1443154727859,
+       "displayJobId": "26WD102375",
+       "name": "Principal User Experience Designer, Weave",
+       "locations": [
+        "AMER - Canada - Ontario - Toronto - University Ave",
+        "Toronto, ON, CAN",
+        "AMER - Canada - British Columbia - Vancouver - Bentall Centre"
+       ],
+       "standardizedLocations": [
+        "Toronto, ON, CA",
+        "Toronto, ON, CA",
+        "Vancouver, BC, CA"
+       ],
+       "postedTs": 1796083200,
+       "solrScore": null,
+       "stars": 0,
+       "department": "Non-Commission",
+       "creationTs": 1796083200,
+       "isHot": 0,
+       "workLocationOption": "onsite",
+       "locationFlexibility": null,
+       "atsJobId": "26WD102375",
+       "positionUrl": "/careers/job/1443154727859"
+      },
+      {
+       "id": 1443154518323,
+       "displayJobId": "26WD102128",
+       "name": "Principal Conversation Designer, Autodesk Assistant (Canada/US)",
+       "locations": [
+        "AMER - United States - Massachusetts - Boston Area - Remote",
+        "Massachusetts, USA - Remote",
+        "Atlanta, GA, USA",
+        "Toronto, ON, CAN"
+       ],
+       "standardizedLocations": [
+        "US",
+        "MA,US",
+        "Atlanta, GA, US",
+        "Toronto, ON, CA"
+       ],
+       "postedTs": 1794787200,
+       "solrScore": null,
+       "stars": 0,
+       "department": "Non-Commission",
+       "creationTs": 1794787200,
+       "isHot": 0,
+       "workLocationOption": "remote_local",
+       "locationFlexibility": null,
+       "atsJobId": "26WD102128",
+       "positionUrl": "/careers/job/1443154518323"
+      }
+     ],
+     "filterDef": {
+      "facets": {
+       "locations": [
+        [
+         "Remote",
+         999999
+        ],
+        [
+         "Toronto, ON, Canada",
+         65
+        ],
+        [
+         "ON, Canada",
+         63
+        ],
+        [
+         "Montreal, QC, Canada",
+         34
+        ],
+        [
+         "Bengaluru, KA, India",
+         32
+        ],
+        [
+         "KA, India",
+         30
+        ],
+        [
+         "Denver, CO, United States",
+         30
+        ],
+        [
+         "Dublin, D, Ireland",
+         55
+        ],
+        [
+         "San Francisco, CA, United States",
+         28
+        ]
+       ]
+      },
+      "smartFilters": [
+       {
+        "type": "multi_select",
+        "filterName": "work_location_option",
+        "title": "Location Type",
+        "options": [
+         {
+          "label": "On-Site",
+          "value": "onsite"
+         },
+         {
+          "label": "Remote",
+          "value": "remote_local"
+         },
+         {
+          "label": "Hybrid",
+          "value": "hybrid"
+         }
+        ],
+        "tooltip": null,
+        "extraData": {},
+        "displayCount": 10,
+        "translateOptions": false,
+        "allowFreeText": false
+       },
+       {
+        "type": "multi_select",
+        "filterName": "job_category",
+        "title": "Job Category",
+        "options": [
+         {
+          "label": "Field sales",
+          "value": "field sales"
+         },
+         {
+          "label": "Development engineering",
+          "value": "development engineering"
+         },
+         {
+          "label": "Specialist sales",
+          "value": "specialist sales"
+         },
+         {
+          "label": "Inside sales",
+          "value": "inside sales"
+         },
+         {
+          "label": "Professional services",
+          "value": "professional services"
+         },
+         {
+          "label": "Intern fg",
+          "value": "intern fg"
+         },
+         {
+          "label": "Finance & accounting",
+          "value": "finance & accounting"
+         },
+         {
+          "label": "Business planning & operations",
+          "value": "business planning & operations"
+         },
+         {
+          "label": "Customer success",
+          "value": "customer success"
+         },
+         {
+          "label": "Technical customer support",
+          "value": "technical customer support"
+         },
+         {
+          "label": "Artificial intelligence",
+          "value": "artificial intelligence"
+         },
+         {
+          "label": "Renewals",
+          "value": "renewals"
+         },
+         {
+          "label": "Technology",
+          "value": "technology"
+         },
+         {
+          "label": "Experience design & research",
+          "value": "experience design & research"
+         },
+         {
+          "label": "Human resources",
+          "value": "human resources"
+         },
+         {
+          "label": "Marketing",
+          "value": "marketing"
+         },
+         {
+          "label": "Cybersecurity",
+          "value": "cybersecurity"
+         },
+         {
+          "label": "Industry & business development",
+          "value": "industry & business development"
+         },
+         {
+          "label": "Sales operations & support",
+          "value": "sales operations & support"
+         },
+         {
+          "label": "Data management & analytics",
+          "value": "data management & analytics"
+         },
+         {
+          "label": "Lead generation",
+          "value": "lead generation"
+         },
+         {
+          "label": "Marketing - product",
+          "value": "marketing - product"
+         },
+         {
+          "label": "Legal, government affairs, & public policy",
+          "value": "legal, government affairs, & public policy"
+         },
+         {
+          "label": "Partner sales",
+          "value": "partner sales"
+         },
+         {
+          "label": "Audit, risk, & reporting",
+          "value": "audit, risk, & reporting"
+         },
+         {
+          "label": "Contingent",
+          "value": "contingent"
+         },
+         {
+          "label": "Digital marketing",
+          "value": "digital marketing"
+         },
+         {
+          "label": "Executive dnu (inactive); executive - commission eligible",
+          "value": "executive dnu (inactive); executive - commission eligible"
+         },
+         {
+          "label": "Facilities & security",
+          "value": "facilities & security"
+         },
+         {
+          "label": "Intern fg; development engineering",
+          "value": "intern fg; development engineering"
+         },
+         {
+          "label": "Sales - commission eligible",
+          "value": "sales - commission eligible"
+         }
+        ],
+        "tooltip": null,
+        "extraData": {},
+        "displayCount": 100,
+        "translateOptions": false,
+        "allowFreeText": false
+       }
+      ],
+      "allFilters": [
+       {
+        "type": "multi_select",
+        "filterName": "hiring_title",
+        "title": "Job Title",
+        "options": [
+         {
+          "label": "Executive Account",
+          "value": "Executive Account"
+         },
+         {
+          "label": "Account Executive",
+          "value": "Account Executive"
+         },
+         {
+          "label": "Account Executive Senior",
+          "value": "Account Executive Senior"
+         },
+         {
+          "label": "Senior Account Executive",
+          "value": "Senior Account Executive"
+         },
+         {
+          "label": "Senior Executive",
+          "value": "Senior Executive"
+         },
+         {
+          "label": "Sales Specialist",
+          "value": "Sales Specialist"
+         },
+         {
+          "label": "Construction",
+          "value": "Construction"
+         },
+         {
+          "label": "Speaker",
+          "value": "Speaker"
+         },
+         {
+          "label": "Technical Specialist",
+          "value": "Technical Specialist"
+         },
+         {
+          "label": "Principal Engineer",
+          "value": "Principal Engineer"
+         }
+        ],
+        "tooltip": null,
+        "extraData": {},
+        "displayCount": 10,
+        "translateOptions": true,
+        "allowFreeText": false
+       },
+       {
+        "type": "multi_select_suggest",
+        "filterName": "skills",
+        "title": "Skills",
+        "options": [
+         {
+          "label": "Software as a Service",
+          "value": "Software as a Service"
+         },
+         {
+          "label": "Negotiation",
+          "value": "Negotiation"
+         },
+         {
+          "label": "Artificial Intelligence",
+          "value": "Artificial Intelligence"
+         },
+         {
+          "label": "Teamwork",
+          "value": "Teamwork"
+         },
+         {
+          "label": "Sales",
+          "value": "Sales"
+         },
+         {
+          "label": "Communication",
+          "value": "Communication"
+         },
+         {
+          "label": "Collaboration",
+          "value": "Collaboration"
+         },
+         {
+          "label": "Workflow",
+          "value": "Workflow"
+         },
+         {
+          "label": "Financial Analysis",
+          "value": "Financial Analysis"
+         },
+         {
+          "label": "Revenue Management",
+          "value": "Revenue Management"
+         }
+        ],
+        "tooltip": null,
+        "extraData": {},
+        "displayCount": 10,
+        "translateOptions": false,
+        "allowFreeText": false
+       },
+       {
+        "type": "multi_select",
+        "filterName": "country",
+        "title": "Country",
+        "options": [
+         {
+          "label": "Argentina",
+          "value": "AR"
+         },
+         {
+          "label": "Australia",
+          "value": "AU"
+         },
+         {
+          "label": "Austria",
+          "value": "AT"
+         },
+         {
+          "label": "Belgium",
+          "value": "BE"
+         },
+         {
+          "label": "Brazil",
+          "value": "BR"
+         },
+         {
+          "label": "Canada",
+          "value": "CA"
+         },
+         {
+          "label": "Colombia",
+          "value": "CO"
+         },
+         {
+          "label": "Costa Rica",
+          "value": "CR"
+         },
+         {
+          "label": "Croatia",
+          "value": "HR"
+         },
+         {
+          "label": "Czechia",
+          "value": "CZ"
+         },
+         {
+          "label": "Denmark",
+          "value": "DK"
+         },
+         {
+          "label": "Finland",
+          "value": "FI"
+         },
+         {
+          "label": "France",
+          "value": "FR"
+         },
+         {
+          "label": "Germany",
+          "value": "DE"
+         },
+         {
+          "label": "Hungary",
+          "value": "HU"
+         },
+         {
+          "label": "India",
+          "value": "IN"
+         },
+         {
+          "label": "Indonesia",
+          "value": "ID"
+         },
+         {
+          "label": "Ireland",
+          "value": "IE"
+         },
+         {
+          "label": "Israel",
+          "value": "IL"
+         },
+         {
+          "label": "Italy",
+          "value": "IT"
+         },
+         {
+          "label": "Japan",
+          "value": "JP"
+         },
+         {
+          "label": "Jordan",
+          "value": "JO"
+         },
+         {
+          "label": "Malaysia",
+          "value": "MY"
+         },
+         {
+          "label": "Mexico",
+          "value": "MX"
+         },
+         {
+          "label": "Netherlands",
+          "value": "NL"
+         },
+         {
+          "label": "New Zealand",
+          "value": "NZ"
+         },
+         {
+          "label": "Norway",
+          "value": "NO"
+         },
+         {
+          "label": "Philippines",
+          "value": "PH"
+         },
+         {
+          "label": "Poland",
+          "value": "PL"
+         },
+         {
+          "label": "Portugal",
+          "value": "PT"
+         },
+         {
+          "label": "Romania",
+          "value": "RO"
+         },
+         {
+          "label": "Saudi Arabia",
+          "value": "SA"
+         },
+         {
+          "label": "Serbia",
+          "value": "RS"
+         },
+         {
+          "label": "Singapore",
+          "value": "SG"
+         },
+         {
+          "label": "South Africa",
+          "value": "ZA"
+         },
+         {
+          "label": "South Korea",
+          "value": "KR"
+         },
+         {
+          "label": "Spain",
+          "value": "ES"
+         },
+         {
+          "label": "Sweden",
+          "value": "SE"
+         },
+         {
+          "label": "Switzerland",
+          "value": "CH"
+         },
+         {
+          "label": "Taiwan",
+          "value": "TW"
+         },
+         {
+          "label": "Thailand",
+          "value": "TH"
+         },
+         {
+          "label": "Turkey",
+          "value": "TR"
+         },
+         {
+          "label": "United Arab Emirates",
+          "value": "AE"
+         },
+         {
+          "label": "United Kingdom",
+          "value": "GB"
+         },
+         {
+          "label": "United States",
+          "value": "US"
+         },
+         {
+          "label": "Vietnam",
+          "value": "VN"
+         }
+        ],
+        "tooltip": null,
+        "extraData": {},
+        "displayCount": 46,
+        "translateOptions": false,
+        "allowFreeText": false
+       },
+       {
+        "type": "latlong",
+        "filterName": "latlong_non_remote",
+        "title": "LatLong",
+        "options": [
+         {
+          "label": 57,
+          "value": "43.653226,-79.3831843"
+         },
+         {
+          "label": 55,
+          "value": "43.6524201,-79.3871006"
+         },
+         {
+          "label": 34,
+          "value": "45.5018869,-73.56739189999999"
+         },
+         {
+          "label": 30,
+          "value": "39.7392358,-104.990251"
+         },
+         {
+          "label": 29,
+          "value": "37.7749295,-122.4194155"
+         },
+         {
+          "label": 28,
+          "value": "45.515232,-122.6783853"
+         },
+         {
+          "label": 25,
+          "value": "37.7930191,-122.3945455"
+         },
+         {
+          "label": 25,
+          "value": "39.754624,-105.0007883"
+         },
+         {
+          "label": 24,
+          "value": "12.9628669,77.57750899999999"
+         },
+         {
+          "label": 24,
+          "value": "36.778261,-119.4179324"
+         },
+         {
+          "label": 24,
+          "value": "39.5500507,-105.7820674"
+         },
+         {
+          "label": 24,
+          "value": "53.3498053,-6.2603097"
+         },
+         {
+          "label": 23,
+          "value": "12.951092,77.6412016"
+         },
+         {
+          "label": 22,
+          "value": "45.4952677,-73.5533052"
+         },
+         {
+          "label": 21,
+          "value": "35.6668271,139.7491539"
+         },
+         {
+          "label": 20,
+          "value": "49.2827291,-123.1207375"
+         },
+         {
+          "label": 19,
+          "value": "40.7127753,-74.0059728"
+         },
+         {
+          "label": 18,
+          "value": "35.6764225,139.650027"
+         },
+         {
+          "label": 18,
+          "value": "42.3555076,-71.0565364"
+         },
+         {
+          "label": 17,
+          "value": "31.9685988,-99.9018131"
+         },
+         {
+          "label": 17,
+          "value": "42.4072107,-71.3824374"
+         },
+         {
+          "label": 17,
+          "value": "51.253775,-85.3232139"
+         },
+         {
+          "label": 16,
+          "value": "51.165691,10.451526"
+         },
+         {
+          "label": 15,
+          "value": "40.6331249,-89.3985283"
+         },
+         {
+          "label": 13,
+          "value": "1.2987559,103.7873271"
+         },
+         {
+          "label": 13,
+          "value": "32.1574351,-82.90712300000001"
+         },
+         {
+          "label": 13,
+          "value": "43.0059455,-123.8925908"
+         },
+         {
+          "label": 13,
+          "value": "44.3148443,-85.60236429999999"
+         },
+         {
+          "label": 12,
+          "value": "18.5246091,73.8786239"
+         },
+         {
+          "label": 12,
+          "value": "53.7266683,-127.6476206"
+         },
+         {
+          "label": 12,
+          "value": "55.378051,-3.435973"
+         },
+         {
+          "label": 11,
+          "value": "1.352083,103.819836"
+         },
+         {
+          "label": 11,
+          "value": "18.5392748,73.9051015"
+         },
+         {
+          "label": 11,
+          "value": "35.7595731,-79.01929969999999"
+         },
+         {
+          "label": 11,
+          "value": "41.3874374,2.1686496"
+         },
+         {
+          "label": 11,
+          "value": "47.7510741,-120.7401386"
+         },
+         {
+          "label": 11,
+          "value": "50.0673945,19.9545319"
+         },
+         {
+          "label": 10,
+          "value": "27.6648274,-81.5157535"
+         },
+         {
+          "label": 10,
+          "value": "33.7501275,-84.3885209"
+         },
+         {
+          "label": 10,
+          "value": "41.3873974,2.168568"
+         },
+         {
+          "label": 9,
+          "value": "42.3446971,-71.0330697"
+         },
+         {
+          "label": 9,
+          "value": "42.3600709,-71.0588305"
+         },
+         {
+          "label": 9,
+          "value": "48.1077212,11.604099"
+         },
+         {
+          "label": 9,
+          "value": "49.2867547,-123.1185625"
+         },
+         {
+          "label": 9,
+          "value": "59.9078217,10.7217442"
+         },
+         {
+          "label": 8,
+          "value": "34.0489281,-111.0937311"
+         },
+         {
+          "label": 8,
+          "value": "53.9332706,-116.5765035"
+         },
+         {
+          "label": 8,
+          "value": "59.9121746,10.7312704"
+         },
+         {
+          "label": 7,
+          "value": "-37.8136276,144.9630576"
+         },
+         {
+          "label": 7,
+          "value": "33.0216577,-96.6979973"
+         },
+         {
+          "label": 7,
+          "value": "33.836081,-81.1637245"
+         },
+         {
+          "label": 7,
+          "value": "37.4315734,-78.6568942"
+         },
+         {
+          "label": 7,
+          "value": "39.0457549,-76.64127119999999"
+         },
+         {
+          "label": 7,
+          "value": "40.0583238,-74.4056612"
+         },
+         {
+          "label": 7,
+          "value": "40.46366700000001,-3.74922"
+         },
+         {
+          "label": 7,
+          "value": "41.2033216,-77.1945247"
+         },
+         {
+          "label": 7,
+          "value": "42.48059,-83.4754913"
+         },
+         {
+          "label": 7,
+          "value": "46.729553,-94.6858998"
+         },
+         {
+          "label": 7,
+          "value": "48.1351253,11.5819806"
+         },
+         {
+          "label": 6,
+          "value": "-33.8368103,151.2072705"
+         },
+         {
+          "label": 6,
+          "value": "-33.8380959,151.2081307"
+         },
+         {
+          "label": 6,
+          "value": "30.5190775,-91.5208624"
+         },
+         {
+          "label": 6,
+          "value": "32.3182314,-86.902298"
+         },
+         {
+          "label": 6,
+          "value": "37.5130417,127.0597688"
+         },
+         {
+          "label": 6,
+          "value": "37.8271784,-122.2913078"
+         },
+         {
+          "label": 6,
+          "value": "37.8393332,-84.2700179"
+         },
+         {
+          "label": 6,
+          "value": "38.9108325,-75.52766989999999"
+         },
+         {
+          "label": 6,
+          "value": "40.4172871,-82.90712300000001"
+         },
+         {
+          "label": 6,
+          "value": "41.6032207,-73.087749"
+         },
+         {
+          "label": 6,
+          "value": "43.1938516,-71.5723953"
+         },
+         {
+          "label": 6,
+          "value": "44.0682019,-114.7420408"
+         },
+         {
+          "label": 6,
+          "value": "45.253783,-69.4454689"
+         },
+         {
+          "label": 6,
+          "value": "46.8130816,-71.20745959999999"
+         },
+         {
+          "label": 6,
+          "value": "50.06465009999999,19.9449799"
+         },
+         {
+          "label": 6,
+          "value": "52.132633,5.291265999999999"
+         },
+         {
+          "label": 5,
+          "value": "35.5174913,-86.5804473"
+         },
+         {
+          "label": 5,
+          "value": "37.9642529,-91.8318334"
+         },
+         {
+          "label": 5,
+          "value": "39.011902,-98.4842465"
+         },
+         {
+          "label": 5,
+          "value": "40.5512165,-85.60236429999999"
+         },
+         {
+          "label": 5,
+          "value": "44.5588028,-72.57784149999999"
+         },
+         {
+          "label": 5,
+          "value": "47.516231,14.550072"
+         },
+         {
+          "label": 5,
+          "value": "53.380658,-1.4626157"
+         },
+         {
+          "label": 5,
+          "value": "53.38112899999999,-1.470085"
+         },
+         {
+          "label": 4,
+          "value": "3.1319197,101.6840589"
+         },
+         {
+          "label": 4,
+          "value": "35.0077519,-97.092877"
+         },
+         {
+          "label": 4,
+          "value": "37.550263,126.9970831"
+         },
+         {
+          "label": 4,
+          "value": "38.5976262,-80.4549026"
+         },
+         {
+          "label": 4,
+          "value": "38.8026097,-116.419389"
+         },
+         {
+          "label": 4,
+          "value": "38.9072873,-77.0369274"
+         },
+         {
+          "label": 4,
+          "value": "40.7127761,-74.0059544"
+         },
+         {
+          "label": 4,
+          "value": "40.7606608,-111.8939487"
+         },
+         {
+          "label": 4,
+          "value": "41.5800945,-71.4774291"
+         },
+         {
+          "label": 4,
+          "value": "41.8780025,-93.097702"
+         },
+         {
+          "label": 4,
+          "value": "43.7844397,-88.7878678"
+         },
+         {
+          "label": 4,
+          "value": "46.8796822,-110.3625658"
+         },
+         {
+          "label": 4,
+          "value": "51.5072178,-0.1275862"
+         },
+         {
+          "label": 4,
+          "value": "51.5098745,-0.124506"
+         },
+         {
+          "label": 4,
+          "value": "52.9399159,-106.4508639"
+         },
+         {
+          "label": 3,
+          "value": "-23.5557714,-46.6395571"
+         },
+         {
+          "label": 3,
+          "value": "-27.4704528,153.0260341"
+         }
+        ],
+        "tooltip": null,
+        "extraData": {},
+        "displayCount": 10,
+        "translateOptions": false,
+        "allowFreeText": false
+       },
+       {
+        "type": "latlong",
+        "filterName": "latlong_remote",
+        "title": "LatLong",
+        "options": null,
+        "tooltip": null,
+        "extraData": {},
+        "displayCount": 10,
+        "translateOptions": false,
+        "allowFreeText": false
+       }
+      ]
+     },
+     "count": 408,
+     "sortBy": "relevance",
+     "appliedFilters": {},
+     "debug": {},
+     "savedSearchMetadata": {
+      "savedSearchParamsHash": null,
+      "isSavedSearchActive": false
+     },
+     "resultsMetaData": {
+      "usedFuzzSearch": false,
+      "mocTitle": null
+     }
+    },
+    "metadata": null
+   }
+  },
+  {
+   "url": "https://autodesk.eightfold.ai/careers/job/1443154034919",
+   "text": "<html><body><script type=\"application/ld+json\">\n{\"@context\": \"http://schema.org\", \"@type\": \"JobPosting\", \"applicantLocationRequirements\": [{\"@type\": \"Country\", \"name\": \"US\"}], \"datePosted\": \"2026-11-09T00:00:00\", \"description\": \"Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.\", \"employmentType\": \"FULL_TIME\", \"hiringOrganization\": {\"@type\": \"Organization\", \"logo\": \"\", \"name\": \"Autodesk\", \"sameAs\": \"autodesk.com\"}, \"inLanguage\": \"en-US\", \"jobLocation\": [{\"@type\": \"Place\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": {\"@type\": \"Country\", \"name\": \"US\"}, \"addressLocality\": \"New York\", \"addressRegion\": \"NY,US\"}}, {\"@type\": \"Place\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": {\"@type\": \"Country\", \"name\": \"US\"}, \"addressLocality\": \"New York\", \"addressRegion\": \"NY,US\"}}, {\"@type\": \"Place\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": {\"@type\": \"Country\", \"name\": \"US\"}, \"addressLocality\": \"Boston\", \"addressRegion\": \"MA,US\"}}], \"jobLocationType\": \"TELECOMMUTE\", \"title\": \"PhD Researcher, Predictive Agentic Systems for Building Design\", \"url\": \"https://autodesk.eightfold.ai/careers/job/1443154034919\", \"validThrough\": \"2027-05-08T00:00:00\"}\n</script></body></html>"
+  }
+ ]
+}

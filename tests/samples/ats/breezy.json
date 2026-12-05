@@ -1,0 +1,565 @@
+{
+ "method": "breezy",
+ "sourceUrl": "https://northpoint-development.breezy.hr",
+ "recorded": "2026-12-05",
+ "note": "Live responses; description text replaced, long lists trimmed (totals adjusted).",
+ "responses": [
+  {
+   "url": "https://northpoint-development.breezy.hr/json",
+   "json": [
+    {
+     "id": "9575797481a3",
+     "friendly_id": "9575797481a3-general-manager",
+     "name": "General Manager",
+     "url": "https://northpoint-development.breezy.hr/p/9575797481a3-general-manager",
+     "published_date": "2026-12-01T06:01:10.847Z",
+     "type": {
+      "id": "fullTime",
+      "name": "Full-Time"
+     },
+     "location": {
+      "id": "dd3d7527e7b0",
+      "country": {
+       "id": "US",
+       "name": "United States"
+      },
+      "state": {
+       "id": "IL",
+       "name": "Illinois"
+      },
+      "city": "Chicago",
+      "primary": true,
+      "is_remote": false,
+      "streetAddress": {
+       "location": "3246 E 118th St, Chicago, IL 60617, USA",
+       "components": [
+        {
+         "long_name": "3246",
+         "short_name": "3246",
+         "types": [
+          "street_number"
+         ]
+        },
+        {
+         "long_name": "East 118th Street",
+         "short_name": "E 118th St",
+         "types": [
+          "route"
+         ]
+        },
+        {
+         "long_name": "Hegewisch",
+         "short_name": "Hegewisch",
+         "types": [
+          "neighborhood",
+          "political"
+         ]
+        },
+        {
+         "long_name": "Chicago",
+         "short_name": "Chicago",
+         "types": [
+          "locality",
+          "political"
+         ]
+        },
+        {
+         "long_name": "Cook County",
+         "short_name": "Cook County",
+         "types": [
+          "administrative_area_level_2",
+          "political"
+         ]
+        },
+        {
+         "long_name": "Illinois",
+         "short_name": "IL",
+         "types": [
+          "administrative_area_level_1",
+          "political"
+         ]
+        },
+        {
+         "long_name": "United States",
+         "short_name": "US",
+         "types": [
+          "country",
+          "political"
+         ]
+        },
+        {
+         "long_name": "60617",
+         "short_name": "60617",
+         "types": [
+          "postal_code"
+         ]
+        }
+       ]
+      },
+      "name": "Chicago, IL"
+     },
+     "department": "Mangement",
+     "salary": "$85,000 – $110,000 / year",
+     "company": {
+      "name": "NorthPoint Fresh",
+      "logo_url": null,
+      "friendly_id": "northpoint-development",
+      "isMultipleLocationsEnabled": false
+     },
+     "locations": [
+      {
+       "id": "dd3d7527e7b0",
+       "country": {
+        "id": "US",
+        "name": "United States"
+       },
+       "state": {
+        "id": "IL",
+        "name": "Illinois"
+       },
+       "city": "Chicago",
+       "primary": true,
+       "is_remote": false,
+       "streetAddress": {
+        "location": "3246 E 118th St, Chicago, IL 60617, USA",
+        "components": [
+         {
+          "long_name": "3246",
+          "short_name": "3246",
+          "types": [
+           "street_number"
+          ]
+         },
+         {
+          "long_name": "East 118th Street",
+          "short_name": "E 118th St",
+          "types": [
+           "route"
+          ]
+         },
+         {
+          "long_name": "Hegewisch",
+          "short_name": "Hegewisch",
+          "types": [
+           "neighborhood",
+           "political"
+          ]
+         },
+         {
+          "long_name": "Chicago",
+          "short_name": "Chicago",
+          "types": [
+           "locality",
+           "political"
+          ]
+         },
+         {
+          "long_name": "Cook County",
+          "short_name": "Cook County",
+          "types": [
+           "administrative_area_level_2",
+           "political"
+          ]
+         },
+         {
+          "long_name": "Illinois",
+          "short_name": "IL",
+          "types": [
+           "administrative_area_level_1",
+           "political"
+          ]
+         },
+         {
+          "long_name": "United States",
+          "short_name": "US",
+          "types": [
+           "country",
+           "political"
+          ]
+         },
+         {
+          "long_name": "60617",
+          "short_name": "60617",
+          "types": [
+           "postal_code"
+          ]
+         }
+        ]
+       },
+       "name": "Chicago, IL"
+      }
+     ]
+    },
+    {
+     "id": "c73d86742501",
+     "friendly_id": "c73d86742501-warehouse-lead",
+     "name": "Warehouse Lead",
+     "url": "https://northpoint-development.breezy.hr/p/c73d86742501-warehouse-lead",
+     "published_date": "2026-09-10T17:20:44.507Z",
+     "type": {
+      "id": "fullTime",
+      "name": "Full-Time"
+     },
+     "location": {
+      "country": {
+       "name": "United States",
+       "id": "US"
+      },
+      "state": {
+       "id": "IL",
+       "name": "Illinois"
+      },
+      "city": "Chicago",
+      "primary": true,
+      "streetAddress": {
+       "location": "3246 E 118th St, Chicago, IL 60617, USA",
+       "components": [
+        {
+         "long_name": "3246",
+         "short_name": "3246",
+         "types": [
+          "street_number"
+         ]
+        },
+        {
+         "long_name": "East 118th Street",
+         "short_name": "E 118th St",
+         "types": [
+          "route"
+         ]
+        },
+        {
+         "long_name": "Hegewisch",
+         "short_name": "Hegewisch",
+         "types": [
+          "neighborhood",
+          "political"
+         ]
+        },
+        {
+         "long_name": "Chicago",
+         "short_name": "Chicago",
+         "types": [
+          "locality",
+          "political"
+         ]
+        },
+        {
+         "long_name": "Cook County",
+         "short_name": "Cook County",
+         "types": [
+          "administrative_area_level_2",
+          "political"
+         ]
+        },
+        {
+         "long_name": "Illinois",
+         "short_name": "IL",
+         "types": [
+          "administrative_area_level_1",
+          "political"
+         ]
+        },
+        {
+         "long_name": "United States",
+         "short_name": "US",
+         "types": [
+          "country",
+          "political"
+         ]
+        },
+        {
+         "long_name": "60617",
+         "short_name": "60617",
+         "types": [
+          "postal_code"
+         ]
+        }
+       ]
+      },
+      "is_remote": false,
+      "name": "Chicago, IL"
+     },
+     "department": "Warehouse Operations",
+     "salary": "$25.14 / hour",
+     "company": {
+      "name": "NorthPoint Fresh",
+      "logo_url": null,
+      "friendly_id": "northpoint-development",
+      "isMultipleLocationsEnabled": false
+     },
+     "locations": [
+      {
+       "country": {
+        "name": "United States",
+        "id": "US"
+       },
+       "state": {
+        "id": "IL",
+        "name": "Illinois"
+       },
+       "city": "Chicago",
+       "primary": true,
+       "streetAddress": {
+        "location": "3246 E 118th St, Chicago, IL 60617, USA",
+        "components": [
+         {
+          "long_name": "3246",
+          "short_name": "3246",
+          "types": [
+           "street_number"
+          ]
+         },
+         {
+          "long_name": "East 118th Street",
+          "short_name": "E 118th St",
+          "types": [
+           "route"
+          ]
+         },
+         {
+          "long_name": "Hegewisch",
+          "short_name": "Hegewisch",
+          "types": [
+           "neighborhood",
+           "political"
+          ]
+         },
+         {
+          "long_name": "Chicago",
+          "short_name": "Chicago",
+          "types": [
+           "locality",
+           "political"
+          ]
+         },
+         {
+          "long_name": "Cook County",
+          "short_name": "Cook County",
+          "types": [
+           "administrative_area_level_2",
+           "political"
+          ]
+         },
+         {
+          "long_name": "Illinois",
+          "short_name": "IL",
+          "types": [
+           "administrative_area_level_1",
+           "political"
+          ]
+         },
+         {
+          "long_name": "United States",
+          "short_name": "US",
+          "types": [
+           "country",
+           "political"
+          ]
+         },
+         {
+          "long_name": "60617",
+          "short_name": "60617",
+          "types": [
+           "postal_code"
+          ]
+         }
+        ]
+       },
+       "is_remote": false,
+       "name": "Chicago, IL",
+       "id": "5c151374e717"
+      }
+     ]
+    },
+    {
+     "id": "94be783b7f01",
+     "friendly_id": "94be783b7f01-warehouse-supervisor",
+     "name": "Warehouse Supervisor",
+     "url": "https://northpoint-development.breezy.hr/p/94be783b7f01-warehouse-supervisor",
+     "published_date": "2026-09-29T19:32:17.849Z",
+     "type": {
+      "id": "fullTime",
+      "name": "Full-Time"
+     },
+     "location": {
+      "country": {
+       "name": "United States",
+       "id": "US"
+      },
+      "state": {
+       "id": "IL",
+       "name": "Illinois"
+      },
+      "city": "Chicago",
+      "primary": true,
+      "streetAddress": {
+       "location": "3246 E 118th St, Chicago, IL 60617, USA",
+       "components": [
+        {
+         "long_name": "3246",
+         "short_name": "3246",
+         "types": [
+          "street_number"
+         ]
+        },
+        {
+         "long_name": "East 118th Street",
+         "short_name": "E 118th St",
+         "types": [
+          "route"
+         ]
+        },
+        {
+         "long_name": "Hegewisch",
+         "short_name": "Hegewisch",
+         "types": [
+          "neighborhood",
+          "political"
+         ]
+        },
+        {
+         "long_name": "Chicago",
+         "short_name": "Chicago",
+         "types": [
+          "locality",
+          "political"
+         ]
+        },
+        {
+         "long_name": "Cook County",
+         "short_name": "Cook County",
+         "types": [
+          "administrative_area_level_2",
+          "political"
+         ]
+        },
+        {
+         "long_name": "Illinois",
+         "short_name": "IL",
+         "types": [
+          "administrative_area_level_1",
+          "political"
+         ]
+        },
+        {
+         "long_name": "United States",
+         "short_name": "US",
+         "types": [
+          "country",
+          "political"
+         ]
+        },
+        {
+         "long_name": "60617",
+         "short_name": "60617",
+         "types": [
+          "postal_code"
+         ]
+        }
+       ]
+      },
+      "is_remote": false,
+      "name": "Chicago, IL",
+      "id": "de855603072a"
+     },
+     "department": "Warehouse",
+     "salary": "$30.17 – $33.18 / hour",
+     "company": {
+      "name": "NorthPoint Fresh",
+      "logo_url": null,
+      "friendly_id": "northpoint-development",
+      "isMultipleLocationsEnabled": false
+     },
+     "locations": [
+      {
+       "country": {
+        "name": "United States",
+        "id": "US"
+       },
+       "state": {
+        "id": "IL",
+        "name": "Illinois"
+       },
+       "city": "Chicago",
+       "primary": true,
+       "streetAddress": {
+        "location": "3246 E 118th St, Chicago, IL 60617, USA",
+        "components": [
+         {
+          "long_name": "3246",
+          "short_name": "3246",
+          "types": [
+           "street_number"
+          ]
+         },
+         {
+          "long_name": "East 118th Street",
+          "short_name": "E 118th St",
+          "types": [
+           "route"
+          ]
+         },
+         {
+          "long_name": "Hegewisch",
+          "short_name": "Hegewisch",
+          "types": [
+           "neighborhood",
+           "political"
+          ]
+         },
+         {
+          "long_name": "Chicago",
+          "short_name": "Chicago",
+          "types": [
+           "locality",
+           "political"
+          ]
+         },
+         {
+          "long_name": "Cook County",
+          "short_name": "Cook County",
+          "types": [
+           "administrative_area_level_2",
+           "political"
+          ]
+         },
+         {
+          "long_name": "Illinois",
+          "short_name": "IL",
+          "types": [
+           "administrative_area_level_1",
+           "political"
+          ]
+         },
+         {
+          "long_name": "United States",
+          "short_name": "US",
+          "types": [
+           "country",
+           "political"
+          ]
+         },
+         {
+          "long_name": "60617",
+          "short_name": "60617",
+          "types": [
+           "postal_code"
+          ]
+         }
+        ]
+       },
+       "is_remote": false,
+       "name": "Chicago, IL",
+       "id": "de855603072a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://northpoint-development.breezy.hr/p/9575797481a3-general-manager",
+   "text": "<html><body><script type=\"application/ld+json\">{\"@context\":\"http://schema.org\",\"@type\":\"WebSite\",\"name\":\"Breezy HR\",\"alternateName\":\"Breezy HR: Modernize your recruiting process\",\"url\":\"https://breezy.hr/\"}\n</script>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org/\",\"@type\":\"JobPosting\",\"url\":\"https://northpoint-development.breezy.hr/p/9575797481a3-general-manager?source=GoogleJobs\",\"title\":\"General Manager\",\"description\": \"Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.\",\"employmentType\":\"FULL_TIME\",\"datePosted\":\"2026-08-19\",\"hiringOrganization\":{\"@type\":\"Organization\",\"name\":\"NorthPoint Fresh\",\"logo\":null,\"sameAs\":\"https://northpoint-development.breezy.hr\"},\"jobLocation\":{\"@type\":\"Place\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"US\",\"addressRegion\":\"IL\",\"addressLocality\":\"Chicago\"}},\"baseSalary\":{\"@type\":\"MonetaryAmount\",\"currency\":\"USD\",\"value\":{\"@type\":\"QuantitativeValue\",\"unitText\":\"YEAR\",\"minValue\":85000,\"maxValue\":110000}}}\n</script></body></html>"
+  }
+ ]
+}
