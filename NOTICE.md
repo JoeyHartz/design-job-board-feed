@@ -34,4 +34,10 @@ SOFTWARE.
 
 Employer registry by the career-ops contributors, CC BY 4.0, https://github.com/career-ops-hq/career-ops (`employers/`, licensor and database maker Santiago Fernández de Valderrama; license: https://creativecommons.org/licenses/by/4.0/).
 
-So far this repository uses the registry only to choose some of the public boards whose responses are recorded in `tests/samples/ats/` (board addresses only; no registry file is copied). Some registry rows come from third-party lists under their own licenses, credited in career-ops `employers/THIRD_PARTY_NOTICES.md`. When a snapshot of the registry is added (`data/registry/`, discovery upgrade WP2), this section will name its commit and the third-party notices that apply to it.
+A pinned snapshot of the registry is in `data/registry/`: `boards.ndjson.gz` (each board's job system, board id, address, employer name and website; retired rows left out), taken from career-ops commit `dab4bd1316106e77b7d53ead51f09d8fa3cb28de` (Dec 5, 2026). `data/registry/SOURCE.json` records the commit, row count and checksum. The registry's own licence and its third-party notices are copied beside it, unchanged, as `data/registry/LICENSE` and `data/registry/THIRD_PARTY_NOTICES.md`. Some rows come from third-party lists under their own licenses (CC BY 4.0 lists by LastRound AI and Latmay, MIT-licensed lists from ats-scrapers, and others named there); those notices apply to the snapshot.
+
+The snapshot was reduced to the fields this repository uses; no row was otherwise changed. `scripts/discover_ats.py` reads it to propose job-list feeds for watchlist entries, and `scripts/refresh_registry.py` rebuilds it from a career-ops checkout. The registry is also used to choose some of the public boards whose responses are recorded in `tests/samples/ats/` (board addresses only).
+
+## career-ops discovery logic (MIT)
+
+`scripts/discover_ats.py` follows career-ops `discover-ats.mjs` (same commit, MIT, notice above): probing Greenhouse, Lever, Ashby and SmartRecruiters with slugs built from a company name, Workday from a careers link, and accepting a board only when it lists at least one job. The identity check on top of that (link, domain and name agreement, and holding back name collisions) is this repository's own.

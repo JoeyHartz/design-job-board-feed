@@ -38,9 +38,11 @@ import build_feed  # noqa: E402
 import build_site  # noqa: E402
 import check_links  # noqa: E402
 import collect_candidates  # noqa: E402
+import discover_ats  # noqa: E402
 import employers_report  # noqa: E402
 import fetch_jobs  # noqa: E402
 import list_index  # noqa: E402
+import refresh_registry  # noqa: E402
 import skills_report  # noqa: E402
 import weekly_digest  # noqa: E402
 
@@ -176,8 +178,12 @@ def make_repo(root):
         write_json(root / "postings" / folder / f"{d['id']}.json", d)
     watch = json.loads((SAMPLES / "watchlist.json").read_text(encoding="utf-8"))
     entries = dict(SOURCES, search="", page="https://acme.example.com/careers")
+    # The search and page entries carry careers links on job systems, so discover_ats.py reads
+    # recorded boards (with their descriptions) in the G3, G4 and G6 runs below.
+    careers = {"search": "https://job-boards.greenhouse.io/acme", "page": SOURCES["workday"]}
     for method, url in entries.items():
-        d = dict(watch, id=f"acme-{method}", company=f"Acme {method}", method=method, sourceUrl=url)
+        d = dict(watch, id=f"acme-{method}", company=f"Acme {method}", method=method, sourceUrl=url,
+                 careersUrl=careers.get(method, ""))
         write_json(root / "watchlist" / "industrial-design" / f"{d['id']}.json", d)
     (root / "reports").mkdir()
     (root / "logs").mkdir()
@@ -329,6 +335,8 @@ WRITES_BY_DESIGN = {
     "skill_approvals.py": "applies approved skill names to postings",
     "derive_fields.py": "fills derived fields with --write, run by hand",
     "feed_markdown.py": "a library with no command of its own",
+    "watchlist_approvals.py": "applies Joey's ticks from the \"Watchlist changes to review\" issue: the one "
+                              "script that may change a watchlist entry's method and sourceUrl (G4)",
 }
 
 
@@ -357,6 +365,21 @@ def run_fetch_jobs(root):
     return "".join(out)
 
 
+def run_refresh_registry(root):
+    """A tiny career-ops checkout, so the snapshot script runs offline."""
+    src = root / "_career-ops"
+    boards = src / "employers" / "boards" / "greenhouse"
+    boards.mkdir(parents=True, exist_ok=True)
+    (boards / "a.ndjson").write_text(json.dumps({"ats": "greenhouse", "region": "us", "board": "acme",
+                                                 "careers_url": "https://job-boards.greenhouse.io/acme",
+                                                 "name": "Acme search"}) + "\n", encoding="utf-8")
+    (src / "employers" / "LICENSE").write_text("CC BY 4.0\n", encoding="utf-8")
+    out = run_main(refresh_registry.main, "--source", str(src), "--commit", "0" * 40, "--committed", "2026-12-05",
+                   "--root", str(root))
+    shutil.rmtree(src)
+    return out
+
+
 SCRIPT_RUNS = {
     "fetch_jobs.py": run_fetch_jobs,
     "collect_candidates.py": lambda r: run_main(collect_candidates.main, "--root", str(r)),
@@ -367,6 +390,8 @@ SCRIPT_RUNS = {
     "build_site.py": lambda r: run_main(build_site.main, "--root", str(r), "--out", str(r / "_site"),
                                         "--today", TODAY.isoformat()),
     "list_index.py": run_list_index,
+    "refresh_registry.py": run_refresh_registry,
+    "discover_ats.py": lambda r: run_main(discover_ats.main, "--root", str(r), "--workers", "1"),
 }
 
 
@@ -394,6 +419,27 @@ class G3G4ScriptsLeavePostingsAndWatchlistAlone(RepoTest):
                     self.assertEqual(snapshot(self.tmp / "postings"), before_posts, f"G3: {name} changed postings/")
                     self.assertEqual(snapshot(self.tmp / "watchlist"), before_watch, f"G4: {name} changed watchlist/")
         self.assertTrue((self.tmp / "reports" / "candidates.json").exists(), "collect_candidates really ran")
+        proposals = json.loads((self.tmp / "reports" / "watchlist-proposals.json").read_text(encoding="utf-8"))
+        self.assertEqual(proposals["counts"]["entries"], 2, "discover_ats really ran on the search and page entries")
+        read = [c for f in proposals["followUp"] for c in f["candidates"]] + proposals["proposals"]
+        self.assertTrue(any(c.get("jobCount") for c in read), "discover_ats read a recorded board")
+
+    def test_discovery_writes_only_to_reports(self):
+        before = {k: v for k, v in snapshot(self.tmp).items() if not k.startswith("reports/")}
+        with offline():
+            run_main(discover_ats.main, "--root", str(self.tmp), "--workers", "1")
+        after = {k: v for k, v in snapshot(self.tmp).items() if not k.startswith("reports/")}
+        self.assertEqual(after, before, "G4: discover_ats.py wrote outside reports/")
+        self.assertEqual(sorted(p.name for p in (self.tmp / "reports").iterdir()),
+                         ["watchlist-proposals.json", "watchlist-proposals.md"])
+
+    def test_watchlist_approvals_workflow_checks_the_approver(self):
+        # G4: only approval.approvers (or admins) may change entries through the issue.
+        text = (REPO / ".github" / "workflows" / "watchlist-approvals.yml").read_text(encoding="utf-8")
+        apply_step = text[text.index("- name: Apply ticked boxes"):text.index("- name: Commit and push")]
+        self.assertIn("steps.who.outputs.ok == 'true'", apply_step)
+        self.assertIn("cfg.approvers", text)
+        self.assertNotIn("schedule:", text, "batches open only when someone runs it or applies ticks")
 
     def test_build_keeps_watchlist_method_source_and_status(self):
         before = watch_fields(self.tmp)
