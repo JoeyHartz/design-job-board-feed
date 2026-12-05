@@ -207,7 +207,7 @@ class SuggestedSkillsTests(Repo):
         out, err = io.StringIO(), io.StringIO()
         plain = fetch_jobs.plain_text(self.HTML)
         with mock.patch.object(fetch_jobs, "new_jobs", lambda m, u, k=None: (self.rows(f"https://x/{m}/1"), 1, 0)), \
-                mock.patch.object(fetch_jobs, "known_keys", lambda: set()), \
+                mock.patch.object(fetch_jobs, "known_keys", lambda root=None: set()), \
                 mock.patch.dict(fetch_jobs.DETAIL, {"smartrecruiters": lambda s, u: plain}), \
                 contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
             self.assertEqual(collect_candidates.main(["--root", str(self.tmp)]), 0)

@@ -127,7 +127,7 @@ To fix it, open the file in `_errors/`, correct the problem named in `errorDetai
 
 ### Change a watchlist entry
 
-Each entry has a `method` that tells the routine how to check it: `greenhouse`, `lever`, `ashby`, `bamboohr`, `smartrecruiters` or `workday` (a company job system with a public job list in `sourceUrl`, read by `scripts/fetch_jobs.py`; for Workday, `sourceUrl` is the careers site root such as `https://generalmotors.wd5.myworkdayjobs.com/Careers_GM`), `justidjobs` (the Just ID Jobs board, whose page carries its job data; read by `scripts/fetch_jobs.py`, keeping the levels named in the link), `page` (a careers page in `sourceUrl`), `board` (a job board with its own steps in `ROUTINE.md`), or `search` (a web search by company name).
+Each entry has a `method` that tells the routine how to check it: `greenhouse`, `lever`, `ashby`, `bamboohr`, `smartrecruiters` or `workday` (a company job system with a public job list in `sourceUrl`, read by `scripts/fetch_jobs.py`; for Workday, `sourceUrl` is the careers site root such as `https://generalmotors.wd5.myworkdayjobs.com/Careers_GM`), `justidjobs` (the Just ID Jobs board, whose page carries its job data; read by `scripts/fetch_jobs.py`, keeping the levels named in the link; where the board's apply link is LinkedIn, the job's justidjobs.com page is listed instead), `page` (a careers page in `sourceUrl`), `board` (a job board with its own steps in `ROUTINE.md`), or `search` (a web search by company name).
 
 - **Turn an entry off:** set `"status": "inactive"` and add a `statusHistory` line with the reason. The build moves it to `_inactive/`. Set `"active"` to turn it back on.
 - **Change how it's checked:** edit `method`, `sourceUrl` or `careersUrl`.
@@ -148,7 +148,7 @@ The daily routine never adds, removes, renames or changes the status of watchlis
 
 **Possible off-scope hints** flag a new posting for a quick look by hand, never removing it: the link mentions engineering but the title doesn't, the title says senior, lead, manager, director, principal, head of or staff ("art director" is allowed), or the pay or note says unpaid. The word lists are in `scopeFlags` in `config/board.json`.
 
-**Routine checks.** On a daily collection run, the build compares what the routine reported in `run/pending.json` with the files and lists each check as pass or FAIL in section 4 of the log: every feed, page and board entry and the day's 24 search entries were reported; `lastChecked` changed only on entries reported as checked; 14–18 general searches ran; the weekday matches the Chicago date; new postings use the exact "Watchlist · <name>" source label; and at least 20 old postings were re-checked, with results that match the files.
+**Routine checks.** On a daily collection run, the build compares what the routine reported in `run/pending.json` with the files and lists each check as pass or FAIL in section 4 of the log: every feed, page and board entry and the day's 24 search entries were reported; `lastChecked` changed only on entries reported as checked; 14–18 general searches ran; the weekday matches the Chicago date; new postings use the exact "Watchlist · <name>" source label; at least 20 old postings were re-checked, with results that match the files; and every job in `reports/candidates.json` first listed since the routine's last run (the newest collection log before today) was added, is in `skipped` with a reason, or is mapped to the posting made from it in `fromCandidates`. That last check keeps a long candidate list from being skimmed.
 
 **Helpers.** When the session lets it, the routine hands its two biggest batches of separate lookups, the watchlist searches and the re-checks, to helper agents that run side by side in batches of about eight. Helpers only read and report: the routine itself writes every file, opens every job before adding it and every posting before closing it. If no helper tool is available it does everything itself, as before. The daily log says which happened, under the routine checks ("Helpers: used…" or "Helpers: not used…"). The rules are in the "Helpers" section of `ROUTINE.md`.
 
@@ -256,6 +256,17 @@ python3 scripts/list_index.py
 `python3 scripts/fetch_jobs.py <watchlist id>` prints the design-titled jobs in that entry's job list (`--all` for every job).
 
 `list_index.py` also takes `postings`, `watchlist`, `searches` (the 24 search entries due today), `recheck` (the postings due for a re-check today, and which still need requirements or skills filled in) or `skills` (the skill ids).
+
+### Guardrail tests
+
+`tests/test_guardrails.py` holds the rules that keep the way jobs are found separate from the way they are judged (see `docs/briefs/discovery-upgrade.md`). They run with every other test, offline, against recorded job lists in `tests/samples/guardrails/`.
+
+- **G1:** `config/criteria.md`, steps 4–5 of `ROUTINE.md`, and `approval`, `scopeFlags`, `jobKeywords`, `jobExcludeWords` and `blockedUrlHosts` in `config/board.json` are pinned by SHA-256. A change to any of them fails the tests until the pinned hash is updated, and that needs Joey's explicit sign-off in the PR.
+- **G2:** every job list is read through `fetch_jobs.run()`, so every source gets the same title filter (`matches()`) and the same already-on-the-board check (`known_keys()`).
+- **G3, G4:** the discovery and report scripts never change `postings/` or `watchlist/`. Scripts that do so by design (the build, closing expired jobs, applying approvals) are listed by name in the test, and every new script must be added to one list or the other.
+- **G5:** `run()` drops any job whose link is on a `blockedUrlHosts` host, for every source.
+- **G6:** no job description text reaches a file or the output.
+- **G7:** the routine check above, that every new candidate is accounted for.
 
 ## Reading a log
 

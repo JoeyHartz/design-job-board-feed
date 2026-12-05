@@ -1,0 +1,503 @@
+{
+ "https://boards-api.greenhouse.io/v1/boards/acme/jobs": {
+  "jobs": [
+   {
+    "id": 1000,
+    "title": "Industrial Design Intern",
+    "location": {
+     "name": "Chicago, IL"
+    },
+    "first_published": "2026-11-20T10:00:00-05:00",
+    "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/1000",
+    "content": "&lt;p&gt;GUARDRAIL SENTINEL description text that must never reach a file&lt;/p&gt;"
+   },
+   {
+    "id": 1001,
+    "title": "Junior Graphic Designer",
+    "location": {
+     "name": "Chicago, IL"
+    },
+    "first_published": "2026-11-20T10:00:00-05:00",
+    "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/1001",
+    "content": "&lt;p&gt;GUARDRAIL SENTINEL description text that must never reach a file&lt;/p&gt;"
+   },
+   {
+    "id": 1002,
+    "title": "UX Design Intern",
+    "location": {
+     "name": "Chicago, IL"
+    },
+    "first_published": "2026-11-20T10:00:00-05:00",
+    "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/1002",
+    "content": "&lt;p&gt;GUARDRAIL SENTINEL description text that must never reach a file&lt;/p&gt;"
+   },
+   {
+    "id": 1003,
+    "title": "Packaging Designer",
+    "location": {
+     "name": "Chicago, IL"
+    },
+    "first_published": "2026-11-20T10:00:00-05:00",
+    "absolute_url": "https://www.linkedin.com/jobs/view/4000000001",
+    "content": "&lt;p&gt;GUARDRAIL SENTINEL description text that must never reach a file&lt;/p&gt;"
+   },
+   {
+    "id": 1004,
+    "title": "Design Release Engineer",
+    "location": {
+     "name": "Chicago, IL"
+    },
+    "first_published": "2026-11-20T10:00:00-05:00",
+    "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/1004",
+    "content": "&lt;p&gt;GUARDRAIL SENTINEL description text that must never reach a file&lt;/p&gt;"
+   },
+   {
+    "id": 1005,
+    "title": "Accountant",
+    "location": {
+     "name": "Chicago, IL"
+    },
+    "first_published": "2026-11-20T10:00:00-05:00",
+    "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/1005",
+    "content": "&lt;p&gt;GUARDRAIL SENTINEL description text that must never reach a file&lt;/p&gt;"
+   }
+  ],
+  "meta": {
+   "total": 6
+  }
+ },
+ "https://api.lever.co/v0/postings/acme": [
+  {
+   "id": "lever-0",
+   "text": "Industrial Design Intern",
+   "categories": {
+    "location": "Chicago, IL"
+   },
+   "hostedUrl": "https://jobs.lever.co/acme/lever-0",
+   "descriptionPlain": "GUARDRAIL SENTINEL description text that must never reach a file",
+   "lists": [
+    {
+     "text": "Requirements",
+     "content": "<li>GUARDRAIL SENTINEL description text that must never reach a file</li>"
+    }
+   ]
+  },
+  {
+   "id": "lever-1",
+   "text": "Junior Graphic Designer",
+   "categories": {
+    "location": "Chicago, IL"
+   },
+   "hostedUrl": "https://jobs.lever.co/acme/lever-1",
+   "descriptionPlain": "GUARDRAIL SENTINEL description text that must never reach a file",
+   "lists": [
+    {
+     "text": "Requirements",
+     "content": "<li>GUARDRAIL SENTINEL description text that must never reach a file</li>"
+    }
+   ]
+  },
+  {
+   "id": "lever-2",
+   "text": "UX Design Intern",
+   "categories": {
+    "location": "Chicago, IL"
+   },
+   "hostedUrl": "https://jobs.lever.co/acme/lever-2",
+   "descriptionPlain": "GUARDRAIL SENTINEL description text that must never reach a file",
+   "lists": [
+    {
+     "text": "Requirements",
+     "content": "<li>GUARDRAIL SENTINEL description text that must never reach a file</li>"
+    }
+   ]
+  },
+  {
+   "id": "lever-3",
+   "text": "Packaging Designer",
+   "categories": {
+    "location": "Chicago, IL"
+   },
+   "hostedUrl": "https://www.linkedin.com/jobs/view/4000000001",
+   "descriptionPlain": "GUARDRAIL SENTINEL description text that must never reach a file",
+   "lists": [
+    {
+     "text": "Requirements",
+     "content": "<li>GUARDRAIL SENTINEL description text that must never reach a file</li>"
+    }
+   ]
+  },
+  {
+   "id": "lever-4",
+   "text": "Design Release Engineer",
+   "categories": {
+    "location": "Chicago, IL"
+   },
+   "hostedUrl": "https://jobs.lever.co/acme/lever-4",
+   "descriptionPlain": "GUARDRAIL SENTINEL description text that must never reach a file",
+   "lists": [
+    {
+     "text": "Requirements",
+     "content": "<li>GUARDRAIL SENTINEL description text that must never reach a file</li>"
+    }
+   ]
+  },
+  {
+   "id": "lever-5",
+   "text": "Accountant",
+   "categories": {
+    "location": "Chicago, IL"
+   },
+   "hostedUrl": "https://jobs.lever.co/acme/lever-5",
+   "descriptionPlain": "GUARDRAIL SENTINEL description text that must never reach a file",
+   "lists": [
+    {
+     "text": "Requirements",
+     "content": "<li>GUARDRAIL SENTINEL description text that must never reach a file</li>"
+    }
+   ]
+  }
+ ],
+ "https://api.ashbyhq.com/posting-api/job-board/acme": {
+  "jobs": [
+   {
+    "id": "ashby-0",
+    "title": "Industrial Design Intern",
+    "location": "Remote",
+    "publishedAt": "2026-11-21T00:00:00Z",
+    "jobUrl": "https://jobs.ashbyhq.com/acme/ashby-0",
+    "descriptionPlain": "GUARDRAIL SENTINEL description text that must never reach a file"
+   },
+   {
+    "id": "ashby-1",
+    "title": "Junior Graphic Designer",
+    "location": "Remote",
+    "publishedAt": "2026-11-21T00:00:00Z",
+    "jobUrl": "https://jobs.ashbyhq.com/acme/ashby-1",
+    "descriptionPlain": "GUARDRAIL SENTINEL description text that must never reach a file"
+   },
+   {
+    "id": "ashby-2",
+    "title": "UX Design Intern",
+    "location": "Remote",
+    "publishedAt": "2026-11-21T00:00:00Z",
+    "jobUrl": "https://jobs.ashbyhq.com/acme/ashby-2",
+    "descriptionPlain": "GUARDRAIL SENTINEL description text that must never reach a file"
+   },
+   {
+    "id": "ashby-3",
+    "title": "Packaging Designer",
+    "location": "Remote",
+    "publishedAt": "2026-11-21T00:00:00Z",
+    "jobUrl": "https://www.linkedin.com/jobs/view/4000000001",
+    "descriptionPlain": "GUARDRAIL SENTINEL description text that must never reach a file"
+   },
+   {
+    "id": "ashby-4",
+    "title": "Design Release Engineer",
+    "location": "Remote",
+    "publishedAt": "2026-11-21T00:00:00Z",
+    "jobUrl": "https://jobs.ashbyhq.com/acme/ashby-4",
+    "descriptionPlain": "GUARDRAIL SENTINEL description text that must never reach a file"
+   },
+   {
+    "id": "ashby-5",
+    "title": "Accountant",
+    "location": "Remote",
+    "publishedAt": "2026-11-21T00:00:00Z",
+    "jobUrl": "https://jobs.ashbyhq.com/acme/ashby-5",
+    "descriptionPlain": "GUARDRAIL SENTINEL description text that must never reach a file"
+   }
+  ]
+ },
+ "https://acme.bamboohr.com/careers/list": {
+  "result": [
+   {
+    "id": "200",
+    "jobOpeningName": "Industrial Design Intern",
+    "location": {
+     "city": "Chicago",
+     "state": "Illinois"
+    }
+   },
+   {
+    "id": "201",
+    "jobOpeningName": "Junior Graphic Designer",
+    "location": {
+     "city": "Chicago",
+     "state": "Illinois"
+    }
+   },
+   {
+    "id": "202",
+    "jobOpeningName": "UX Design Intern",
+    "location": {
+     "city": "Chicago",
+     "state": "Illinois"
+    }
+   },
+   {
+    "id": "203",
+    "jobOpeningName": "Packaging Designer",
+    "location": {
+     "city": "Chicago",
+     "state": "Illinois"
+    }
+   },
+   {
+    "id": "204",
+    "jobOpeningName": "Design Release Engineer",
+    "location": {
+     "city": "Chicago",
+     "state": "Illinois"
+    }
+   },
+   {
+    "id": "205",
+    "jobOpeningName": "Accountant",
+    "location": {
+     "city": "Chicago",
+     "state": "Illinois"
+    }
+   }
+  ]
+ },
+ "https://acme.bamboohr.com/careers/200/detail": {
+  "result": {
+   "jobOpening": {
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+   }
+  }
+ },
+ "https://acme.bamboohr.com/careers/201/detail": {
+  "result": {
+   "jobOpening": {
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+   }
+  }
+ },
+ "https://acme.bamboohr.com/careers/202/detail": {
+  "result": {
+   "jobOpening": {
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+   }
+  }
+ },
+ "https://acme.bamboohr.com/careers/203/detail": {
+  "result": {
+   "jobOpening": {
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+   }
+  }
+ },
+ "https://acme.bamboohr.com/careers/204/detail": {
+  "result": {
+   "jobOpening": {
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+   }
+  }
+ },
+ "https://acme.bamboohr.com/careers/205/detail": {
+  "result": {
+   "jobOpening": {
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+   }
+  }
+ },
+ "https://api.smartrecruiters.com/v1/companies/acme/postings": {
+  "totalFound": 6,
+  "content": [
+   {
+    "id": "3000",
+    "name": "Industrial Design Intern",
+    "releasedDate": "2026-11-22T00:00:00.000Z",
+    "location": {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "us"
+    },
+    "company": {
+     "identifier": "acme"
+    }
+   },
+   {
+    "id": "3001",
+    "name": "Junior Graphic Designer",
+    "releasedDate": "2026-11-22T00:00:00.000Z",
+    "location": {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "us"
+    },
+    "company": {
+     "identifier": "acme"
+    }
+   },
+   {
+    "id": "3002",
+    "name": "UX Design Intern",
+    "releasedDate": "2026-11-22T00:00:00.000Z",
+    "location": {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "us"
+    },
+    "company": {
+     "identifier": "acme"
+    }
+   },
+   {
+    "id": "3003",
+    "name": "Packaging Designer",
+    "releasedDate": "2026-11-22T00:00:00.000Z",
+    "location": {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "us"
+    },
+    "company": {
+     "identifier": "acme"
+    }
+   },
+   {
+    "id": "3004",
+    "name": "Design Release Engineer",
+    "releasedDate": "2026-11-22T00:00:00.000Z",
+    "location": {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "us"
+    },
+    "company": {
+     "identifier": "acme"
+    }
+   },
+   {
+    "id": "3005",
+    "name": "Accountant",
+    "releasedDate": "2026-11-22T00:00:00.000Z",
+    "location": {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "us"
+    },
+    "company": {
+     "identifier": "acme"
+    }
+   }
+  ]
+ },
+ "https://api.smartrecruiters.com/v1/companies/acme/postings/3000": {
+  "jobAd": {
+   "sections": {
+    "jobDescription": {
+     "text": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+    },
+    "qualifications": {
+     "text": "GUARDRAIL SENTINEL description text that must never reach a file"
+    }
+   }
+  }
+ },
+ "https://api.smartrecruiters.com/v1/companies/acme/postings/3001": {
+  "jobAd": {
+   "sections": {
+    "jobDescription": {
+     "text": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+    },
+    "qualifications": {
+     "text": "GUARDRAIL SENTINEL description text that must never reach a file"
+    }
+   }
+  }
+ },
+ "https://api.smartrecruiters.com/v1/companies/acme/postings/3002": {
+  "jobAd": {
+   "sections": {
+    "jobDescription": {
+     "text": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+    },
+    "qualifications": {
+     "text": "GUARDRAIL SENTINEL description text that must never reach a file"
+    }
+   }
+  }
+ },
+ "https://api.smartrecruiters.com/v1/companies/acme/postings/3003": {
+  "jobAd": {
+   "sections": {
+    "jobDescription": {
+     "text": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+    },
+    "qualifications": {
+     "text": "GUARDRAIL SENTINEL description text that must never reach a file"
+    }
+   }
+  }
+ },
+ "https://api.smartrecruiters.com/v1/companies/acme/postings/3004": {
+  "jobAd": {
+   "sections": {
+    "jobDescription": {
+     "text": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+    },
+    "qualifications": {
+     "text": "GUARDRAIL SENTINEL description text that must never reach a file"
+    }
+   }
+  }
+ },
+ "https://api.smartrecruiters.com/v1/companies/acme/postings/3005": {
+  "jobAd": {
+   "sections": {
+    "jobDescription": {
+     "text": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+    },
+    "qualifications": {
+     "text": "GUARDRAIL SENTINEL description text that must never reach a file"
+    }
+   }
+  }
+ },
+ "https://acme.wd5.myworkdayjobs.com/wday/cxs/acme/Careers/jobs": {
+  "total": 6,
+  "jobPostings": [
+   {
+    "title": "Industrial Design Intern",
+    "locationsText": "Chicago, IL",
+    "postedOn": "Posted 3 Days Ago",
+    "externalPath": "/job/Chicago/Industrial-Design-Intern_JR-400000"
+   },
+   {
+    "title": "Junior Graphic Designer",
+    "locationsText": "Chicago, IL",
+    "postedOn": "Posted 3 Days Ago",
+    "externalPath": "/job/Chicago/Junior-Graphic-Designer_JR-400001"
+   },
+   {
+    "title": "UX Design Intern",
+    "locationsText": "Chicago, IL",
+    "postedOn": "Posted 3 Days Ago",
+    "externalPath": "/job/Chicago/UX-Design-Intern_JR-400002"
+   },
+   {
+    "title": "Packaging Designer",
+    "locationsText": "Chicago, IL",
+    "postedOn": "Posted 3 Days Ago",
+    "externalPath": "/job/Chicago/Packaging-Designer_JR-400003"
+   },
+   {
+    "title": "Design Release Engineer",
+    "locationsText": "Chicago, IL",
+    "postedOn": "Posted 3 Days Ago",
+    "externalPath": "/job/Chicago/Design-Release-Engineer_JR-400004"
+   },
+   {
+    "title": "Accountant",
+    "locationsText": "Chicago, IL",
+    "postedOn": "Posted 3 Days Ago",
+    "externalPath": "/job/Chicago/Accountant_JR-400005"
+   }
+  ]
+ }
+}
