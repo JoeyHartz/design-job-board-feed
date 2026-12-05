@@ -129,11 +129,6 @@ def describe(entry, rows, tagger, carried, detail=None, carried_prints=None):
     return skills, prints
 
 
-def suggest_skills(entry, rows, tagger, carried, detail=None):
-    """{job url: [skill ids]} for the rows whose description could be read."""
-    return describe(entry, rows, tagger, carried, detail)[0]
-
-
 def entries(root: Path):
     out = []
     for p in sorted((root / "watchlist").rglob("*.json")):

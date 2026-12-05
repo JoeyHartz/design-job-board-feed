@@ -121,7 +121,6 @@ class EmployersReportTests(unittest.TestCase):
 
     def test_the_site_does_not_carry_the_watchlist(self):
         import build_site
-        from build_feed import Board
         (self.tmp / "postings.json").write_text("[]", encoding="utf-8")
         pages = build_site.build(self.tmp, self.tmp / "_site", TODAY)
         for name in ("Quiet Studio", "Gone Corp", "acme.example"):
