@@ -186,5 +186,100 @@ class Approvals(unittest.TestCase):
         self.assertIn("Nothing to review", text)
 
 
+def new_proposal(i, **kw):
+    d = {"kind": "new", "id": f"new-{i:02d}", "company": f"New Co {i}", "via": "registry sweep",
+         "method": "lever", "sourceUrl": f"https://api.lever.co/v0/postings/new{i}?mode=json",
+         "board": f"lever:api.lever.co/v0/postings/new{i}", "careersUrl": f"https://jobs.lever.co/new{i}",
+         "verdict": "new", "programs": ["ID"], "segment": "Consumer products", "jobCount": 9, "designJobs": 2,
+         "levelJobs": 1, "region": 2, "sampleTitles": ["Industrial Design Intern"],
+         "evidence": ["registry: career-ops lists \"New Co\" on this board"]}
+    d.update(kw)
+    return d
+
+
+class NewEmployers(unittest.TestCase):
+    def setUp(self):
+        self.root = Path(tempfile.mkdtemp(prefix="wl-new-"))
+        shutil.copytree(REPO / "config", self.root / "config")
+        self.switch = [proposal(i) for i in range(2)]
+        for p in self.switch:
+            write_json(self.root / p["file"], {"schemaVersion": 1, "id": p["id"], "company": p["company"],
+                                               "programs": ["GD"], "status": "active", "method": "search",
+                                               "sourceUrl": "", "careersUrl": "", "lastChecked": "", "found": 0,
+                                               "statusHistory": []})
+        write_json(self.root / "reports" / "watchlist-proposals.json", {"proposals": self.switch})
+        self.new = [new_proposal(i) for i in range(30)]
+        self.new[1].update(programs=["GD", "UX"], segment="")
+        write_json(self.root / "reports" / "new-employer-proposals.json", {"proposals": self.new})
+
+    def tearDown(self):
+        shutil.rmtree(self.root, ignore_errors=True)
+
+    def body(self, ticks=(), approve_all=False):
+        text, _ = wa.render(self.root)
+        boards = {p["id"]: p["board"] for p in self.switch + self.new}
+        for action, pid in ticks:
+            text = text.replace(f"- [ ] {action} `{pid}` → `{boards[pid]}`", f"- [x] {action} `{pid}` → `{boards[pid]}`")
+        text = text.replace("- [ ] **Apply my choices**", "- [x] **Apply my choices**", 1)
+        if approve_all:
+            text = text.replace("- [ ] **Approve all verified**", "- [x] **Approve all verified**")
+        return text
+
+    def files(self):
+        return sorted(p.relative_to(self.root / "watchlist").as_posix() for p in (self.root / "watchlist").rglob("*.json"))
+
+    def test_feed_changes_first_then_new_employers_25_in_all(self):
+        text, n = wa.render(self.root)
+        self.assertEqual(n, 25)
+        self.assertLess(text.index("co-00"), text.index("New employer: New Co 0"))
+        self.assertIn("New employer: New Co 22", text)
+        self.assertNotIn("New Co 23", text)
+        self.assertIn("23 new employers, with 46 design-titled jobs", text)
+
+    def test_approve_all_never_adds_a_new_employer(self):
+        before = self.files()
+        done = wa.apply(self.root, self.body(approve_all=True), TODAY, "JoeyHartz")
+        self.assertEqual(sorted(done["approved"]), ["co-00", "co-01"])
+        self.assertEqual(done["added"], [])
+        self.assertEqual(self.files(), before)
+
+    def test_ticked_new_employer_is_added_with_history(self):
+        done = wa.apply(self.root, self.body([("Approve", "new-00"), ("Approve", "new-01")]), TODAY, "JoeyHartz")
+        self.assertEqual(done["added"], ["new-00", "new-01"])
+        d = json.loads((self.root / "watchlist" / "industrial-design" / "new-00.json").read_text(encoding="utf-8"))
+        self.assertEqual((d["method"], d["sourceUrl"], d["status"], d["programs"], d["segment"]),
+                         ("lever", self.new[0]["sourceUrl"], "active", ["ID"], "Consumer products"))
+        self.assertEqual(d["careersUrl"], "https://jobs.lever.co/new0")
+        self.assertTrue(d["statusHistory"][0]["reason"].startswith("new entry approved by JoeyHartz"))
+        self.assertTrue((self.root / "watchlist" / "multi-program" / "new-01.json").exists())
+        # A new entry counts as an approval: the next batch waits for the routine.
+        _, _, waiting = wa.state(self.root)
+        self.assertEqual(waiting, TODAY)
+
+    def test_unticked_and_rejected_new_employers_add_nothing(self):
+        before = self.files()
+        done = wa.apply(self.root, self.body([("Reject", "new-02"), ("Decide later", "new-03")]), TODAY, "JoeyHartz")
+        self.assertEqual((done["rejected"], done["deferred"], done["added"]), (["new-02"], ["new-03"], []))
+        self.assertEqual(self.files(), before)
+        rejected = json.loads((self.root / "config" / "watchlist-rejected.json").read_text(encoding="utf-8"))
+        self.assertEqual(rejected[0]["board"], self.new[2]["board"])
+        text, _ = wa.render(self.root)
+        self.assertNotIn("New Co 2 ", text)
+
+    def test_a_board_already_on_the_watchlist_is_not_offered_or_added(self):
+        write_json(self.root / "watchlist" / "graphic-design" / "someone.json",
+                   {"schemaVersion": 1, "id": "someone", "company": "Someone", "programs": ["GD"], "status": "active",
+                    "method": "lever", "sourceUrl": self.new[0]["sourceUrl"]})
+        text, _ = wa.render(self.root)
+        self.assertNotIn("New Co 0 ", text)
+
+    def test_issue_text_cannot_add_an_unlisted_employer(self):
+        body = self.body() + "\n- [x] Approve `evil-co` → `lever:api.lever.co/v0/postings/evil`\n"
+        before = self.files()
+        done = wa.apply(self.root, body, TODAY, "JoeyHartz")
+        self.assertEqual(done["notInBatch"], ["evil-co"])
+        self.assertEqual(self.files(), before)
+
+
 if __name__ == "__main__":
     unittest.main()

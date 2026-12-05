@@ -42,11 +42,15 @@ import build_site  # noqa: E402
 import check_links  # noqa: E402
 import collect_candidates  # noqa: E402
 import discover_ats  # noqa: E402
+import discover_new_employers  # noqa: E402
 import employers_report  # noqa: E402
 import fetch_jobs  # noqa: E402
 import fingerprint  # noqa: E402
+import gzip  # noqa: E402
 import list_index  # noqa: E402
+import new_entries  # noqa: E402
 import refresh_registry  # noqa: E402
+import registry_sweep  # noqa: E402
 import skills_report  # noqa: E402
 import weekly_digest  # noqa: E402
 
@@ -340,7 +344,8 @@ WRITES_BY_DESIGN = {
     "derive_fields.py": "fills derived fields with --write, run by hand",
     "feed_markdown.py": "a library with no command of its own",
     "watchlist_approvals.py": "applies Joey's ticks from the \"Watchlist changes to review\" issue: the one "
-                              "script that may change a watchlist entry's method and sourceUrl (G4)",
+                              "script that may change a watchlist entry's method and sourceUrl, or add a new "
+                              "employer's entry, and only for a ticked proposal (G4)",
 }
 
 
@@ -384,6 +389,26 @@ def run_refresh_registry(root):
     return out
 
 
+SWEEP_BOARD = "https://boards-api.greenhouse.io/v1/boards/acme-two/jobs"
+
+
+def run_registry_sweep(root):
+    """A three-row registry: a board not on the watchlist (served from the recorded Greenhouse
+    fixture, descriptions and all), one that is, and one on a job system this repo can't read."""
+    reg = root / "data" / "registry"
+    reg.mkdir(parents=True, exist_ok=True)
+    rows = [{"ats": "greenhouse", "board": "acme-two", "careers_url": "https://job-boards.greenhouse.io/acme-two",
+             "name": "Acme Two"},
+            {"ats": "greenhouse", "board": "acme", "careers_url": "https://job-boards.greenhouse.io/acme",
+             "name": "Acme greenhouse"},
+            {"ats": "join", "board": "acme", "careers_url": "https://join.com/companies/acme", "name": "Acme Join"}]
+    (reg / "boards.ndjson.gz").write_bytes(gzip.compress("".join(json.dumps(r) + "\n" for r in rows).encode()))
+    write_json(reg / "SOURCE.json", {"source": "fixture", "commit": "0" * 40, "rows": len(rows)})
+    gh = "https://boards-api.greenhouse.io/v1/boards/acme/jobs"
+    with mock.patch.dict(FEEDS, {SWEEP_BOARD: FEEDS[gh]}):
+        return run_main(registry_sweep.main, "--root", str(root), "--fresh", "--workers", "2", "--lane-gap", "0")
+
+
 SCRIPT_RUNS = {
     "fetch_jobs.py": run_fetch_jobs,
     "collect_candidates.py": lambda r: run_main(collect_candidates.main, "--root", str(r)),
@@ -396,6 +421,11 @@ SCRIPT_RUNS = {
     "list_index.py": run_list_index,
     "refresh_registry.py": run_refresh_registry,
     "discover_ats.py": lambda r: run_main(discover_ats.main, "--root", str(r), "--workers", "1"),
+    "registry_sweep.py": run_registry_sweep,
+    "discover_new_employers.py": lambda r: run_main(discover_new_employers.main, "--root", str(r),
+                                                    "--today", TODAY.isoformat(), "--min-postings", "1"),
+    # A library with no command: it writes new-employer proposals to reports/ only.
+    "new_entries.py": lambda r: new_entries.scope_words(r) and "",
     # A library with no command: hashing a description returns a string and writes nothing.
     "fingerprint.py": lambda r: fingerprint.fingerprint(SENTINEL + " design intern " * 40) and "",
 }
@@ -438,6 +468,43 @@ class G3G4ScriptsLeavePostingsAndWatchlistAlone(RepoTest):
         self.assertEqual(after, before, "G4: discover_ats.py wrote outside reports/")
         self.assertEqual(sorted(p.name for p in (self.tmp / "reports").iterdir()),
                          ["watchlist-proposals.json", "watchlist-proposals.md"])
+
+    def test_new_employer_scripts_write_only_to_reports(self):
+        # WP4 and WP5: proposals only. A new entry reaches watchlist/ only through a ticked
+        # approval (tests/test_watchlist_approvals.py, NewEmployers).
+        before = {k: v for k, v in snapshot(self.tmp).items() if not k.startswith(("reports/", "data/"))}
+        with offline():
+            out = run_registry_sweep(self.tmp)
+            run_main(discover_new_employers.main, "--root", str(self.tmp), "--today", TODAY.isoformat(),
+                     "--min-postings", "1")
+        after = {k: v for k, v in snapshot(self.tmp).items() if not k.startswith(("reports/", "data/"))}
+        self.assertEqual(after, before, "G4: a new-employer script wrote outside reports/")
+        written = {k for k in snapshot(self.tmp) if k.startswith("data/")}
+        self.assertEqual(written - {"data/registry/boards.ndjson.gz", "data/registry/SOURCE.json"},
+                         {"data/cache/registry-sweep-state.jsonl"})
+        report = json.loads((self.tmp / "reports" / "registry-sweep.json").read_text(encoding="utf-8"))
+        self.assertEqual(report["counts"]["read"], 1, out)
+        self.assertEqual((report["counts"]["unreadable"], report["counts"]["excluded"]), (1, 1))
+        queued = json.loads((self.tmp / "reports" / "new-employer-proposals.json").read_text(encoding="utf-8"))
+        self.assertIn("Acme Two", [p["company"] for p in queued["proposals"]])
+
+    def test_sweep_titles_go_through_the_dispatcher(self):
+        # G2: the sweep reads every board through fetch_jobs.run() and keeps what matches() keeps.
+        calls = []
+        real_run = fetch_jobs.run
+
+        def spy(method, url, show_all=False):
+            calls.append((method, show_all))
+            return real_run(method, url, show_all)
+
+        with offline(), mock.patch.object(fetch_jobs, "run", spy):
+            run_registry_sweep(self.tmp)
+        self.assertEqual(calls, [("greenhouse", False)])
+        line = [json.loads(x) for x in (self.tmp / "data/cache/registry-sweep-state.jsonl").read_text().splitlines()
+                if '"board"' in x][0]
+        words = fetch_jobs.keywords()
+        self.assertEqual([t for t, _ in line["titles"]],
+                         [t for t in TITLES if fetch_jobs.matches(t, words) and t != BLOCKED_TITLE])
 
     def test_watchlist_approvals_workflow_checks_the_approver(self):
         # G4: only approval.approvers (or admins) may change entries through the issue.

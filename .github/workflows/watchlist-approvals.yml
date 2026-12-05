@@ -4,7 +4,8 @@ name: Watchlist approvals
 # - Run by hand to open or refresh it (tick "rediscover" to run scripts/discover_ats.py
 #   first and commit a fresh reports/watchlist-proposals.*). Nothing runs it on a schedule.
 # - Runs when someone ticks "Apply my choices" in the issue: approved proposals switch the
-#   entry's method and sourceUrl, rejected ones go to config/watchlist-rejected.json,
+#   entry's method and sourceUrl (or, for a new employer from reports/new-employer-proposals.json,
+#   add its entry), rejected ones go to config/watchlist-rejected.json,
 #   "Decide later" ones to config/watchlist-deferred.json. Then it starts Build feed and
 #   refreshes the issue, which waits for the routine to run before showing the next batch.
 # Only people listed in config/board.json approval.approvers (or repo admins) count.
@@ -100,8 +101,9 @@ jobs:
           fi
           if [ -n "$SUMMARY" ]; then
             a=$(python3 -c "import json,os;s=json.loads(os.environ['SUMMARY']);print(len(s['approved']))")
+            n=$(python3 -c "import json,os;s=json.loads(os.environ['SUMMARY']);print(len(s.get('added', [])))")
             r=$(python3 -c "import json,os;s=json.loads(os.environ['SUMMARY']);print(len(s['rejected']))")
-            msg="Watchlist: $a feed changes approved, $r rejected ($(TZ=America/Chicago date +%F)) [skip ci]"
+            msg="Watchlist: $a feed changes approved, $n new employers added, $r rejected ($(TZ=America/Chicago date +%F)) [skip ci]"
           else
             msg="Watchlist proposals refreshed ($(TZ=America/Chicago date +%F)) [skip ci]"
           fi
