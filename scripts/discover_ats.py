@@ -610,11 +610,18 @@ def mark_shared(props):
             p.pop("sameBoardAs", None)
 
 
-def discover(root: Path, now: dt.datetime, only=None, probe=True, workers=4):
+def environment(root: Path):
+    """(what resolve() needs: registry, postings, shared job-board domains, rejections; registry metadata)."""
     by_name, by_site, meta = load_registry(root)
     posts = postings(root)
     env = {"byName": by_name, "bySite": by_site, "postings": posts, "shared": shared_domains(posts),
            "rejected": load_rejected(root), "blocked": fetch_jobs.blocked_hosts(root)}
+    return env, meta
+
+
+def discover(root: Path, now: dt.datetime, only=None, probe=True, workers=4):
+    env, meta = environment(root)
+    by_name = env["byName"]
     todo = scope_entries(root, only)
     with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
         results = list(pool.map(lambda pe: resolve(pe[0], pe[1], env, probe), todo))

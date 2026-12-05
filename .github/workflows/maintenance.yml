@@ -9,7 +9,11 @@ name: Daily maintenance
 #   2. collect new design-titled jobs from every watchlist job list -> reports/candidates.*
 #   3. check every open posting's link -> reports/links.* (flags only; nothing is closed)
 #   4. rebuild the feed
-# Mondays: also open a weekly digest issue and update the skills report (reports/skills.*).
+# Mondays: also open a weekly digest issue, update the skills and employers reports, and
+# send employers found outside the watchlist through the discovery probe
+# (scripts/discover_new_employers.py -> reports/new-employer-proposals.*), refreshing the
+# "Watchlist changes to review" issue. Proposals only: an entry is added only when an
+# approver ticks it there (the Watchlist approvals workflow applies ticks; this one never does).
 
 on:
   schedule:
@@ -20,7 +24,7 @@ on:
       task:
         description: "What to run"
         type: choice
-        options: [daily, digest, both, skills, all]   # both = daily + digest; all = daily + digest + skills
+        options: [daily, digest, both, skills, employers, all]   # both = daily + digest; all = everything
         default: daily
 
 permissions:
@@ -38,6 +42,7 @@ jobs:
       DAILY: ${{ github.event.schedule == '10 2 * * *' || inputs.task == 'daily' || inputs.task == 'both' || inputs.task == 'all' }}
       DIGEST: ${{ github.event.schedule == '17 13 * * 1' || inputs.task == 'digest' || inputs.task == 'both' || inputs.task == 'all' }}
       SKILLS: ${{ github.event.schedule == '17 13 * * 1' || inputs.task == 'skills' || inputs.task == 'all' }}
+      EMPLOYERS: ${{ github.event.schedule == '17 13 * * 1' || inputs.task == 'employers' || inputs.task == 'all' }}
     steps:
       - name: Check out
         uses: actions/checkout@v4
@@ -139,6 +144,42 @@ jobs:
           done
           echo "Push failed after 3 tries." >&2
           exit 1
+
+      - name: Propose employers found outside the watchlist
+        id: newemployers
+        if: env.EMPLOYERS == 'true' && steps.tests.outcome == 'success'
+        run: |
+          git pull --rebase origin main || true
+          python3 scripts/discover_new_employers.py
+
+      - name: Commit new-employer proposals
+        if: steps.newemployers.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898237+github-actions[bot]@users.noreply.github.com"
+          git add reports/new-employer-proposals.json reports/new-employer-proposals.md
+          if git diff --cached --quiet; then
+            echo "New-employer proposals unchanged."
+            exit 0
+          fi
+          git commit -m "New-employer proposals refreshed ($(TZ=America/Chicago date +%F)) [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo "Push failed after 3 tries." >&2
+          exit 1
+
+      - name: Refresh the watchlist-changes list
+        if: steps.newemployers.outcome == 'success'
+        run: python3 scripts/watchlist_approvals.py render --repo-url "${{ github.server_url }}/${{ github.repository }}"
+
+      - name: Update the watchlist-changes issue
+        if: steps.newemployers.outcome == 'success'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await require('./.github/scripts/watchlist_issue.js')({ github, context });
 
       - name: Write weekly digest
         if: env.DIGEST == 'true'

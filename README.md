@@ -50,8 +50,8 @@ It needs one setting, made once: **Settings → Pages → Build and deployment �
 | `watchlist/<program>/`, `watchlist/multi-program/` | Companies and job boards the daily routine checks |
 | `watchlist/_inactive/<program>/` | Watchlist entries that are switched off |
 | `watchlist/_errors/` | Watchlist entries the build couldn't use |
-| `data/registry/` | The pinned career-ops employer registry snapshot used by `scripts/discover_ats.py` (see `NOTICE.md`) |
-| `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary), `skills.md` (the weekly skills report) and `employers.md` (every employer and the whole watchlist) |
+| `data/registry/` | The pinned career-ops employer registry snapshot used by `scripts/discover_ats.py` and `scripts/registry_sweep.py` (see `NOTICE.md`); `data/cache/` holds the sweep's progress and is not committed |
+| `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary), `skills.md` (the weekly skills report) and `employers.md` (every employer and the whole watchlist); also `watchlist-proposals.md` and `new-employer-proposals.md` (proposals for the "Watchlist changes to review" issue) and `registry-sweep.md` (the last registry sweep) |
 | `logs/YYYY/MM/` | One Markdown log per build that changed something, and one per daily run |
 | `config/board.json` | Programs, allowed values, feed columns, time zone and thresholds |
 | `config/criteria.md` | What counts as a qualifying job |
@@ -173,6 +173,18 @@ Most watchlist companies are still checked by a web search. Many of them post th
 2. **The "Watchlist changes to review" issue approves.** Run the **Watchlist approvals** Action by hand (tick *rediscover* to run step 1 first) to open it. It shows up to 25 proposals at a time, verified first, each with **Approve**, **Reject** and **Decide later**, plus **Approve all verified**. Tick what you want, then **Apply my choices**. About a minute later the Action switches each approved entry's `method` and `sourceUrl` (its `careersUrl` is kept, and a `statusHistory` line names you and the evidence), puts rejected boards in `config/watchlist-rejected.json` so they aren't proposed again, moves "Decide later" ones to the back of the queue (`config/watchlist-deferred.json`), and starts **Build feed**. Only the method and address saved in the proposals file are used; the issue text only says which ones you ticked.
 3. **One batch at a time.** After an approval, the issue waits until the daily routine has run once (a collection log dated after the approval), so the routine reviews every job on the new lists before more are added. Then run the Action again for the next batch. The routine itself still never changes a watchlist entry.
 
+#### Adding new employers (registry sweep and the weekly loop)
+
+The same issue also proposes **new employers**: companies that aren't on the watchlist yet. They come from two places, both written by `scripts/new_entries.py` to `reports/new-employer-proposals.md` (and `.json`):
+
+- **`scripts/registry_sweep.py`, by hand, about monthly; never nightly.** It reads every board in the registry that this repo can read once, through the same title filter as every other source, and ranks the boards with design titles: titles naming an entry level (intern, co-op, junior, associate, entry, new grad) first, then titles using the program words of the scope lists in `config/criteria.md`, with Chicago and then the Midwest as the tiebreaker. A board with an entry-level design title and a program word becomes a proposal, with `programs` and `segment` suggested and sample titles; the rest are listed in `reports/registry-sweep.md`, never dropped. Boards already on the watchlist, proposed or rejected are skipped, and boards on job systems this repo can't read are counted, not fetched.
+  - **Pacing.** Requests are grouped by vendor (greenhouse.io, myworkdayjobs.com, …): at most 3 boards in flight and a quarter of a second between requests per vendor, about 4 requests a second at most, with vendors running side by side. A vendor that answers "too many requests" (HTTP 429) for 8 boards in a row is paused for the rest of the run.
+  - **Resume.** Progress is saved board by board in `data/cache/registry-sweep-state.jsonl` (not committed). Ctrl-C finishes the boards in flight and stops; `--resume` carries on where it left off, `--resume --retry-failed` also re-reads boards that failed with a 429, a server error or a network error, and `--fresh` starts again. A full sweep reads about 41,000 boards and should take 1.5–3 hours on an ordinary connection.
+  - `python3 scripts/registry_sweep.py --dry-run --limit 500` reads a sample and writes the report only.
+- **`scripts/discover_new_employers.py`, every Monday in Daily maintenance.** It takes "Found outside the watchlist" from the employers list (two or more postings, no entry), sends each through the discovery probe above (same identity check), and proposes it on the job list found, or as a `search` entry when none is. It replaces last week's proposals of its own, refreshes the issue, and never touches the sweep's.
+
+In the issue, feed changes come first and new employers follow in ranked order, 25 proposals in all per batch. A new employer is never included in **Approve all verified**: each needs its own tick, and the batch header says how many design-titled jobs the new employers would add to the next night's candidates. Approving one writes a new active entry with the proposed method, address, programs and segment (edit the file afterwards if a suggestion is wrong) and a `statusHistory` line naming you and the evidence. A proposal whose board calls itself by another name is marked "check the name". Rejecting one records its board in `config/watchlist-rejected.json`, so neither script proposes it again.
+
 Only people in `approval.approvers` (and repo admins) can apply ticks. To refresh the registry snapshot, check out career-ops at the commit you want and run `python3 scripts/refresh_registry.py --source <checkout>`; it records the commit in `data/registry/SOURCE.json`.
 
 ## How the build works
@@ -216,7 +228,7 @@ Program labels in the feed: both ID and GD → "ID + GD" (even if UX is also lis
 
 Every Monday it also opens a **weekly digest** issue (label `weekly-digest`; GitHub emails you when it opens, if you watch the repo): jobs added by program, jobs closed, jobs closing in the next 14 days, the latest link check and candidate counts, and any daily runs whose routine checks failed. Last week's digest issue is closed automatically.
 
-Every Monday it also updates the **skills report** (see below).
+Every Monday it also updates the **skills report** (see below) and proposes **new employers** found outside the watchlist (task `employers` runs just that; see "Adding new employers" above).
 
 You can run it by hand from the **Actions** tab: **Daily maintenance** → **Run workflow**, choosing `daily`, `digest`, `both` (daily and digest), `skills` or `all`. If it fails, it opens or comments on the `build-problem` issue.
 
@@ -308,7 +320,7 @@ python3 scripts/list_index.py
 
 - **G1:** `config/criteria.md`, steps 4–5 of `ROUTINE.md`, and `approval`, `scopeFlags`, `jobKeywords`, `jobExcludeWords` and `blockedUrlHosts` in `config/board.json` are pinned by SHA-256. A change to any of them fails the tests until the pinned hash is updated, and that needs Joey's explicit sign-off in the PR.
 - **G2:** every job list is read through `fetch_jobs.run()`, so every source gets the same title filter (`matches()`) and the same already-on-the-board check (`known_keys()`).
-- **G3, G4:** the discovery and report scripts never change `postings/` or `watchlist/` (`discover_ats.py` writes only to `reports/`); `watchlist_approvals.py`, which applies your ticks, is the one script that changes a watchlist entry's method and address, and its workflow checks the approver. Scripts that do so by design (the build, closing expired jobs, applying approvals) are listed by name in the test, and every new script must be added to one list or the other.
+- **G3, G4:** the discovery and report scripts never change `postings/` or `watchlist/` (`discover_ats.py`, `discover_new_employers.py` and `registry_sweep.py` write only to `reports/`, plus the sweep's progress file in `data/cache/`); `watchlist_approvals.py`, which applies your ticks, is the one script that changes a watchlist entry's method and address or adds a new employer's entry, and its workflow checks the approver. Scripts that do so by design (the build, closing expired jobs, applying approvals) are listed by name in the test, and every new script must be added to one list or the other.
 - **G5:** `run()` drops any job whose link is on a `blockedUrlHosts` host, for every source.
 - **G6:** no job description text reaches a file or the output.
 - **G7:** the routine check above, that every new candidate is accounted for.

@@ -1,6 +1,8 @@
 // Create, update or close the "Watchlist changes to review" issue from reports/watchlist-approvals.md.
-// Used only by the Watchlist approvals workflow (actions/github-script), which runs when an
-// approver ticks "Apply my choices" or when someone runs it by hand. Nothing opens it on a schedule.
+// Used by the Watchlist approvals workflow (actions/github-script), which runs when an
+// approver ticks "Apply my choices" or when someone runs it by hand, and by the Monday run of
+// Daily maintenance after scripts/discover_new_employers.py queues new-employer proposals.
+// Ticks are applied only by the Watchlist approvals workflow, which checks the approver.
 // Mentions the approvers when a new batch appears, so they get a notification.
 module.exports = async ({ github, context }) => {
   const fs = require('fs');

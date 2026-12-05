@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
-"""The "Watchlist changes to review" issue: approve or reject feed proposals in batches.
+"""The "Watchlist changes to review" issue: approve or reject watchlist proposals in batches.
 
-Standard library only. Used by the Watchlist approvals workflow. Proposals come from
-reports/watchlist-proposals.json (scripts/discover_ats.py). This is the only script
-that changes a watchlist entry's method or sourceUrl, and only for a proposal an
-approver ticked (guardrail G4).
+Standard library only. Used by the Watchlist approvals workflow. Two kinds of proposal:
+
+  feed changes    reports/watchlist-proposals.json (scripts/discover_ats.py): switch an
+                  entry checked by search or page to its job system's list
+  new employers   reports/new-employer-proposals.json (scripts/registry_sweep.py and
+                  scripts/discover_new_employers.py, via scripts/new_entries.py): add an
+                  employer that isn't on the watchlist yet
+
+Feed changes come first in the queue, then new employers in their ranked order. This is
+the only script that changes a watchlist entry's method or sourceUrl, or adds an entry,
+and only for a proposal an approver ticked (guardrail G4).
 
   python3 scripts/watchlist_approvals.py render
       Writes reports/watchlist-approvals.md, the issue body: the next batch of at most
@@ -15,14 +22,19 @@ approver ticked (guardrail G4).
   python3 scripts/watchlist_approvals.py apply <issue-body-file> --approver <login>
       Applies the ticked boxes, only when "Apply my choices" is ticked:
       Approve      -> the entry's method and sourceUrl become the proposal's; careersUrl
-                      is kept; a statusHistory line names the approver and the evidence
+                      is kept; a statusHistory line names the approver and the evidence.
+                      For a new employer: a new active entry is written, with the
+                      proposal's method, sourceUrl, careersUrl, programs and segment
+                      (suggestions: edit the file afterwards if they're wrong) and a
+                      statusHistory line naming the approver and the evidence
       Reject       -> the entry and board go into config/watchlist-rejected.json and
                       are never proposed again
       Decide later -> the proposal moves to the back of the queue
                       (config/watchlist-deferred.json)
       "Approve all verified" approves every verified proposal in the batch that isn't
-      ticked otherwise. Name-only proposals, and proposals that share a board with
-      another entry (brands on one employer's site), are approved only by their own tick.
+      ticked otherwise. Name-only proposals, proposals that share a board with another
+      entry (brands on one employer's site) and new employers are approved only by their
+      own tick.
       Prints a JSON summary.
 
 Safety:
@@ -31,7 +43,8 @@ Safety:
     be the one proposed, so editing the issue text can't point an entry anywhere else.
   - Only proposals in the current batch count; ticks on anything else are reported
     and ignored.
-  - Only active entries still checked by search or page are changed.
+  - Only active entries still checked by search or page are changed. A new employer is
+    added only while no entry has its id or its board.
   - The next batch opens only after the routine has run once on the last one: after an
     approval, the issue shows no boxes until a collection log dated later than that
     approval exists in logs/.
@@ -48,14 +61,17 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_feed import Board, dump_json, md, md_link, parse_date  # noqa: E402
+from discover_ats import board_key  # noqa: E402
 
 DEFAULT_ROOT = Path(__file__).resolve().parent.parent
 BATCH = 25
 PROPOSALS = Path("reports") / "watchlist-proposals.json"
+NEW_PROPOSALS = Path("reports") / "new-employer-proposals.json"
 REJECTED = Path("config") / "watchlist-rejected.json"
 DEFERRED = Path("config") / "watchlist-deferred.json"
 SCOPE_METHODS = ("search", "page")
 APPROVED_PREFIX = "feed method approved"
+NEW_PREFIX = "new entry approved"
 MARKER = "<!-- watchlist-approvals:v1 -->"
 ID = r"[A-Za-z0-9_\-.~:@+]+"
 ITEM_RE = re.compile(rf"^\s*[-*]\s+\[([ xX])\]\s+(Approve|Reject|Decide later)\s+`({ID})`\s+→\s+`([^`\s]+)`", re.M)
@@ -95,7 +111,7 @@ def watchlist(root: Path):
 def last_approval(entries):
     """The latest date a feed proposal was approved, from the entries' statusHistory."""
     dates = [parse_date(h.get("date")) for _, d in entries.values() for h in d.get("statusHistory") or []
-             if isinstance(h, dict) and str(h.get("reason", "")).startswith(APPROVED_PREFIX)]
+             if isinstance(h, dict) and str(h.get("reason", "")).startswith((APPROVED_PREFIX, NEW_PREFIX))]
     dates = [x for x in dates if x]
     return max(dates) if dates else None
 
@@ -110,6 +126,11 @@ def routine_ran_after(root: Path, day):
         if m and parse_date(m.group(1)) and parse_date(m.group(1)) > day:
             return True
     return False
+
+
+def entry_boards(entries):
+    """Board keys of every entry's job list, so a new employer is never added twice."""
+    return {board_key(d.get("method"), d["sourceUrl"]) for _, d in entries.values() if d.get("sourceUrl")}
 
 
 def state(root: Path):
@@ -134,6 +155,21 @@ def state(root: Path):
         later = deferred.get(p["id"])
         rank = (1, later[0], i) if later and later[1] == p.get("board") else (0, "", i)
         queue.append((rank, p))
+    taken = entry_boards(entries)
+    try:
+        new = json.loads((root / NEW_PROPOSALS).read_text(encoding="utf-8")).get("proposals") or []
+    except (OSError, ValueError, AttributeError):
+        new = []
+    rejected_boards = {b for _, b in rejected}
+    for i, p in enumerate(new):
+        if not isinstance(p, dict) or not p.get("id") or not p.get("board") or p["id"] in entries:
+            continue
+        if p["board"] in rejected_boards or p["board"] in taken:
+            continue
+        p = dict(p, kind="new")
+        later = deferred.get(p["id"])
+        rank = (3, later[0], i) if later and later[1] == p["board"] else (2, "", i)
+        queue.append((rank, p))
     queue = [p for _, p in sorted(queue, key=lambda x: x[0])]
     last = last_approval(entries)
     if last and not routine_ran_after(root, last):
@@ -153,19 +189,31 @@ def render(root: Path, repo_url: str = ""):
         lines += ["Nothing to review right now. Run `scripts/discover_ats.py` (or the Watchlist approvals Action "
                   "with *rediscover*) to look for more.", ""]
         return "\n".join(lines), 0
-    lines += [f"**{len(batch)} of {total} proposed watchlist changes.** Each would switch a company from a web search "
-              "or careers page to its job system's public list, read every night by the maintenance Action. "
-              "Nothing changes until you tick **Apply my choices**.", "",
-              "- **Approve** switches the entry to the job list shown. Its careers link is kept.",
+    n_new = sum(1 for p in batch if p.get("kind") == "new")
+    lines += [f"**{len(batch)} of {total} proposed watchlist changes.** A feed change switches a company from a web "
+              "search or careers page to its job system's public list, read every night by the maintenance Action. "
+              "A new employer adds a company that isn't on the watchlist yet. "
+              "Nothing changes until you tick **Apply my choices**.", ""]
+    if n_new:
+        jobs = sum(p.get("designJobs", 0) for p in batch if p.get("kind") == "new")
+        lines += [f"This batch has {n_new} new employer{'s' if n_new != 1 else ''}, with {jobs} design-titled jobs "
+                  "between them: approving them all would put those jobs on the routine's candidate list the next "
+                  "night (it reviews at most 30 new postings a run).", ""]
+    lines += ["- **Approve** switches the entry to the job list shown (its careers link is kept), or for a new "
+              "employer adds it to the watchlist with the programs and segment shown (edit the file afterwards if "
+              "they're wrong).",
               "- **Reject** keeps it as it is and never proposes this board for it again.",
               "- **Decide later** moves it to the back of the queue. Leaving it unticked keeps it in the next list.",
               "- **Verified** means a link on record or the company's own domain ties the board to the company. "
               "**Name only** means only the board's own name matches: check the sample titles, and tick it "
-              "yourself; \"Approve all verified\" skips it.", "",
+              "yourself; \"Approve all verified\" skips it. **New employers** also need their own tick.", "",
               "After an approval, the next batch opens once the daily routine has run on the new job lists.", "",
               "- [ ] **Apply my choices**",
               "- [ ] **Approve all verified** in this batch (except any you tick Reject or Decide later)", ""]
     for p in batch:
+        if p.get("kind") == "new":
+            lines += render_new(p)
+            continue
         label = "verified" if p.get("verdict") == "verified" else "name only: check before approving"
         file_link = f"{repo_url}/blob/main/{p.get('file')}" if repo_url else p.get("file", "")
         titles = "; ".join(p.get("sampleTitles") or []) or "none with a design title right now"
@@ -191,6 +239,43 @@ def render(root: Path, repo_url: str = ""):
     return "\n".join(lines), len(batch)
 
 
+def render_new(p):
+    """The block for one new-employer proposal."""
+    check = " — check the name" if p.get("verdict") == "new-check-name" else ""
+    region = {2: ", Chicago", 1: ", Midwest"}.get(p.get("region", 0), "")
+    if p.get("sourceUrl"):
+        target = f"**{md(p.get('method'))}** {md_link(p.get('sourceUrl'), p.get('sourceUrl'))}"
+    else:
+        target = f"**{md(p.get('method'))}**" + (f" (careers page {md_link(p.get('careersUrl'), p.get('careersUrl'))})"
+                                                  if p.get("careersUrl") else "")
+    titles = "; ".join(p.get("sampleTitles") or []) or "none with a design title right now"
+    out = [f"### New employer: {md(p.get('company'))} ({md(p.get('via', ''))}{region}{check})", "",
+           f"Proposed: {target} · programs **{md(', '.join(p.get('programs') or []))}** · segment "
+           f"**{md(p.get('segment') or 'to fill in')}** · id `{p['id']}`", "",
+           f"{p.get('jobCount', 0)} jobs listed, {p.get('designJobs', 0)} with a design title, "
+           f"{p.get('levelJobs', 0)} of those at an entry level: {md(titles)}", ""]
+    for ev in p.get("evidence") or []:
+        out.append(f"> {md(ev)}  ")
+    if p.get("designJobs", 0) > 30:
+        out.append(f"> ⚠️ {p['designJobs']} design-titled jobs: all of them reach the routine's candidate list the "
+                   "night after approval  ")
+    out += ["", f"- [ ] Approve `{p['id']}` → `{p['board']}`", f"- [ ] Reject `{p['id']}` → `{p['board']}`",
+            f"- [ ] Decide later `{p['id']}` → `{p['board']}`", ""]
+    return out
+
+
+def new_entry(p, approver, stamp):
+    """The watchlist entry an approved new-employer proposal becomes."""
+    progs = [x for x in ("ID", "GD", "UX") if x in (p.get("programs") or [])] or ["ID", "GD", "UX"]
+    where = f"{p['method']} ({p['sourceUrl']})" if p.get("sourceUrl") else p.get("method", "search")
+    return {"schemaVersion": 1, "id": p["id"], "company": p.get("company") or p["id"], "programs": progs,
+            "status": "active", "method": p.get("method") or "search", "sourceUrl": p.get("sourceUrl", ""),
+            "careersUrl": p.get("careersUrl", ""), "segment": p.get("segment", ""), "lastChecked": "", "found": 0,
+            "statusHistory": [{"date": stamp, "status": "active",
+                               "reason": f"{NEW_PREFIX} by {approver} in the watchlist review: found by "
+                                         f"{p.get('via', 'discovery')}, checked by {where}; {evidence_note(p)}"}]}
+
+
 def parse(body: str):
     """({id: {action, ...}}, {id: board}, approve_all, apply)."""
     ticks, boards = {}, {}
@@ -202,12 +287,16 @@ def parse(body: str):
 
 
 def evidence_note(p):
+    if p.get("kind") == "new":
+        return (f"{p.get('jobCount', 0)} jobs listed, {p.get('designJobs', 0)} design-titled, "
+                f"{p.get('levelJobs', 0)} entry-level when proposed")
     checks = [k for k in ("link", "domain", "name") if any(e.startswith(k + ":") for e in p.get("evidence") or [])]
     return f"{p.get('verdict')} by {', '.join(checks) or 'nothing'} (found via {p.get('via')})"
 
 
 def apply(root: Path, body: str, today: dt.date, approver: str = "a person"):
-    done = {"approved": [], "rejected": [], "deferred": [], "conflicts": [], "notInBatch": [], "skipped": []}
+    done = {"approved": [], "added": [], "rejected": [], "deferred": [], "conflicts": [], "notInBatch": [],
+            "skipped": []}
     ticks, _, approve_all, go = parse(body)
     if not go:
         done["skipped"].append("Apply my choices was not ticked")
@@ -228,15 +317,30 @@ def apply(root: Path, body: str, today: dt.date, approver: str = "a person"):
     if approve_all:
         for pid, p in in_batch.items():
             if pid not in choice and pid not in done["conflicts"] and p.get("verdict") == "verified" \
-                    and not p.get("sameBoardAs"):
+                    and not p.get("sameBoardAs") and p.get("kind") != "new":
                 choice[pid] = "Approve"
     entries = watchlist(root)
     stamp = today.isoformat()
     rejected, deferred = read_list(root / REJECTED), read_list(root / DEFERRED)
     for pid in sorted(choice):
         p, action = in_batch[pid], choice[pid]
-        path, d = entries[pid]
+        if p.get("kind") == "new" and action == "Approve":
+            if pid in entries or p["board"] in entry_boards(entries):
+                done["skipped"].append(pid)
+                continue
+            d = new_entry(p, approver, stamp)
+            path = root / Board(root).target_dir("watchlist", d) / f"{pid}.json"
+            if path.exists():
+                done["skipped"].append(pid)
+                continue
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(dump_json(d), encoding="utf-8")
+            entries[pid] = (path, d)
+            deferred = [x for x in deferred if x.get("id") != pid]
+            done["added"].append(pid)
+            continue
         if action == "Approve":
+            path, d = entries[pid]
             if d.get("status") != "active" or d.get("method") not in SCOPE_METHODS:
                 done["skipped"].append(pid)
                 continue
@@ -251,7 +355,7 @@ def apply(root: Path, body: str, today: dt.date, approver: str = "a person"):
             done["approved"].append(pid)
         elif action == "Reject":
             rejected.append({"id": pid, "company": p.get("company", ""), "board": p["board"],
-                             "sourceUrl": p["sourceUrl"], "date": stamp, "by": approver})
+                             "sourceUrl": p.get("sourceUrl", ""), "date": stamp, "by": approver})
             deferred = [x for x in deferred if x.get("id") != pid]
             done["rejected"].append(pid)
         else:

@@ -63,6 +63,7 @@ never shown, for any method.
 from __future__ import annotations
 
 import argparse
+import contextlib
 import datetime as dt
 import html
 import json
@@ -79,6 +80,14 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (compatible; job-board-feed/1.0)"
 TIMEOUT = 30
+# Optional pacing for long sweeps (scripts/registry_sweep.py): a callable taking the URL
+# about to be requested and returning a context manager held for the request. None (the
+# default, and always for the nightly run) means no pacing beyond the retries below.
+PACER = None
+
+
+def paced(url):
+    return PACER(url) if PACER is not None else contextlib.nullcontext()
 
 
 def http(url, data=None):
@@ -90,7 +99,7 @@ def http(url, data=None):
     req = urllib.request.Request(url, data=body, headers=headers, method="POST" if body else "GET")
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+            with paced(url), urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
                 return json.loads(resp.read().decode("utf-8", errors="replace"))
         except urllib.error.HTTPError as exc:
             if exc.code == 429:
@@ -119,7 +128,8 @@ def curl_json(url, headers, body=None):
     if body is not None:
         cmd += ["--data-binary", "@-"]
     try:
-        out = subprocess.run(cmd, input=body, capture_output=True, timeout=TIMEOUT + 10, check=True).stdout
+        with paced(url):
+            out = subprocess.run(cmd, input=body, capture_output=True, timeout=TIMEOUT + 10, check=True).stdout
         return json.loads(out.decode("utf-8", errors="replace"))
     except (OSError, subprocess.SubprocessError, ValueError):
         return None
@@ -245,7 +255,7 @@ def http_page(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+            with paced(url), urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
                 final = resp.geturl() if hasattr(resp, "geturl") else url
                 return resp.read().decode("utf-8", errors="replace"), final
         except urllib.error.HTTPError as exc:
