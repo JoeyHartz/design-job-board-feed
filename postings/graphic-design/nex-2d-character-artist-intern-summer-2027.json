@@ -4,7 +4,12 @@
   "title": "Summer 2027 | 2D Character Artist Intern",
   "company": "Nex",
   "industry": "media-entertainment-hospitality",
-  "skills": ["illustrator", "photoshop", "illustration", "unity"],
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "illustration",
+    "unity"
+  ],
   "programs": [
     "GD"
   ],
@@ -19,10 +24,14 @@
   "source": "Web search",
   "note": "Stylized 2D character illustration for Nex Playground party games.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-19",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-19",
+  "lastVerified": "2026-12-05",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

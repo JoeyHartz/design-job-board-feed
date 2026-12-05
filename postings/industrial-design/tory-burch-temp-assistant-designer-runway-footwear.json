@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "tory-burch-temp-assistant-designer-runway-footwear",
+  "title": "Temp - Assistant Designer, Runway Footwear",
+  "company": "Tory Burch",
+  "industry": "fashion-footwear-accessories",
+  "programs": [
+    "ID"
+  ],
+  "level": "Entry-level",
+  "term": "Temporary, full-time",
+  "location": "New York, NY",
+  "region": "Elsewhere in US",
+  "pay": "$26–$31/hour",
+  "payDetail": {
+    "low": 26,
+    "high": 31,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "url": "https://toryburch.wd1.myworkdayjobs.com/toryburchcareers/job/New-York-NY/Temp---Assistant-Designer--Runway-Footwear_R0028859",
+  "source": "Watchlist · Just ID Jobs",
+  "note": "Temporary assistant footwear designer role on the runway team; asks for a design degree and a luxury-retail internship.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
+  "postedAt": "2026-12-03",
+  "firstSeen": "2026-12-05",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-05",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-05",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Support the senior designer with seasonal design boards, sketch updates, CADs and tech packs, style tracking, meeting notes, sample prep, trend research and archive upkeep across several seasons at once.",
+    "requirements": "An associate's or bachelor's in fashion design or a related field plus internship experience at a luxury retailer, a digital portfolio, strong Adobe Creative Suite (Photoshop, Illustrator, InDesign) and hand and Illustrator sketching, and good communication.",
+    "apply": "Apply on Tory Burch's Workday page with a portfolio."
+  },
+  "skills": [
+    "adobe-creative-cloud",
+    "photoshop",
+    "illustrator",
+    "indesign",
+    "hand-sketching",
+    "trend-research"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

@@ -4,8 +4,30 @@
   "title": "Experience Designer I (UX/UI)",
   "company": "Whipsaw",
   "industry": "design-studios-agencies",
-  "skills": ["figma", "generative-ai-tools", "typography", "layout", "user-research", "usability-testing", "prototyping", "presentation-skills", "html-css", "javascript", "motion-design", "after-effects", "rive", "design-systems", "framer", "webflow", "protopie"],
-  "newSkills": ["Framer", "Webflow", "ProtoPie"],
+  "skills": [
+    "figma",
+    "generative-ai-tools",
+    "typography",
+    "layout",
+    "user-research",
+    "usability-testing",
+    "prototyping",
+    "presentation-skills",
+    "html-css",
+    "javascript",
+    "motion-design",
+    "after-effects",
+    "rive",
+    "design-systems",
+    "framer",
+    "webflow",
+    "protopie"
+  ],
+  "newSkills": [
+    "Framer",
+    "Webflow",
+    "ProtoPie"
+  ],
   "programs": [
     "UX"
   ],
@@ -15,16 +37,25 @@
   "location": "San Francisco, CA (hybrid)",
   "region": "Elsewhere in US",
   "pay": "$80,000-$100,000 USD per year",
-  "payDetail": {"low": 80000, "high": 100000, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 80000,
+    "high": 100000,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://www.whipsaw.com/open-position/experience-designer-ux-ui",
   "source": "Watchlist · Whipsaw",
   "note": "Early-career UX/UI role at a product design consultancy; asks for about 2 years of experience and welcomes interaction, graphic or industrial design degrees.",
   "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-20",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-20",
+  "lastVerified": "2026-12-05",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

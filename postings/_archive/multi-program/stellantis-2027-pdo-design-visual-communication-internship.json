@@ -29,7 +29,7 @@
   "url": "https://careers.stellantis.com/job/23787236/2027-product-design-office-pdo-design-visual-communication-internship",
   "source": "Watchlist · Physical Design Internships",
   "note": "Visualization and communication for the design studio; open to communication and interaction design majors; PDF portfolio required.",
-  "status": "open",
+  "status": "closed",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "not-stated",
@@ -37,15 +37,20 @@
   },
   "postedAt": "2026-09-01",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-05",
   "lastVerified": "2026-12-02",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-05",
+  "closedReason": "no longer listed (link gone since 2026-12-05, confirmed 2026-12-05)",
   "statusHistory": [
     {
       "date": "2026-11-05",
       "status": "open",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "closed",
+      "reason": "no longer listed (link gone since 2026-12-05, confirmed 2026-12-05)"
     }
   ],
   "facts": {

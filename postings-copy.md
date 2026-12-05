@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**278 open jobs** · updated Dec 5, 2026 · [readable version](postings.md)
+**275 open jobs** · updated Dec 5, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (57) · [Industrial Design](#industrial-design) (164) · [Graphic Design](#graphic-design) (44) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (8)
+Jump to: [New this week](#new-this-week) (57) · [Industrial Design](#industrial-design) (162) · [Graphic Design](#graphic-design) (44) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (7)
 
 ## New this week
 
@@ -626,13 +626,6 @@ https://jobs.bmwgroup.com/job/Santa-Monica-Intern%2C-Automotive-Design-Spring-20
 ````
 
 ````text
-LIGANOVA GmbH
-Internship Retail Design (Feb/March 2027)
-Amsterdam, Netherlands (on-site)
-https://join.com/companies/liganova/16798700-internship-retail-design-all-genders-feb-march-2027
-````
-
-````text
 Weave Robotics
 Industrial Designer, CMF
 San Francisco, CA (on-site)
@@ -1092,13 +1085,6 @@ PACCAR
 2027 Summer Internship: Industrial Designer
 Denton, TX (on-site)
 https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Industrial-Designer-TX-76205-7864/1454438233/
-````
-
-````text
-Haworth
-Colors, Materials & Finishes (CMF) Industrial Design Intern
-Holland, MI (on-site)
-https://careers.haworth.com/job/Holland-Colors-Materials-Finishes-%28CMF%29-Industrial-Design-Intern-MI-49423/1446335800/
 ````
 
 ````text
@@ -2363,13 +2349,6 @@ Procter & Gamble
 Design Co-op, Summer 2027 (Graphic, Industrial or Digital)
 Cincinnati, OH
 https://www.wayup.com/i-Pharmaceuticals-j-Design-Co-op-Summer-2027-Proctor-Gamble-26806816433071/
-````
-
-````text
-Stellantis
-2027 Product Design Office (PDO) – Design Visual Communication Internship
-Auburn Hills, MI · on-site
-https://careers.stellantis.com/job/23787236/2027-product-design-office-pdo-design-visual-communication-internship
 ````
 
 ````text

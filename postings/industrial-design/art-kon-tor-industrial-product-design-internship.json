@@ -18,8 +18,8 @@
   "note": "Product design consultancy.",
   "status": "open",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
-  "lastVerified": "2026-11-23",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-05",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -29,7 +29,22 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Candidates should have finished the basic-studies phase of an industrial or product design degree and be available for at least five months. It asks for creative concept work, solid sketching and model-making skills, and knowledge of Adobe CS, SolidWorks and KeyShot."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "hand-sketching",
+    "model-making",
+    "concept-development",
+    "adobe-creative-cloud",
+    "solidworks",
+    "keyshot"
+  ],
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  }
 }

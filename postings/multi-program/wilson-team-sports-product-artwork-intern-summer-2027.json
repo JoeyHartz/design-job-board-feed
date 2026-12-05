@@ -14,13 +14,22 @@
   "location": "Chicago, IL (hybrid)",
   "region": "Chicago area",
   "pay": "$23–$24/hr",
-  "payDetail": {"low": 23, "high": 24, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 23,
+    "high": 24,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://careers-wilson.icims.com/jobs/5231/team-sports-product-artwork-intern/job",
   "source": "Watchlist · Physical Design Internships",
   "note": "Product artwork templates for footballs, basketballs, volleyballs and soccer balls; open to graphic, industrial and product design majors.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-19",
   "lastUpdated": "2026-11-19",
   "lastVerified": "2026-11-19",
@@ -44,5 +53,6 @@
     "apply": "Apply online on Wilson's iCIMS careers site, job 2026-5231."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-05"
 }

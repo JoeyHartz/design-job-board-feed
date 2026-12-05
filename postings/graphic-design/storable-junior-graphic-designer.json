@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "storable-junior-graphic-designer",
+  "title": "Junior Graphic Designer",
+  "company": "Storable",
+  "industry": "software-digital",
+  "programs": [
+    "GD"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Bellevue, WA (hybrid, 3 days a week in office)",
+  "region": "Elsewhere in US",
+  "pay": "$70,000–$100,000/year",
+  "deadline": "",
+  "url": "https://www.storable.com/about-us/culture/careers/?gh_jid=6229546004",
+  "source": "LinkedIn",
+  "note": "Software company's brand team. About 1 year of experience.",
+  "status": "pending",
+  "firstSeen": "2026-10-23",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-05",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-11-05",
+      "status": "open",
+      "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "closed",
+      "reason": "removed by Joey: LinkedIn links can't be checked automatically"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "pending",
+      "reason": "reopened: listed again on the employer's site, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Create digital and print materials for Storable's RV, marine and storage brands (campaign assets, presentations, sales collateral, event pieces) from briefs and templates, and prepare files for production.",
+    "requirements": "A portfolio showing typography, layout and hierarchy, proficiency in Adobe Creative Cloud and Figma, file prep for digital and print production, and judgment using AI tools; motion, video, illustration and accessibility experience are a plus. Must be authorized to work in the US and live in an eligible state.",
+    "apply": "Apply on Storable's careers page."
+  },
+  "previousStatus": "",
+  "errorDetail": "",
+  "payDetail": {
+    "low": 70000,
+    "high": 100000,
+    "period": "year",
+    "currency": "USD"
+  },
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
+  "skills": [
+    "adobe-creative-cloud",
+    "figma",
+    "typography",
+    "layout",
+    "print-production",
+    "generative-ai-tools",
+    "presentation-skills"
+  ]
+}

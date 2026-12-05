@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**278 open jobs** · updated Dec 5, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**275 open jobs** · updated Dec 5, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -10,10 +10,10 @@ Open internships, co-ops and entry-level jobs for industrial design, graphic des
 
 - [Closing soon](#closing-soon) (4)
 - [New this week](#new-this-week) (57)
-- **[Industrial Design](#industrial-design)** (164): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (83) · [International](#industrial-design--international) (42)
+- **[Industrial Design](#industrial-design)** (162): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (83) · [International](#industrial-design--international) (41)
 - **[Graphic Design](#graphic-design)** (44): [Chicago area](#graphic-design--chicago-area) (4) · [Midwest](#graphic-design--midwest) (16) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (20) · [International](#graphic-design--international) (2)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (37) · [International](#uiux--digital-product--international) (9)
-- **[ID + GD](#id--gd)** (8): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
+- **[ID + GD](#id--gd)** (7): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
 ## Closing soon
@@ -322,7 +322,7 @@ _On-device UI and interaction design for Shark and Ninja hardware; full-time, fi
 
 ## Industrial Design
 
-164 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (83) · [International](#industrial-design--international) (42)
+162 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (83) · [International](#industrial-design--international) (41)
 
 ### Industrial Design · Chicago area
 
@@ -414,11 +414,6 @@ _Product design consultancy; 0–4 years of experience, apply by email with a po
 Warrior Sports · Entry-level · Full-time  
 Shelby Township, MI · Pay: not listed · Found Nov 10  
 _Lacrosse equipment (sporting goods); asks for 1–3 years of experience._
-
-**[Colors, Materials & Finishes (CMF) Industrial Design Intern](https://careers.haworth.com/job/Holland-Colors-Materials-Finishes-%28CMF%29-Industrial-Design-Intern-MI-49423/1446335800/)**  
-Haworth · Internship · Summer 2027 (12 weeks, May–Aug)  
-Holland, MI (on-site) · Pay: Paid (rate not listed) · Found Nov 5  
-_CMF-focused furniture design internship; expected graduation Dec 2027–May 2029; portfolio required._
 
 **[Associate Industrial Designer (2027)](https://tti.yello.co/external/requisitions/JAuxM7k4NIUVf_V0q9_VKQ)**  
 Milwaukee Tool · Entry-level · Full-time  
@@ -982,11 +977,6 @@ _Phone cases, tech accessories and soft goods; aimed at early-career designers. 
 PriestmanGoode · Internship · Year-long placement, 2027/28  
 London, United Kingdom · Pay: Paid (London Living Wage; rate not listed) · **Apply by Mar 1, 2027** · Found Nov 27  
 _Year-long paid placement in London with three tracks (Industrial Design, CMF, Transportation Design); apply by email with CV and portfolio using the subject line given on the page. No visa information is stated._
-
-**[Internship Retail Design (Feb/March 2027)](https://join.com/companies/liganova/16798700-internship-retail-design-all-genders-feb-march-2027)**  
-LIGANOVA GmbH · Internship · From February or March 2027 (full-time)  
-Amsterdam, Netherlands (on-site) · Pay: €800/month · Found Nov 20  
-_Retail and campaign display design internship in English; only for product or industrial design students whose program includes a 5–9 month compulsory internship, and a portfolio is required._
 
 **[Product Designer Intern (Stage Designer Produit F/H)](https://groupeseb.referrals.selectminds.com/jobs/stage-designer-produit-f-h-7873)**  
 Groupe SEB · Internship · Six months (start not stated)  
@@ -1740,7 +1730,7 @@ _UI/interaction internship for students currently enrolled full-time in an indus
 
 ## ID + GD
 
-8 jobs: [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
+7 jobs: [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 
 ### ID + GD · Chicago area
 
@@ -1767,11 +1757,6 @@ _UX for interactive installations in museums, venues and branded spaces; open to
 Procter & Gamble · Co-op · May–Aug 2027  
 Cincinnati, OH · Pay: $29–50/hr · Found Oct 23  
 _One posting with three tracks: graphic (brand visuals), industrial (packaging, devices) and digital (UI/UX, web, social)._
-
-**[2027 Product Design Office (PDO) – Design Visual Communication Internship](https://careers.stellantis.com/job/23787236/2027-product-design-office-pdo-design-visual-communication-internship)**  
-Stellantis · Internship · May – Aug 2027  
-Auburn Hills, MI · on-site · Pay: Paid · Found Oct 23  
-_Visualization and communication for the design studio; open to communication and interaction design majors; PDF portfolio required._
 
 **[Designer Intern, Owned Brands (Summer 2027)](https://www.wayup.com/i-Retail-j-Designer-Intern-Owned-Brands-Minneapolis-MN-Starting-Summer-2027-Target-753832431468325/)**  
 Target · Internship · Summer 2027  

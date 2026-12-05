@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "spx-graphic-design-intern",
+  "title": "Graphic Design Intern",
+  "company": "SPX Technologies",
+  "industry": "medical-industrial-building",
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "term": "",
+  "location": "Burr Ridge, IL (on-site)",
+  "region": "Chicago area",
+  "pay": "",
+  "deadline": "",
+  "url": "https://careers.spx.com/job/Burr-Ridge-Graphic-Design-Intern-Illi-60527/1433986600/",
+  "source": "LinkedIn",
+  "note": "Industrial products company. Graphic design or visual communication majors; a Burr Ridge posting is also listed.",
+  "status": "pending",
+  "firstSeen": "2026-10-23",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-05",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-11-05",
+      "status": "open",
+      "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "closed",
+      "reason": "removed by Joey: LinkedIn links can't be checked automatically"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "pending",
+      "reason": "reopened: listed again on the employer's site, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Create and retouch photos and print and digital marketing pieces, help with rebranding and product collateral, make light WordPress edits, and manage digital asset libraries on the marketing team.",
+    "requirements": "Bachelor's students at junior level or above in marketing, graphic design, visual communication or a related field (3.0 GPA preferred), with Adobe Creative Suite (Photoshop, Illustrator, InDesign), print and digital layout experience, color theory and typography, and good organization.",
+    "apply": "Apply on the SPX careers page."
+  },
+  "previousStatus": "",
+  "errorDetail": "",
+  "eligibility": {
+    "classStanding": "junior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "skills": [
+    "photoshop",
+    "illustrator",
+    "indesign",
+    "layout",
+    "typography",
+    "wordpress",
+    "print-production"
+  ]
+}

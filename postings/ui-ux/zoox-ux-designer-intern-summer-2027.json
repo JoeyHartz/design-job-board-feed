@@ -4,7 +4,17 @@
   "title": "UX Designer Intern [Summer 2027] (Visual Experience Design, Future Platforms)",
   "company": "Zoox",
   "industry": "transportation",
-  "skills": ["figma", "motion-design", "prototyping", "journey-mapping", "storytelling", "collaboration", "illustrator", "hand-sketching", "presentation-skills"],
+  "skills": [
+    "figma",
+    "motion-design",
+    "prototyping",
+    "journey-mapping",
+    "storytelling",
+    "collaboration",
+    "illustrator",
+    "hand-sketching",
+    "presentation-skills"
+  ],
   "programs": [
     "UX"
   ],
@@ -14,16 +24,25 @@
   "location": "Foster City, CA (hybrid)",
   "region": "Elsewhere in US",
   "pay": "$5,500–$7,500/month",
-  "payDetail": {"low": 5500, "high": 7500, "period": "month", "currency": "USD"},
+  "payDetail": {
+    "low": 5500,
+    "high": 7500,
+    "period": "month",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93",
   "source": "Web search",
   "note": "Robotaxi rider-experience internship open to interaction, industrial, visual and motion design majors graduating Fall 2027 to Summer 2028.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-20",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-20",
+  "lastVerified": "2026-12-05",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

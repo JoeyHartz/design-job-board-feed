@@ -4,7 +4,14 @@
   "title": "Summer 2027 | UI Motion Artist Intern",
   "company": "Nex",
   "industry": "media-entertainment-hospitality",
-  "skills": ["motion-design", "unity", "prototyping", "after-effects", "photoshop", "illustrator"],
+  "skills": [
+    "motion-design",
+    "unity",
+    "prototyping",
+    "after-effects",
+    "photoshop",
+    "illustrator"
+  ],
   "programs": [
     "GD"
   ],
@@ -19,10 +26,14 @@
   "source": "Web search",
   "note": "UI motion and VFX for Nex Playground motion games, built in Unity; portfolio or demo reel required.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-19",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-19",
+  "lastVerified": "2026-12-05",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

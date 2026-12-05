@@ -12,18 +12,27 @@
   "location": "Amsterdam, Netherlands (on-site)",
   "region": "International",
   "pay": "€800/month",
-  "payDetail": {"low": 800, "high": 800, "period": "month", "currency": "EUR"},
+  "payDetail": {
+    "low": 800,
+    "high": 800,
+    "period": "month",
+    "currency": "EUR"
+  },
   "deadline": "",
   "url": "https://join.com/companies/liganova/16798700-internship-retail-design-all-genders-feb-march-2027",
   "source": "Web search",
   "note": "Retail and campaign display design internship in English; only for product or industrial design students whose program includes a 5–9 month compulsory internship, and a portfolio is required.",
-  "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-20",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-05",
   "lastVerified": "2026-11-20",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-05",
+  "closedReason": "no longer listed (re-checked 2026-12-05)",
   "statusHistory": [
     {
       "date": "2026-11-20",
@@ -34,6 +43,11 @@
       "date": "2026-11-29",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-05)"
     }
   ],
   "facts": {

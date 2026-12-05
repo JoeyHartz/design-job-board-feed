@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "revelyst-giro-design-intern-summer-2027",
+  "title": "Design Intern",
+  "company": "Revelyst (Giro)",
+  "industry": "toys-sports-outdoor",
+  "programs": [
+    "ID",
+    "GD"
+  ],
+  "level": "Internship",
+  "term": "Summer 2027 (90 days from June 1, 2027)",
+  "cycle": "Summer 2027",
+  "location": "Irvine, CA (headquarters)",
+  "region": "Elsewhere in US",
+  "pay": "$25/hour",
+  "payDetail": {
+    "low": 25,
+    "high": 25,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Design-Intern_R0013669-1",
+  "source": "Watchlist · Revelyst",
+  "note": "Paid summer internship on the cycling and outdoor design team, open to industrial, product, transportation and graphic design students.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "either"
+  },
+  "postedAt": "2026-12-02",
+  "firstSeen": "2026-12-05",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-05",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-05",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Support seasonal concept work on hard and soft goods with research, sketches, mood boards and product visuals, help with design documentation and tech packs, and finish with a final presentation and file handoff.",
+    "requirements": "Current students or recent graduates in industrial, product, transportation or graphic design with a portfolio showing concept development and sketching, working knowledge of Illustrator, and a grasp of form, materials, color and layout. Photoshop, InDesign, Figma or 3D tools are a plus; must be authorized to work and available for all 90 days.",
+    "apply": "Apply on Revelyst's Workday page."
+  },
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "indesign",
+    "figma",
+    "hand-sketching",
+    "concept-development",
+    "materials-knowledge",
+    "layout"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

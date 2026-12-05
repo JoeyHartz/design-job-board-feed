@@ -4,7 +4,11 @@
   "title": "Industrial Product Design Internship",
   "company": "ALSKAR DESIGN",
   "industry": "design-studios-agencies",
-  "skills": ["hand-sketching", "cad-general", "model-making"],
+  "skills": [
+    "hand-sketching",
+    "cad-general",
+    "model-making"
+  ],
   "programs": [
     "ID"
   ],
@@ -18,10 +22,14 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Product design studio.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "not-stated"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-10-22",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-23",
+  "lastVerified": "2026-12-05",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -31,7 +39,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Apply with a PDF portfolio and CV showing design process plus skills in aesthetics, sketching, research, 3D design, model making and engineering. Wants a proactive, independent intern for five months or more; a valid EU passport is mandatory and interviews are in person."},
+  "facts": {
+    "requirements": "Apply with a PDF portfolio and CV showing design process plus skills in aesthetics, sketching, research, 3D design, model making and engineering. Wants a proactive, independent intern for five months or more; a valid EU passport is mandatory and interviews are in person."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

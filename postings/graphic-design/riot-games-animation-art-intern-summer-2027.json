@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "riot-games-animation-art-intern-summer-2027",
+  "title": "Animation Art Intern - Summer 2027",
+  "company": "Riot Games",
+  "industry": "media-entertainment-hospitality",
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "term": "Summer 2027 (10–12 weeks, full-time)",
+  "cycle": "Summer 2027",
+  "location": "Los Angeles, CA (posting also says remote only)",
+  "region": "Elsewhere in US",
+  "pay": "$35.48/hour",
+  "payDetail": {
+    "low": 35.48,
+    "high": 35.48,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "2027-01-04",
+  "url": "https://www.riotgames.com/en/j/8356855",
+  "source": "Watchlist · Riot Games",
+  "note": "Game character and creature animation internship on League of Legends or Teamfight Tactics; applicants pick one product.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
+  "firstSeen": "2026-12-05",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-05",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-05",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Animate bipeds, quadrupeds and monsters for the game, help build new pipeline features, and work with designers and artists to meet gameplay and visual goals.",
+    "requirements": "Enrolled students with experience in action and combat animation and locomotion cycles and with Maya; game animation work and Unreal Engine with Animation Blueprints are preferred. Must be authorized to work in the US; no visa sponsorship.",
+    "apply": "Apply on Riot's careers page by Jan 4, 2027."
+  },
+  "skills": [
+    "maya",
+    "motion-design",
+    "unreal-engine"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

@@ -14,16 +14,25 @@
   "location": "Chicago, IL (hybrid)",
   "region": "Chicago area",
   "pay": "$23–$24/hr",
-  "payDetail": {"low": 23, "high": 24, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 23,
+    "high": 24,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://careers-wilson.icims.com/jobs/5232/evoshield-design-intern/job",
   "source": "Watchlist · Physical Design Internships",
   "note": "Protective gear design for youth baseball and softball players; interest in the sports is a plus.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-19",
-  "lastUpdated": "2026-11-19",
-  "lastVerified": "2026-11-19",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-05",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -44,5 +53,23 @@
     "apply": "Apply online on Wilson's iCIMS careers site, job 2026-5232."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "user-research",
+    "hand-sketching",
+    "illustrator",
+    "industrial-sewing",
+    "solidworks",
+    "keyshot",
+    "blender",
+    "rendering",
+    "cad-general"
+  ],
+  "newSkills": [
+    "Machine shop"
+  ],
+  "newSkillCategories": {
+    "Machine shop": "Making and craft"
+  },
+  "postedAt": "2026-11-18"
 }

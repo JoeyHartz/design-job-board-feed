@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "general-motors-architecture-experience-designer",
+  "title": "Architecture & Experience Designer",
+  "company": "General Motors",
+  "industry": "transportation",
+  "programs": [
+    "ID"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Warren, MI (GM Design, on-site)",
+  "region": "Midwest",
+  "pay": "",
+  "deadline": "",
+  "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Architecture---Experience-Designer_JR-202624041",
+  "source": "Watchlist · General Motors",
+  "note": "Entry-level exhibit and environment design role in GM Design, open to industrial design graduates; relocation offered.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "not-stated"
+  },
+  "postedAt": "2026-12-04",
+  "firstSeen": "2026-12-05",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-05",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-05",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "With senior designers, help design corporate environments, exhibits and branded experiences for GM's brands, producing sketches, layouts, 2D and 3D models, renderings and presentations, and working with marketing, facilities and fabricators.",
+    "requirements": "A bachelor's in architecture, interior, industrial or environmental design, a portfolio, basic InDesign, Illustrator and Photoshop, and at least six months with 3D and visualization tools such as Rhino and Enscape. Exhibit or retail environment work, materials and fabrication knowledge, and Unreal Engine, Unity or motion skills are preferred. No visa sponsorship.",
+    "apply": "Apply on GM's Workday page with a portfolio."
+  },
+  "skills": [
+    "indesign",
+    "illustrator",
+    "photoshop",
+    "rhino",
+    "rendering",
+    "hand-sketching",
+    "presentation-skills",
+    "materials-knowledge",
+    "unreal-engine",
+    "unity",
+    "motion-design"
+  ],
+  "newSkills": [
+    "Enscape"
+  ],
+  "newSkillCategories": {
+    "Enscape": "Software"
+  },
+  "previousStatus": "",
+  "errorDetail": ""
+}
