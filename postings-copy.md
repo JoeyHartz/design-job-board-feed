@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**280 open jobs** · updated Dec 4, 2026 · [readable version](postings.md)
+**278 open jobs** · updated Dec 5, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (57) · [Industrial Design](#industrial-design) (164) · [Graphic Design](#graphic-design) (45) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (9)
+Jump to: [New this week](#new-this-week) (57) · [Industrial Design](#industrial-design) (164) · [Graphic Design](#graphic-design) (44) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (8)
 
 ## New this week
 
@@ -1731,13 +1731,6 @@ https://www.uline.jobs/JobDetails?culture=en&jobid=R268436
 ````
 
 ````text
-NBCUniversal (NBC News)
-NBC News Creative & Digital Design Internships – Summer 2027
-New York, NY · on-site
-https://jobs.smartrecruiters.com/NBCUniversal3/744000161096049
-````
-
-````text
 Newell Brands
 2027 Newell Brands Intern – Brand Design
 Sandy Springs (Atlanta), GA (on-site)
@@ -2356,13 +2349,6 @@ Dimensional Innovations
 UI/UX Design Intern (Summer 2027)
 Overland Park, KS · on-site
 https://www.paycomonline.net/v4/ats/web.php/portal/51FD92324C8B2195D32BD3DB9EACCD81/jobs/222486
-````
-
-````text
-NBCUniversal
-Franchise, Products & Partnerships: Creative and Product Design & Development Internships – Summer 2027
-Universal City, CA · on-site
-https://jobs.smartrecruiters.com/NBCUniversal3/744000161161787
 ````
 
 ````text

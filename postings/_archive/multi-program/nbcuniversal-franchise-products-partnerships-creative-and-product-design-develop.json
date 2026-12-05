@@ -37,17 +37,17 @@
   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000161161787",
   "source": "Watchlist · Just ID Jobs",
   "note": "Tracks include Franchise Creative (character illustration), Toys & Hardlines (toy and plush design) and Toys Packaging; applications open Nov 9 – Dec 4 and may close early.",
-  "status": "open",
+  "status": "closed",
   "eligibility": {
     "classStanding": "sophomore",
     "workAuthorization": "no-sponsorship",
     "enrollment": "current-student"
   },
   "firstSeen": "2026-11-12",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-05",
   "lastVerified": "2026-12-02",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-05",
+  "closedReason": "deadline passed (2026-12-04)",
   "statusHistory": [
     {
       "date": "2026-11-12",
@@ -58,6 +58,11 @@
       "date": "2026-11-12",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "closed",
+      "reason": "deadline passed (2026-12-04)"
     }
   ],
   "facts": {

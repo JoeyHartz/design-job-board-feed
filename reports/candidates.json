@@ -1,7 +1,7 @@
 {
- "date": "2026-12-03",
- "generated": "2026-12-03T21:06-06:00",
- "skillsTaxonomy": "956effe0f27d",
+ "date": "2026-12-05",
+ "generated": "2026-12-05T04:37-06:00",
+ "skillsTaxonomy": "85147f900e38",
  "entries": [
   {
    "id": "abelsontaylor",
@@ -10,7 +10,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/abelsontaylor/jobs",
    "status": "ok",
    "error": "",
-   "total": 11,
+   "total": 9,
    "hiddenKnown": 0,
    "jobs": []
   },
@@ -19,68 +19,418 @@
    "company": "Abercrombie & Fitch Co.",
    "method": "workday",
    "sourceUrl": "https://abercrombie.wd108.myworkdayjobs.com/anf",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
-   "hiddenKnown": 0,
-   "jobs": [],
-   "carriedFirstListed": {
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Glasgow-United-Kingdom/Brand-Representative---Livingston-Designer-Outlet--Hollister_JR103777": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Las-Vegas-Nevada/BLVD-Las-Vegas--NV-ANF_JR100725": "2026-12-01",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/San-Diego-California/Brand-Representative---University-Towne-Cent--Hollister_JR101206": "2026-12-01",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Riverton-Utah/Brand-Representative---Mountain-View-Village--Abercrombie---Fitch_JR100746": "2026-12-01",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/San-Diego-California/Las-Americas-Premium-Outlets--CA--US-ANF_JR100665": "2026-12-01",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Edmonton-Canada/Brand-Representative---West-Edmonton-Mall--Abercrombie---Fitch_JR100572": "2026-12-01",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Hong-Kong-Hong-Kong/Lead-Brand-Rep---Hysan-Place--Hollister_JR103335-1": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Tsim-Sha-Tsui-Hong-Kong/Brand-Representative---Harbour-City--Abercrombie---Fitch_JR100577": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Dayton-Ohio/Brand-Representative---Dayton-Mall--Hollister_JR101067": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Glasgow-United-Kingdom/Assistant-Manager---Livingston-Designer-Outlet--Hollister_JR104248": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Brand-Rep-Lead--Denim-Specialist---Easton-Town-Center--A-F_JR104240": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Leicester-United-Kingdom/Brand-Representative---Highcross--Hollister_JR103541": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/North-York-Canada/Brand-Representative---CF-Fairview-Mall--Abercrombie---Fitch_JR101007": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Assistant-Analyst--Brand---Customer-Analytics----A-F-Co_JR104231": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Louisville-Kentucky/Brand-Representative---Mall-St-Matthews--Hollister_JR101084": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Chattanooga-Tennessee/Brand-Representative---Hamilton-Place--Hollister_JR101058": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Knoxville-Tennessee/Brand-Representative---West-Town-Mall--Hollister_JR101052": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Sevierville-Tennessee/Brand-Representative---Tanger-Outlet-Sevierville--Hollister_JR104153": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/South-Portland-Maine/Brand-Representative---The-Maine-Mall--Hollister_JR100458": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Sevierville-Tennessee/Brand-Representative---Tanger-Outlet-Sevierville--Abercrombie---Fitch_JR103068": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Frankfurt-Germany/Brand-Representative-m-w-d---MyZeil--Hollister_JR104227": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Design-Director--Non-Apparel---A-F_JR104133": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Koln-Germany/Brand-Representative-m-w-d---Rhein-Center--Hollister_JR101490": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Konstanz-Germany/Brand-Representative-m-w-d---LAGO-Shopping-Center--Hollister_JR102289": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Tampa-Florida/Brand-Representative---International-Plaza--Abercrombie---Fitch_JR100424": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Tampa-Florida/Brand-Representative---International-Plaza--Hollister_JR100480": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Miami-Florida/Brand-Representative---Miami-International-Mall--Hollister_JR100761": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Bremen-Germany/Brand-Representative-m-w-d---Waterfront-Bremen--Hollister_JR102498": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Leuna-Germany/Brand-Representative-m-w-d---NOVA--Hollister_JR102325": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Sr-Manager---Sports-Brand-Marketing_JR103785": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Assistant---Associate-Specialist-Stores-Brand-Experience-Marketing---A-F_JR103909": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/A-F-Co-Design-Sophomore-Summit---Summer-2027_JR103734": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/XMLNAME-2026-2027-Design-Leadership-Development-Program---Full-Time-and-Summer-Internship_JR103686": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Mannheim-Germany/Brand-Representative-m-w-d---Planken--Hollister_JR102293": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Karlsruhe-Germany/Brand-Representative-m-w-d---Ettlinger-Tor--Hollister_JR101083": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Weil-Am-Rhein-Germany/Brand-Representative-m-w-d---Dreilander-Galerie--Hollister_JR101107": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Sulzbach-Germany/Brand-Representative-m-w-d---Main-Taunus-Zentrum--Hollister_JR101078": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Frankfurt-Germany/Brand-Representative-m-w-d---MyZeil--Hollister_JR102503": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Hannover-Germany/Brand-Representative-m-w-d---Ernst-August--Hollister_JR102427": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Hamburg-Germany/Brand-Representative-m-w-d---Europa-Passage--Hollister_JR102432": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Hamburg-Germany/Brand-Representative-m-w-d---Alstertal--Hollister_JR102412": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Senior-Store-Designer_JR103402": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Asst-Assoc-Social-Art-Director---Abercrombie---Fitch_JR100209": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Senior-Store-Designer_JR103118": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Ludwigsburg-Germany/Brand-Representative-m-w-d---Breuningerland--Hollister_JR101550": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Dresden-Germany/Brand-Representative-m-w-d---Altmarkt-Galerie--Hollister_JR102401": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Berlin-Germany/Brand-Representative-m-w-d---Mall-of-Berlin--Hollister_JR102444": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Weil-Am-Rhein-Germany/Brand-Representative-m-w-d---Dreilander-Galerie--Abercrombie---Fitch_JR102283": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Honolulu-Hawaii/International-Market-Place--HI--US-ANF_JR100707": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Dusseldorf-NRW-Germany/Brand-Representative-m-w-d---Schadowstrasse--Abercrombie---Fitch_JR102266": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Sulzbach-Germany/Brand-Representative-m-w-d---Main-Taunus-Zentrum--Abercrombie---Fitch_JR101499": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Frankfurt-Germany/Brand-Representative-m-w-d---MyZeil--Abercrombie---Fitch_JR101949": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Berlin-Germany/Brand-Representative-m-w-d---Mall-of-Berlin--Abercrombie---Fitch_JR102280": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Neuss-Germany/Brand-Representative-m-w-d---Rheinpark--Hollister_JR102837": "2026-11-30",
-    "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Orio-al-Serio-Italy/Brand-Representative--Assistente-alle-vendite----OrioCenter--Hollister_JR102829": "2026-11-30"
-   }
+   "status": "ok",
+   "error": "",
+   "total": 188,
+   "hiddenKnown": 1,
+   "jobs": [
+    {
+     "title": "Conseiller de Vente (Brand Representative)- Westfield Les 4 Temps, Hollister",
+     "location": "Puteaux, France",
+     "posted": "Posted Yesterday",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Puteaux-France/Conseiller-de-Vente--Brand-Representative---Westfield-Les-4-Temps--Hollister_JR102783",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Conseiller de Vente (Brand Representative) - Westfield Euralille, Hollister",
+     "location": "Lille, France",
+     "posted": "Posted Yesterday",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Lille-France/Conseiller-de-Vente--Brand-Representative----Westfield-Euralille--Hollister_JR102803",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Conseiller de Vente (Brand Representative) - Cap3000, Abercrombie & Fitch",
+     "location": "Saint-Laurent-du-Var, France",
+     "posted": "Posted Yesterday",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Saint-Laurent-du-Var-France/Conseiller-de-Vente--Brand-Representative----Cap3000--Abercrombie---Fitch_JR102785",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Conseiller de Vente (Brand Representative) - Westfield Parly 2, Hollister",
+     "location": "Le Chesnay-Rocquencourt, France",
+     "posted": "Posted Yesterday",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Le-Chesnay-Rocquencourt-France/Conseiller-de-Vente--Brand-Representative----Westfield-Parly-2--Hollister_JR102796",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Conseiller de Vente (Brand Representative) - Westfield Velizy 2, Hollister",
+     "location": "Vélizy-Villacoublay, France",
+     "posted": "Posted Yesterday",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Vlizy-Villacoublay-France/Conseiller-de-Vente--Brand-Representative----Westfield-Velizy-2--Hollister_JR102793",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Conseiller de Vente (Brand Representative) - Westfield Velizy 2, Abercrombie & Fitch",
+     "location": "Vélizy-Villacoublay, France",
+     "posted": "Posted Yesterday",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Vlizy-Villacoublay-France/Conseiller-de-Vente--Brand-Representative----Westfield-Velizy-2--Abercrombie---Fitch_JR102788",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Conseiller de Vente (Brand Representative) - Toison D'Or, Hollister",
+     "location": "Dijon, France",
+     "posted": "Posted Yesterday",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Dijon-France/Conseiller-de-Vente--Brand-Representative----Toison-D-Or--Hollister_JR102802",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Conseiller de Vente (Brand Representative) - Rennes Alma, Hollister",
+     "location": "A&F France",
+     "posted": "Posted Yesterday",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/AF-France/Conseiller-de-Vente--Brand-Representative----Rennes-Alma--Hollister_JR102794",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Conseiller de Vente (Brand Representative) - Docks 76, Hollister",
+     "location": "Rouen, France",
+     "posted": "Posted Yesterday",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Rouen-France/Conseiller-de-Vente--Brand-Representative----Docks-76--Hollister_JR102798",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Conseiller de Vente (Brand Representative) - Rivetoile, Hollister",
+     "location": "Strasbourg, France",
+     "posted": "Posted Yesterday",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Strasbourg-France/Conseiller-de-Vente--Brand-Representative----Rivetoile--Hollister_JR102797",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Brand Representative - Outlet Shoppes of the Bluegrass, A&F",
+     "location": "Simpsonville, Kentucky",
+     "posted": "Posted Yesterday",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Simpsonville-Kentucky/Brand-Representative---Outlet-Shoppes-of-the-Bluegrass--A-F_JR101045",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Conseiller de Vente (Brand Representative) - Westfield Parly 2, Abercrombie & Fitch",
+     "location": "Le Chesnay-Rocquencourt, France",
+     "posted": "Posted 2 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Le-Chesnay-Rocquencourt-France/Conseiller-de-Vente--Brand-Representative----Westfield-Parly-2--Abercrombie---Fitch_JR102784",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Brand Representative - University Place, Hollister",
+     "location": "Orem, Utah",
+     "posted": "Posted 3 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Orem-Utah/Brand-Representative---University-Place--Hollister_JR101337",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Brand Representative - Stonewood Center, Hollister",
+     "location": "Downey, California",
+     "posted": "Posted 3 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Downey-California/Brand-Representative---Stonewood-Center--Hollister_JR101469",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Conseiller de Vente (Brand Representative) - Cap3000, Hollister",
+     "location": "Saint-Laurent-du-Var, France",
+     "posted": "Posted 3 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Saint-Laurent-du-Var-France/Conseiller-de-Vente--Brand-Representative----Cap3000--Hollister_JR102800",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Brand Representative - Broadway Plaza, Hollister",
+     "location": "Walnut Creek, California",
+     "posted": "Posted 3 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Walnut-Creek-California/Brand-Representative---Broadway-Plaza--Hollister_JR100683",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Brand Representative - Woodburn Premium Outlets, Hollister",
+     "location": "Woodburn, Oregon",
+     "posted": "Posted 3 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Woodburn-Oregon/Brand-Representative---Woodburn-Premium-Outlets--Hollister_JR101243",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Brand Representative - Montclair Place, Hollister",
+     "location": "Montclair, California",
+     "posted": "Posted 3 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Montclair-California/Brand-Representative---Montclair-Place--Hollister_JR101296",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Brand Representative - Tanger Outlet Sevierville, Abercrombie & Fitch",
+     "location": "Sevierville, Tennessee",
+     "posted": "Posted 4 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Sevierville-Tennessee/Brand-Representative---Tanger-Outlet-Sevierville--Abercrombie---Fitch_JR104154",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Brand Representative - Tanger Outlet Sevierville, Hollister",
+     "location": "Sevierville, Tennessee",
+     "posted": "Posted 4 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Sevierville-Tennessee/Brand-Representative---Tanger-Outlet-Sevierville--Hollister_JR104153",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative - Livingston Designer Outlet, Hollister",
+     "location": "Glasgow, United Kingdom",
+     "posted": "Posted 4 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Glasgow-United-Kingdom/Brand-Representative---Livingston-Designer-Outlet--Hollister_JR103777",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative - BLVD Las Vegas, Abercrombie & Fitch",
+     "location": "Las Vegas, Nevada",
+     "posted": "Posted 5 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Las-Vegas-Nevada/BLVD-Las-Vegas--NV-ANF_JR100725",
+     "firstListed": "2026-12-01"
+    },
+    {
+     "title": "Brand Representative - University Towne Cent, Hollister",
+     "location": "San Diego, California",
+     "posted": "Posted 5 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/San-Diego-California/Brand-Representative---University-Towne-Cent--Hollister_JR101206",
+     "firstListed": "2026-12-01"
+    },
+    {
+     "title": "Brand Representative - Mountain View Village, Abercrombie & Fitch",
+     "location": "Riverton, Utah",
+     "posted": "Posted 5 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Riverton-Utah/Brand-Representative---Mountain-View-Village--Abercrombie---Fitch_JR100746",
+     "firstListed": "2026-12-01"
+    },
+    {
+     "title": "Brand Representative - Las Americas Premium Outlets, Abercrombie & Fitch",
+     "location": "San Diego, California",
+     "posted": "Posted 5 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/San-Diego-California/Las-Americas-Premium-Outlets--CA--US-ANF_JR100665",
+     "firstListed": "2026-12-01"
+    },
+    {
+     "title": "Brand Representative - West Edmonton Mall, Abercrombie & Fitch",
+     "location": "Edmonton, Canada",
+     "posted": "Posted 5 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Edmonton-Canada/Brand-Representative---West-Edmonton-Mall--Abercrombie---Fitch_JR100572",
+     "firstListed": "2026-12-01"
+    },
+    {
+     "title": "Lead Brand Rep - Hysan Place, Hollister",
+     "location": "Hong Kong, Hong Kong",
+     "posted": "Posted 4 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Hong-Kong-Hong-Kong/Lead-Brand-Rep---Hysan-Place--Hollister_JR103335-1",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative - Harbour City, Abercrombie & Fitch",
+     "location": "Tsim Sha Tsui, Hong Kong",
+     "posted": "Posted 4 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Tsim-Sha-Tsui-Hong-Kong/Brand-Representative---Harbour-City--Abercrombie---Fitch_JR100577",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative - Dayton Mall, Hollister",
+     "location": "Dayton, Ohio",
+     "posted": "Posted 5 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Dayton-Ohio/Brand-Representative---Dayton-Mall--Hollister_JR101067",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Assistant Manager - Livingston Designer Outlet, Hollister",
+     "location": "Glasgow, United Kingdom",
+     "posted": "Posted 10 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Glasgow-United-Kingdom/Assistant-Manager---Livingston-Designer-Outlet--Hollister_JR104248",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - MyZeil, Hollister",
+     "location": "Frankfurt, Germany",
+     "posted": "Posted 15 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Frankfurt-Germany/Brand-Representative-m-w-d---MyZeil--Hollister_JR104227",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Design Director, Non-Apparel - A&F",
+     "location": "Columbus, Ohio",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Design-Director--Non-Apparel---A-F_JR104133",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Rhein Center, Hollister",
+     "location": "Koln, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Koln-Germany/Brand-Representative-m-w-d---Rhein-Center--Hollister_JR101490",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - LAGO Shopping Center, Hollister",
+     "location": "Konstanz, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Konstanz-Germany/Brand-Representative-m-w-d---LAGO-Shopping-Center--Hollister_JR102289",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative - International Plaza, Abercrombie & Fitch",
+     "location": "Tampa, Florida",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Tampa-Florida/Brand-Representative---International-Plaza--Abercrombie---Fitch_JR100424",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative - International Plaza, Hollister",
+     "location": "Tampa, Florida",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Tampa-Florida/Brand-Representative---International-Plaza--Hollister_JR100480",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative - Miami International Mall, Hollister",
+     "location": "Miami, Florida",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Miami-Florida/Brand-Representative---Miami-International-Mall--Hollister_JR100761",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Waterfront Bremen, Hollister",
+     "location": "Bremen, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Bremen-Germany/Brand-Representative-m-w-d---Waterfront-Bremen--Hollister_JR102498",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - NOVA, Hollister",
+     "location": "Leuna, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Leuna-Germany/Brand-Representative-m-w-d---NOVA--Hollister_JR102325",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Sr. Manager - Brand Marketing Strategy - A&F",
+     "location": "Columbus, Ohio",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Sr-Manager---Sports-Brand-Marketing_JR103785",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "A&F Co. Design Sophomore Summit - Summer 2027",
+     "location": "",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/A-F-Co-Design-Sophomore-Summit---Summer-2027_JR103734",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "2026-2027 Design Leadership Development Program – Full Time and Summer Internship",
+     "location": "Columbus, Ohio",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/XMLNAME-2026-2027-Design-Leadership-Development-Program---Full-Time-and-Summer-Internship_JR103686",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Planken, Hollister",
+     "location": "Mannheim, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Mannheim-Germany/Brand-Representative-m-w-d---Planken--Hollister_JR102293",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Ettlinger Tor, Hollister",
+     "location": "Karlsruhe, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Karlsruhe-Germany/Brand-Representative-m-w-d---Ettlinger-Tor--Hollister_JR101083",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Dreilander Galerie, Hollister",
+     "location": "Weil Am Rhein, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Weil-Am-Rhein-Germany/Brand-Representative-m-w-d---Dreilander-Galerie--Hollister_JR101107",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Main-Taunus Zentrum, Hollister",
+     "location": "Sulzbach, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Sulzbach-Germany/Brand-Representative-m-w-d---Main-Taunus-Zentrum--Hollister_JR101078",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - MyZeil, Hollister",
+     "location": "Frankfurt, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Frankfurt-Germany/Brand-Representative-m-w-d---MyZeil--Hollister_JR102503",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Ernst August, Hollister",
+     "location": "Hannover, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Hannover-Germany/Brand-Representative-m-w-d---Ernst-August--Hollister_JR102427",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Europa Passage, Hollister",
+     "location": "Hamburg, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Hamburg-Germany/Brand-Representative-m-w-d---Europa-Passage--Hollister_JR102432",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Alstertal, Hollister",
+     "location": "Hamburg, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Hamburg-Germany/Brand-Representative-m-w-d---Alstertal--Hollister_JR102412",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Senior Store Designer",
+     "location": "Columbus, Ohio",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Senior-Store-Designer_JR103402",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Asst./Assoc. Social Art Director - A&F Co.",
+     "location": "Columbus, Ohio",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Asst-Assoc-Social-Art-Director---Abercrombie---Fitch_JR100209",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Senior Store Designer",
+     "location": "Columbus, Ohio",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Senior-Store-Designer_JR103118",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Breuningerland, Hollister",
+     "location": "Ludwigsburg, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Ludwigsburg-Germany/Brand-Representative-m-w-d---Breuningerland--Hollister_JR101550",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Altmarkt Galerie, Hollister",
+     "location": "Dresden, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Dresden-Germany/Brand-Representative-m-w-d---Altmarkt-Galerie--Hollister_JR102401",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Mall of Berlin, Hollister",
+     "location": "Berlin, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Berlin-Germany/Brand-Representative-m-w-d---Mall-of-Berlin--Hollister_JR102444",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Representative m/w/d - Dreilander Galerie, Abercrombie & Fitch",
+     "location": "Weil Am Rhein, Germany",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Weil-Am-Rhein-Germany/Brand-Representative-m-w-d---Dreilander-Galerie--Abercrombie---Fitch_JR102283",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "全职品牌代表（Brand Rep Lead) - 深圳深业上城 ，Abercrombie & Fitch",
+     "location": "Shenzhen, China",
+     "posted": "Posted 3 Days Ago",
+     "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Shenzhen-China/Brand-Representative-Lead---Upper-Hills--Abercrombie---Fitch_JR103274",
+     "firstListed": "2026-12-05"
+    }
+   ]
   },
   {
    "id": "adobe",
@@ -151,7 +501,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/berlinpackaging/jobs",
    "status": "ok",
    "error": "",
-   "total": 15,
+   "total": 13,
    "hiddenKnown": 0,
    "jobs": []
   },
@@ -249,23 +599,6 @@
     },
     {
      "title": "Interior Designer - Entry Level",
-     "location": "Dallas, TX",
-     "posted": "2026-11-28",
-     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
-     "suggestedSkills": [
-      "adobe-creative-cloud",
-      "microsoft-office",
-      "hand-sketching",
-      "rendering",
-      "layout",
-      "presentation-skills",
-      "client-communication",
-      "collaboration"
-     ],
-     "firstListed": "2026-11-28"
-    },
-    {
-     "title": "Interior Designer - Entry Level",
      "location": "Chicago, IL",
      "posted": "2026-10-21",
      "url": "http://www.cannondesign.com/careers/?gh_jid=8906456002",
@@ -282,10 +615,10 @@
      "firstListed": "2026-11-10"
     },
     {
-     "title": "Interior Designer II",
-     "location": "Buffalo, NY",
-     "posted": "2026-10-21",
-     "url": "http://www.cannondesign.com/careers/?gh_jid=8907491002",
+     "title": "Interior Designer - Entry Level",
+     "location": "Dallas, TX",
+     "posted": "2026-11-28",
+     "url": "http://www.cannondesign.com/careers/?gh_jid=8962298002",
      "suggestedSkills": [
       "adobe-creative-cloud",
       "microsoft-office",
@@ -296,7 +629,7 @@
       "client-communication",
       "collaboration"
      ],
-     "firstListed": "2026-11-10"
+     "firstListed": "2026-11-28"
     },
     {
      "title": "Interior Designer II",
@@ -403,26 +736,6 @@
     },
     {
      "title": "Project Designer IV",
-     "location": "Houston, TX",
-     "posted": "2026-06-30",
-     "url": "http://www.cannondesign.com/careers/?gh_jid=8612484002",
-     "suggestedSkills": [
-      "rhino",
-      "v-ray",
-      "adobe-creative-cloud",
-      "microsoft-office",
-      "rendering",
-      "cad-general",
-      "concept-development",
-      "presentation-skills",
-      "client-communication",
-      "collaboration",
-      "grasshopper"
-     ],
-     "firstListed": "2026-11-10"
-    },
-    {
-     "title": "Project Designer IV",
      "location": "St. Louis, MO",
      "posted": "2026-06-30",
      "url": "http://www.cannondesign.com/careers/?gh_jid=8612547002",
@@ -442,10 +755,10 @@
      "firstListed": "2026-11-10"
     },
     {
-     "title": "Project Designer V",
+     "title": "Project Designer IV",
      "location": "Houston, TX",
-     "posted": "2026-07-02",
-     "url": "http://www.cannondesign.com/careers/?gh_jid=8617804002",
+     "posted": "2026-06-30",
+     "url": "http://www.cannondesign.com/careers/?gh_jid=8612484002",
      "suggestedSkills": [
       "rhino",
       "v-ray",
@@ -482,6 +795,26 @@
      "firstListed": "2026-11-10"
     },
     {
+     "title": "Project Designer V",
+     "location": "Houston, TX",
+     "posted": "2026-07-02",
+     "url": "http://www.cannondesign.com/careers/?gh_jid=8617804002",
+     "suggestedSkills": [
+      "rhino",
+      "v-ray",
+      "adobe-creative-cloud",
+      "microsoft-office",
+      "rendering",
+      "cad-general",
+      "concept-development",
+      "presentation-skills",
+      "client-communication",
+      "collaboration",
+      "grasshopper"
+     ],
+     "firstListed": "2026-11-10"
+    },
+    {
      "title": "Project Design Technologist",
      "location": "Chicago, IL; Minneapolis, MN; Rochester, MN; United States - Remote",
      "posted": "2026-12-01",
@@ -490,6 +823,31 @@
       "client-communication"
      ],
      "firstListed": "2026-12-02"
+    },
+    {
+     "title": "Project Design Technologist ",
+     "location": "Bentonville, AR; Houston, TX; United States - Remote",
+     "posted": "2026-12-04",
+     "url": "http://www.cannondesign.com/careers/?gh_jid=8969269002",
+     "suggestedSkills": [
+      "client-communication"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Project Interior Designer IV",
+     "location": "Dallas, TX",
+     "posted": "2026-10-26",
+     "url": "http://www.cannondesign.com/careers/?gh_jid=8916641002",
+     "suggestedSkills": [
+      "adobe-creative-cloud",
+      "microsoft-office",
+      "presentation-skills",
+      "client-communication",
+      "collaboration",
+      "marketing"
+     ],
+     "firstListed": "2026-11-10"
     },
     {
      "title": "Project Interior Designer IV",
@@ -503,21 +861,6 @@
       "client-communication",
       "collaboration",
       "storytelling",
-      "marketing"
-     ],
-     "firstListed": "2026-11-10"
-    },
-    {
-     "title": "Project Interior Designer IV",
-     "location": "Dallas, TX",
-     "posted": "2026-10-26",
-     "url": "http://www.cannondesign.com/careers/?gh_jid=8916641002",
-     "suggestedSkills": [
-      "adobe-creative-cloud",
-      "microsoft-office",
-      "presentation-skills",
-      "client-communication",
-      "collaboration",
       "marketing"
      ],
      "firstListed": "2026-11-10"
@@ -641,7 +984,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/crescolabs/jobs",
    "status": "ok",
    "error": "",
-   "total": 61,
+   "total": 63,
    "hiddenKnown": 0,
    "jobs": [
     {
@@ -658,23 +1001,6 @@
       "marketing"
      ],
      "firstListed": "2026-11-30"
-    },
-    {
-     "title": "Director of Design & Creative Services",
-     "location": "Chicago, IL",
-     "posted": "2026-11-30",
-     "url": "https://job-boards.greenhouse.io/crescolabs/jobs/8965585002",
-     "suggestedSkills": [
-      "adobe-creative-cloud",
-      "motion-design",
-      "photography",
-      "presentation-skills",
-      "project-management",
-      "collaboration",
-      "marketing",
-      "print-production"
-     ],
-     "firstListed": "2026-12-01"
     },
     {
      "title": "Packaging Agent",
@@ -700,17 +1026,6 @@
     },
     {
      "title": "Packaging Agent - 1st Shift",
-     "location": "Yellow Springs, OH",
-     "posted": "2026-10-09",
-     "url": "https://job-boards.greenhouse.io/crescolabs/jobs/8881976002",
-     "suggestedSkills": [
-      "packaging",
-      "dfm"
-     ],
-     "firstListed": "2026-11-30"
-    },
-    {
-     "title": "Packaging Agent - 1st Shift",
      "location": "Fall River, MA",
      "posted": "2026-09-28",
      "url": "https://job-boards.greenhouse.io/crescolabs/jobs/8851689002",
@@ -721,10 +1036,10 @@
      "firstListed": "2026-11-30"
     },
     {
-     "title": "Packaging Agent - 2nd Shift",
-     "location": "Joliet, IL",
-     "posted": "2026-11-16",
-     "url": "https://job-boards.greenhouse.io/crescolabs/jobs/8944735002",
+     "title": "Packaging Agent - 1st Shift",
+     "location": "Yellow Springs, OH",
+     "posted": "2026-10-09",
+     "url": "https://job-boards.greenhouse.io/crescolabs/jobs/8881976002",
      "suggestedSkills": [
       "packaging",
       "dfm"
@@ -744,6 +1059,17 @@
     },
     {
      "title": "Packaging Agent - 2nd Shift",
+     "location": "Fall River, MA",
+     "posted": "2026-07-23",
+     "url": "https://job-boards.greenhouse.io/crescolabs/jobs/8647972002",
+     "suggestedSkills": [
+      "packaging",
+      "dfm"
+     ],
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Packaging Agent - 2nd Shift",
      "location": "Brookville, PA",
      "posted": "2026-11-30",
      "url": "https://job-boards.greenhouse.io/crescolabs/jobs/8961962002",
@@ -755,9 +1081,9 @@
     },
     {
      "title": "Packaging Agent - 2nd Shift",
-     "location": "Fall River, MA",
-     "posted": "2026-07-23",
-     "url": "https://job-boards.greenhouse.io/crescolabs/jobs/8647972002",
+     "location": "Joliet, IL",
+     "posted": "2026-11-16",
+     "url": "https://job-boards.greenhouse.io/crescolabs/jobs/8944735002",
      "suggestedSkills": [
       "packaging",
       "dfm"
@@ -782,18 +1108,6 @@
      "url": "https://job-boards.greenhouse.io/crescolabs/jobs/8925079002",
      "suggestedSkills": [
       "packaging"
-     ],
-     "firstListed": "2026-11-30"
-    },
-    {
-     "title": "Packaging Lead - 2nd Shift",
-     "location": "Yellow Springs, OH",
-     "posted": "2026-10-23",
-     "url": "https://job-boards.greenhouse.io/crescolabs/jobs/8911407002",
-     "suggestedSkills": [
-      "packaging",
-      "dfm",
-      "print-production"
      ],
      "firstListed": "2026-11-30"
     },
@@ -864,7 +1178,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/excelsportsmanagement/jobs",
    "status": "ok",
    "error": "",
-   "total": 13,
+   "total": 15,
    "hiddenKnown": 0,
    "jobs": []
   },
@@ -886,7 +1200,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/homechef/jobs",
    "status": "ok",
    "error": "",
-   "total": 38,
+   "total": 40,
    "hiddenKnown": 0,
    "jobs": []
   },
@@ -1199,9 +1513,24 @@
    "sourceUrl": "https://api.lever.co/v0/postings/moo?mode=json",
    "status": "ok",
    "error": "",
-   "total": 6,
+   "total": 8,
    "hiddenKnown": 1,
-   "jobs": []
+   "jobs": [
+    {
+     "title": "Head of Brand Planning and Content (12-month Fixed Term Contract)",
+     "location": "London",
+     "posted": "",
+     "url": "https://jobs.lever.co/moo/0fe3d2fa-6772-4dd1-8a73-a423179d5a01",
+     "suggestedSkills": [
+      "video-editing",
+      "branding-identity",
+      "marketing",
+      "dfm",
+      "print-production"
+     ],
+     "firstListed": "2026-12-05"
+    }
+   ]
   },
   {
    "id": "nex",
@@ -1210,7 +1539,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nex/jobs",
    "status": "ok",
    "error": "",
-   "total": 51,
+   "total": 50,
    "hiddenKnown": 1,
    "jobs": [
     {
@@ -1289,27 +1618,9 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/ogilvy/jobs",
    "status": "ok",
    "error": "",
-   "total": 107,
+   "total": 109,
    "hiddenKnown": 2,
    "jobs": [
-    {
-     "title": "Art Director",
-     "location": "London, United Kingdom",
-     "posted": "2026-12-02",
-     "url": "https://www.ogilvy.com/careers/4760110005?gh_jid=4760110005",
-     "suggestedSkills": [
-      "typography",
-      "layout",
-      "motion-design",
-      "concept-development",
-      "client-communication",
-      "collaboration",
-      "marketing",
-      "accessibility",
-      "design-systems"
-     ],
-     "firstListed": "2026-12-02"
-    },
     {
      "title": "Art Director",
      "location": "Makati City,Philippines",
@@ -1327,6 +1638,24 @@
       "marketing"
      ],
      "firstListed": "2026-11-10"
+    },
+    {
+     "title": "Art Director",
+     "location": "London, United Kingdom",
+     "posted": "2026-12-02",
+     "url": "https://www.ogilvy.com/careers/4760110005?gh_jid=4760110005",
+     "suggestedSkills": [
+      "typography",
+      "layout",
+      "motion-design",
+      "concept-development",
+      "client-communication",
+      "collaboration",
+      "marketing",
+      "accessibility",
+      "design-systems"
+     ],
+     "firstListed": "2026-12-02"
     },
     {
      "title": "Creative Director",
@@ -1526,22 +1855,10 @@
     },
     {
      "title": "Senior Art Director",
-     "location": "Toronto, Canada",
-     "posted": "2026-11-06",
-     "url": "https://www.ogilvy.com/careers/4751655005?gh_jid=4751655005",
+     "location": "Makati City,Philippines",
+     "posted": "2025-10-07",
+     "url": "https://www.ogilvy.com/careers/4617084005?gh_jid=4617084005",
      "suggestedSkills": [
-      "illustrator",
-      "photoshop",
-      "indesign",
-      "after-effects",
-      "figma",
-      "microsoft-office",
-      "keynote",
-      "cad-general",
-      "typography",
-      "layout",
-      "concept-development",
-      "trend-research",
       "client-communication",
       "collaboration",
       "marketing"
@@ -1570,10 +1887,22 @@
     },
     {
      "title": "Senior Art Director",
-     "location": "Makati City,Philippines",
-     "posted": "2025-10-07",
-     "url": "https://www.ogilvy.com/careers/4617084005?gh_jid=4617084005",
+     "location": "Toronto, Canada",
+     "posted": "2026-11-06",
+     "url": "https://www.ogilvy.com/careers/4751655005?gh_jid=4751655005",
      "suggestedSkills": [
+      "illustrator",
+      "photoshop",
+      "indesign",
+      "after-effects",
+      "figma",
+      "microsoft-office",
+      "keynote",
+      "cad-general",
+      "typography",
+      "layout",
+      "concept-development",
+      "trend-research",
       "client-communication",
       "collaboration",
       "marketing"
@@ -1660,6 +1989,24 @@
      "firstListed": "2026-11-25"
     },
     {
+     "title": "Senior Social Art Director ",
+     "location": "London, United Kingdom",
+     "posted": "2026-12-04",
+     "url": "https://www.ogilvy.com/careers/4760778005?gh_jid=4760778005",
+     "suggestedSkills": [
+      "typography",
+      "motion-design",
+      "concept-development",
+      "presentation-skills",
+      "client-communication",
+      "collaboration",
+      "marketing",
+      "accessibility",
+      "design-systems"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
      "title": "Social Creative Director ",
      "location": "London, United Kingdom",
      "posted": "2026-11-30",
@@ -1683,7 +2030,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/barkleyokrp/jobs",
    "status": "ok",
    "error": "",
-   "total": 21,
+   "total": 23,
    "hiddenKnown": 0,
    "jobs": []
   },
@@ -1899,9 +2246,20 @@
    "sourceUrl": "https://api.lever.co/v0/postings/arcteryx.com?mode=json",
    "status": "ok",
    "error": "",
-   "total": 202,
+   "total": 200,
    "hiddenKnown": 1,
    "jobs": [
+    {
+     "title": "Creative Operations Lead EMEA - 12 months contract (m/w/d)",
+     "location": "London, England",
+     "posted": "",
+     "url": "https://jobs.lever.co/arcteryx.com/75d9324d-44d8-47be-9404-358e9ba519f1",
+     "suggestedSkills": [
+      "collaboration",
+      "marketing"
+     ],
+     "firstListed": "2026-12-05"
+    },
     {
      "title": "Design Developer 1",
      "location": "North Vancouver, BC (Corporate)",
@@ -2179,9 +2537,9 @@
    "company": "Belkin",
    "method": "workday",
    "sourceUrl": "https://belkin.wd5.myworkdayjobs.com/belkin_careers",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
+   "status": "ok",
+   "error": "",
+   "total": 15,
    "hiddenKnown": 0,
    "jobs": []
   },
@@ -2192,9 +2550,25 @@
    "sourceUrl": "https://api.smartrecruiters.com/v1/companies/BoschGroup/postings",
    "status": "ok",
    "error": "",
-   "total": 5125,
+   "total": 5129,
    "hiddenKnown": 3,
    "jobs": [
+    {
+     "title": "Praktikum Sound Design bei Drive Units für Bosch eBike Systems",
+     "location": "Reutlingen, BW, de",
+     "posted": "2026-12-04",
+     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165229994",
+     "suggestedSkills": [],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Werkstudent, Fachpraktikant (m/w/d) Analog Circuit Design and Measurement",
+     "location": "Dresden, SAXONY, de",
+     "posted": "2026-12-04",
+     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165202274",
+     "suggestedSkills": [],
+     "firstListed": "2026-12-05"
+    },
     {
      "title": "Praktikum UX/UI Design – Enterprise Applications & Generative AI",
      "location": "Stuttgart, BW, de",
@@ -2271,7 +2645,8 @@
       "print-production",
       "javascript",
       "generative-ai-tools",
-      "python"
+      "python",
+      "adobe-firefly"
      ],
      "firstListed": "2026-11-30"
     },
@@ -2393,12 +2768,6 @@
      "location": "Leinfelden-Echterdingen, BW, de",
      "posted": "2026-11-13",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161450859",
-     "suggestedSkills": [
-      "rhino",
-      "solidworks",
-      "keyshot",
-      "adobe-creative-cloud"
-     ],
      "firstListed": "2026-11-13"
     },
     {
@@ -2406,9 +2775,6 @@
      "location": "Maklár, hu",
      "posted": "2026-11-10",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160869359",
-     "suggestedSkills": [
-      "microsoft-office"
-     ],
      "firstListed": "2026-11-10"
     },
     {
@@ -2416,11 +2782,6 @@
      "location": "bengaluru, in",
      "posted": "2026-11-10",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160796346",
-     "suggestedSkills": [
-      "layout",
-      "collaboration",
-      "dfm"
-     ],
      "firstListed": "2026-11-10"
     },
     {
@@ -2428,13 +2789,6 @@
      "location": "pune, in",
      "posted": "2026-11-09",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160601710",
-     "suggestedSkills": [
-      "creo",
-      "illustrator",
-      "cad-general",
-      "illustration",
-      "collaboration"
-     ],
      "firstListed": "2026-11-09"
     },
     {
@@ -2442,10 +2796,6 @@
      "location": "Changzhou, Jiangsu, cn",
      "posted": "2026-11-09",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160535199",
-     "suggestedSkills": [
-      "solidworks",
-      "hand-sketching"
-     ],
      "firstListed": "2026-11-09"
     },
     {
@@ -2453,16 +2803,6 @@
      "location": "Cacia, Aveiro, pt",
      "posted": "2026-11-06",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160176939",
-     "suggestedSkills": [
-      "nx",
-      "microsoft-office",
-      "prototyping",
-      "cad-general",
-      "packaging",
-      "concept-development",
-      "collaboration",
-      "dfm"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2470,25 +2810,6 @@
      "location": "Campinas, SP, br",
      "posted": "2026-11-06",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160171565",
-     "suggestedSkills": [
-      "illustrator",
-      "photoshop",
-      "figma",
-      "prototyping",
-      "typography",
-      "color-cmf",
-      "user-research",
-      "usability-testing",
-      "design-thinking",
-      "presentation-skills",
-      "client-communication",
-      "collaboration",
-      "accessibility",
-      "design-systems",
-      "miro",
-      "wireframing",
-      "information-architecture"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2496,10 +2817,6 @@
      "location": "München, BY, de",
      "posted": "2026-11-05",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159867008",
-     "suggestedSkills": [
-      "layout",
-      "concept-development"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2507,16 +2824,6 @@
      "location": "Wernau (Neckar), BW, de",
      "posted": "2026-11-05",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159788519",
-     "suggestedSkills": [
-      "illustrator",
-      "photoshop",
-      "indesign",
-      "after-effects",
-      "premiere-pro",
-      "adobe-creative-cloud",
-      "layout",
-      "marketing"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2524,11 +2831,6 @@
      "location": "bengaluru, in",
      "posted": "2026-11-04",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159553918",
-     "suggestedSkills": [
-      "html-css",
-      "angular",
-      "react"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2536,17 +2838,6 @@
      "location": "Jucu, Cluj, ro",
      "posted": "2026-11-03",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159470879",
-     "suggestedSkills": [
-      "solidworks",
-      "prototyping",
-      "cad-general",
-      "concept-development",
-      "presentation-skills",
-      "client-communication",
-      "collaboration",
-      "dfm",
-      "technical-drawings"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2554,16 +2845,6 @@
      "location": "Wernau (Neckar), BW, de",
      "posted": "2026-10-30",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158726449",
-     "suggestedSkills": [
-      "illustrator",
-      "photoshop",
-      "indesign",
-      "after-effects",
-      "premiere-pro",
-      "adobe-creative-cloud",
-      "layout",
-      "marketing"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2571,18 +2852,6 @@
      "location": "Wernau (Neckar), BW, de",
      "posted": "2026-10-27",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157975549",
-     "suggestedSkills": [
-      "blender",
-      "cinema-4d",
-      "illustrator",
-      "photoshop",
-      "after-effects",
-      "premiere-pro",
-      "adobe-creative-cloud",
-      "microsoft-office",
-      "motion-design",
-      "video-editing"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2590,10 +2859,6 @@
      "location": "Hangzhou, Zhejiang, cn",
      "posted": "2026-10-20",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156457429",
-     "suggestedSkills": [
-      "solidworks",
-      "autocad"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2601,7 +2866,6 @@
      "location": "Hatvan, hu",
      "posted": "2026-10-16",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155981099",
-     "suggestedSkills": [],
      "firstListed": "2026-11-06"
     },
     {
@@ -2609,12 +2873,6 @@
      "location": "Warszawa, Województwo mazowieckie, pl",
      "posted": "2026-10-14",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000155483329",
-     "suggestedSkills": [
-      "concept-development",
-      "project-management",
-      "collaboration",
-      "dfm"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2622,14 +2880,6 @@
      "location": "bengaluru, in",
      "posted": "2026-10-08",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154408529",
-     "suggestedSkills": [
-      "user-research",
-      "design-thinking",
-      "presentation-skills",
-      "collaboration",
-      "storytelling",
-      "usertesting"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2637,11 +2887,6 @@
      "location": "Budapest, hu",
      "posted": "2026-10-06",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153701183",
-     "suggestedSkills": [
-      "cad-general",
-      "usability-testing",
-      "collaboration"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2649,11 +2894,6 @@
      "location": "Budapest, hu",
      "posted": "2026-10-06",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153699639",
-     "suggestedSkills": [
-      "cad-general",
-      "usability-testing",
-      "collaboration"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2661,16 +2901,6 @@
      "location": "Welland, ON, ca",
      "posted": "2026-10-02",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153210880",
-     "suggestedSkills": [
-      "creo",
-      "inventor",
-      "prototyping",
-      "cad-general",
-      "project-management",
-      "collaboration",
-      "dfm",
-      "technical-drawings"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2678,10 +2908,6 @@
      "location": "Milano, Lombardia, it",
      "posted": "2026-10-01",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152958849",
-     "suggestedSkills": [
-      "concept-development",
-      "presentation-skills"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2689,13 +2915,6 @@
      "location": "Milano, Lombardia, it",
      "posted": "2026-10-01",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152942130",
-     "suggestedSkills": [
-      "concept-development",
-      "presentation-skills",
-      "project-management",
-      "collaboration",
-      "python"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2703,10 +2922,6 @@
      "location": "Milano, Lombardia, it",
      "posted": "2026-09-28",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152169679",
-     "suggestedSkills": [
-      "concept-development",
-      "presentation-skills"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2714,11 +2929,6 @@
      "location": "Gerlingen, BW, de",
      "posted": "2026-09-28",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000152156679",
-     "suggestedSkills": [
-      "adobe-creative-cloud",
-      "microsoft-office",
-      "marketing"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2726,12 +2936,6 @@
      "location": "Solothurn/Zuchwil, ch",
      "posted": "2026-09-16",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149893909",
-     "suggestedSkills": [
-      "prototyping",
-      "packaging",
-      "design-thinking",
-      "production-prepress"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2739,16 +2943,6 @@
      "location": "Shanghai, Shanghai, cn",
      "posted": "2026-09-16",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149886274",
-     "suggestedSkills": [
-      "autocad",
-      "illustrator",
-      "photoshop",
-      "packaging",
-      "project-management",
-      "collaboration",
-      "dfm",
-      "sql"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2756,13 +2950,6 @@
      "location": "Milano, Lombardia, it",
      "posted": "2026-09-16",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000149866680",
-     "suggestedSkills": [
-      "concept-development",
-      "presentation-skills",
-      "project-management",
-      "collaboration",
-      "python"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2770,13 +2957,6 @@
      "location": "Shanghai, Shanghai, cn",
      "posted": "2026-09-08",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148108489",
-     "suggestedSkills": [
-      "prototyping",
-      "motion-design",
-      "concept-development",
-      "trend-research",
-      "python"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2784,11 +2964,6 @@
      "location": "coimbatore, in",
      "posted": "2026-09-01",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146629618",
-     "suggestedSkills": [
-      "motion-design",
-      "collaboration",
-      "python"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -2796,10 +2971,6 @@
      "location": "coimbatore, in",
      "posted": "2026-08-31",
      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000146525898",
-     "suggestedSkills": [
-      "concept-development",
-      "collaboration"
-     ],
      "firstListed": "2026-11-06"
     },
     {
@@ -3014,13 +3185,13 @@
    "sourceUrl": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers",
    "status": "ok",
    "error": "",
-   "total": 99,
+   "total": 97,
    "hiddenKnown": 0,
    "jobs": [
     {
      "title": "Senior Visual Designer",
      "location": "2 Locations",
-     "posted": "Posted 3 Days Ago",
+     "posted": "Posted 5 Days Ago",
      "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-NY---Manhattan/Senior-Visual-Designer_R29248",
      "firstListed": "2026-12-01"
     },
@@ -3399,7 +3570,7 @@
    "sourceUrl": "https://api.smartrecruiters.com/v1/companies/PAConsulting/postings",
    "status": "ok",
    "error": "",
-   "total": 189,
+   "total": 187,
    "hiddenKnown": 1,
    "jobs": [
     {
@@ -3786,9 +3957,66 @@
    "sourceUrl": "https://justidjobs.com/jobs?level=internship%2Centry",
    "status": "ok",
    "error": "",
-   "total": 274,
-   "hiddenKnown": 62,
+   "total": 302,
+   "hiddenKnown": 63,
    "jobs": [
+    {
+     "title": "Design Internship",
+     "location": "Noida, Uttar Pradesh, India",
+     "posted": "2026-12-04",
+     "url": "https://in.linkedin.com/jobs/view/design-internship-at-idaya-luxe-4497524197",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Interior Designer",
+     "location": "Gurugram, Haryana, India",
+     "posted": "2026-12-04",
+     "url": "https://in.linkedin.com/jobs/view/interior-designer-at-the-crafture-4495776591",
+     "suggestedSkills": [
+      "autocad",
+      "sketchup",
+      "rendering"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Jewelry Designer",
+     "location": "Jaipur, Rajasthan, India",
+     "posted": "2026-12-04",
+     "url": "https://in.linkedin.com/jobs/view/jewelry-designer-at-sutra-fine-jewellery-4497396736",
+     "suggestedSkills": [
+      "rhino",
+      "autocad",
+      "illustrator",
+      "hand-sketching",
+      "technical-drawings"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Assistant Professor, Industrial Design",
+     "location": "Blacksburg, VA",
+     "posted": "2026-12-04",
+     "url": "https://www.coroflot.com/design-jobs/Assistant-Professor-Industrial-Design-Virginia-Tech-College-of-Architecture-Arts-and-Design-Blacksburg-VA-687403",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Product Design Industry Placement 2027",
+     "location": "London, England, United Kingdom",
+     "posted": "2026-12-04",
+     "url": "https://uk.linkedin.com/jobs/view/product-design-industry-placement-2027-at-lemanoosh-4497381021",
+     "suggestedSkills": [
+      "solidworks",
+      "keyshot",
+      "illustrator",
+      "photoshop",
+      "hand-sketching",
+      "prototyping",
+      "3d-printing",
+      "color-cmf"
+     ],
+     "firstListed": "2026-12-05"
+    },
     {
      "title": "CMG & Trend Footwear Design Intern",
      "location": "Westwood, MA, US, 02090",
@@ -3804,16 +4032,159 @@
      "firstListed": "2026-12-03"
     },
     {
-     "title": "GDC Exterior Design Intern (Internship - Summer 2027)",
-     "location": "El Segundo, CA, US, 90245",
+     "title": "Junior Footwear Designer",
+     "location": "Chennai, Tamil Nadu, India",
      "posted": "2026-12-03",
-     "url": "https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-Exterior-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1455676400/",
+     "url": "https://in.linkedin.com/jobs/view/junior-footwear-designer-at-echos-above-4497125939",
+     "suggestedSkills": [
+      "illustrator",
+      "photoshop",
+      "procreate",
+      "technical-drawings"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Jewelry Designer",
+     "location": "South Delhi, Delhi, India",
+     "posted": "2026-12-03",
+     "url": "https://in.linkedin.com/jobs/view/jewelry-designer-at-claymango-4495490009",
+     "suggestedSkills": [
+      "rhino",
+      "hand-sketching",
+      "prototyping",
+      "cad-general"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Associate Designer, Hardlines",
+     "location": "United States",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/associate-designer-hardlines-at-lulu-and-georgia-4497322923",
+     "suggestedSkills": [
+      "rhino",
+      "keyshot",
+      "illustrator",
+      "photoshop",
+      "indesign",
+      "technical-drawings"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "GDC Exterior Design Intern (Internship - Summer 2027)",
+     "location": "El Segundo, CA",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/gdc-exterior-design-intern-internship-summer-2027-at-hyundai-america-technical-center-inc-hatci-4495719628",
      "suggestedSkills": [
       "hand-sketching",
       "cad-general",
       "concept-development"
      ],
-     "firstListed": "2026-12-03"
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Digital Modeler",
+     "location": "Dearborn, MI",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/digital-modeler-at-optimal-staffing-4495726687",
+     "suggestedSkills": [
+      "rhino",
+      "alias",
+      "blender",
+      "gravity-sketch",
+      "adobe-creative-cloud"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "HDC Integrated Solutions Design Intern (Internship - Summer 2027)",
+     "location": "Irvine, CA",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/hdc-integrated-solutions-design-intern-internship-summer-2027-at-hyundai-america-technical-center-inc-hatci-4495709939",
+     "suggestedSkills": [
+      "prototyping",
+      "3d-printing"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Timberland: Associate Designer - Footwear",
+     "location": "Stratham, NH",
+     "posted": "2026-12-03",
+     "url": "https://www.linkedin.com/jobs/view/timberland-associate-designer-footwear-at-timberland-4496982766",
+     "suggestedSkills": [
+      "illustrator",
+      "adobe-creative-cloud",
+      "microsoft-office",
+      "hand-sketching",
+      "rendering",
+      "cad-general"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Woman Footwear Designer",
+     "location": "Seville, Andalusia, Spain",
+     "posted": "2026-12-03",
+     "url": "https://es.linkedin.com/jobs/view/woman-footwear-designer-at-scalpers-4495476846",
+     "suggestedSkills": [
+      "trend-research",
+      "technical-drawings"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Junior Eyewear Designer (Presencial)",
+     "location": "Tres Cantos, Community of Madrid, Spain",
+     "posted": "2026-12-03",
+     "url": "https://es.linkedin.com/jobs/view/junior-eyewear-designer-presencial-at-opticalia-4495474623",
+     "suggestedSkills": [
+      "rhino",
+      "illustrator"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Industrial Design (Global Merchandising) - Undergrad Internship - Summer 2027",
+     "location": "Mooresville, NC",
+     "posted": "2026-12-02",
+     "url": "https://www.linkedin.com/jobs/view/industrial-design-global-merchandising-undergrad-internship-summer-2027-at-lowe-s-companies-inc-4489648642",
+     "suggestedSkills": [
+      "hand-sketching",
+      "prototyping",
+      "cad-general"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Assistant Designer, Global Licensing",
+     "location": "New York, NY",
+     "posted": "2026-12-02",
+     "url": "https://www.linkedin.com/jobs/view/assistant-designer-global-licensing-at-g-iii-apparel-group-4496967506",
+     "suggestedSkills": [
+      "illustrator",
+      "photoshop",
+      "hand-sketching"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Product Designer",
+     "location": "Los Angeles",
+     "posted": "2026-12-02",
+     "url": "https://spinmaster.wd3.myworkdayjobs.com/SpinMaster_Careers/job/Los-Angeles/Product-Designer_R5219",
+     "suggestedSkills": [
+      "illustrator",
+      "photoshop",
+      "microsoft-office",
+      "hand-sketching",
+      "rendering",
+      "model-making",
+      "cad-general"
+     ],
+     "firstListed": "2026-12-05"
     },
     {
      "title": "Junior Industrial Designer",
@@ -3886,6 +4257,72 @@
      "firstListed": "2026-12-03"
     },
     {
+     "title": "Structural Designer",
+     "location": "Richmond, VA",
+     "posted": "2026-12-01",
+     "url": "https://www.linkedin.com/jobs/view/structural-designer-at-smurfit-westrock-4496563301",
+     "suggestedSkills": [
+      "adobe-creative-cloud",
+      "cad-general"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Corrugated Packaging and Display Designer",
+     "location": "Wooster, OH",
+     "posted": "2026-12-01",
+     "url": "https://www.linkedin.com/jobs/view/corrugated-packaging-and-display-designer-at-buckeye-corrugated-inc-bci-4496781962",
+     "suggestedSkills": [
+      "microsoft-office",
+      "prototyping",
+      "cad-general"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Industrial Design Intern",
+     "location": "San Francisco Bay Area",
+     "posted": "2026-12-01",
+     "url": "https://www.linkedin.com/jobs/view/industrial-design-intern-at-fuseproject-4496661999",
+     "suggestedSkills": [
+      "rhino",
+      "solidworks",
+      "alias",
+      "illustrator",
+      "photoshop",
+      "hand-sketching",
+      "prototyping",
+      "model-making"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Associate Designer",
+     "location": "Grand Junction, CO",
+     "posted": "2026-12-01",
+     "url": "https://www.linkedin.com/jobs/view/associate-designer-at-west-star-aviation-llc-4497073674",
+     "suggestedSkills": [
+      "adobe-creative-cloud",
+      "microsoft-office",
+      "rendering",
+      "coreldraw"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Designer di punti vendita",
+     "location": "Grottazzolina, Marche, Italy",
+     "posted": "2026-12-01",
+     "url": "https://it.linkedin.com/jobs/view/designer-di-punti-vendita-at-bros-manifatture-brosway-italia-s-agap%C3%B2-rosato-pianegonda-bros-4494874588",
+     "suggestedSkills": [
+      "rhino",
+      "autocad",
+      "illustrator",
+      "indesign"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
      "title": "Product Design Intern",
      "location": "Darmstadt, Hesse, Germany",
      "posted": "2026-12-01",
@@ -3897,6 +4334,45 @@
       "prototyping"
      ],
      "firstListed": "2026-12-03"
+    },
+    {
+     "title": "Assistant Professor, Industrial Design",
+     "location": "Blacksburg, VA",
+     "posted": "2026-11-30",
+     "url": "https://www.linkedin.com/jobs/view/assistant-professor-industrial-design-at-virginia-tech-4494572609",
+     "suggestedSkills": [
+      "prototyping",
+      "user-research",
+      "materials-knowledge"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Design Internship (Merchandising Displays-Manufacturing) Summer 2027",
+     "location": "Ohio, United States",
+     "posted": "2026-11-29",
+     "url": "https://www.linkedin.com/jobs/view/design-internship-merchandising-displays-manufacturing-summer-2027-at-smurfit-westrock-4495609809",
+     "suggestedSkills": [
+      "prototyping"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Industrial Design Intern – Hardware Prototyping",
+     "location": "New York, United States",
+     "posted": "2026-11-29",
+     "url": "https://www.linkedin.com/jobs/view/industrial-design-intern-%E2%80%93-hardware-prototyping-at-zovu-4495626014",
+     "suggestedSkills": [
+      "rhino",
+      "solidworks",
+      "fusion-360",
+      "onshape",
+      "hand-sketching",
+      "prototyping",
+      "model-making",
+      "3d-printing"
+     ],
+     "firstListed": "2026-12-05"
     },
     {
      "title": "Designer de Produto Jr.",
@@ -3912,6 +4388,34 @@
       "technical-drawings"
      ],
      "firstListed": "2026-12-03"
+    },
+    {
+     "title": "Industrial Design Intern",
+     "location": "Niles, IL",
+     "posted": "2026-11-28",
+     "url": "https://www.linkedin.com/jobs/view/industrial-design-intern-at-shure-4461380847",
+     "suggestedSkills": [
+      "rhino",
+      "keyshot",
+      "adobe-creative-cloud",
+      "hand-sketching",
+      "prototyping",
+      "color-cmf",
+      "injection-molding"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Technical Intern - CMF Designer, Vehicle Studio",
+     "location": "Irvine, CA",
+     "posted": "2026-11-28",
+     "url": "https://www.linkedin.com/jobs/view/technical-intern-cmf-designer-vehicle-studio-at-rivian-4479181320",
+     "suggestedSkills": [
+      "typography",
+      "motion-design",
+      "color-cmf"
+     ],
+     "firstListed": "2026-12-05"
     },
     {
      "title": "Designer de Produto Jr.",
@@ -5088,7 +5592,8 @@
       "illustration",
       "concept-development",
       "dfm",
-      "materials-knowledge"
+      "materials-knowledge",
+      "coreldraw"
      ],
      "firstListed": "2026-11-16"
     },
@@ -6323,7 +6828,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/keenfootwear/jobs",
    "status": "ok",
    "error": "",
-   "total": 23,
+   "total": 22,
    "hiddenKnown": 0,
    "jobs": [
     {
@@ -6393,21 +6898,68 @@
    "company": "L.L.Bean",
    "method": "workday",
    "sourceUrl": "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
-   "hiddenKnown": 0,
-   "jobs": [],
-   "carriedFirstListed": {
-    "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Creative-Copy-Intern--Summer-2027-_JR11311": "2026-11-30",
-    "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Marketing--Brand-Experience-Intern--Summer-2027-_JR11304": "2026-11-30",
-    "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Merchandising-Graphic-Design-Intern--Summer-2027-_JR11269": "2026-11-30",
-    "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Temporary-Assistant-Designer--Outerwear_JR11295": "2026-11-30",
-    "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Designer-II-Accessories---Home_JR11236": "2026-11-30",
-    "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Omaha-NE/Retail-Associate-Store-Manager--Head-of-Visual-Merchandising---NEW-STORE-OPENING-Omaha--Nebraska-_JR11266": "2026-11-30",
-    "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Designer-II--Footwear_JR11221-1": "2026-11-30",
-    "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Designer-II--Women-s-Apparel_JR10993": "2026-11-30"
-   }
+   "status": "ok",
+   "error": "",
+   "total": 69,
+   "hiddenKnown": 1,
+   "jobs": [
+    {
+     "title": "Creative Copy Intern (Summer 2027)",
+     "location": "Freeport, ME",
+     "posted": "",
+     "url": "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Creative-Copy-Intern--Summer-2027-_JR11311",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Marketing, Brand Experience Intern (Summer 2027)",
+     "location": "",
+     "posted": "",
+     "url": "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Marketing--Brand-Experience-Intern--Summer-2027-_JR11304",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Merchandising Graphic Design Intern (Summer 2027)",
+     "location": "Freeport, ME",
+     "posted": "",
+     "url": "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Merchandising-Graphic-Design-Intern--Summer-2027-_JR11269",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Temporary Assistant Designer, Outerwear",
+     "location": "Freeport, ME",
+     "posted": "",
+     "url": "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Temporary-Assistant-Designer--Outerwear_JR11295",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Designer II Accessories and Home",
+     "location": "Freeport, ME",
+     "posted": "",
+     "url": "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Designer-II-Accessories---Home_JR11236",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Retail Associate Store Manager, Head of Visual Merchandising - NEW STORE OPENING Omaha, Nebraska!",
+     "location": "Omaha, NE",
+     "posted": "",
+     "url": "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Omaha-NE/Retail-Associate-Store-Manager--Head-of-Visual-Merchandising---NEW-STORE-OPENING-Omaha--Nebraska-_JR11266",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Designer II, Footwear",
+     "location": "Freeport, ME",
+     "posted": "",
+     "url": "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Designer-II--Footwear_JR11221-1",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Designer II, Women's Apparel",
+     "location": "Freeport, ME",
+     "posted": "",
+     "url": "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Designer-II--Women-s-Apparel_JR10993",
+     "firstListed": "2026-11-30"
+    }
+   ]
   },
   {
    "id": "lasko-products",
@@ -6479,10 +7031,10 @@
    "company": "Longchamp",
    "method": "workday",
    "sourceUrl": "https://longchamp.wd116.myworkdayjobs.com/Longchamp_Careers",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
-   "hiddenKnown": 0,
+   "status": "ok",
+   "error": "",
+   "total": 98,
+   "hiddenKnown": 1,
    "jobs": []
   },
   {
@@ -6707,15 +7259,33 @@
    "company": "Menasha",
    "method": "workday",
    "sourceUrl": "https://menasha.wd12.myworkdayjobs.com/MenashaCorp",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
-   "hiddenKnown": 0,
-   "jobs": [],
-   "carriedFirstListed": {
-    "https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Brampton-Ontario/Packaging-Structural-Designer_R16229": "2026-11-10",
-    "https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Northwood-Ohio/Custom-Packaging-Design-Engineer-Co-Op--Spring-2027-_R12880": "2026-11-10"
-   }
+   "status": "ok",
+   "error": "",
+   "total": 158,
+   "hiddenKnown": 4,
+   "jobs": [
+    {
+     "title": "Packaging Structural Designer",
+     "location": "Brampton, Ontario",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Brampton-Ontario/Packaging-Structural-Designer_R16229",
+     "firstListed": "2026-11-10"
+    },
+    {
+     "title": "Application & Design Integration Intern (Spring 2027)",
+     "location": "2 Locations",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Northwood-Ohio/Custom-Packaging-Design-Engineer-Co-Op--Spring-2027-_R12880",
+     "firstListed": "2026-11-10"
+    },
+    {
+     "title": "Graphic Prepress Technician",
+     "location": "Neenah, Wisconsin",
+     "posted": "Posted 3 Days Ago",
+     "url": "https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Neenah-Wisconsin/Graphic-Prepress-Technician_R17038",
+     "firstListed": "2026-12-05"
+    }
+   ]
   },
   {
    "id": "millerknoll",
@@ -6990,7 +7560,7 @@
    "sourceUrl": "https://pvcoho.bamboohr.com/careers/list",
    "status": "ok",
    "error": "",
-   "total": 5,
+   "total": 6,
    "hiddenKnown": 0,
    "jobs": [
     {
@@ -7040,33 +7610,73 @@
    "company": "Revelyst (Giro)",
    "method": "workday",
    "sourceUrl": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
-   "hiddenKnown": 0,
-   "jobs": [],
-   "carriedFirstListed": {
-    "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Sr-Softgoods-Designer--CB_R0013647-1": "2026-11-30",
-    "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Associate-Industrial-Designer--CB_R0013646": "2026-11-30",
-    "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Associate-Apparel-Designer_R0013644": "2026-11-30",
-    "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Sr-Industrial-Designer--Fox_R0013645": "2026-11-30",
-    "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Bozeman-MT/Sr-Apparel-Designer---Simms_R0013621": "2026-11-30",
-    "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Carlsbad-CA/Director--Global-Brand-Marketing---Foresight-Sports_R0013677": "2026-11-30"
-   }
+   "status": "ok",
+   "error": "",
+   "total": 46,
+   "hiddenKnown": 1,
+   "jobs": [
+    {
+     "title": "Design Intern",
+     "location": "Irvine, CA",
+     "posted": "Posted 3 Days Ago",
+     "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Design-Intern_R0013669-1",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Sr Softgoods Designer- CB",
+     "location": "Irvine, CA",
+     "posted": "Posted 16 Days Ago",
+     "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Sr-Softgoods-Designer--CB_R0013647-1",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Associate Industrial Designer- CB",
+     "location": "Irvine, CA",
+     "posted": "Posted 16 Days Ago",
+     "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Associate-Industrial-Designer--CB_R0013646",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Associate Apparel Designer",
+     "location": "Irvine, CA",
+     "posted": "Posted 16 Days Ago",
+     "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Associate-Apparel-Designer_R0013644",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Sr Industrial Designer- Fox",
+     "location": "Irvine, CA",
+     "posted": "Posted 16 Days Ago",
+     "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Sr-Industrial-Designer--Fox_R0013645",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Director, Global Brand Marketing – Foresight Sports",
+     "location": "Carlsbad, CA",
+     "posted": "Posted 12 Days Ago",
+     "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Carlsbad-CA/Director--Global-Brand-Marketing---Foresight-Sports_R0013677",
+     "firstListed": "2026-11-30"
+    }
+   ]
   },
   {
    "id": "rogue-fitness",
    "company": "Rogue Fitness",
    "method": "workday",
    "sourceUrl": "https://roguefitness.wd1.myworkdayjobs.com/RogueFitness_External_Careers",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
-   "hiddenKnown": 0,
-   "jobs": [],
-   "carriedFirstListed": {
-    "https://roguefitness.wd1.myworkdayjobs.com/RogueFitness_External_Careers/job/Columbus-Ohio/Lead-UX-Designer_R-103058": "2026-11-10"
-   }
+   "status": "ok",
+   "error": "",
+   "total": 26,
+   "hiddenKnown": 1,
+   "jobs": [
+    {
+     "title": "Lead UX Designer",
+     "location": "Columbus, Ohio",
+     "posted": "",
+     "url": "https://roguefitness.wd1.myworkdayjobs.com/RogueFitness_External_Careers/job/Columbus-Ohio/Lead-UX-Designer_R-103058",
+     "firstListed": "2026-11-10"
+    }
+   ]
   },
   {
    "id": "samsung",
@@ -7093,7 +7703,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/scoutmotors/jobs",
    "status": "ok",
    "error": "",
-   "total": 199,
+   "total": 200,
    "hiddenKnown": 0,
    "jobs": [
     {
@@ -7132,7 +7742,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/spacex/jobs",
    "status": "ok",
    "error": "",
-   "total": 3325,
+   "total": 3360,
    "hiddenKnown": 3,
    "jobs": [
     {
@@ -7272,6 +7882,21 @@
     {
      "title": "PCB Designer (Starlink)",
      "location": "Bastrop, TX",
+     "posted": "2026-11-09",
+     "url": "https://boards.greenhouse.io/spacex/jobs/8931209002?gh_jid=8931209002",
+     "suggestedSkills": [
+      "cad-general",
+      "layout",
+      "project-management",
+      "collaboration",
+      "dfm",
+      "python"
+     ],
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "PCB Designer (Starlink)",
+     "location": "Bastrop, TX",
      "posted": "2026-06-10",
      "url": "https://boards.greenhouse.io/spacex/jobs/8584326002?gh_jid=8584326002",
      "suggestedSkills": [
@@ -7289,21 +7914,6 @@
      "location": "Redmond, WA",
      "posted": "2026-10-27",
      "url": "https://boards.greenhouse.io/spacex/jobs/8918169002?gh_jid=8918169002",
-     "suggestedSkills": [
-      "cad-general",
-      "layout",
-      "project-management",
-      "collaboration",
-      "dfm",
-      "python"
-     ],
-     "firstListed": "2026-11-30"
-    },
-    {
-     "title": "PCB Designer (Starlink)",
-     "location": "Bastrop, TX",
-     "posted": "2026-11-09",
-     "url": "https://boards.greenhouse.io/spacex/jobs/8931209002?gh_jid=8931209002",
      "suggestedSkills": [
       "cad-general",
       "layout",
@@ -7596,15 +8206,33 @@
    "company": "Specialized",
    "method": "workday",
    "sourceUrl": "https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
-   "hiddenKnown": 0,
-   "jobs": [],
-   "carriedFirstListed": {
-    "https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Leader-of-Design---Color---Concepts_R0011132-1": "2026-11-30",
-    "https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/Taiwan-Taichung-Office/Graphic-Developer_R0011780": "2026-11-30"
-   }
+   "status": "ok",
+   "error": "",
+   "total": 100,
+   "hiddenKnown": 2,
+   "jobs": [
+    {
+     "title": "Leader of Design - Color & Concepts",
+     "location": "United States, CA, Morgan Hill (Office)",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Leader-of-Design---Color---Concepts_R0011132-1",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Graphic Developer",
+     "location": "Taiwan, Taichung (Office)",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/Taiwan-Taichung-Office/Graphic-Developer_R0011780",
+     "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Brand Development Manager - MT, Eastern WA & Northern Idaho",
+     "location": "3 Locations",
+     "posted": "Posted 2 Days Ago",
+     "url": "https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-WA-Remote/Brand-Development-Manager---MT--Eastern-WA---Northern-Idaho_R0012169-1",
+     "firstListed": "2026-12-05"
+    }
+   ]
   },
   {
    "id": "stanley-black-and-decker",
@@ -7633,7 +8261,7 @@
    "sourceUrl": "https://api.smartrecruiters.com/v1/companies/SteelcaseInc/postings",
    "status": "ok",
    "error": "",
-   "total": 22,
+   "total": 23,
    "hiddenKnown": 0,
    "jobs": []
   },
@@ -7660,7 +8288,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/tecovas/jobs",
    "status": "ok",
    "error": "",
-   "total": 42,
+   "total": 44,
    "hiddenKnown": 2,
    "jobs": [
     {
@@ -7709,7 +8337,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/toshibaglobalcommercesolutions/jobs",
    "status": "ok",
    "error": "",
-   "total": 83,
+   "total": 84,
    "hiddenKnown": 0,
    "jobs": [
     {
@@ -7759,9 +8387,9 @@
    "company": "Trek",
    "method": "workday",
    "sourceUrl": "https://trekbikes.wd1.myworkdayjobs.com/TREK",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
+   "status": "ok",
+   "error": "",
+   "total": 147,
    "hiddenKnown": 0,
    "jobs": []
   },
@@ -7770,26 +8398,103 @@
    "company": "TricorBraun",
    "method": "workday",
    "sourceUrl": "https://tricorbraun.wd115.myworkdayjobs.com/Careers",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
+   "status": "ok",
+   "error": "",
+   "total": 52,
    "hiddenKnown": 0,
-   "jobs": [],
-   "carriedFirstListed": {
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Atlanta/Packaging-Consultant_R-101684": "2026-11-06",
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Atlanta/Packaging-Consultant_R-101683": "2026-11-06",
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Canada---Toronto-Flex/Packaging-Consultant_R-101869": "2026-11-06",
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Mansfield-Massachusetts/Packaging-Consultant_R-101839": "2026-11-06",
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Charlotte-Annex/Packaging-Consultant_R-101946": "2026-11-16",
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Kansas-City/Packaging-Consultant_R-101953": "2026-11-21",
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Philadelphia/Packaging-Consultant_R-101964": "2026-11-19",
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Ronkonkoma-New-York/Packaging-Consultant_R-101970": "2026-11-23",
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Seattle-Flex/Packaging-Consultant_R-101969": "2026-11-23",
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/United-States---California---Fontana/Packaging-Consultant--New-Business-Development_R-101985": "2026-11-25",
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Indianapolis/Packaging-Consultant_R-101972": "2026-11-26",
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Chicago-DE/Supply-Chain-Manager--Packaging_R-101710": "2026-11-06",
-    "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/New-York/Supply-Chain-Manager--Packaging_R-101709": "2026-11-06"
-   }
+   "jobs": [
+    {
+     "title": "Packaging Consultant",
+     "location": "Atlanta",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Atlanta/Packaging-Consultant_R-101684",
+     "firstListed": "2026-11-06"
+    },
+    {
+     "title": "Packaging Consultant",
+     "location": "Atlanta",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Atlanta/Packaging-Consultant_R-101683",
+     "firstListed": "2026-11-06"
+    },
+    {
+     "title": "Packaging Consultant",
+     "location": "Canada - Toronto, Flex",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Canada---Toronto-Flex/Packaging-Consultant_R-101869",
+     "firstListed": "2026-11-06"
+    },
+    {
+     "title": "Packaging Consultant",
+     "location": "Mansfield, Massachusetts",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Mansfield-Massachusetts/Packaging-Consultant_R-101839",
+     "firstListed": "2026-11-06"
+    },
+    {
+     "title": "Packaging Consultant",
+     "location": "Charlotte Annex",
+     "posted": "Posted 20 Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Charlotte-Annex/Packaging-Consultant_R-101946",
+     "firstListed": "2026-11-16"
+    },
+    {
+     "title": "Packaging Consultant",
+     "location": "Kansas City",
+     "posted": "Posted 15 Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Kansas-City/Packaging-Consultant_R-101953",
+     "firstListed": "2026-11-21"
+    },
+    {
+     "title": "Packaging Consultant",
+     "location": "Philadelphia",
+     "posted": "Posted 17 Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Philadelphia/Packaging-Consultant_R-101964",
+     "firstListed": "2026-11-19"
+    },
+    {
+     "title": "Packaging Consultant",
+     "location": "Ronkonkoma, New York",
+     "posted": "Posted 10 Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Ronkonkoma-New-York/Packaging-Consultant_R-101970",
+     "firstListed": "2026-11-23"
+    },
+    {
+     "title": "Packaging Consultant",
+     "location": "Seattle, Flex",
+     "posted": "Posted 13 Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Seattle-Flex/Packaging-Consultant_R-101969",
+     "firstListed": "2026-11-23"
+    },
+    {
+     "title": "Packaging Consultant, New Business Development",
+     "location": "2 Locations",
+     "posted": "Posted 10 Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/United-States---California---Fontana/Packaging-Consultant--New-Business-Development_R-101985",
+     "firstListed": "2026-11-25"
+    },
+    {
+     "title": "Packaging Consultant",
+     "location": "Indianapolis",
+     "posted": "Posted 10 Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Indianapolis/Packaging-Consultant_R-101972",
+     "firstListed": "2026-11-26"
+    },
+    {
+     "title": "Strategic Sourcing and Packaging Development Manager",
+     "location": "5 Locations",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/Chicago-DE/Supply-Chain-Manager--Packaging_R-101710",
+     "firstListed": "2026-11-06"
+    },
+    {
+     "title": "Strategic Sourcing & Packaging Development Manager",
+     "location": "New York",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://tricorbraun.wd115.myworkdayjobs.com/Careers/job/New-York/Supply-Chain-Manager--Packaging_R-101709",
+     "firstListed": "2026-11-06"
+    }
+   ]
   },
   {
    "id": "warrior-sports",
@@ -7807,14 +8512,26 @@
    "company": "Weber",
    "method": "workday",
    "sourceUrl": "https://weber.wd115.myworkdayjobs.com/WB",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
-   "hiddenKnown": 0,
-   "jobs": [],
-   "carriedFirstListed": {
-    "https://weber.wd115.myworkdayjobs.com/WB/job/Reading-UK/Brand-Manager-EMEA_JR115": "2026-11-10"
-   }
+   "status": "ok",
+   "error": "",
+   "total": 44,
+   "hiddenKnown": 1,
+   "jobs": [
+    {
+     "title": "Brand Manager EMEA",
+     "location": "Reading, UK",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://weber.wd115.myworkdayjobs.com/WB/job/Reading-UK/Brand-Manager-EMEA_JR115",
+     "firstListed": "2026-11-10"
+    },
+    {
+     "title": "Brand Activation Specialist",
+     "location": "Barcelona, Spain",
+     "posted": "Posted 2 Days Ago",
+     "url": "https://weber.wd115.myworkdayjobs.com/WB/job/Barcelona-Spain/Specialist--Brand-Activation_JR185",
+     "firstListed": "2026-12-05"
+    }
+   ]
   },
   {
    "id": "woom",
@@ -7873,11 +8590,19 @@
    "company": "Daimler Truck North America",
    "method": "workday",
    "sourceUrl": "https://dtna.wd5.myworkdayjobs.com/DTNA_external",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
+   "status": "ok",
+   "error": "",
+   "total": 59,
    "hiddenKnown": 0,
-   "jobs": []
+   "jobs": [
+    {
+     "title": "Sr UX UI Product Designer - Automotive",
+     "location": "2 Locations",
+     "posted": "Posted Yesterday",
+     "url": "https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Portland-OR-US/Sr-UX-UI-Product-Designer_DT-20418",
+     "firstListed": "2026-12-05"
+    }
+   ]
   },
   {
    "id": "dogstudio-dept",
@@ -8152,6 +8877,24 @@
      "firstListed": "2026-11-10"
     },
     {
+     "title": "Junior Social Creative ",
+     "location": "Amsterdam",
+     "posted": "2026-12-03",
+     "url": "https://job-boards.greenhouse.io/dept/jobs/8442305",
+     "suggestedSkills": [
+      "premiere-pro",
+      "video-editing",
+      "concept-development",
+      "trend-research",
+      "presentation-skills",
+      "client-communication",
+      "collaboration",
+      "storytelling",
+      "marketing"
+     ],
+     "firstListed": "2026-12-03"
+    },
+    {
      "title": "Media Strategist - Creative - US Remote",
      "location": "United States",
      "posted": "2026-10-16",
@@ -8261,22 +9004,6 @@
     },
     {
      "title": "Principal, Visual Design",
-     "location": "NY, US, CA, US, IL, US - Remote",
-     "posted": "2026-08-05",
-     "url": "https://job-boards.greenhouse.io/dept/jobs/8110118",
-     "suggestedSkills": [
-      "figma",
-      "layout",
-      "branding-identity",
-      "presentation-skills",
-      "client-communication",
-      "collaboration",
-      "marketing"
-     ],
-     "firstListed": "2026-11-10"
-    },
-    {
-     "title": "Principal, Visual Design",
      "location": "Capital Federal or Gran Buenos Aires, Argentina; Mar del Plata, Buenos Aires, Argentina",
      "posted": "2026-06-22",
      "url": "https://job-boards.greenhouse.io/dept/jobs/8017111",
@@ -8290,6 +9017,22 @@
       "marketing"
      ],
      "firstListed": "2026-11-25"
+    },
+    {
+     "title": "Principal, Visual Design",
+     "location": "NY, US, CA, US, IL, US - Remote",
+     "posted": "2026-08-05",
+     "url": "https://job-boards.greenhouse.io/dept/jobs/8110118",
+     "suggestedSkills": [
+      "figma",
+      "layout",
+      "branding-identity",
+      "presentation-skills",
+      "client-communication",
+      "collaboration",
+      "marketing"
+     ],
+     "firstListed": "2026-11-10"
     },
     {
      "title": "Principal, Visual Design ",
@@ -8453,20 +9196,23 @@
      "firstListed": "2026-11-10"
     },
     {
-     "title": "Social Creative",
-     "location": "Amsterdam",
-     "posted": "2026-12-03",
-     "url": "https://job-boards.greenhouse.io/dept/jobs/8442305",
+     "title": "UI Designer",
+     "location": "Budapest",
+     "posted": "2026-11-24",
+     "url": "https://job-boards.greenhouse.io/dept/jobs/8413757",
      "suggestedSkills": [
+      "figma",
+      "prototyping",
+      "motion-design",
+      "branding-identity",
+      "design-thinking",
       "concept-development",
-      "trend-research",
-      "presentation-skills",
       "client-communication",
       "collaboration",
-      "storytelling",
-      "marketing"
+      "marketing",
+      "framer"
      ],
-     "firstListed": "2026-12-03"
+     "firstListed": "2026-11-24"
     },
     {
      "title": "UI Designer",
@@ -8486,25 +9232,6 @@
       "framer"
      ],
      "firstListed": "2026-11-10"
-    },
-    {
-     "title": "UI Designer",
-     "location": "Budapest",
-     "posted": "2026-11-24",
-     "url": "https://job-boards.greenhouse.io/dept/jobs/8413757",
-     "suggestedSkills": [
-      "figma",
-      "prototyping",
-      "motion-design",
-      "branding-identity",
-      "design-thinking",
-      "concept-development",
-      "client-communication",
-      "collaboration",
-      "marketing",
-      "framer"
-     ],
-     "firstListed": "2026-11-24"
     },
     {
      "title": "UX Designer",
@@ -8530,7 +9257,7 @@
    "sourceUrl": "https://api.lever.co/v0/postings/elfbeauty?mode=json",
    "status": "ok",
    "error": "",
-   "total": 59,
+   "total": 60,
    "hiddenKnown": 0,
    "jobs": [
     {
@@ -8750,20 +9477,20 @@
    "sourceUrl": "https://kohls.wd504.myworkdayjobs.com/kohlscareers",
    "status": "ok",
    "error": "",
-   "total": 267,
+   "total": 235,
    "hiddenKnown": 0,
    "jobs": [
     {
      "title": "Designer",
      "location": "Kohl's Corporate Offices (0900)",
-     "posted": "Posted 27 Days Ago",
+     "posted": "Posted 29 Days Ago",
      "url": "https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/Kohls-Corporate-Offices-0900/Designer_R508586",
      "firstListed": "2026-11-10"
     },
     {
      "title": "Early Talent - 2027 - Design - Assistant Designer Bench",
      "location": "Kohl's Corporate Offices (0900)",
-     "posted": "Posted 9 Days Ago",
+     "posted": "Posted 11 Days Ago",
      "url": "https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/Kohls-Corporate-Offices-0900/Early-Talent---2027---Design---Assistant-Designer-Bench_R475914-1",
      "firstListed": "2026-11-10"
     },
@@ -8777,9 +9504,16 @@
     {
      "title": "Art Director - Women’s NYDO (On- site)",
      "location": "New York Design Office (0908)",
-     "posted": "Posted 10 Days Ago",
+     "posted": "Posted 12 Days Ago",
      "url": "https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/New-York-Design-Office-0908/Art-Director---Women-s-NYDO--On--site-_R508863",
      "firstListed": "2026-11-23"
+    },
+    {
+     "title": "Full-Time Visual Store Merchandising Lead",
+     "location": "Fort Collins (0430)",
+     "posted": "Posted 30+ Days Ago",
+     "url": "https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/Fort-Collins-0430/Full-Time-Visual-Store-Merchandising-Lead_R503610",
+     "firstListed": "2026-12-05"
     }
    ]
   },
@@ -8979,7 +9713,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/sharkninjaoperatingllc/jobs",
    "status": "ok",
    "error": "",
-   "total": 157,
+   "total": 158,
    "hiddenKnown": 6,
    "jobs": [
     {
@@ -9086,7 +9820,9 @@
       "marketing",
       "production-prepress",
       "print-production",
-      "google-analytics"
+      "google-analytics",
+      "canva",
+      "sharepoint"
      ],
      "firstListed": "2026-11-30"
     },
@@ -9114,7 +9850,9 @@
       "marketing",
       "production-prepress",
       "print-production",
-      "google-analytics"
+      "google-analytics",
+      "canva",
+      "sharepoint"
      ],
      "firstListed": "2026-11-30"
     },
@@ -9169,7 +9907,8 @@
       "dfm",
       "accessibility",
       "design-systems",
-      "responsive-design"
+      "responsive-design",
+      "sharepoint"
      ],
      "firstListed": "2026-11-30"
     },
@@ -9210,7 +9949,8 @@
       "dfm",
       "accessibility",
       "design-systems",
-      "responsive-design"
+      "responsive-design",
+      "sharepoint"
      ],
      "firstListed": "2026-11-30"
     },
@@ -9263,7 +10003,8 @@
       "collaboration",
       "storytelling",
       "marketing",
-      "google-analytics"
+      "google-analytics",
+      "canva"
      ],
      "firstListed": "2026-11-30"
     }
@@ -9313,32 +10054,6 @@
    "hiddenKnown": 0,
    "jobs": [
     {
-     "title": "Associate Director, Interior Design",
-     "location": "Everett & Renton, WA",
-     "posted": "2026-10-13",
-     "url": "https://job-boards.greenhouse.io/teague/jobs/4703095006",
-     "suggestedSkills": [
-      "illustrator",
-      "photoshop",
-      "indesign",
-      "adobe-creative-cloud",
-      "acrobat",
-      "microsoft-office",
-      "hand-sketching",
-      "rendering",
-      "prototyping",
-      "cad-general",
-      "concept-development",
-      "presentation-skills",
-      "client-communication",
-      "collaboration",
-      "storytelling",
-      "dfm",
-      "accessibility"
-     ],
-     "firstListed": "2026-11-10"
-    },
-    {
      "title": "Senior Industrial Designer",
      "location": "Seattle, WA",
      "posted": "2026-11-24",
@@ -9367,7 +10082,7 @@
    "sourceUrl": "https://api.lever.co/v0/postings/zoox?mode=json",
    "status": "ok",
    "error": "",
-   "total": 249,
+   "total": 247,
    "hiddenKnown": 3,
    "jobs": [
     {
@@ -9457,7 +10172,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs",
    "status": "ok",
    "error": "",
-   "total": 190,
+   "total": 191,
    "hiddenKnown": 0,
    "jobs": [
     {
@@ -9502,6 +10217,20 @@
      "firstListed": "2026-11-26"
     },
     {
+     "title": "Creative Production Lead",
+     "location": "San Francisco, CA",
+     "posted": "2026-12-02",
+     "url": "https://careers.airbnb.com/positions/8367920?gh_jid=8367920",
+     "suggestedSkills": [
+      "motion-design",
+      "photography",
+      "video-editing",
+      "branding-identity",
+      "marketing"
+     ],
+     "firstListed": "2026-12-05"
+    },
+    {
      "title": "Lead Program Manager, Design",
      "location": "United States ",
      "posted": "2026-11-11",
@@ -9526,18 +10255,6 @@
     },
     {
      "title": "Senior Program Manager, Design",
-     "location": "Singapore",
-     "posted": "2026-11-01",
-     "url": "https://careers.airbnb.com/positions/8345089?gh_jid=8345089",
-     "suggestedSkills": [
-      "project-management",
-      "collaboration",
-      "marketing"
-     ],
-     "firstListed": "2026-11-10"
-    },
-    {
-     "title": "Senior Program Manager, Design",
      "location": "United States",
      "posted": "2026-11-11",
      "url": "https://careers.airbnb.com/positions/8356141?gh_jid=8356141",
@@ -9547,6 +10264,18 @@
       "marketing"
      ],
      "firstListed": "2026-11-11"
+    },
+    {
+     "title": "Senior Program Manager, Design",
+     "location": "Singapore",
+     "posted": "2026-11-01",
+     "url": "https://careers.airbnb.com/positions/8345089?gh_jid=8345089",
+     "suggestedSkills": [
+      "project-management",
+      "collaboration",
+      "marketing"
+     ],
+     "firstListed": "2026-11-10"
     },
     {
      "title": "Sr. Staff Experience Designer",
@@ -9587,7 +10316,7 @@
    "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/amplify",
    "status": "ok",
    "error": "",
-   "total": 19,
+   "total": 18,
    "hiddenKnown": 1,
    "jobs": []
   },
@@ -9648,21 +10377,68 @@
    "company": "Expedia Group",
    "method": "workday",
    "sourceUrl": "https://expedia.wd108.myworkdayjobs.com/search",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
+   "status": "ok",
+   "error": "",
+   "total": 126,
    "hiddenKnown": 0,
-   "jobs": [],
-   "carriedFirstListed": {
-    "https://expedia.wd108.myworkdayjobs.com/search/job/USA---California---West-Hollywood/Director--Digital-Creative_R-111279": "2026-12-01",
-    "https://expedia.wd108.myworkdayjobs.com/search/job/USA---California---San-Jose/Product-Designer-III_R-111566": "2026-11-25",
-    "https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Director--User-Experience-Design--InsurTech-_R-111361": "2026-11-18",
-    "https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Product-Manager-III--UI-Platform_R-111286": "2026-11-17",
-    "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Principal-Product-Manager--UI-Platform_R-111284": "2026-11-17",
-    "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Strategic-Initiatives-Manager--Brand-Expedia_R-111280": "2026-11-14",
-    "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Content-Designer_R-111024": "2026-11-10",
-    "https://expedia.wd108.myworkdayjobs.com/search/job/USA---California---San-Francisco/Director---Principal-of-Product-Design---Servicing_R-111068": "2026-11-10"
-   }
+   "jobs": [
+    {
+     "title": "Product Designer III - Supply & Payments",
+     "location": "2 Locations",
+     "posted": "Posted 2 Days Ago",
+     "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Product-Designer-III---Supply---Payments_R-111591",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Lead Product Designer – Personalization & AI Experiences",
+     "location": "3 Locations",
+     "posted": "Posted 3 Days Ago",
+     "url": "https://expedia.wd108.myworkdayjobs.com/search/job/USA---California---San-Jose/Lead-Product-Designer---Personalization---AI-Experiences_R-110486-1",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Creative Director - Creative Integration",
+     "location": "USA - California - West Hollywood",
+     "posted": "Posted 3 Days Ago",
+     "url": "https://expedia.wd108.myworkdayjobs.com/search/job/USA---California---West-Hollywood/Creative-Director---Creative-Integration_R-111044",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Senior Product Designer, Ads Team - Measurement & Insights (Data Visualization / Information Design)",
+     "location": "Washington - Seattle Campus",
+     "posted": "Posted 4 Days Ago",
+     "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Product-Designer--Ads-Team---Measurement---Insights--Data-Visualization---Information-Design-_R-110517",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Director, Digital Creative",
+     "location": "2 Locations",
+     "posted": "Posted 5 Days Ago",
+     "url": "https://expedia.wd108.myworkdayjobs.com/search/job/USA---California---West-Hollywood/Director--Digital-Creative_R-111279",
+     "firstListed": "2026-12-01"
+    },
+    {
+     "title": "Product Designer III",
+     "location": "2 Locations",
+     "posted": "Posted 10 Days Ago",
+     "url": "https://expedia.wd108.myworkdayjobs.com/search/job/USA---California---San-Jose/Product-Designer-III_R-111566",
+     "firstListed": "2026-11-25"
+    },
+    {
+     "title": "Principal Product Manager, UI Platform",
+     "location": "Washington - Seattle Campus",
+     "posted": "Posted 19 Days Ago",
+     "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Principal-Product-Manager--UI-Platform_R-111284",
+     "firstListed": "2026-11-17"
+    },
+    {
+     "title": "Senior Strategic Initiatives Manager, Brand Expedia",
+     "location": "Washington - Seattle Campus",
+     "posted": "Posted 22 Days Ago",
+     "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Strategic-Initiatives-Manager--Brand-Expedia_R-111280",
+     "firstListed": "2026-11-14"
+    }
+   ]
   },
   {
    "id": "figma",
@@ -9671,7 +10447,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/figma/jobs",
    "status": "ok",
    "error": "",
-   "total": 135,
+   "total": 132,
    "hiddenKnown": 0,
    "jobs": [
     {
@@ -9904,14 +10680,19 @@
    "company": "Grubhub",
    "method": "workday",
    "sourceUrl": "https://wonder.wd1.myworkdayjobs.com/Grubhub_Careers",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
+   "status": "ok",
+   "error": "",
+   "total": 38,
    "hiddenKnown": 0,
-   "jobs": [],
-   "carriedFirstListed": {
-    "https://wonder.wd1.myworkdayjobs.com/Grubhub_Careers/job/New-York-NY/Staff-Product-Designer_JR101067": "2026-11-20"
-   }
+   "jobs": [
+    {
+     "title": "Staff Product Designer",
+     "location": "New York, NY",
+     "posted": "Posted 15 Days Ago",
+     "url": "https://wonder.wd1.myworkdayjobs.com/Grubhub_Careers/job/New-York-NY/Staff-Product-Designer_JR101067",
+     "firstListed": "2026-11-20"
+    }
+   ]
   },
   {
    "id": "huron",
@@ -10009,7 +10790,7 @@
    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/oura/jobs",
    "status": "ok",
    "error": "",
-   "total": 97,
+   "total": 98,
    "hiddenKnown": 1,
    "jobs": [
     {
@@ -10109,7 +10890,8 @@
       "alias",
       "figma",
       "prototyping",
-      "react"
+      "react",
+      "cursor"
      ],
      "firstListed": "2026-11-30"
     },
@@ -10213,7 +10995,7 @@
    "sourceUrl": "https://api.lever.co/v0/postings/pattern?mode=json",
    "status": "ok",
    "error": "",
-   "total": 87,
+   "total": 88,
    "hiddenKnown": 1,
    "jobs": [
     {
@@ -10238,6 +11020,26 @@
       "collaboration"
      ],
      "firstListed": "2026-11-30"
+    },
+    {
+     "title": "Art Director",
+     "location": "London, United Kingdom",
+     "posted": "",
+     "url": "https://jobs.lever.co/pattern/91f578b7-1fc7-4c90-a0d6-0fa0b95595e2",
+     "suggestedSkills": [
+      "adobe-creative-cloud",
+      "figma",
+      "rendering",
+      "cad-general",
+      "typography",
+      "layout",
+      "photography",
+      "video-editing",
+      "concept-development",
+      "presentation-skills",
+      "production-prepress"
+     ],
+     "firstListed": "2026-12-05"
     },
     {
      "title": "Brand Manager",
@@ -10297,16 +11099,33 @@
    "company": "Salesforce",
    "method": "workday",
    "sourceUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
-   "status": "failed",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests",
-   "total": 0,
+   "status": "ok",
+   "error": "",
+   "total": 176,
    "hiddenKnown": 0,
-   "jobs": [],
-   "carriedFirstListed": {
-    "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Lead-Product-Designer_JR368719-1": "2026-12-01",
-    "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Creative-Operations-Specialist--Web--for-Slack_JR369522": "2026-11-28",
-    "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Creative-Operations-Specialist--Product-Launches--for-Slack_JR369520": "2026-11-27"
-   }
+   "jobs": [
+    {
+     "title": "Senior Experience Architect / Design Lead",
+     "location": "14 Locations",
+     "posted": "Posted Yesterday",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Remote/Senior-Experience-Architect--Professional-Services-_JR361440-1",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Sr Analyst, Learning Experience Design",
+     "location": "Mexico - Mexico City",
+     "posted": "Posted Yesterday",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Sr-Analyst--Learning-Experience-Design_JR370143",
+     "firstListed": "2026-12-05"
+    },
+    {
+     "title": "Events Creative Program Manager/Producer",
+     "location": "2 Locations",
+     "posted": "Posted 2 Days Ago",
+     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Event-Program-Manager_JR369643",
+     "firstListed": "2026-12-05"
+    }
+   ]
   },
   {
    "id": "servicenow",
@@ -10337,7 +11156,7 @@
    "sourceUrl": "https://api.lever.co/v0/postings/theathletic?mode=json",
    "status": "ok",
    "error": "",
-   "total": 6,
+   "total": 7,
    "hiddenKnown": 0,
    "jobs": [
     {
@@ -10411,7 +11230,8 @@
       "project-management",
       "collaboration",
       "storytelling",
-      "marketing"
+      "marketing",
+      "canva"
      ],
      "firstListed": "2026-11-24"
     },
@@ -10426,7 +11246,8 @@
       "trend-research",
       "project-management",
       "collaboration",
-      "marketing"
+      "marketing",
+      "canva"
      ],
      "firstListed": "2026-11-24"
     },

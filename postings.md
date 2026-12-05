@@ -2,18 +2,18 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**280 open jobs** · updated Dec 4, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**278 open jobs** · updated Dec 5, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
-- [Closing soon](#closing-soon) (6)
+- [Closing soon](#closing-soon) (4)
 - [New this week](#new-this-week) (57)
 - **[Industrial Design](#industrial-design)** (164): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (83) · [International](#industrial-design--international) (42)
-- **[Graphic Design](#graphic-design)** (45): [Chicago area](#graphic-design--chicago-area) (4) · [Midwest](#graphic-design--midwest) (16) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (21) · [International](#graphic-design--international) (2)
+- **[Graphic Design](#graphic-design)** (44): [Chicago area](#graphic-design--chicago-area) (4) · [Midwest](#graphic-design--midwest) (16) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (20) · [International](#graphic-design--international) (2)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (37) · [International](#uiux--digital-product--international) (9)
-- **[ID + GD](#id--gd)** (9): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (2) · [International](#id--gd--international) (1)
+- **[ID + GD](#id--gd)** (8): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
 ## Closing soon
@@ -22,8 +22,6 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 
 | Apply by | Job | Company | Program |
 |---|---|---|---|
-| Dec 4 | [Franchise, Products & Partnerships: Creative and Product Design & Development Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161161787) | NBCUniversal | ID + GD |
-| Dec 4 | [NBC News Creative & Digital Design Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161096049) | NBCUniversal (NBC News) | Graphic Design |
 | Dec 7 | [Product Design Internship](https://lemanoosh.com/jobs/product-design-internship-f-m-d-near-cologne/) | Noto | Industrial Design |
 | Dec 9 | [Product Designer, Thrive Intern](https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002) | Duolingo | UI/UX & Digital Product |
 | Dec 18 | [Product Design (Toys) Intern – Spring 2027](https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Kissimmee-FL-USA/Product-Design--Toys--Intern--Spring-2027_10160487-1) | Disney Consumer Products | Industrial Design |
@@ -1164,7 +1162,7 @@ _Power tools and outdoor equipment; posting is in German._
 
 ## Graphic Design
 
-45 jobs: [Chicago area](#graphic-design--chicago-area) (4) · [Midwest](#graphic-design--midwest) (16) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (21) · [International](#graphic-design--international) (2)
+44 jobs: [Chicago area](#graphic-design--chicago-area) (4) · [Midwest](#graphic-design--midwest) (16) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (20) · [International](#graphic-design--international) (2)
 
 ### Graphic Design · Chicago area
 
@@ -1344,11 +1342,6 @@ _UI motion and VFX for Nex Playground motion games, built in Unity; portfolio or
 Tesla · Internship · Winter/Spring 2027 (from about Jan 2027, at least 12 weeks)  
 Austin, TX or Palo Alto, CA (on-site) · Pay: not listed · Found Nov 18  
 _Graphic design intern on Tesla's People Content creative team making HR and recruiting visuals; portfolio required._
-
-**[NBC News Creative & Digital Design Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161096049)**  
-NBCUniversal (NBC News) · Internship · Summer 2027 (Jun 7 – Aug 13, 2027)  
-New York, NY · on-site · Pay: $19/hour · **Apply by Dec 4, 2026** · Found Nov 17  
-_Paid 40-hour/week summer program with Artworks (on-air graphics) and Digital Art & Photo tracks; sophomores and up, Spring 2027 grads not eligible; may close early._
 
 **[2027 Newell Brands Intern – Brand Design](https://jobs.newellbrands.com/job/Sandy-Springs-2027-Newell-Brands-Intern-Brand-Design-Geor/1440159600/)**  
 Newell Brands · Internship · Summer 2027 (May 17 – Aug 6, 2027)  
@@ -1747,7 +1740,7 @@ _UI/interaction internship for students currently enrolled full-time in an indus
 
 ## ID + GD
 
-9 jobs: [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (2) · [International](#id--gd--international) (1)
+8 jobs: [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
 
 ### ID + GD · Chicago area
 
@@ -1793,11 +1786,6 @@ _Product, graphics, prints and colorways for Home and Apparel. Open to ID, GD an
 Crocs · Internship · Summer 2027 (June 7 – August 13, 10 weeks)  
 Broomfield, CO (hybrid, 4 office days a week) · Pay: $20–25/hour · Found Dec 2  
 _Open to industrial, graphic and product design students; the project uses AI-assisted 3D tools for customizable products. Applicants must live and be able to work in the US._
-
-**[Franchise, Products & Partnerships: Creative and Product Design & Development Internships – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000161161787)**  
-NBCUniversal · Internship · Summer 2027 (Jun 7 – Aug 13, 2027)  
-Universal City, CA · on-site · Pay: $19.00/hour · **Apply by Dec 4, 2026** · Found Nov 12  
-_Tracks include Franchise Creative (character illustration), Toys & Hardlines (toy and plush design) and Toys Packaging; applications open Nov 9 – Dec 4 and may close early._
 
 [Back to top](#design-job-board)
 
