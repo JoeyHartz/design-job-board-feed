@@ -238,6 +238,14 @@ class Identity(Repo):
         self.assertEqual(kind, "followUp")
         self.assertIn("ambiguous", f["reason"])
 
+    def test_entries_on_one_board_are_marked(self):
+        for eid in ("brand-a", "brand-b"):
+            self.entry(eid, eid.title(), careers="https://job-boards.greenhouse.io/parent")
+        boards = Boards(jobs={GH.format("parent"): [("Designer", "https://job-boards.greenhouse.io/parent/jobs/1")]})
+        found = self.by_id(self.discover(boards, probe=False))
+        self.assertEqual(found["brand-a"][1]["sameBoardAs"], ["brand-b"])
+        self.assertEqual(found["brand-b"][1]["sameBoardAs"], ["brand-a"])
+
     def test_empty_board_is_not_proposed(self):
         self.entry("acme", "Acme", careers="https://job-boards.greenhouse.io/acme")
         boards = Boards(jobs={GH.format("acme"): []})

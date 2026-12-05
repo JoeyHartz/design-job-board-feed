@@ -21,7 +21,8 @@ approver ticked (guardrail G4).
       Decide later -> the proposal moves to the back of the queue
                       (config/watchlist-deferred.json)
       "Approve all verified" approves every verified proposal in the batch that isn't
-      ticked otherwise. Name-only proposals are approved only by their own tick.
+      ticked otherwise. Name-only proposals, and proposals that share a board with
+      another entry (brands on one employer's site), are approved only by their own tick.
       Prints a JSON summary.
 
 Safety:
@@ -174,6 +175,12 @@ def render(root: Path, repo_url: str = ""):
                   f"{p.get('jobCount', 0)} jobs listed, {p.get('designJobs', 0)} with a design title: {md(titles)}", ""]
         for ev in p.get("evidence") or []:
             lines.append(f"> {md(ev)}  ")
+        if p.get("sameBoardAs"):
+            lines.append(f"> ⚠️ same job list as {md(', '.join(p['sameBoardAs']))}: approve only one of them "
+                         "(\"Approve all verified\" skips these)  ")
+        if p.get("designJobs", 0) > 30:
+            lines.append(f"> ⚠️ {p['designJobs']} design-titled jobs: all of them reach the routine's candidate "
+                         "list the night after approval  ")
         for o in p.get("alsoSeen") or []:
             lines.append(f"> also seen, not proposed: {md(o.get('method'))} {md(o.get('sourceUrl'))} "
                          f"({md(o.get('verdict'))})  ")
@@ -220,7 +227,8 @@ def apply(root: Path, body: str, today: dt.date, approver: str = "a person"):
         choice[pid] = kinds.pop()
     if approve_all:
         for pid, p in in_batch.items():
-            if pid not in choice and pid not in done["conflicts"] and p.get("verdict") == "verified":
+            if pid not in choice and pid not in done["conflicts"] and p.get("verdict") == "verified" \
+                    and not p.get("sameBoardAs"):
                 choice[pid] = "Approve"
     entries = watchlist(root)
     stamp = today.isoformat()

@@ -1,0 +1,5975 @@
+{
+ "generated": "2026-12-05T13:46-06:00",
+ "registry": {
+  "source": "https://github.com/career-ops-hq/career-ops",
+  "commit": "dab4bd1316106e77b7d53ead51f09d8fa3cb28de",
+  "committed": "2026-12-05",
+  "rows": 48635
+ },
+ "probe": true,
+ "counts": {
+  "entries": 339,
+  "proposed": 55,
+  "verified": 40,
+  "nameOnly": 15,
+  "followUp": 284,
+  "registryNameMatches": 78
+ },
+ "proposals": [
+  {
+   "id": "above",
+   "company": "Above",
+   "file": "watchlist/industrial-design/above.json",
+   "currentMethod": "search",
+   "careersUrl": "https://above.teamtailor.com/",
+   "programs": [
+    "ID"
+   ],
+   "method": "teamtailor",
+   "sourceUrl": "https://above.teamtailor.com",
+   "board": "teamtailor:above.teamtailor.com",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 4,
+   "designJobs": 3,
+   "sampleTitles": [
+    "Industrial Design Internship",
+    "Senior CMF Designer",
+    "UX Design Internship"
+   ],
+   "evidence": [
+    "link: the entry's careers link"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "allied-solutions",
+   "company": "Allied Solutions",
+   "file": "watchlist/ui-ux/allied-solutions.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "method": "workday",
+   "sourceUrl": "https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External",
+   "board": "workday:alliedsolutions.wd501.myworkdayjobs.com/allied_external",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 37,
+   "designJobs": 1,
+   "sampleTitles": [
+    "UX Design Intern"
+   ],
+   "evidence": [
+    "link: posting allied-solutions-ux-design-intern-summer-2027 links to it",
+    "registry: career-ops lists \"Allied Solutions\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "andersen-corporation",
+   "company": "Andersen Corporation",
+   "file": "watchlist/industrial-design/andersen-corporation.json",
+   "currentMethod": "search",
+   "careersUrl": "https://andersen.avature.net/careers",
+   "programs": [
+    "ID"
+   ],
+   "method": "workday",
+   "sourceUrl": "https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site",
+   "board": "workday:andersen.wd12.myworkdayjobs.com/andersen_external_career_site",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 143,
+   "designJobs": 3,
+   "sampleTitles": [
+    "Design Consultant- NC/SC Region",
+    "Product Design Intern",
+    "RDI Rotational Design Program (RDP)"
+   ],
+   "evidence": [
+    "link: posting andersen-graphic-design-intern-summer-2027 links to it"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "anduril-industries",
+   "company": "Anduril Industries",
+   "file": "watchlist/ui-ux/anduril-industries.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/andurilindustries/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/andurilindustries/jobs",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 2603,
+   "designJobs": 24,
+   "sampleTitles": [
+    " Leadership Development Designer & Facilitator (Manufacturing) ",
+    "2027 Brand Marketing Intern",
+    "2027 Early Career Associate Product Designer",
+    "2027 Product Designer Intern",
+    "Director of Advanced Design "
+   ],
+   "evidence": [
+    "link: posting anduril-2027-early-career-associate-product-designer links to it",
+    "name: Greenhouse's name for the board is \"Anduril Industries\"",
+    "registry: career-ops lists \"Anduril Industries\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "arteriors-home",
+   "company": "Arteriors Home",
+   "file": "watchlist/industrial-design/arteriors-home.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers-arteriorshome.icims.com/",
+   "programs": [
+    "ID"
+   ],
+   "method": "icims",
+   "sourceUrl": "https://careers-arteriorshome.icims.com/jobs/search?ss=1",
+   "board": "icims:careers-arteriorshome.icims.com/jobs/search",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 10,
+   "designJobs": 1,
+   "sampleTitles": [
+    "Junior Product Designer"
+   ],
+   "evidence": [
+    "link: the entry's careers link"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "athena-global-advisors",
+   "company": "Athena Global Advisors",
+   "file": "watchlist/graphic-design/athena-global-advisors.json",
+   "currentMethod": "search",
+   "careersUrl": "https://ats.rippling.com/athena-careers",
+   "programs": [
+    "GD"
+   ],
+   "method": "rippling",
+   "sourceUrl": "https://ats.rippling.com/athena-careers/jobs",
+   "board": "rippling:ats.rippling.com/athena-careers/jobs",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 1,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "link: the entry's careers link",
+    "name: the board's page title is \"Athena / Athena Global Advisors, LLC\""
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "captech",
+   "company": "CapTech",
+   "file": "watchlist/ui-ux/captech.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "method": "smartrecruiters",
+   "sourceUrl": "https://api.smartrecruiters.com/v1/companies/CapTechConsulting/postings",
+   "board": "smartrecruiters:api.smartrecruiters.com/v1/companies/captechconsulting/postings",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 113,
+   "designJobs": 2,
+   "sampleTitles": [
+    "Consulting Internship: UX/Product Design (Summer 2027)",
+    "Product Designer "
+   ],
+   "evidence": [
+    "link: posting captech-ux-product-design-intern-summer-2027-2 links to it"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "centric-brands",
+   "company": "Centric Brands",
+   "file": "watchlist/multi-program/centric-brands.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers-centricbrands.icims.com/",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "method": "icims",
+   "sourceUrl": "https://careers-centricbrands.icims.com/jobs/search?ss=1",
+   "board": "icims:careers-centricbrands.icims.com/jobs/search",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 146,
+   "designJobs": 19,
+   "sampleTitles": [
+    "Assistant Designer, Creative Design",
+    "Assistant, Graphic Artist",
+    "Associate Designer (Handbags)",
+    "Associate, Graphic Artist (Production Art)",
+    "Designer (Socks/Hosiery)"
+   ],
+   "evidence": [
+    "link: the entry's careers link",
+    "name: the board's page title is \"Centric Brands LLC. / Centric Brands / Centric Brands\""
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "deeplocal",
+   "company": "Deeplocal",
+   "file": "watchlist/industrial-design/deeplocal.json",
+   "currentMethod": "page",
+   "careersUrl": "https://deeplocal.applytojob.com/apply",
+   "programs": [
+    "ID"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/deeplocal/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/deeplocal/jobs",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 5,
+   "designJobs": 2,
+   "sampleTitles": [
+    "Creative Technology Director",
+    "Creative Technology Intern- Summer 2027"
+   ],
+   "evidence": [
+    "link: posting deeplocal-design-intern-winter-spring-2027 links to it",
+    "name: Greenhouse's name for the board is \"Deeplocal\"",
+    "registry: career-ops lists \"Deeplocal\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": [
+    {
+     "method": "jazzhr",
+     "sourceUrl": "https://deeplocal.applytojob.com/apply",
+     "via": "link",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "ValueError: https://deeplocal.applytojob.com/apply redirected to https://www.jazzhr.com/job-seekers: the board may have closed"
+    }
+   ]
+  },
+  {
+   "id": "ebizcharge",
+   "company": "EBizCharge",
+   "file": "watchlist/graphic-design/ebizcharge.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "method": "rippling",
+   "sourceUrl": "https://ats.rippling.com/ebizcharge/jobs",
+   "board": "rippling:ats.rippling.com/ebizcharge/jobs",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 38,
+   "designJobs": 1,
+   "sampleTitles": [
+    "Graphic Designer I"
+   ],
+   "evidence": [
+    "link: posting ebizcharge-graphic-designer-i-2 links to it",
+    "name: the board's page title is \"EBizCharge\""
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "griffin-msi",
+   "company": "Griffin Museum of Science and Industry",
+   "file": "watchlist/multi-program/griffin-msi.json",
+   "currentMethod": "page",
+   "careersUrl": "https://msichicago.applytojob.com/apply",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "method": "jazzhr",
+   "sourceUrl": "https://msichicago.applytojob.com/apply",
+   "board": "jazzhr:msichicago.applytojob.com/apply",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 10,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "link: the entry's careers link",
+    "name: the board's page title is \"Griffin Museum of Science and Industry / Page\"",
+    "registry: career-ops lists \"Griffin Museum of Science and Industry\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "humanscale",
+   "company": "Humanscale",
+   "file": "watchlist/industrial-design/humanscale.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.humanscale.com/about/company-overview/careers.cfm",
+   "programs": [
+    "ID"
+   ],
+   "method": "icims",
+   "sourceUrl": "https://careers-humanscale.icims.com/jobs/search?ss=1",
+   "board": "icims:careers-humanscale.icims.com/jobs/search",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 34,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "link: posting humanscale-industrial-design-intern links to it"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "krewe",
+   "company": "KREWE",
+   "file": "watchlist/industrial-design/krewe.json",
+   "currentMethod": "search",
+   "careersUrl": "https://ats.rippling.com/krewe",
+   "programs": [
+    "ID"
+   ],
+   "method": "rippling",
+   "sourceUrl": "https://ats.rippling.com/krewe/jobs",
+   "board": "rippling:ats.rippling.com/krewe/jobs",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 33,
+   "designJobs": 2,
+   "sampleTitles": [
+    "Senior Manager, Brand Marketing ",
+    "Spatial Designer "
+   ],
+   "evidence": [
+    "link: the entry's careers link",
+    "name: the board's page title is \"KREWE\""
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "lcs",
+   "company": "LCS",
+   "file": "watchlist/graphic-design/lcs.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "method": "oraclecloud",
+   "sourceUrl": "https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS",
+   "board": "oraclecloud:eexs.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/lcs",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 715,
+   "designJobs": 2,
+   "sampleTitles": [
+    "Design Manager",
+    "Graphic Design Intern"
+   ],
+   "evidence": [
+    "link: posting lcs-graphic-design-intern-des-moines links to it"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "matic-robots",
+   "company": "Matic Robots",
+   "file": "watchlist/ui-ux/matic-robots.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "method": "ashby",
+   "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/MaticRobots",
+   "board": "ashby:api.ashbyhq.com/posting-api/job-board/maticrobots",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 26,
+   "designJobs": 1,
+   "sampleTitles": [
+    "Product Design Intern"
+   ],
+   "evidence": [
+    "link: posting matic-robots-product-design-intern-menlo-park links to it",
+    "registry: career-ops lists \"Matic Robots\" on this board (not counted as proof)",
+    "note: the Ashby page title is \"Matic\", a different name (the link outweighs this)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "naked-wolfe",
+   "company": "Naked Wolfe",
+   "file": "watchlist/industrial-design/naked-wolfe.json",
+   "currentMethod": "search",
+   "careersUrl": "https://apply.workable.com/naked-wolfe",
+   "programs": [
+    "ID"
+   ],
+   "method": "workable",
+   "sourceUrl": "https://apply.workable.com/naked-wolfe",
+   "board": "workable:apply.workable.com/naked-wolfe",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 7,
+   "designJobs": 5,
+   "sampleTitles": [
+    "Footwear & Accessories Designer",
+    "Graphic Designer",
+    "Head of Brand",
+    "Head of Brand & Campaigns",
+    "Junior Footwear Designer & Product Developer"
+   ],
+   "evidence": [
+    "link: the entry's careers link",
+    "name: the board's page title is \"Naked Wolfe\""
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "national-life-group",
+   "company": "National Life Group",
+   "file": "watchlist/graphic-design/national-life-group.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nlginterns/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/nlginterns/jobs",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 14,
+   "designJobs": 1,
+   "sampleTitles": [
+    "Graphic Design Intern – Summer 2027"
+   ],
+   "evidence": [
+    "link: posting national-life-group-graphic-design-intern-summer-2027-greenhouse links to it",
+    "note: Greenhouse's name for the board is \"National Life Group - Interns\", a different name (the link outweighs this)"
+   ],
+   "alsoSeen": [
+    {
+     "method": "greenhouse",
+     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nationallifeinsurancecompany/jobs",
+     "via": "registry",
+     "verdict": "conflict",
+     "jobCount": 84,
+     "designJobs": 3,
+     "sampleTitles": [
+      "Executive Assistant – Marketing & Brand ",
+      "Graphic Design Intern – Summer 2027",
+      "Sr. Director, Life Insurance Product Innovation & Design"
+     ],
+     "why": "Greenhouse's name for the board is \"National Life Insurance Company\", a different name"
+    }
+   ]
+  },
+  {
+   "id": "puma",
+   "company": "PUMA",
+   "file": "watchlist/multi-program/puma.json",
+   "currentMethod": "search",
+   "careersUrl": "https://about.puma.com/en/careers",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "method": "workday",
+   "sourceUrl": "https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma",
+   "board": "workday:puma.wd502.myworkdayjobs.com/jobs_at_puma",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 261,
+   "designJobs": 36,
+   "sampleTitles": [
+    "Area Visual Merchandising",
+    "Art Director Creative Services",
+    "Art Director Creative Services - TEMP",
+    "Art Director – eCommerce Photography",
+    "Assistant Manager, Concept Design SEA"
+   ],
+   "evidence": [
+    "link: posting puma-junior-designer-color-materials-core-footwear links to it",
+    "registry: career-ops lists \"PUMA\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "rejuvenation",
+   "company": "Rejuvenation",
+   "file": "watchlist/industrial-design/rejuvenation.json",
+   "currentMethod": "search",
+   "careersUrl": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "programs": [
+    "ID"
+   ],
+   "method": "oraclecloud",
+   "sourceUrl": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "board": "oraclecloud:ehac.fa.us6.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 1078,
+   "designJobs": 230,
+   "sampleTitles": [
+    "2027 Industrial Design Internship – Rejuvenation",
+    "2027 Industrial Design Internship – San Francisco",
+    "Assistant Brand Planner - Order Management (Westelm)",
+    "Assistant Designer, Bedding, Bath & Window - West Elm",
+    "Assistant Designer, Textiles - Pottery Barn"
+   ],
+   "evidence": [
+    "link: the entry's careers link"
+   ],
+   "alsoSeen": [],
+   "sameBoardAs": [
+    "west-elm",
+    "williams-sonoma"
+   ]
+  },
+  {
+   "id": "west-elm",
+   "company": "West Elm",
+   "file": "watchlist/industrial-design/west-elm.json",
+   "currentMethod": "search",
+   "careersUrl": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "programs": [
+    "ID"
+   ],
+   "method": "oraclecloud",
+   "sourceUrl": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "board": "oraclecloud:ehac.fa.us6.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 1078,
+   "designJobs": 230,
+   "sampleTitles": [
+    "2027 Industrial Design Internship – Rejuvenation",
+    "2027 Industrial Design Internship – San Francisco",
+    "Assistant Brand Planner - Order Management (Westelm)",
+    "Assistant Designer, Bedding, Bath & Window - West Elm",
+    "Assistant Designer, Textiles - Pottery Barn"
+   ],
+   "evidence": [
+    "link: the entry's careers link"
+   ],
+   "alsoSeen": [],
+   "sameBoardAs": [
+    "rejuvenation",
+    "williams-sonoma"
+   ]
+  },
+  {
+   "id": "williams-sonoma",
+   "company": "Williams-Sonoma",
+   "file": "watchlist/industrial-design/williams-sonoma.json",
+   "currentMethod": "search",
+   "careersUrl": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "programs": [
+    "ID"
+   ],
+   "method": "oraclecloud",
+   "sourceUrl": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "board": "oraclecloud:ehac.fa.us6.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 1078,
+   "designJobs": 230,
+   "sampleTitles": [
+    "2027 Industrial Design Internship – Rejuvenation",
+    "2027 Industrial Design Internship – San Francisco",
+    "Assistant Brand Planner - Order Management (Westelm)",
+    "Assistant Designer, Bedding, Bath & Window - West Elm",
+    "Assistant Designer, Textiles - Pottery Barn"
+   ],
+   "evidence": [
+    "link: the entry's careers link"
+   ],
+   "alsoSeen": [],
+   "sameBoardAs": [
+    "rejuvenation",
+    "west-elm"
+   ]
+  },
+  {
+   "id": "wilson-sporting-goods",
+   "company": "Wilson",
+   "file": "watchlist/multi-program/wilson-sporting-goods.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers-wilson.icims.com/jobs/search?ss=1",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "method": "icims",
+   "sourceUrl": "https://careers-wilson.icims.com/jobs/search?ss=1",
+   "board": "icims:careers-wilson.icims.com/jobs/search",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 48,
+   "designJobs": 3,
+   "sampleTitles": [
+    "Director of Product Design, Racquet Sports",
+    "EvoShield Design Intern",
+    "Graphic Designer, Racquet 360"
+   ],
+   "evidence": [
+    "link: the entry's careers link"
+   ],
+   "alsoSeen": [
+    {
+     "method": "successfactors",
+     "sourceUrl": "https://careers.wilsongroupau.com",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "ValueError: successfactors: careers.wilsongroupau.com is a Career Site Builder site; its jobs load from https://careers.wilsongroupau.com/services/recruiting/v1/jobs, which robots.txt disallows"
+    }
+   ]
+  },
+  {
+   "id": "acuity-brands",
+   "company": "Acuity Brands",
+   "file": "watchlist/industrial-design/acuity-brands.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.acuityinc.com/",
+   "programs": [
+    "ID"
+   ],
+   "method": "successfactors",
+   "sourceUrl": "https://careers.acuityinc.com",
+   "board": "successfactors:careers.acuityinc.com",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 199,
+   "designJobs": 2,
+   "sampleTitles": [
+    "Brand & Product Marketing Manager",
+    "Brand & Product Marketing Manager (Software and Services)"
+   ],
+   "evidence": [
+    "domain: the board gives acuityinc.com, which is also the entry's",
+    "name: the board's page title is \"Acuity Brands\"",
+    "registry: career-ops lists \"Acuity Inc.\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "adidas",
+   "company": "Adidas",
+   "file": "watchlist/industrial-design/adidas.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.adidas-group.com/",
+   "programs": [
+    "ID"
+   ],
+   "method": "successfactors",
+   "sourceUrl": "https://jobs.adidas-group.com",
+   "board": "successfactors:jobs.adidas-group.com",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 924,
+   "designJobs": 73,
+   "sampleTitles": [
+    "Apparel Designer, Golf",
+    "Assistant Designer, Kids FTW",
+    "Assistant Graphic Designer - Creation Center Portland",
+    "Assistant Manager Brand Communications, FB/BB/MS",
+    "Assistant Manager Visual Merchandising"
+   ],
+   "evidence": [
+    "domain: the board gives adidas-group.com, which is also the entry's",
+    "name: the board's page title is \"adidas\"",
+    "registry: career-ops lists \"adidas Group\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "coinbase",
+   "company": "Coinbase",
+   "file": "watchlist/ui-ux/coinbase.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/coinbase/jobs",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 259,
+   "designJobs": 12,
+   "sampleTitles": [
+    "Brand Partnership Associate - esports, Gaming & Internet Culture",
+    "Brand Partnership Associate, Sports",
+    "Head of Creative Operations",
+    "Product Design Intern",
+    "Senior Product Creative Designer"
+   ],
+   "evidence": [
+    "link: a job on this board has the same link as one of the entry's postings",
+    "domain: the board gives coinbase.com, which is also the entry's",
+    "name: Greenhouse's name for the board is \"Coinbase\"",
+    "registry: career-ops lists \"Coinbase\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "databricks",
+   "company": "Databricks",
+   "file": "watchlist/ui-ux/databricks.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.databricks.com/",
+   "programs": [
+    "UX"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/databricks/jobs",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 847,
+   "designJobs": 5,
+   "sampleTitles": [
+    "Principal Brand Content & AI Search Visibility",
+    "Product Design Intern (2027 Start)",
+    "Product Design New Grad (2027 Start)",
+    "Staff Product Designer, AI Products ",
+    "Staff Product Designer, Agentic Coding"
+   ],
+   "evidence": [
+    "domain: the board gives databricks.com, which is also the entry's",
+    "name: Greenhouse's name for the board is \"Databricks\"",
+    "registry: career-ops lists \"Databricks\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "duolingo",
+   "company": "Duolingo",
+   "file": "watchlist/graphic-design/duolingo.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.duolingo.com/",
+   "programs": [
+    "GD"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/duolingo/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/duolingo/jobs",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 58,
+   "designJobs": 12,
+   "sampleTitles": [
+    "Associate Creative Director",
+    "Director of Learning Design, Language Learning",
+    "Learning Designer, Indian Languages",
+    "Product Designer, Thrive Intern",
+    "Senior Creative Director, Marketing"
+   ],
+   "evidence": [
+    "link: a job on this board has the same link as one of the entry's postings",
+    "domain: the board gives duolingo.com, which is also the entry's",
+    "name: Greenhouse's name for the board is \"Duolingo\"",
+    "registry: career-ops lists \"Duolingo\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": [
+    {
+     "method": "breezy",
+     "sourceUrl": "https://duolingo.breezy.hr",
+     "via": "registry",
+     "verdict": "name-only",
+     "jobCount": 4,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "name: the board's page title is \"Duolingo\"; registry: career-ops lists \"Duolingo\" on this board (not counted as proof)"
+    },
+    {
+     "method": "greenhouse",
+     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/duolingounirecruitment/jobs",
+     "via": "registry",
+     "verdict": "conflict",
+     "jobCount": 3,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "Greenhouse's name for the board is \"Duolingo University Recruitment\", a different name"
+    }
+   ]
+  },
+  {
+   "id": "harley-davidson",
+   "company": "Harley-Davidson",
+   "file": "watchlist/industrial-design/harley-davidson.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.harley-davidson.com/us/en/about-us/careers.html",
+   "programs": [
+    "ID"
+   ],
+   "method": "successfactors",
+   "sourceUrl": "https://jobs.harley-davidson.com",
+   "board": "successfactors:jobs.harley-davidson.com",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 83,
+   "designJobs": 6,
+   "sampleTitles": [
+    "Designer - Chassis Systems",
+    "Director, Brand & Campaign Marketing",
+    "Director, Motorcycle Design",
+    "SR Designer- Parts & Accessories",
+    "Sr Digital Sculptor"
+   ],
+   "evidence": [
+    "domain: the board gives harley-davidson.com, which is also the entry's",
+    "name: the board's page title is \"Harley-Davidson\"",
+    "registry: career-ops lists \"Harley-Davidson\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "hubbell",
+   "company": "Hubbell",
+   "file": "watchlist/ui-ux/hubbell.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.hubbell.com/",
+   "programs": [
+    "UX"
+   ],
+   "method": "successfactors",
+   "sourceUrl": "https://careers.hubbell.com",
+   "board": "successfactors:careers.hubbell.com",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 664,
+   "designJobs": 11,
+   "sampleTitles": [
+    "2027 Summer Intern: Marketing - Design",
+    "2027 Summer Intern: Product Marketing - UX Design",
+    "Computer-Aided Design (CAD) Supervisor - Leeds, AL",
+    "Design Drafter - LeRoy, NY",
+    "Design Drafter-Lenoir City, TN"
+   ],
+   "evidence": [
+    "link: a job on this board has the same link as one of the entry's postings",
+    "domain: the board gives hubbell.com, which is also the entry's",
+    "name: the board's page title is \": Work Hubbell / Hubbell\"",
+    "registry: career-ops lists \"Hubbell Incorporated\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "kia-hyundai-america-technical-center",
+   "company": "Kia (Hyundai America Technical Center)",
+   "file": "watchlist/industrial-design/kia-hyundai-america-technical-center.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers-americas.hyundai.com/",
+   "programs": [
+    "ID"
+   ],
+   "method": "successfactors",
+   "sourceUrl": "https://careers.hmgics.com",
+   "board": "successfactors:careers.hmgics.com",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 29,
+   "designJobs": 1,
+   "sampleTitles": [
+    "UI/UX Designer"
+   ],
+   "evidence": [
+    "domain: the board gives hyundai.com, which is also the entry's",
+    "registry: career-ops lists \"Hyundai Motor Group Innovation Center Singapore\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "konrad-group",
+   "company": "Konrad Group",
+   "file": "watchlist/ui-ux/konrad-group.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/konradgroup/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/konradgroup/jobs",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 110,
+   "designJobs": 9,
+   "sampleTitles": [
+    "Associate UI/UX Designer",
+    "Associate UX/UI Designer ",
+    "Senior UI/UX Designer",
+    "Senior UX/UI Designer",
+    "UI/UX Designer"
+   ],
+   "evidence": [
+    "domain: the board gives konrad.com, which is also the entry's",
+    "name: Greenhouse's name for the board is \"Konrad\"",
+    "registry: career-ops lists \"Konrad\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "lucid-motors",
+   "company": "Lucid Motors",
+   "file": "watchlist/industrial-design/lucid-motors.json",
+   "currentMethod": "search",
+   "careersUrl": "https://lucidmotors.com/",
+   "programs": [
+    "ID"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/lucidmotors/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/lucidmotors/jobs",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 521,
+   "designJobs": 31,
+   "sampleTitles": [
+    "Intern, Automotive Interior Design, Summer 2027",
+    "Intern, Exterior Design, Summer 2027",
+    "Lead Design CNC Programmer/Operator",
+    "Lead Designer, Brand",
+    "Part Time Brand Ambassador "
+   ],
+   "evidence": [
+    "link: a job on this board has the same link as one of the entry's postings",
+    "domain: the board gives lucidmotors.com, which is also the entry's",
+    "name: Greenhouse's name for the board is \"Lucid Motors\"",
+    "registry: career-ops lists \"Lucid Motors\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "newell-brands",
+   "company": "Newell Brands",
+   "file": "watchlist/industrial-design/newell-brands.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.newellbrands.com/index",
+   "programs": [
+    "ID"
+   ],
+   "method": "successfactors",
+   "sourceUrl": "https://jobs.newellbrands.com",
+   "board": "successfactors:jobs.newellbrands.com",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 426,
+   "designJobs": 11,
+   "sampleTitles": [
+    "2027 Newell Brands Intern- Brand Design",
+    "2027 Newell Brands Intern- Industrial Design",
+    "Associate Brand Manager - Yankee Candle",
+    "Associate Brand Manager, Elmer's + Prismacolor",
+    "Associate Brand Manager, Graco"
+   ],
+   "evidence": [
+    "link: a job on this board has the same link as one of the entry's postings",
+    "domain: the board gives newellbrands.com, which is also the entry's",
+    "name: the board's page title is \"Newell\"",
+    "registry: career-ops lists \"Newell Brands\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "paccar",
+   "company": "PACCAR",
+   "file": "watchlist/industrial-design/paccar.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.paccar.com/",
+   "programs": [
+    "ID"
+   ],
+   "method": "successfactors",
+   "sourceUrl": "https://jobs.paccar.com",
+   "board": "successfactors:jobs.paccar.com",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 258,
+   "designJobs": 2,
+   "sampleTitles": [
+    "2027 Summer Internship: Industrial Designer",
+    "Senior Lead Industrial Designer - Interiors"
+   ],
+   "evidence": [
+    "link: a job on this board has the same link as one of the entry's postings",
+    "domain: the board gives paccar.com, which is also the entry's",
+    "name: the board's page title is \"PACCAR\"",
+    "registry: career-ops lists \"PACCAR Inc\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "riot-games",
+   "company": "Riot Games",
+   "file": "watchlist/graphic-design/riot-games.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.riotgames.com/",
+   "programs": [
+    "GD"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/riotgames/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/riotgames/jobs",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 193,
+   "designJobs": 29,
+   "sampleTitles": [
+    "Animation Art Intern - Summer 2027",
+    "Associate Art Director - League Cosmetics",
+    "Brand Manager - Unpublished R&D  Product",
+    "Brand Manager - VALORANT Mobile",
+    "Brand Manager III - Valorant"
+   ],
+   "evidence": [
+    "domain: the board gives riotgames.com, which is also the entry's",
+    "name: Greenhouse's name for the board is \"Riot Games\"",
+    "registry: career-ops lists \"Riot Games\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "roblox",
+   "company": "Roblox",
+   "file": "watchlist/ui-ux/roblox.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.roblox.com/",
+   "programs": [
+    "UX"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/roblox/jobs",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 257,
+   "designJobs": 9,
+   "sampleTitles": [
+    " Senior Product Designer, Consumer App",
+    "3D Visual Artist (Short Term)",
+    "Creative Director",
+    "Director, Brand Designer (Short Term)",
+    "Games Creative/Design Director"
+   ],
+   "evidence": [
+    "domain: the board gives roblox.com, which is also the entry's",
+    "name: Greenhouse's name for the board is \"Roblox\"",
+    "registry: career-ops lists \"Roblox\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "stihl",
+   "company": "STIHL",
+   "file": "watchlist/industrial-design/stihl.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.stihl.com/",
+   "programs": [
+    "ID"
+   ],
+   "method": "successfactors",
+   "sourceUrl": "https://jobs.stihl.com",
+   "board": "successfactors:jobs.stihl.com",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 17,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "domain: the board gives stihl.com, which is also the entry's",
+    "name: the board's page title is \"STIHL\"",
+    "registry: career-ops lists \"STIHL Inc.\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "under-armour",
+   "company": "Under Armour",
+   "file": "watchlist/industrial-design/under-armour.json",
+   "currentMethod": "page",
+   "careersUrl": "https://careers.underarmour.com/go/Corporate/8749200/",
+   "programs": [
+    "ID"
+   ],
+   "method": "successfactors",
+   "sourceUrl": "https://careers.underarmour.com",
+   "board": "successfactors:careers.underarmour.com",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 593,
+   "designJobs": 14,
+   "sampleTitles": [
+    "2027 Summer Internship, Design (Apparel and Footwear)",
+    "2027 Summer Internship, Store Design/Development",
+    "Apparel Designer I, Design Exploration",
+    "Footwear Designer I, Basketball",
+    "Footwear Designer II, Team Sports & Cleated"
+   ],
+   "evidence": [
+    "link: a job on this board has the same link as one of the entry's postings",
+    "domain: the board gives underarmour.com, which is also the entry's",
+    "registry: career-ops lists \"Under Armour\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "volvo",
+   "company": "Volvo",
+   "file": "watchlist/industrial-design/volvo.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.volvogroup.com/en/careers.html",
+   "programs": [
+    "ID"
+   ],
+   "method": "successfactors",
+   "sourceUrl": "https://jobs.volvogroup.com",
+   "board": "successfactors:jobs.volvogroup.com",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 353,
+   "designJobs": 3,
+   "sampleTitles": [
+    "Head of Brand Marketing & Com Asia China",
+    "Supply Chain Design Specialist",
+    "Vehicle Motion Technical Lead"
+   ],
+   "evidence": [
+    "domain: the board gives volvogroup.com, which is also the entry's",
+    "name: the board's page title is \"Volvo Group\"",
+    "registry: career-ops lists \"Volvo Group\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "w-c-bradley-co-char-broil",
+   "company": "W.C. Bradley Co. (Char-Broil)",
+   "file": "watchlist/industrial-design/w-c-bradley-co-char-broil.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.wcbradley.com/",
+   "programs": [
+    "ID"
+   ],
+   "method": "successfactors",
+   "sourceUrl": "https://jobs.wcbradley.com",
+   "board": "successfactors:jobs.wcbradley.com",
+   "via": "registry",
+   "verdict": "verified",
+   "jobCount": 25,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "domain: the board gives wcbradley.com, which is also the entry's",
+    "name: the board's page title is \"W.C. Bradley Co.\"",
+    "registry: career-ops lists \"W.C. Bradley Co.\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "arthrex",
+   "company": "Arthrex",
+   "file": "watchlist/graphic-design/arthrex.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "method": "successfactors",
+   "sourceUrl": "https://careers.arthrex.com",
+   "board": "successfactors:careers.arthrex.com",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 492,
+   "designJobs": 15,
+   "sampleTitles": [
+    "Audio-Visual Exhibits Technician",
+    "Audio-Visual Integration Technician I",
+    "Boxing Specialist (Packaging) - Ave Maria, FL.",
+    "Boxing Specialist - (Packaging)- Ave Maria, FL.",
+    "Clean Room Assembler - (Packaging) - Ave Maria, FL."
+   ],
+   "evidence": [
+    "name: the board's page title is \"Arthrex\"",
+    "registry: career-ops lists \"Arthrex\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "businessolver",
+   "company": "Businessolver",
+   "file": "watchlist/ui-ux/businessolver.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/businessolver/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/businessolver/jobs",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 20,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "name: Greenhouse's name for the board is \"Businessolver\"",
+    "registry: career-ops lists \"Businessolver\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "cotton-citizen",
+   "company": "Cotton Citizen",
+   "file": "watchlist/graphic-design/cotton-citizen.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "method": "jazzhr",
+   "sourceUrl": "https://cottoncitizen.applytojob.com/apply",
+   "board": "jazzhr:cottoncitizen.applytojob.com/apply",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 9,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "name: the board's page title is \"Cotton Citizen / Page\"",
+    "registry: career-ops lists \"Cotton Citizen\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "delve",
+   "company": "Delve",
+   "file": "watchlist/industrial-design/delve.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.delve.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "method": "jazzhr",
+   "sourceUrl": "https://delve.applytojob.com/apply",
+   "board": "jazzhr:delve.applytojob.com/apply",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 3,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "name: the board's page title is \"Delve / Page\"",
+    "registry: career-ops lists \"Delve\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "doordash",
+   "company": "DoorDash",
+   "file": "watchlist/ui-ux/doordash.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/doordashusa/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/doordashusa/jobs",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 401,
+   "designJobs": 13,
+   "sampleTitles": [
+    "Design Lead",
+    "Design Program Manager, Logistics",
+    "Principal Visual Designer, Merchant",
+    "Product Design, Entry-Level (2027 start)",
+    "Product Design, Intern (Summer 2027)"
+   ],
+   "evidence": [
+    "name: Greenhouse's name for the board is \"DoorDash USA\"",
+    "registry: career-ops lists \"DoorDash USA\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": [
+    {
+     "method": "greenhouse",
+     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/doordashaustralia/jobs",
+     "via": "registry",
+     "verdict": "conflict",
+     "jobCount": 18,
+     "designJobs": 1,
+     "sampleTitles": [
+      "Associate Manager, Brand Partnerships"
+     ],
+     "why": "Greenhouse's name for the board is \"DoorDash ANZ\", a different name"
+    },
+    {
+     "method": "greenhouse",
+     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/doordashcanada/jobs",
+     "via": "registry",
+     "verdict": "conflict",
+     "jobCount": 41,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "Greenhouse's name for the board is \"DoorDash Canada\", a different name"
+    },
+    {
+     "method": "greenhouse",
+     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/doordashindia/jobs",
+     "via": "registry",
+     "verdict": "conflict",
+     "jobCount": 15,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "Greenhouse's name for the board is \"DoorDash India\", a different name"
+    },
+    {
+     "method": "greenhouse",
+     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/doordashmexico/jobs",
+     "via": "registry",
+     "verdict": "conflict",
+     "jobCount": 16,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "Greenhouse's name for the board is \"DoorDash Mexico\", a different name"
+    }
+   ]
+  },
+  {
+   "id": "jack-morton-worldwide",
+   "company": "Jack Morton Worldwide",
+   "file": "watchlist/graphic-design/jack-morton-worldwide.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/jackmortonworldwide/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/jackmortonworldwide/jobs",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 61,
+   "designJobs": 12,
+   "sampleTitles": [
+    "Design Director - 3D",
+    "Environmental Designer -  Healthcare",
+    "Executive Creative Director ",
+    "Executive Producer (Brand Experiences /Events)",
+    "Junior Graphic Designer"
+   ],
+   "evidence": [
+    "name: Greenhouse's name for the board is \"Jack Morton Worldwide\"",
+    "registry: career-ops lists \"Jack Morton Worldwide\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "knowbe4",
+   "company": "KnowBe4",
+   "file": "watchlist/graphic-design/knowbe4.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/knowbe4/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/knowbe4/jobs",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 59,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "name: Greenhouse's name for the board is \"KnowBe4\"",
+    "registry: career-ops lists \"KnowBe4\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "monogram-group",
+   "company": "Monogram Group",
+   "file": "watchlist/graphic-design/monogram-group.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "method": "ashby",
+   "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/monogram",
+   "board": "ashby:api.ashbyhq.com/posting-api/job-board/monogram",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 5,
+   "designJobs": 1,
+   "sampleTitles": [
+    "Designer"
+   ],
+   "evidence": [
+    "name: the Ashby page title is \"Monogram\"",
+    "registry: career-ops lists \"Monogram\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "noto",
+   "company": "Noto",
+   "file": "watchlist/industrial-design/noto.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "method": "ashby",
+   "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/noto",
+   "board": "ashby:api.ashbyhq.com/posting-api/job-board/noto",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 9,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "name: the Ashby page title is \"Noto\"",
+    "registry: career-ops lists \"Noto\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "qualtrics",
+   "company": "Qualtrics",
+   "file": "watchlist/graphic-design/qualtrics.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/qualtrics/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/qualtrics/jobs",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 197,
+   "designJobs": 8,
+   "sampleTitles": [
+    "Associate Instructional Designer",
+    "Digital UX Designer",
+    "Director, UX Design",
+    "Sr Director, UX Design"
+   ],
+   "evidence": [
+    "name: Greenhouse's name for the board is \"Qualtrics\"",
+    "registry: career-ops lists \"Qualtrics\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "reingold",
+   "company": "Reingold",
+   "file": "watchlist/graphic-design/reingold.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "method": "jazzhr",
+   "sourceUrl": "https://reingoldinc.applytojob.com/apply",
+   "board": "jazzhr:reingoldinc.applytojob.com/apply",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 10,
+   "designJobs": 1,
+   "sampleTitles": [
+    "UX/UI Design Intern"
+   ],
+   "evidence": [
+    "name: the board's page title is \"Reingold Inc / Page\"",
+    "registry: career-ops lists \"Reingold Inc\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "srs-acquiom",
+   "company": "SRS Acquiom",
+   "file": "watchlist/ui-ux/srs-acquiom.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/srsacquiom/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/srsacquiom/jobs",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 11,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "name: Greenhouse's name for the board is \"SRS Acquiom\"",
+    "registry: career-ops lists \"SRS Acquiom\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "storable",
+   "company": "Storable",
+   "file": "watchlist/graphic-design/storable.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "method": "greenhouse",
+   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/storable/jobs",
+   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/storable/jobs",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 36,
+   "designJobs": 2,
+   "sampleTitles": [
+    "Graphic Designer",
+    "Junior Graphic Designer"
+   ],
+   "evidence": [
+    "name: Greenhouse's name for the board is \"Storable\"",
+    "registry: career-ops lists \"Storable\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "the-bernard-group",
+   "company": "The Bernard Group",
+   "file": "watchlist/industrial-design/the-bernard-group.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "method": "ashby",
+   "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/bernard",
+   "board": "ashby:api.ashbyhq.com/posting-api/job-board/bernard",
+   "via": "registry",
+   "verdict": "name-only",
+   "jobCount": 1,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "name: the Ashby page title is \"Bernard\"",
+    "registry: career-ops lists \"Bernard\" on this board (not counted as proof)"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "riviera-dining-group",
+   "company": "Riviera Dining Group",
+   "file": "watchlist/graphic-design/riviera-dining-group.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "method": "lever",
+   "sourceUrl": "https://api.lever.co/v0/postings/rivieradininggroup?mode=json",
+   "board": "lever:api.lever.co/v0/postings/rivieradininggroup",
+   "via": "probe",
+   "verdict": "name-only",
+   "jobCount": 51,
+   "designJobs": 2,
+   "sampleTitles": [
+    "Junior Graphic Designer | Riviera Dining Group",
+    "Motion Designer - New Venues (Nightlife & Hospitality)"
+   ],
+   "evidence": [
+    "name: the Lever page title is \"Riviera Dining Group\""
+   ],
+   "alsoSeen": []
+  }
+ ],
+ "followUp": [
+  {
+   "id": "afl",
+   "company": "AFL",
+   "file": "watchlist/graphic-design/afl.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "phenom",
+     "sourceUrl": "https://careers.aflglobal.com",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "PartialRead: phenom: read 164 of 166 jobs from https://careers.aflglobal.com"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "american-electric-power",
+   "company": "American Electric Power",
+   "file": "watchlist/ui-ux/american-electric-power.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "aptiv",
+   "company": "Aptiv",
+   "file": "watchlist/graphic-design/aptiv.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "berry-global",
+   "company": "Berry Global",
+   "file": "watchlist/graphic-design/berry-global.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers-berryglobal.icims.com/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "icims",
+     "sourceUrl": "https://careers-berryglobal.icims.com/jobs/search?ss=1",
+     "via": "link",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 404: Not Found"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "crate-and-barrel",
+   "company": "Crate & Barrel",
+   "file": "watchlist/multi-program/crate-and-barrel.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.crateandbarrel.com/",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://crateandbarrel.wd1.myworkdayjobs.com/CBH",
+     "via": "link",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "cushman-and-wakefield",
+   "company": "Cushman & Wakefield",
+   "file": "watchlist/graphic-design/cushman-and-wakefield.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.cushmanwakefield.com/careers",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://cw.wd1.myworkdayjobs.com/External",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "dealer-inspire",
+   "company": "Dealer Inspire",
+   "file": "watchlist/ui-ux/dealer-inspire.json",
+   "currentMethod": "search",
+   "careersUrl": "https://job-boards.greenhouse.io/carsdotcom",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "greenhouse",
+     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/carsdotcom/jobs",
+     "via": "link",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 404: Not Found"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "ds-smith",
+   "company": "DS Smith",
+   "file": "watchlist/multi-program/ds-smith.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.dssmith.com/us/packaging/about/careers",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://dssmith.wd3.myworkdayjobs.com/careers",
+     "via": "link",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "dyson",
+   "company": "Dyson",
+   "file": "watchlist/industrial-design/dyson.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.dyson.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://dyson.wd3.myworkdayjobs.com/dyson_careers",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "federal-home-loan-bank-of-dallas",
+   "company": "Federal Home Loan Bank of Dallas",
+   "file": "watchlist/graphic-design/federal-home-loan-bank-of-dallas.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "harman",
+   "company": "HARMAN",
+   "file": "watchlist/industrial-design/harman.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.harman.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://harman.wd3.myworkdayjobs.com/HARMAN",
+     "via": "link",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "haworth",
+   "company": "Haworth",
+   "file": "watchlist/industrial-design/haworth.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.haworth.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "successfactors",
+     "sourceUrl": "https://careers.haworth.com",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "ValueError: successfactors: careers.haworth.com is a Career Site Builder site; its jobs load from https://careers.haworth.com/services/recruiting/v1/jobs, which robots.txt disallows"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "kaleidoscope",
+   "company": "Kaleidoscope",
+   "file": "watchlist/graphic-design/kaleidoscope.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "lever",
+     "sourceUrl": "https://api.lever.co/v0/postings/kaleidoscopeimaging?mode=json",
+     "via": "link",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 404: Not Found"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "keybank",
+   "company": "KeyBank",
+   "file": "watchlist/graphic-design/keybank.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "meijer",
+   "company": "Meijer",
+   "file": "watchlist/multi-program/meijer.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.meijer.com/",
+   "programs": [
+    "ID",
+    "GD",
+    "UX"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://meijer.wd5.myworkdayjobs.com/meijer_stores_hourly",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "mercury-marine",
+   "company": "Mercury Marine",
+   "file": "watchlist/industrial-design/mercury-marine.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.mercurymarine.com/us/en/about-us/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://brunswick.wd1.myworkdayjobs.com/search",
+     "via": "link",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "milwaukee-tool",
+   "company": "Milwaukee Tool",
+   "file": "watchlist/industrial-design/milwaukee-tool.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://tti.wd1.myworkdayjobs.com/Milwaukee",
+     "via": "link",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "oakley",
+   "company": "Oakley",
+   "file": "watchlist/industrial-design/oakley.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.essilorluxottica.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "successfactors",
+     "sourceUrl": "https://careers.essilorluxottica.com",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "PartialRead: successfactors: stopped at 80 pages (2400 jobs) on careers.essilorluxottica.com"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "oreilly-auto-parts",
+   "company": "O'Reilly Auto Parts",
+   "file": "watchlist/ui-ux/oreilly-auto-parts.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "phenom",
+     "sourceUrl": "https://careers.oreillyauto.com",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "ValueError: phenom: no job list from https://careers.oreillyauto.com/widgets"
+    },
+    {
+     "method": "workday",
+     "sourceUrl": "https://oreillyauto.wd1.myworkdayjobs.com/oreilly",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "pernod-ricard",
+   "company": "Pernod Ricard",
+   "file": "watchlist/graphic-design/pernod-ricard.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "simon-property-group",
+   "company": "Simon Property Group",
+   "file": "watchlist/ui-ux/simon-property-group.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://simon.wd1.myworkdayjobs.com/Simon",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 16
+  },
+  {
+   "id": "starz",
+   "company": "Starz",
+   "file": "watchlist/graphic-design/starz.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://starz.wd5.myworkdayjobs.com/Starz",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "teads",
+   "company": "Teads",
+   "file": "watchlist/graphic-design/teads.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "greenhouse",
+     "sourceUrl": "https://boards-api.eu.greenhouse.io/v1/boards/teads1/jobs",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "uline",
+   "company": "Uline",
+   "file": "watchlist/multi-program/uline.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.uline.jobs/",
+   "programs": [
+    "GD",
+    "UX"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://uline.wd1.myworkdayjobs.com/Uline_Careers",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "zillow",
+   "company": "Zillow",
+   "file": "watchlist/ui-ux/zillow.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "capsule",
+   "company": "Capsule",
+   "file": "watchlist/graphic-design/capsule.json",
+   "currentMethod": "page",
+   "careersUrl": "https://capsule.us/contact#work-with-us",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board was found under this name, but it looks like a different company (name collision)",
+   "candidates": [
+    {
+     "method": "ashby",
+     "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/capsule",
+     "via": "registry",
+     "verdict": "conflict",
+     "jobCount": 4,
+     "designJobs": 1,
+     "sampleTitles": [
+      "Lead Product Designer"
+     ],
+     "why": "the board gives capsule.video but the entry's links are on capsule.us"
+    }
+   ],
+   "probed": 3
+  },
+  {
+   "id": "disney",
+   "company": "Disney (Consumer Products and Live Entertainment)",
+   "file": "watchlist/multi-program/disney.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.disneycareers.com/en/",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "a board was found under this name, but it looks like a different company (name collision)",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://disney.wd5.myworkdayjobs.com/disneycareerdc",
+     "via": "link",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+     "method": "workday",
+     "sourceUrl": "https://disney.wd5.myworkdayjobs.com/disneycareer",
+     "via": "link",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+     "method": "greenhouse",
+     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/disney/jobs",
+     "via": "probe",
+     "verdict": "conflict",
+     "jobCount": 1,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "Greenhouse's name for the board is \"Sgt. Pepper's Lonely Hearts Club Band\", a different name"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "epic",
+   "company": "Epic",
+   "file": "watchlist/ui-ux/epic.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board was found under this name, but it looks like a different company (name collision)",
+   "candidates": [
+    {
+     "method": "greenhouse",
+     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/epickids/jobs",
+     "via": "registry",
+     "verdict": "conflict",
+     "jobCount": 10,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "Greenhouse's name for the board is \"Epic Kids Inc.\", a different name"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "fox-corporation",
+   "company": "FOX Corporation",
+   "file": "watchlist/graphic-design/fox-corporation.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board was found under this name, but it looks like a different company (name collision)",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://fox.wd1.myworkdayjobs.com/Domestic",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+     "method": "greenhouse",
+     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/fox/jobs",
+     "via": "probe",
+     "verdict": "conflict",
+     "jobCount": 8,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "Greenhouse's name for the board is \"Fox Creek Veterinary Hospital - Wildwood\", a different name"
+    }
+   ],
+   "probed": 12
+  },
+  {
+   "id": "linkedin",
+   "company": "LinkedIn",
+   "file": "watchlist/ui-ux/linkedin.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.linkedin.com/",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board was found under this name, but it looks like a different company (name collision)",
+   "candidates": [
+    {
+     "method": "lever",
+     "sourceUrl": "https://api.lever.co/v0/postings/linkedin?mode=json",
+     "via": "probe",
+     "verdict": "conflict",
+     "jobCount": 23,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "the Lever page title is \"LinkedIn Partner Sandbox\", a different name"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "saris",
+   "company": "Saris",
+   "file": "watchlist/industrial-design/saris.json",
+   "currentMethod": "search",
+   "careersUrl": "https://saris.com/pages/career-opportunities-at-saris",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board was found under this name, but it looks like a different company (name collision)",
+   "candidates": [
+    {
+     "method": "ashby",
+     "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/saris-ai",
+     "via": "registry",
+     "verdict": "conflict",
+     "jobCount": 4,
+     "designJobs": 1,
+     "sampleTitles": [
+      "Senior Product Designer"
+     ],
+     "why": "the board gives saris.ai but the entry's links are on saris.com"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "sub-zero-group",
+   "company": "Sub-Zero Group",
+   "file": "watchlist/industrial-design/sub-zero-group.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.subzero-wolf.com/company/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board was found under this name, but it looks like a different company (name collision)",
+   "candidates": [
+    {
+     "method": "ashby",
+     "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/subzero",
+     "via": "probe",
+     "verdict": "conflict",
+     "jobCount": 1,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "the Ashby page title is \"Subzero Labs\", a different name"
+    }
+   ],
+   "probed": 16
+  },
+  {
+   "id": "trig",
+   "company": "Trig",
+   "file": "watchlist/industrial-design/trig.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.trig.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board was found under this name, but it looks like a different company (name collision)",
+   "candidates": [
+    {
+     "method": "ashby",
+     "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/trig",
+     "via": "registry",
+     "verdict": "conflict",
+     "jobCount": 4,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "the board gives trig.ai but the entry's links are on trig.com"
+    }
+   ],
+   "probed": 3
+  },
+  {
+   "id": "bisco-inc",
+   "company": "BISCO Inc.",
+   "file": "watchlist/graphic-design/bisco-inc.json",
+   "currentMethod": "search",
+   "careersUrl": "https://biscodentalproducts.applytojob.com/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board was found, but it lists no jobs right now",
+   "candidates": [
+    {
+     "method": "jazzhr",
+     "sourceUrl": "https://biscodentalproducts.applytojob.com/apply",
+     "via": "link",
+     "verdict": "empty",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "the board answered but lists no jobs"
+    }
+   ],
+   "probed": 12
+  },
+  {
+   "id": "glantz",
+   "company": "Glantz",
+   "file": "watchlist/graphic-design/glantz.json",
+   "currentMethod": "search",
+   "careersUrl": "https://apply.workable.com/glantz",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board was found, but it lists no jobs right now",
+   "candidates": [
+    {
+     "method": "workable",
+     "sourceUrl": "https://apply.workable.com/glantz",
+     "via": "link",
+     "verdict": "empty",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "the board answered but lists no jobs"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "jetzero",
+   "company": "JetZero",
+   "file": "watchlist/industrial-design/jetzero.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board was found, but it lists no jobs right now",
+   "candidates": [
+    {
+     "method": "greenhouse",
+     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/jetzero/jobs",
+     "via": "link",
+     "verdict": "empty",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "the board answered but lists no jobs"
+    }
+   ],
+   "probed": 3
+  },
+  {
+   "id": "abbvie",
+   "company": "AbbVie",
+   "file": "watchlist/industrial-design/abbvie.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.abbvie.com/en",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "smartrecruiters",
+     "sourceUrl": "https://api.smartrecruiters.com/v1/companies/AbbVie/postings",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 2047,
+     "designJobs": 46,
+     "sampleTitles": [
+      " Senior Manager, Above Brand and Omnichannel Strategy",
+      "(Associate) Brand Manager, Eyecare",
+      "(Associate) Brand Manager, HCV",
+      "(Senior) Brand Manager- Eyecare",
+      "(Sr.) Brand Manager - AD"
+     ],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    }
+   ],
+   "probed": 3
+  },
+  {
+   "id": "claires",
+   "company": "Claire's",
+   "file": "watchlist/multi-program/claires.json",
+   "currentMethod": "search",
+   "careersUrl": "https://secure5.saashr.com/ta/ClairesStores.careers",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://claires.wd12.myworkdayjobs.com/Claires",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 10,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "deloitte",
+   "company": "Deloitte",
+   "file": "watchlist/ui-ux/deloitte.json",
+   "currentMethod": "search",
+   "careersUrl": "https://apply.deloitte.com/en_US/careers",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "smartrecruiters",
+     "sourceUrl": "https://api.smartrecruiters.com/v1/companies/deloitte6/postings",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 279,
+     "designJobs": 2,
+     "sampleTitles": [
+      "Graphic Designer & Motion Animation",
+      "News, Copy & Creative Writer"
+     ],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    },
+    {
+     "method": "smartrecruiters",
+     "sourceUrl": "https://api.smartrecruiters.com/v1/companies/deloittenordic/postings",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 93,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    },
+    {
+     "method": "successfactors",
+     "sourceUrl": "https://careers.apac.deloitte.com",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "ValueError: successfactors: careers.apac.deloitte.com is a Career Site Builder site; its jobs load from https://careers.apac.deloitte.com/services/recruiting/v1/jobs, which robots.txt disallows"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "hni-corporation",
+   "company": "HNI Corporation",
+   "file": "watchlist/industrial-design/hni-corporation.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.hnicorp.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "smartrecruiters",
+     "sourceUrl": "https://api.smartrecruiters.com/v1/companies/hni/postings",
+     "via": "probe",
+     "verdict": "unconfirmed",
+     "jobCount": 1,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    }
+   ],
+   "probed": 12
+  },
+  {
+   "id": "international-paper",
+   "company": "International Paper",
+   "file": "watchlist/industrial-design/international-paper.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "oraclecloud",
+     "sourceUrl": "https://iazbqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 462,
+     "designJobs": 4,
+     "sampleTitles": [
+      "Senior Structural Designer",
+      "Structural Design Lead",
+      "Structural Designer",
+      "Structural Designer – Digital Print & Graphics"
+     ],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "intuit",
+   "company": "Intuit",
+   "file": "watchlist/ui-ux/intuit.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "smartrecruiters",
+     "sourceUrl": "https://api.smartrecruiters.com/v1/companies/intuit2/postings",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 12,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "mcdonalds",
+   "company": "McDonald's",
+   "file": "watchlist/graphic-design/mcdonalds.json",
+   "currentMethod": "page",
+   "careersUrl": "https://jobs.mcdonalds.com/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "smartrecruiters",
+     "sourceUrl": "https://api.smartrecruiters.com/v1/companies/mcdonaldscorporation/postings",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 3,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "plexus",
+   "company": "Plexus",
+   "file": "watchlist/industrial-design/plexus.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.plexus.com/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "lever",
+     "sourceUrl": "https://api.lever.co/v0/postings/plexus?mode=json",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 2,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    }
+   ],
+   "probed": 3
+  },
+  {
+   "id": "salomon",
+   "company": "Salomon",
+   "file": "watchlist/industrial-design/salomon.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "smartrecruiters",
+     "sourceUrl": "https://api.smartrecruiters.com/v1/companies/Salomon/postings",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 73,
+     "designJobs": 3,
+     "sampleTitles": [
+      "Design Manager, Footwear Sportstyle - H/F",
+      "Design Manager, Footwear Sportstyle - W/M",
+      "INTERNSHIP - Retail Marketing & Brand Experience Coordinator M/F/X"
+     ],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    }
+   ],
+   "probed": 3
+  },
+  {
+   "id": "spx-technologies",
+   "company": "SPX Technologies",
+   "file": "watchlist/graphic-design/spx-technologies.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "successfactors",
+     "sourceUrl": "https://careers.spx.com",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 227,
+     "designJobs": 3,
+     "sampleTitles": [
+      "Designer II",
+      "Electrical Designer",
+      "Graphic Design Intern"
+     ],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    }
+   ],
+   "probed": 8
+  },
+  {
+   "id": "vermeer",
+   "company": "Vermeer",
+   "file": "watchlist/ui-ux/vermeer.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://vermeer.wd5.myworkdayjobs.com/externalcareersite",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 55,
+     "designJobs": 1,
+     "sampleTitles": [
+      "Brand Experience Specialist II - Creative Video"
+     ],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "wahl",
+   "company": "Wahl",
+   "file": "watchlist/industrial-design/wahl.json",
+   "currentMethod": "search",
+   "careersUrl": "https://wahl.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "personio",
+     "sourceUrl": "https://agrar-fachversand.jobs.personio.de",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 8,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "wellsky",
+   "company": "WellSky",
+   "file": "watchlist/ui-ux/wellsky.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board was found, but nothing on it confirms it is this company",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://wellsky.wd1.myworkdayjobs.com/WellSkyCareers",
+     "via": "registry",
+     "verdict": "unconfirmed",
+     "jobCount": 25,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "a2-product-development",
+   "company": "A2 Product Development",
+   "file": "watchlist/industrial-design/a2-product-development.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "accenture-song",
+   "company": "Accenture Song",
+   "file": "watchlist/multi-program/accenture-song.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.accenture.com/us-en/careers/explore-careers/area-of-interest/song-careers",
+   "programs": [
+    "GD",
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "acco-brands",
+   "company": "ACCO Brands",
+   "file": "watchlist/industrial-design/acco-brands.json",
+   "currentMethod": "search",
+   "careersUrl": "https://accobrands.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "accuknox",
+   "company": "Accuknox",
+   "file": "watchlist/ui-ux/accuknox.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "adage-technologies",
+   "company": "Adage Technologies",
+   "file": "watchlist/ui-ux/adage-technologies.json",
+   "currentMethod": "search",
+   "careersUrl": "https://adagetech.com/careers/",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "alskar-design",
+   "company": "ALSKAR DESIGN",
+   "file": "watchlist/industrial-design/alskar-design.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.alskar.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "amazon",
+   "company": "Amazon",
+   "file": "watchlist/multi-program/amazon.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD",
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "american-honda",
+   "company": "American Honda",
+   "file": "watchlist/industrial-design/american-honda.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.honda.com/us/en",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "apple",
+   "company": "Apple",
+   "file": "watchlist/industrial-design/apple.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.apple.com/en-us/search?team=DESGN",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "art-institute-of-chicago",
+   "company": "Art Institute of Chicago",
+   "file": "watchlist/graphic-design/art-institute-of-chicago.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.artic.edu/employment",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "art-kon-tor",
+   "company": "ART-KON-TOR",
+   "file": "watchlist/industrial-design/art-kon-tor.json",
+   "currentMethod": "search",
+   "careersUrl": "https://product.art-kon-tor.de/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "article-student-living",
+   "company": "Article Student Living",
+   "file": "watchlist/graphic-design/article-student-living.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "artversion",
+   "company": "ArtVersion",
+   "file": "watchlist/multi-program/artversion.json",
+   "currentMethod": "page",
+   "careersUrl": "https://artversion.com/careers/",
+   "programs": [
+    "GD",
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "ashley-furniture",
+   "company": "Ashley Furniture",
+   "file": "watchlist/industrial-design/ashley-furniture.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.ashleyfurniture.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "baird",
+   "company": "Baird",
+   "file": "watchlist/graphic-design/baird.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "baker-branding",
+   "company": "BAKER Branding",
+   "file": "watchlist/graphic-design/baker-branding.json",
+   "currentMethod": "search",
+   "careersUrl": "https://bakerbranding.com/careers",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "bark-design",
+   "company": "Bark Design",
+   "file": "watchlist/graphic-design/bark-design.json",
+   "currentMethod": "search",
+   "careersUrl": "https://barkdesignchicago.com/careers/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "bat",
+   "company": "BAT",
+   "file": "watchlist/industrial-design/bat.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.bat.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "battelle",
+   "company": "Battelle",
+   "file": "watchlist/industrial-design/battelle.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.battelle.org/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "benco-dental",
+   "company": "Benco Dental",
+   "file": "watchlist/graphic-design/benco-dental.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "benson-integrated-marketing",
+   "company": "Benson Integrated Marketing",
+   "file": "watchlist/graphic-design/benson-integrated-marketing.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "beyond-design",
+   "company": "Beyond Design",
+   "file": "watchlist/industrial-design/beyond-design.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.beyonddesign.com/contact",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "black-ink-projects",
+   "company": "Black Ink Projects",
+   "file": "watchlist/multi-program/black-ink-projects.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "bmw-group-designworks",
+   "company": "BMW Group Designworks",
+   "file": "watchlist/industrial-design/bmw-group-designworks.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.bmwgroup.jobs/en/jobfinder.html",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 16
+  },
+  {
+   "id": "bombardier",
+   "company": "Bombardier",
+   "file": "watchlist/industrial-design/bombardier.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.bombardier.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "boucheron",
+   "company": "Boucheron",
+   "file": "watchlist/industrial-design/boucheron.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "bould-design",
+   "company": "bould design",
+   "file": "watchlist/industrial-design/bould-design.json",
+   "currentMethod": "search",
+   "careersUrl": "https://bould-design.squarespace.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "box-clever",
+   "company": "Box Clever",
+   "file": "watchlist/industrial-design/box-clever.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "brash",
+   "company": "Brash",
+   "file": "watchlist/industrial-design/brash.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "bsh-home-appliances-group",
+   "company": "BSH Home Appliances Group",
+   "file": "watchlist/multi-program/bsh-home-appliances-group.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.bsh-group.de/",
+   "programs": [
+    "ID",
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 16
+  },
+  {
+   "id": "bubbas-la",
+   "company": "Bubba's LA",
+   "file": "watchlist/graphic-design/bubbas-la.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "bunzl-distribution-na",
+   "company": "Bunzl Distribution NA",
+   "file": "watchlist/graphic-design/bunzl-distribution-na.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "burrell-communications",
+   "company": "Burrell Communications",
+   "file": "watchlist/graphic-design/burrell-communications.json",
+   "currentMethod": "search",
+   "careersUrl": "https://secure.entertimeonline.com/ta/BurrellCG.careers",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "cards-against-humanity",
+   "company": "Cards Against Humanity",
+   "file": "watchlist/graphic-design/cards-against-humanity.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.cardsagainsthumanity.com/careers",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "champro-sports",
+   "company": "CHAMPRO Sports",
+   "file": "watchlist/multi-program/champro-sports.json",
+   "currentMethod": "page",
+   "careersUrl": "https://champrosports.com/topic/careers",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "champs-sports",
+   "company": "Champs Sports",
+   "file": "watchlist/graphic-design/champs-sports.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.footlocker.com/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "chaumet",
+   "company": "Chaumet",
+   "file": "watchlist/industrial-design/chaumet.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.chaumet.com/en-us/pages/recruitment",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "chicago-bears",
+   "company": "Chicago Bears",
+   "file": "watchlist/graphic-design/chicago-bears.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.chicagobears.com/about/employment-opportunities",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "chicago-fire-fc",
+   "company": "Chicago Fire FC",
+   "file": "watchlist/graphic-design/chicago-fire-fc.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.teamworkonline.com/soccer-jobs/chicago-fire-fc/chicago-fire",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "childrens-hospital-colorado",
+   "company": "Children's Hospital Colorado",
+   "file": "watchlist/graphic-design/childrens-hospital-colorado.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "choi-design-group",
+   "company": "CHOI Design Group",
+   "file": "watchlist/industrial-design/choi-design-group.json",
+   "currentMethod": "search",
+   "careersUrl": "https://choidesign.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 16
+  },
+  {
+   "id": "clique-studios",
+   "company": "Clique Studios",
+   "file": "watchlist/ui-ux/clique-studios.json",
+   "currentMethod": "page",
+   "careersUrl": "https://cliquestudios.com/careers",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "colony-brands",
+   "company": "Colony Brands",
+   "file": "watchlist/graphic-design/colony-brands.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.colonybrands.com/careers/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "corsair",
+   "company": "Corsair",
+   "file": "watchlist/industrial-design/corsair.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.corsair.com/us/en/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "cramer-krasselt",
+   "company": "Cramer-Krasselt",
+   "file": "watchlist/graphic-design/cramer-krasselt.json",
+   "currentMethod": "search",
+   "careersUrl": "https://c-k.com/cramer-krasselt-jobs/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "criador-labs",
+   "company": "Criador Labs",
+   "file": "watchlist/industrial-design/criador-labs.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "crown-equipment",
+   "company": "Crown Equipment",
+   "file": "watchlist/industrial-design/crown-equipment.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.crown.com/en-us/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "deckel-and-moneypenny",
+   "company": "Deckel & Moneypenny",
+   "file": "watchlist/industrial-design/deckel-and-moneypenny.json",
+   "currentMethod": "search",
+   "careersUrl": "https://deckelmoneypenny.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "derse",
+   "company": "Derse",
+   "file": "watchlist/multi-program/derse.json",
+   "currentMethod": "search",
+   "careersUrl": "https://derse.com/careers",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "design-1st",
+   "company": "Design 1st",
+   "file": "watchlist/industrial-design/design-1st.json",
+   "currentMethod": "page",
+   "careersUrl": "https://design1st.com/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "design-central",
+   "company": "Design Central",
+   "file": "watchlist/industrial-design/design-central.json",
+   "currentMethod": "page",
+   "careersUrl": "https://designcentral.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "designscout",
+   "company": "DesignScout",
+   "file": "watchlist/graphic-design/designscout.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.designscout.com/careers",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "dftba",
+   "company": "DFTBA",
+   "file": "watchlist/graphic-design/dftba.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "dimensional-innovations",
+   "company": "Dimensional Innovations",
+   "file": "watchlist/multi-program/dimensional-innovations.json",
+   "currentMethod": "search",
+   "careersUrl": "https://dimin.com/careers",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "dimonte-group",
+   "company": "DiMonte Group",
+   "file": "watchlist/industrial-design/dimonte-group.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 12
+  },
+  {
+   "id": "duke-manufacturing",
+   "company": "Duke Manufacturing",
+   "file": "watchlist/industrial-design/duke-manufacturing.json",
+   "currentMethod": "search",
+   "careersUrl": "https://dukemfg.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "eightyseven",
+   "company": "EightySeven",
+   "file": "watchlist/graphic-design/eightyseven.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "energy-bbdo",
+   "company": "Energy BBDO",
+   "file": "watchlist/graphic-design/energy-bbdo.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "epsilon",
+   "company": "Epsilon",
+   "file": "watchlist/ui-ux/epsilon.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "equator-design",
+   "company": "Equator Design (Chicago)",
+   "file": "watchlist/industrial-design/equator-design.json",
+   "currentMethod": "search",
+   "careersUrl": "https://equator-design.com/about/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "everon",
+   "company": "Everon",
+   "file": "watchlist/graphic-design/everon.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "exclusive-resorts",
+   "company": "Exclusive Resorts",
+   "file": "watchlist/graphic-design/exclusive-resorts.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "fellowes-brands",
+   "company": "Fellowes Brands",
+   "file": "watchlist/industrial-design/fellowes-brands.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.fellowes.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "field-museum",
+   "company": "Field Museum",
+   "file": "watchlist/multi-program/field-museum.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.builtinchicago.org/company/field-museum-of-natural-history/jobs",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "firebelly-design",
+   "company": "Firebelly Design",
+   "file": "watchlist/graphic-design/firebelly-design.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.firebellydesign.com/careers",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "fitbit-google",
+   "company": "Fitbit (Google)",
+   "file": "watchlist/industrial-design/fitbit-google.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "fittes",
+   "company": "Fittes",
+   "file": "watchlist/industrial-design/fittes.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "flare-energy-services",
+   "company": "Flare Energy Services",
+   "file": "watchlist/graphic-design/flare-energy-services.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "flexsteel",
+   "company": "Flexsteel",
+   "file": "watchlist/industrial-design/flexsteel.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.flexsteel.com/pages/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "flick",
+   "company": "Flick",
+   "file": "watchlist/graphic-design/flick.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "foco",
+   "company": "FOCO",
+   "file": "watchlist/industrial-design/foco.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "ford",
+   "company": "Ford",
+   "file": "watchlist/industrial-design/ford.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.careers.ford.com/en",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "forvia",
+   "company": "Forvia (Faurecia)",
+   "file": "watchlist/industrial-design/forvia.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.forvia.com/en/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "fossil",
+   "company": "Fossil",
+   "file": "watchlist/industrial-design/fossil.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.fossilgroup.com/americas-careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "freeman",
+   "company": "Freeman",
+   "file": "watchlist/multi-program/freeman.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.freeman.com/about-us/careers/",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "frog",
+   "company": "frog",
+   "file": "watchlist/multi-program/frog.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.frog.co/careers",
+   "programs": [
+    "ID",
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "fuzzy-math",
+   "company": "Fuzzy Math",
+   "file": "watchlist/ui-ux/fuzzy-math.json",
+   "currentMethod": "search",
+   "careersUrl": "https://fuzzymath.com/about/careers/",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "garmin",
+   "company": "Garmin",
+   "file": "watchlist/industrial-design/garmin.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.garmin.com/en-US/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "gemline",
+   "company": "Gemline",
+   "file": "watchlist/industrial-design/gemline.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "gensler",
+   "company": "Gensler",
+   "file": "watchlist/graphic-design/gensler.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.gensler.com/careers",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "georgia-pacific",
+   "company": "Georgia-Pacific",
+   "file": "watchlist/industrial-design/georgia-pacific.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.gp.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "ginori-1735-kering",
+   "company": "Ginori 1735 (Kering)",
+   "file": "watchlist/industrial-design/ginori-1735-kering.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.kering.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "google",
+   "company": "Google",
+   "file": "watchlist/industrial-design/google.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.google.com/about/careers/applications/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "goteez",
+   "company": "GoTeez",
+   "file": "watchlist/graphic-design/goteez.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "grainger",
+   "company": "Grainger",
+   "file": "watchlist/ui-ux/grainger.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "grand-studio",
+   "company": "Grand Studio",
+   "file": "watchlist/ui-ux/grand-studio.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.grandstudio.com/careers/",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "groupe-seb",
+   "company": "Groupe SEB",
+   "file": "watchlist/industrial-design/groupe-seb.json",
+   "currentMethod": "search",
+   "careersUrl": "https://groupeseb.referrals.selectminds.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "haberdashery-london",
+   "company": "Haberdashery London",
+   "file": "watchlist/industrial-design/haberdashery-london.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "haleon",
+   "company": "Haleon",
+   "file": "watchlist/industrial-design/haleon.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.haleon.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "harry-n-abrams-inc",
+   "company": "Harry N. Abrams, Inc.",
+   "file": "watchlist/graphic-design/harry-n-abrams-inc.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 16
+  },
+  {
+   "id": "hatch-duo",
+   "company": "Hatch Duo",
+   "file": "watchlist/industrial-design/hatch-duo.json",
+   "currentMethod": "page",
+   "careersUrl": "https://hatchduo.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "hatch-product-development",
+   "company": "Hatch Product Development",
+   "file": "watchlist/industrial-design/hatch-product-development.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.hatch-pd.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "hcss",
+   "company": "HCSS",
+   "file": "watchlist/ui-ux/hcss.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "hdr",
+   "company": "HDR",
+   "file": "watchlist/ui-ux/hdr.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "henkel",
+   "company": "Henkel",
+   "file": "watchlist/industrial-design/henkel.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.henkel.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "hills-pet-nutrition",
+   "company": "Hill's Pet Nutrition",
+   "file": "watchlist/graphic-design/hills-pet-nutrition.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "hilton",
+   "company": "Hilton",
+   "file": "watchlist/graphic-design/hilton.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.hilton.com/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "hollow-star-solutions",
+   "company": "Hollow Star Solutions",
+   "file": "watchlist/ui-ux/hollow-star-solutions.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "honeywell",
+   "company": "Honeywell",
+   "file": "watchlist/industrial-design/honeywell.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.honeywell.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "huge-design",
+   "company": "Huge Design",
+   "file": "watchlist/industrial-design/huge-design.json",
+   "currentMethod": "page",
+   "careersUrl": "https://huge-design.com/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "ia-collaborative",
+   "company": "IA Collaborative",
+   "file": "watchlist/multi-program/ia-collaborative.json",
+   "currentMethod": "search",
+   "careersUrl": "https://iacollaborative.com/classic/careers",
+   "programs": [
+    "ID",
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "ibm",
+   "company": "IBM",
+   "file": "watchlist/ui-ux/ibm.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "idemia-public-security",
+   "company": "IDEMIA Public Security",
+   "file": "watchlist/graphic-design/idemia-public-security.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "imagine-the-imagine-group",
+   "company": "Imagine (The Imagine Group)",
+   "file": "watchlist/graphic-design/imagine-the-imagine-group.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "impossible-objects",
+   "company": "Impossible Objects",
+   "file": "watchlist/industrial-design/impossible-objects.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "industrialpartners",
+   "company": "industrialpartners",
+   "file": "watchlist/industrial-design/industrialpartners.json",
+   "currentMethod": "search",
+   "careersUrl": "https://industrialpartners.de/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "innovative-marketing-solutions",
+   "company": "Innovative Marketing Solutions",
+   "file": "watchlist/multi-program/innovative-marketing-solutions.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.innovativemarketing.com/careers",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "insomniac-events",
+   "company": "Insomniac Events",
+   "file": "watchlist/graphic-design/insomniac-events.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "italdesign",
+   "company": "Italdesign",
+   "file": "watchlist/industrial-design/italdesign.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.italdesign.it/en/work-with-us/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "jak-creative-design",
+   "company": "JAK Creative Design",
+   "file": "watchlist/graphic-design/jak-creative-design.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "jazwares",
+   "company": "Jazwares",
+   "file": "watchlist/industrial-design/jazwares.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "john-deere",
+   "company": "John Deere",
+   "file": "watchlist/industrial-design/john-deere.json",
+   "currentMethod": "page",
+   "careersUrl": "https://jobs.deere.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "johnson-health-tech",
+   "company": "Johnson Health Tech",
+   "file": "watchlist/industrial-design/johnson-health-tech.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.johnsonhealthtech.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "jpmorganchase",
+   "company": "JPMorganChase",
+   "file": "watchlist/ui-ux/jpmorganchase.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.jpmorganchase.com/careers",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "kaleidoscope-innovation",
+   "company": "Kaleidoscope Innovation",
+   "file": "watchlist/industrial-design/kaleidoscope-innovation.json",
+   "currentMethod": "search",
+   "careersUrl": "https://kascope.com/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "key-tech",
+   "company": "Key Tech",
+   "file": "watchlist/industrial-design/key-tech.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.keytechinc.com/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "kimley-horn",
+   "company": "Kimley-Horn",
+   "file": "watchlist/graphic-design/kimley-horn.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "kiska",
+   "company": "KISKA",
+   "file": "watchlist/industrial-design/kiska.json",
+   "currentMethod": "search",
+   "careersUrl": "https://kiska.com/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "klein-tools",
+   "company": "Klein Tools",
+   "file": "watchlist/industrial-design/klein-tools.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.kleintools.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "kohler",
+   "company": "Kohler",
+   "file": "watchlist/industrial-design/kohler.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.kohlercompany.com/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "kroenke-sports-and-entertainment",
+   "company": "Kroenke Sports & Entertainment",
+   "file": "watchlist/graphic-design/kroenke-sports-and-entertainment.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "lacoste",
+   "company": "Lacoste",
+   "file": "watchlist/industrial-design/lacoste.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.lacoste.com/en",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "launchpad-lab",
+   "company": "LaunchPad Lab",
+   "file": "watchlist/ui-ux/launchpad-lab.json",
+   "currentMethod": "search",
+   "careersUrl": "https://launchpadlab.com/careers/",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "laut-design",
+   "company": "Laut Design",
+   "file": "watchlist/industrial-design/laut-design.json",
+   "currentMethod": "page",
+   "careersUrl": "https://lautdesign.com/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "leadventure",
+   "company": "LeadVenture",
+   "file": "watchlist/ui-ux/leadventure.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "leo-burnett",
+   "company": "Leo Burnett (Publicis)",
+   "file": "watchlist/graphic-design/leo-burnett.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "leviton",
+   "company": "Leviton",
+   "file": "watchlist/graphic-design/leviton.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "lf-studios-lifeformations",
+   "company": "LF Studios (LifeFormations)",
+   "file": "watchlist/industrial-design/lf-studios-lifeformations.json",
+   "currentMethod": "search",
+   "careersUrl": "https://lifeformations.betterteam.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "lifestyledesign",
+   "company": "lifestyledesign",
+   "file": "watchlist/industrial-design/lifestyledesign.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "lipman-hearne",
+   "company": "Lipman Hearne",
+   "file": "watchlist/graphic-design/lipman-hearne.json",
+   "currentMethod": "search",
+   "careersUrl": "https://yesandagency.com/careers/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "little-and-company",
+   "company": "Little & Company",
+   "file": "watchlist/graphic-design/little-and-company.json",
+   "currentMethod": "page",
+   "careersUrl": "https://littleco.com/careers/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 16
+  },
+  {
+   "id": "lja",
+   "company": "LJA",
+   "file": "watchlist/graphic-design/lja.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "loudr-agency",
+   "company": "Loudr Agency",
+   "file": "watchlist/graphic-design/loudr-agency.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "loves-travel-stops",
+   "company": "Love's Travel Stops",
+   "file": "watchlist/graphic-design/loves-travel-stops.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.loves.com/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "lutron",
+   "company": "Lutron",
+   "file": "watchlist/industrial-design/lutron.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.lutron.com/careers-home",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "m3-design",
+   "company": "M3 Design",
+   "file": "watchlist/industrial-design/m3-design.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.m3design.com/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "mabbly",
+   "company": "Mabbly",
+   "file": "watchlist/graphic-design/mabbly.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "manhead",
+   "company": "Manhead",
+   "file": "watchlist/graphic-design/manhead.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "marshall-group",
+   "company": "Marshall Group",
+   "file": "watchlist/industrial-design/marshall-group.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.marshall.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 12
+  },
+  {
+   "id": "mathworks",
+   "company": "MathWorks",
+   "file": "watchlist/ui-ux/mathworks.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "matthews",
+   "company": "Matthews",
+   "file": "watchlist/graphic-design/matthews.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "medpace",
+   "company": "Medpace",
+   "file": "watchlist/ui-ux/medpace.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "mercedes-benz-group",
+   "company": "Mercedes-Benz Group",
+   "file": "watchlist/industrial-design/mercedes-benz-group.json",
+   "currentMethod": "search",
+   "careersUrl": "https://group.mercedes-benz.com/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 16
+  },
+  {
+   "id": "mesquite-entertainment-casablanca-and-virgin-river",
+   "company": "Mesquite Entertainment (CasaBlanca & Virgin River)",
+   "file": "watchlist/graphic-design/mesquite-entertainment-casablanca-and-virgin-river.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "meta",
+   "company": "Meta",
+   "file": "watchlist/ui-ux/meta.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.metacareers.com/",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "mnml",
+   "company": "MNML",
+   "file": "watchlist/industrial-design/mnml.json",
+   "currentMethod": "page",
+   "careersUrl": "https://mnml.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "modyn",
+   "company": "MODYN",
+   "file": "watchlist/industrial-design/modyn.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "mortenson",
+   "company": "Mortenson",
+   "file": "watchlist/graphic-design/mortenson.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.mortenson.com/careers",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "mous",
+   "company": "Mous",
+   "file": "watchlist/industrial-design/mous.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.mous.co/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "munchkin",
+   "company": "Munchkin",
+   "file": "watchlist/industrial-design/munchkin.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "muuto",
+   "company": "Muuto",
+   "file": "watchlist/industrial-design/muuto.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "naperville-park-district",
+   "company": "Naperville Park District",
+   "file": "watchlist/graphic-design/naperville-park-district.json",
+   "currentMethod": "search",
+   "careersUrl": "https://napervilleparks.org/employment",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "national-presto-industries",
+   "company": "National Presto Industries",
+   "file": "watchlist/industrial-design/national-presto-industries.json",
+   "currentMethod": "search",
+   "careersUrl": "https://recruiting.paylocity.com/recruiting/jobs/All/7005f470-37bb-4adb-aa28-e2ca06060e6f/National-Presto-Industries",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "nebo-agency",
+   "company": "Nebo Agency",
+   "file": "watchlist/ui-ux/nebo-agency.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "nextcapital",
+   "company": "NextCapital",
+   "file": "watchlist/ui-ux/nextcapital.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.goldmansachs.com/careers/index.html",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "nintendo-of-america",
+   "company": "Nintendo of America",
+   "file": "watchlist/ui-ux/nintendo-of-america.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "nominal",
+   "company": "Nominal",
+   "file": "watchlist/ui-ux/nominal.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.gem.com/",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "now-studio",
+   "company": "Now Studio",
+   "file": "watchlist/industrial-design/now-studio.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "npk-strategic-product-innovation",
+   "company": "npk – strategic product innovation",
+   "file": "watchlist/industrial-design/npk-strategic-product-innovation.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "nyker",
+   "company": "Nyker",
+   "file": "watchlist/industrial-design/nyker.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "olukai",
+   "company": "OluKai",
+   "file": "watchlist/graphic-design/olukai.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "oracle",
+   "company": "Oracle",
+   "file": "watchlist/ui-ux/oracle.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.oracle.com/careers/",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "packaging-corporation-of-america",
+   "company": "Packaging Corporation of America",
+   "file": "watchlist/industrial-design/packaging-corporation-of-america.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 16
+  },
+  {
+   "id": "pensa",
+   "company": "Pensa",
+   "file": "watchlist/industrial-design/pensa.json",
+   "currentMethod": "page",
+   "careersUrl": "https://pensa.co/contact#careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "pepsico-chicago",
+   "company": "PepsiCo (Chicago)",
+   "file": "watchlist/multi-program/pepsico-chicago.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.pepsicojobs.com/main/",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "perkins-and-will",
+   "company": "Perkins&Will",
+   "file": "watchlist/graphic-design/perkins-and-will.json",
+   "currentMethod": "search",
+   "careersUrl": "https://perkinswill.com/careers/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "pilotfish",
+   "company": "Pilotfish",
+   "file": "watchlist/industrial-design/pilotfish.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.pilotfish.eu/career",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "pivot-design",
+   "company": "Pivot Design",
+   "file": "watchlist/graphic-design/pivot-design.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.pivotdesign.com/culture",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "pkg-brand-design",
+   "company": "PKG Brand Design",
+   "file": "watchlist/graphic-design/pkg-brand-design.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.pkgbranding.com/careers-apply",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "pratt-industries",
+   "company": "Pratt Industries",
+   "file": "watchlist/industrial-design/pratt-industries.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.prattindustries.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "priestmangoode",
+   "company": "PriestmanGoode",
+   "file": "watchlist/industrial-design/priestmangoode.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.priestmangoode.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "priority-designs",
+   "company": "Priority Designs",
+   "file": "watchlist/industrial-design/priority-designs.json",
+   "currentMethod": "search",
+   "careersUrl": "https://yourpayrollhr.com/ta/PRIORITYDESIGNS.careers?CareersSearch",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "radio-flyer",
+   "company": "Radio Flyer",
+   "file": "watchlist/multi-program/radio-flyer.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.builtinchicago.org/company/radio-flyer/jobs",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "ralph-lauren",
+   "company": "Ralph Lauren",
+   "file": "watchlist/ui-ux/ralph-lauren.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "ravenhill-studio",
+   "company": "Ravenhill Studio",
+   "file": "watchlist/industrial-design/ravenhill-studio.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "rawlings-sporting-goods",
+   "company": "Rawlings Sporting Goods",
+   "file": "watchlist/industrial-design/rawlings-sporting-goods.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "re-lab",
+   "company": "RE:LAB",
+   "file": "watchlist/industrial-design/re-lab.json",
+   "currentMethod": "search",
+   "careersUrl": "https://zinrec.intervieweb.it/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "rgla-solutions",
+   "company": "RGLA Solutions",
+   "file": "watchlist/multi-program/rgla-solutions.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.rgla.com/#careers",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "rightpoint",
+   "company": "Rightpoint",
+   "file": "watchlist/ui-ux/rightpoint.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.genpact.com/careers/experience",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "rivian",
+   "company": "Rivian",
+   "file": "watchlist/industrial-design/rivian.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "rks-design",
+   "company": "RKS Design",
+   "file": "watchlist/industrial-design/rks-design.json",
+   "currentMethod": "search",
+   "careersUrl": "https://rksdesign.com/careers/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "roto",
+   "company": "Roto",
+   "file": "watchlist/industrial-design/roto.json",
+   "currentMethod": "search",
+   "careersUrl": "https://roto.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "rule29",
+   "company": "Rule29",
+   "file": "watchlist/graphic-design/rule29.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "rute-design",
+   "company": "Rute Design",
+   "file": "watchlist/multi-program/rute-design.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "samyang-america",
+   "company": "Samyang America",
+   "file": "watchlist/graphic-design/samyang-america.json",
+   "currentMethod": "search",
+   "careersUrl": "https://workforcenow.adp.com/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "schweitzer-engineering-laboratories",
+   "company": "Schweitzer Engineering Laboratories",
+   "file": "watchlist/ui-ux/schweitzer-engineering-laboratories.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "sgs-and-co",
+   "company": "SGS & Co (formerly Schawk)",
+   "file": "watchlist/graphic-design/sgs-and-co.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.sgsco.com/careers",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 16
+  },
+  {
+   "id": "shield-pharmaceuticals",
+   "company": "Shield Pharmaceuticals",
+   "file": "watchlist/graphic-design/shield-pharmaceuticals.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "shure",
+   "company": "Shure",
+   "file": "watchlist/industrial-design/shure.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careersus-shure.icims.com/jobs/search?ss=1",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "smart-design",
+   "company": "Smart Design",
+   "file": "watchlist/multi-program/smart-design.json",
+   "currentMethod": "page",
+   "careersUrl": "https://smartdesignworldwide.com/jobs/",
+   "programs": [
+    "ID",
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "smurfit-westrock",
+   "company": "Smurfit Westrock",
+   "file": "watchlist/industrial-design/smurfit-westrock.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "solomon-cordwell-buenz",
+   "company": "Solomon Cordwell Buenz",
+   "file": "watchlist/graphic-design/solomon-cordwell-buenz.json",
+   "currentMethod": "page",
+   "careersUrl": "https://scb.com/careers/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "soulsight",
+   "company": "Soulsight",
+   "file": "watchlist/graphic-design/soulsight.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "speck-design",
+   "company": "Speck Design",
+   "file": "watchlist/industrial-design/speck-design.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.speckdesign.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "sram",
+   "company": "SRAM",
+   "file": "watchlist/multi-program/sram.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.sram.com/en/company/careers/current-openings",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "stellantis",
+   "company": "Stellantis",
+   "file": "watchlist/industrial-design/stellantis.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.stellantis.com/en/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "steve-madden",
+   "company": "Steve Madden",
+   "file": "watchlist/industrial-design/steve-madden.json",
+   "currentMethod": "search",
+   "careersUrl": "https://myjobs.adp.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "studio2a",
+   "company": "Studio2a",
+   "file": "watchlist/industrial-design/studio2a.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "surge-creates",
+   "company": "Surge Creates",
+   "file": "watchlist/multi-program/surge-creates.json",
+   "currentMethod": "search",
+   "careersUrl": "https://surge-creates.com/careers/",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "swift-creatives",
+   "company": "Swift Creatives",
+   "file": "watchlist/industrial-design/swift-creatives.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "tandem-design",
+   "company": "Tandem Design",
+   "file": "watchlist/industrial-design/tandem-design.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.tandem-design.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "taphandles",
+   "company": "Taphandles",
+   "file": "watchlist/industrial-design/taphandles.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "teams-design",
+   "company": "TEAMS Design",
+   "file": "watchlist/industrial-design/teams-design.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.teamsdesign.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "tesla",
+   "company": "Tesla",
+   "file": "watchlist/industrial-design/tesla.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.tesla.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "texas-instruments",
+   "company": "Texas Instruments",
+   "file": "watchlist/ui-ux/texas-instruments.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "textron-aviation",
+   "company": "Textron Aviation",
+   "file": "watchlist/industrial-design/textron-aviation.json",
+   "currentMethod": "search",
+   "careersUrl": "https://txtav.com/en/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "the-bureau-of-small-projects",
+   "company": "The Bureau of Small Projects",
+   "file": "watchlist/graphic-design/the-bureau-of-small-projects.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.smallprojectsbureau.com/#careers",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 16
+  },
+  {
+   "id": "the-james-brand",
+   "company": "The James Brand",
+   "file": "watchlist/industrial-design/the-james-brand.json",
+   "currentMethod": "search",
+   "careersUrl": "https://thejamesbrand.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 16
+  },
+  {
+   "id": "the-minnesota-star-tribune",
+   "company": "The Minnesota Star Tribune",
+   "file": "watchlist/ui-ux/the-minnesota-star-tribune.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 16
+  },
+  {
+   "id": "tiktok",
+   "company": "TikTok",
+   "file": "watchlist/graphic-design/tiktok.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "tillamook-county-creamery-association",
+   "company": "Tillamook County Creamery Association",
+   "file": "watchlist/graphic-design/tillamook-county-creamery-association.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "trope-publishing-co",
+   "company": "Trope Publishing Co.",
+   "file": "watchlist/graphic-design/trope-publishing-co.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 16
+  },
+  {
+   "id": "tuniform",
+   "company": "Tuniform",
+   "file": "watchlist/ui-ux/tuniform.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "ulta-beauty",
+   "company": "Ulta Beauty",
+   "file": "watchlist/graphic-design/ulta-beauty.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careers.ulta.com/careers",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "union-home-mortgage",
+   "company": "Union Home Mortgage",
+   "file": "watchlist/graphic-design/union-home-mortgage.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "universal-orlando",
+   "company": "Universal Orlando",
+   "file": "watchlist/graphic-design/universal-orlando.json",
+   "currentMethod": "search",
+   "careersUrl": "https://jobs.universalparks.com/universal-orlando-resort/",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "university-of-illinois-chicago",
+   "company": "University of Illinois Chicago",
+   "file": "watchlist/graphic-design/university-of-illinois-chicago.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "university-of-illinois-press",
+   "company": "University of Illinois Press",
+   "file": "watchlist/graphic-design/university-of-illinois-press.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.press.uillinois.edu/about/employment.html",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "urbn",
+   "company": "URBN (Anthropologie / Urban Outfitters Home)",
+   "file": "watchlist/industrial-design/urbn.json",
+   "currentMethod": "search",
+   "careersUrl": "https://homeoffice-na-urbn.icims.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "vertiv",
+   "company": "Vertiv",
+   "file": "watchlist/ui-ux/vertiv.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "weave-robotics",
+   "company": "Weave Robotics",
+   "file": "watchlist/industrial-design/weave-robotics.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.weaverobotics.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "welch-packaging",
+   "company": "Welch Packaging",
+   "file": "watchlist/industrial-design/welch-packaging.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.welchpkg.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "western-national-insurance",
+   "company": "Western National Insurance",
+   "file": "watchlist/ui-ux/western-national-insurance.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "whipsaw",
+   "company": "Whipsaw",
+   "file": "watchlist/industrial-design/whipsaw.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.whipsaw.com/careers",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "whirlpool",
+   "company": "Whirlpool",
+   "file": "watchlist/industrial-design/whirlpool.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.whirlpoolcareers.com/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "wright-auction-house",
+   "company": "Wright Auction House",
+   "file": "watchlist/graphic-design/wright-auction-house.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.ragoarts.com/contact/opportunities",
+   "programs": [
+    "GD"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "zebra-technologies",
+   "company": "Zebra Technologies",
+   "file": "watchlist/industrial-design/zebra-technologies.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.builtinchicago.org/company/zebra-technologies/jobs",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "ziba-design",
+   "company": "Ziba Design",
+   "file": "watchlist/multi-program/ziba-design.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.ziba.com/careers",
+   "programs": [
+    "ID",
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "zurn-elkay-water-solutions",
+   "company": "Zurn Elkay Water Solutions",
+   "file": "watchlist/ui-ux/zurn-elkay-water-solutions.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 8
+  },
+  {
+   "id": "zweigrad",
+   "company": "zweigrad",
+   "file": "watchlist/industrial-design/zweigrad.json",
+   "currentMethod": "search",
+   "careersUrl": "https://zweigrad.de/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "no job system found: keep it as a web search or careers-page entry",
+   "candidates": [],
+   "probed": 4
+  },
+  {
+   "id": "fluid-design",
+   "company": "FLUID Design",
+   "file": "watchlist/industrial-design/fluid-design.json",
+   "currentMethod": "search",
+   "careersUrl": "https://join.com/companies/fluid",
+   "programs": [
+    "ID"
+   ],
+   "reason": "the registry lists a board on a job system this repo doesn't read",
+   "candidates": [],
+   "probed": 8,
+   "unreadableBoards": [
+    "join: https://join.com/companies/fluid (\"FLUID Design GmbH\")"
+   ]
+  },
+  {
+   "id": "heimplanet",
+   "company": "HEIMPLANET",
+   "file": "watchlist/industrial-design/heimplanet.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "the registry lists a board on a job system this repo doesn't read",
+   "candidates": [],
+   "probed": 4,
+   "unreadableBoards": [
+    "join: https://join.com/companies/heimplanet (\"HEIMPLANET\")"
+   ]
+  },
+  {
+   "id": "liganova-gmbh",
+   "company": "LIGANOVA GmbH",
+   "file": "watchlist/industrial-design/liganova-gmbh.json",
+   "currentMethod": "search",
+   "careersUrl": "https://join.com/companies/liganova",
+   "programs": [
+    "ID"
+   ],
+   "reason": "the registry lists a board on a job system this repo doesn't read",
+   "candidates": [],
+   "probed": 12,
+   "unreadableBoards": [
+    "join: https://join.com/companies/liganova (\"LIGANOVA GmbH\")"
+   ]
+  },
+  {
+   "id": "samsonite",
+   "company": "Samsonite",
+   "file": "watchlist/industrial-design/samsonite.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "ID"
+   ],
+   "reason": "the registry lists a board on a job system this repo doesn't read",
+   "candidates": [],
+   "probed": 4,
+   "unreadableBoards": [
+    "join: https://join.com/companies/samsonite (\"Samsonite GmbH\")"
+   ]
+  },
+  {
+   "id": "vanmokum",
+   "company": "VANMOKUM",
+   "file": "watchlist/industrial-design/vanmokum.json",
+   "currentMethod": "search",
+   "careersUrl": "https://vanmokum.homerun.co/",
+   "programs": [
+    "ID"
+   ],
+   "reason": "the registry lists a board on a job system this repo doesn't read",
+   "candidates": [],
+   "probed": 4,
+   "unreadableBoards": [
+    "homerun: https://vanmokum.homerun.co (\"VANMOKUM\")"
+   ]
+  }
+ ]
+}

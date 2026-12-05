@@ -116,6 +116,17 @@ class Approvals(unittest.TestCase):
         self.assertEqual(done["rejected"], ["co-25"])
         self.assertEqual(self.entry("co-90")["method"], "search", "name-only needs its own tick")
 
+    def test_approve_all_skips_proposals_that_share_a_board(self):
+        for i in range(24):
+            (self.root / "watchlist" / "graphic-design" / f"co-{i:02d}.json").unlink()
+        for p in self.props[24:26]:
+            p["board"], p["sameBoardAs"] = self.props[24]["board"], []
+        self.props[24]["sameBoardAs"], self.props[25]["sameBoardAs"] = ["co-25"], ["co-24"]
+        write_json(self.root / "reports" / "watchlist-proposals.json", {"proposals": self.props})
+        self.assertIn("same job list as co-25", wa.render(self.root)[0])
+        done = wa.apply(self.root, self.body(approve_all=True), TODAY, "JoeyHartz")
+        self.assertEqual(done["approved"], ["co-26", "co-27"])
+
     def test_name_only_can_be_approved_by_its_own_tick(self):
         for i in range(28):
             (self.root / "watchlist" / "graphic-design" / f"co-{i:02d}.json").unlink()

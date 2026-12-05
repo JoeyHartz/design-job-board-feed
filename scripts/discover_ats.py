@@ -595,6 +595,21 @@ def summary(c):
     return out
 
 
+def mark_shared(props):
+    """Note proposals that point more than one entry at the same board (brands of one employer
+    sharing a careers site). Approving more than one would read the same list twice, so each
+    needs its own tick: watchlist_approvals.py leaves them out of "Approve all verified"."""
+    by_board = {}
+    for p in props:
+        by_board.setdefault(p["board"], []).append(p["id"])
+    for p in props:
+        others = [i for i in by_board[p["board"]] if i != p["id"]]
+        if others:
+            p["sameBoardAs"] = others
+        else:
+            p.pop("sameBoardAs", None)
+
+
 def discover(root: Path, now: dt.datetime, only=None, probe=True, workers=4):
     by_name, by_site, meta = load_registry(root)
     posts = postings(root)
@@ -605,6 +620,7 @@ def discover(root: Path, now: dt.datetime, only=None, probe=True, workers=4):
         results = list(pool.map(lambda pe: resolve(pe[0], pe[1], env, probe), todo))
     props = [r["proposal"] for r in results if "proposal" in r]
     props.sort(key=lambda p: (p["verdict"] != "verified", VIA_RANK.get(p["via"], 9), p["id"]))
+    mark_shared(props)
     follow = sorted((r["followUp"] for r in results if "followUp" in r), key=lambda f: (f["reason"], f["id"]))
     counts = {"entries": len(todo), "proposed": len(props),
               "verified": sum(p["verdict"] == "verified" for p in props),
@@ -638,6 +654,8 @@ def to_markdown(report):
              "|---|---|---|---|---:|---|---|"]
     for p in report["proposals"]:
         evidence = list(p["evidence"])
+        if p.get("sameBoardAs"):
+            evidence.append("same board as " + ", ".join(p["sameBoardAs"]) + ": approve only one")
         if p.get("alsoSeen"):
             evidence.append("also seen: " + "; ".join(f"{o['method']} ({o['verdict']})" for o in p["alsoSeen"]))
         lines.append(f"| `{p['id']}` {md(p['company'])} | {p['currentMethod']} | {p['method']}: "
