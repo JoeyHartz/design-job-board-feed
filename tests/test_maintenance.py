@@ -191,7 +191,9 @@ class SuggestedSkillsTests(Repo):
                                          fetcher=lambda m, u, k: (self.rows(f"https://x/{m}"), 1, 0))
         jobs = {e["id"]: e["jobs"][0] for e in rep["entries"]}
         self.assertEqual(jobs["gh"]["suggestedSkills"], self.EXPECTED)
-        self.assertEqual(sorted(jobs["gh"]), ["firstListed", "location", "posted", "suggestedSkills", "title", "url"])
+        self.assertEqual(sorted(jobs["gh"]), ["fingerprint", "firstListed", "location", "posted", "suggestedSkills",
+                                              "title", "url"])
+        self.assertRegex(jobs["gh"]["fingerprint"], r"^[0-9a-f]{16}$")      # a 64-bit hash, never the text
         self.assertNotIn("suggestedSkills", jobs["wd"])          # workday: no descriptions read
         self.assertEqual(len(rep["skillsTaxonomy"]), 12)
         self.assertIn("rhino, solidworks, keyshot", collect_candidates.to_markdown(rep))
@@ -207,7 +209,7 @@ class SuggestedSkillsTests(Repo):
         out, err = io.StringIO(), io.StringIO()
         plain = fetch_jobs.plain_text(self.HTML)
         with mock.patch.object(fetch_jobs, "new_jobs", lambda m, u, k=None: (self.rows(f"https://x/{m}/1"), 1, 0)), \
-                mock.patch.object(fetch_jobs, "known_keys", lambda root=None: set()), \
+                mock.patch.object(fetch_jobs, "known_keys", lambda root=None, skip=(): set()), \
                 mock.patch.dict(fetch_jobs.DETAIL, {"smartrecruiters": lambda s, u: plain}), \
                 contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
             self.assertEqual(collect_candidates.main(["--root", str(self.tmp)]), 0)
