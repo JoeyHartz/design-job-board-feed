@@ -48,6 +48,7 @@ import datetime as dt
 import hashlib
 import json
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -262,7 +263,14 @@ def flag_reposts(results, history, today: dt.date, t):
     return sorted(rows.values(), key=lambda r: (r["date"], r["url"]), reverse=True)
 
 
-def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=4, known=None, detail=None):
+# Lists read again, one at a time, after the main pass when they failed in it: Workday's bot
+# screen refuses many requests when several lists are read at once (see fetch_jobs.workday_http).
+SECOND_TRY_METHODS = ("workday",)
+SECOND_TRY_PAUSE = 30             # seconds to wait before the second pass
+
+
+def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=4, known=None, detail=None,
+            retry_pause=None):
     t = thresholds(root)
     reopen = fetch_jobs.reopenable(root, today, t.get("reopenAfterDays", 30))
     known = fetch_jobs.known_keys(root, skip=reopen) if known is None else known
@@ -274,6 +282,14 @@ def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=
     with ThreadPoolExecutor(max_workers=workers) as pool:
         results = list(pool.map(lambda e: check(e, known, fetcher, tagger, carried.get(e["id"]), detail,
                                                 carried_prints.get(e["id"])), todo))
+    again = [i for i, r in enumerate(results) if r["status"] == "failed" and r["method"] in SECOND_TRY_METHODS]
+    pause = SECOND_TRY_PAUSE if retry_pause is None else retry_pause
+    if again and pause:
+        time.sleep(pause)
+    for i in again:
+        e = todo[i]
+        results[i] = check(e, known, fetcher, tagger, carried.get(e["id"]), detail, carried_prints.get(e["id"]))
+        results[i]["secondTry"] = True
     old_days = t.get("oldPostingDays", 90)
     for e in results:
         dates = seen.get(e["id"], {})

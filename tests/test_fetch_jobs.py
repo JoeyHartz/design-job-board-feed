@@ -1,5 +1,8 @@
 """Offline tests for scripts/fetch_jobs.py (no network)."""
 
+import contextlib
+import io
+import urllib.error
 import sys
 import unittest
 from pathlib import Path
@@ -69,6 +72,85 @@ class WorkdayTests(unittest.TestCase):
     def test_missing_site_is_an_error(self):
         with self.assertRaises(ValueError):
             list(fetch_jobs.workday("https://acme.wd5.myworkdayjobs.com/"))
+
+
+class FakeOpener:
+    """Stands in for a cookie-keeping urllib opener: answers by URL from a script of codes."""
+
+    def __init__(self, script):
+        self.script, self.requests = script, []
+
+    def open(self, req, timeout=None):
+        url = req.full_url
+        self.requests.append(req)
+        code = self.script[url].pop(0) if self.script.get(url) else 200
+        if code != 200:
+            raise urllib.error.HTTPError(url, code, "x", {}, None)
+        body = b"<html></html>" if req.get_method() == "GET" else b'{"total": 0, "jobPostings": []}'
+        return contextlib.closing(io.BytesIO(body))
+
+
+class WorkdaySessionTests(unittest.TestCase):
+    """Workday's front end screens requests that come without a browser session (Dec 5, 2026:
+    61 of 62 Workday lists failed with 429 in the nightly run). Each careers site gets one
+    cookie session, opened on its careers page, and a refused request is retried with waits."""
+
+    SITE = "https://acme.wd1.myworkdayjobs.com/Careers"
+    API = "https://acme.wd1.myworkdayjobs.com/wday/cxs/acme/Careers/jobs"
+
+    def setUp(self):
+        fetch_jobs.WORKDAY_SESSIONS.clear()
+        self.sleeps = []
+        self.patches = [mock.patch.object(fetch_jobs.time, "sleep", self.sleeps.append),
+                        mock.patch.object(fetch_jobs, "robots_allowed", lambda url: True)]
+        for p in self.patches:
+            p.start()
+
+    def tearDown(self):
+        for p in self.patches:
+            p.stop()
+        fetch_jobs.WORKDAY_SESSIONS.clear()
+
+    def serve(self, script):
+        opener = FakeOpener(script)
+        return opener, mock.patch.object(fetch_jobs.urllib.request, "build_opener", lambda *a: opener)
+
+    def test_http_sends_workday_posts_through_the_session(self):
+        with mock.patch.object(fetch_jobs, "workday_http", return_value={"ok": 1}) as wd:
+            self.assertEqual(fetch_jobs.http(self.API, {"offset": 0}), {"ok": 1})
+        wd.assert_called_once_with(self.API, {"offset": 0})
+
+    def test_careers_page_opened_once_then_refusals_retried(self):
+        opener, patch = self.serve({self.API: [429, 429]})
+        with patch:
+            self.assertEqual(fetch_jobs.workday_http(self.API, {"offset": 0}), {"total": 0, "jobPostings": []})
+            fetch_jobs.workday_http(self.API, {"offset": 20})
+        methods = [(r.get_method(), r.full_url) for r in opener.requests]
+        self.assertEqual(methods[0], ("GET", self.SITE))
+        self.assertEqual([m for m in methods if m[0] == "GET"], [("GET", self.SITE)])   # one session per site
+        self.assertEqual(len([m for m in methods if m[0] == "POST"]), 4)
+        self.assertEqual(self.sleeps, [2, 4])
+        post = opener.requests[1]
+        self.assertEqual(post.get_header("Origin"), "https://acme.wd1.myworkdayjobs.com")
+        self.assertEqual(post.get_header("Referer"), self.SITE)
+        self.assertEqual(post.get_header("User-agent"), fetch_jobs.UA)
+
+    def test_gives_up_after_the_last_try(self):
+        opener, patch = self.serve({self.API: [429] * fetch_jobs.WORKDAY_TRIES})
+        with patch, self.assertRaises(urllib.error.HTTPError):
+            fetch_jobs.workday_http(self.API, {"offset": 0})
+        self.assertEqual(len(self.sleeps), fetch_jobs.WORKDAY_TRIES - 1)
+
+    def test_a_refused_careers_page_does_not_stop_the_read(self):
+        opener, patch = self.serve({self.SITE: [429] * 9})
+        with patch:
+            self.assertEqual(fetch_jobs.workday_http(self.API, {"offset": 0})["total"], 0)
+
+    def test_other_errors_are_not_retried(self):
+        opener, patch = self.serve({self.API: [404]})
+        with patch, self.assertRaises(urllib.error.HTTPError):
+            fetch_jobs.workday_http(self.API, {"offset": 0})
+        self.assertEqual(self.sleeps, [])
 
 
 class OtherSystemsTests(unittest.TestCase):
