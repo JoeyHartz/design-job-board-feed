@@ -149,6 +149,29 @@ class Approvals(unittest.TestCase):
         batch, total, _ = wa.state(self.root)
         self.assertEqual(total, 29)
 
+    def test_a_run_later_the_same_day_opens_the_next_batch(self):
+        ct = dt.timezone(dt.timedelta(hours=-6))
+        wa.apply(self.root, self.body([("Approve", "co-00")]), TODAY, "JoeyHartz",
+                 at=dt.datetime(2026, 12, 7, 14, 4, tzinfo=ct))
+        self.assertEqual(self.entry("co-00")["statusHistory"][-1]["at"], "2026-12-07T14:04-06:00")
+        text, n = wa.render(self.root)
+        self.assertEqual(n, 0)
+        self.assertIn("approved on 2026-12-07 at 14:04", text)
+        logs = self.root / "logs" / "2026" / "12"
+        logs.mkdir(parents=True)
+        (logs / "2026-12-07_0755-CT_collection.md").write_text("# before the approval\n", encoding="utf-8")
+        self.assertEqual(wa.render(self.root)[1], 0, "a run earlier that day doesn't count")
+        (logs / "2026-12-07_1629-CT_collection.md").write_text("# after the approval\n", encoding="utf-8")
+        self.assertEqual(wa.render(self.root)[1], 25)
+
+    def test_an_approval_with_a_date_only_waits_for_a_later_day(self):
+        ct = dt.timezone(dt.timedelta(hours=-6))
+        self.assertEqual(wa.approval_time({"date": "2026-12-07"}, ct),
+                         dt.datetime(2026, 12, 7, 23, 59, 59, tzinfo=ct))
+        self.assertEqual(wa.log_time("2026-12-07_1629-CT_collection.md", ct),
+                         dt.datetime(2026, 12, 7, 16, 29, tzinfo=ct))
+        self.assertEqual(wa.log_time("2026-12-07_x_collection.md", ct), dt.datetime(2026, 12, 7, 0, 0, tzinfo=ct))
+
     def test_two_choices_on_one_proposal_do_nothing(self):
         done = wa.apply(self.root, self.body([("Approve", "co-00"), ("Reject", "co-00")]), TODAY, "JoeyHartz")
         self.assertEqual(done["conflicts"], ["co-00"])
@@ -254,7 +277,7 @@ class NewEmployers(unittest.TestCase):
         self.assertTrue((self.root / "watchlist" / "multi-program" / "new-01.json").exists())
         # A new entry counts as an approval: the next batch waits for the routine.
         _, _, waiting = wa.state(self.root)
-        self.assertEqual(waiting, TODAY)
+        self.assertEqual(waiting.date(), TODAY)
 
     def test_unticked_and_rejected_new_employers_add_nothing(self):
         before = self.files()
