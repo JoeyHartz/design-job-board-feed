@@ -579,12 +579,14 @@ def resolve(path, entry, env, probe=True):
     checked = [check_candidate(c, ctx) for c in cands.values() if (entry["id"], c["board"]) not in env["rejected"]]
     rejected = [c for c in cands.values() if (entry["id"], c["board"]) in env["rejected"]]
     pages = careers_pages(entry, env["shared"])
+    page_errors = {}
     if not any(c["verdict"] in ("verified", "name-only") for c in checked):
         for page in pages:
             try:
                 text, _ = fetch_jobs.get_page(page)
-            except fetch_jobs.FETCH_ERRORS:
-                continue                       # a careers page that can't be read is not a board
+            except fetch_jobs.FETCH_ERRORS as exc:
+                page_errors[page] = f"{type(exc).__name__}: {exc}"     # named in the follow-up reason
+                continue
             for found in page_boards(text, page):
                 k = board_key(*found)
                 if (entry["id"], k) in env["rejected"]:
@@ -647,6 +649,9 @@ def resolve(path, entry, env, probe=True):
         reason = "the only board found was rejected earlier"
     elif unreadable:
         reason = "the registry lists a board on a job system this repo doesn't read"
+    elif page_errors:
+        reason = ("the employer's careers page couldn't be read, so its links to a job system weren't checked "
+                  "(see pageErrors); try again later or look at it by hand")
     elif not pages and any(is_job_board(u) for u in (entry.get("careersUrl"), entry.get("sourceUrl"))):
         reason = ("the entry's only link is a Built In page, which no script may read (Built In's terms of use): "
                   "add the employer's own careers link so its job system can be found")
@@ -655,6 +660,8 @@ def resolve(path, entry, env, probe=True):
     follow = dict(base, reason=reason, candidates=[summary(c) for c in clean], probed=probed)
     if unreadable:
         follow["unreadableBoards"] = unreadable
+    if page_errors:
+        follow["pageErrors"] = page_errors
     return {"followUp": follow}
 
 
@@ -747,6 +754,9 @@ def to_markdown(report):
         boards = "; ".join(f"{x['method']} {x['verdict']}: {x['why']}" for x in f["candidates"])
         if f.get("unreadableBoards"):
             boards = (boards + "; " if boards else "") + "not readable here: " + "; ".join(f["unreadableBoards"])
+        if f.get("pageErrors"):
+            boards = (boards + "; " if boards else "") + "careers page not read: " + "; ".join(
+                f"{u} ({e})" for u, e in f["pageErrors"].items())
         lines.append(f"| `{f['id']}` {md(f['company'])} | {f['currentMethod']} | {md(f['reason'])} | "
                      f"{md(boards) or '—'} |")
     return "\n".join(lines) + "\n"

@@ -345,6 +345,14 @@ class EmployerCareersPage(Repo):
         kind, p = self.by_id(self.discover(boards, probe=False))["acme"]
         self.assertEqual((kind, p["method"], p["via"]), ("proposal", "greenhouse", "careers page"))
 
+    def test_careers_page_that_cant_be_read_is_named_in_the_follow_up(self):
+        self.entry("acme", "Acme", careers="https://www.acme.example/careers")
+        kind, f = self.by_id(self.discover(Boards()))["acme"]
+        self.assertEqual(kind, "followUp")
+        self.assertIn("careers page couldn't be read", f["reason"])
+        self.assertEqual(list(f["pageErrors"]), ["https://www.acme.example/careers"])
+        self.assertIn("HTTPError", f["pageErrors"]["https://www.acme.example/careers"])
+
     def test_icims_hosts_with_a_region_prefix(self):
         self.assertEqual(da.link_board("https://careersus-shure.icims.com/jobs/search?ss=1"),
                          ("icims", "https://careersus-shure.icims.com/jobs/search?ss=1"))
