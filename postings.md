@@ -2,18 +2,18 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**275 open jobs** · updated Dec 5, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**292 open jobs** · updated Dec 5, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
-- [Closing soon](#closing-soon) (4)
-- [New this week](#new-this-week) (57)
-- **[Industrial Design](#industrial-design)** (162): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (83) · [International](#industrial-design--international) (41)
-- **[Graphic Design](#graphic-design)** (44): [Chicago area](#graphic-design--chicago-area) (4) · [Midwest](#graphic-design--midwest) (16) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (20) · [International](#graphic-design--international) (2)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (37) · [International](#uiux--digital-product--international) (9)
-- **[ID + GD](#id--gd)** (7): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
+- [Closing soon](#closing-soon) (5)
+- [New this week](#new-this-week) (72)
+- **[Industrial Design](#industrial-design)** (167): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (86) · [International](#industrial-design--international) (41)
+- **[Graphic Design](#graphic-design)** (51): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (24) · [International](#graphic-design--international) (3)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (63): [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (37) · [International](#uiux--digital-product--international) (9)
+- **[ID + GD](#id--gd)** (11): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
 ## Closing soon
@@ -26,12 +26,88 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 | Dec 9 | [Product Designer, Thrive Intern](https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002) | Duolingo | UI/UX & Digital Product |
 | Dec 18 | [Product Design (Toys) Intern – Spring 2027](https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Kissimmee-FL-USA/Product-Design--Toys--Intern--Spring-2027_10160487-1) | Disney Consumer Products | Industrial Design |
 | Dec 18 | [Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904) | NBCUniversal (Universal Studios Hollywood) | Industrial Design |
+| Dec 18 | [Timberland: Associate Designer - Footwear](https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Hampshire--Stratham-Domain-Dr-HQ---TBL/Timberland--Associate-Designer---Footwear_R-20261120-0010-2) | Timberland | Industrial Design |
 
 [Back to top](#design-job-board)
 
 ## New this week
 
 Added in the last 7 days, newest first.
+
+**[Assistant Graphic Designer - Creation Center Portland](https://jobs.adidas-group.com/job/Portland-Assistant-Graphic-Designer-Creation-Center-Portland-OR/1461927933/)**  
+adidas · Graphic Design · Entry-level · Full-time  
+Portland, OR (Creation Center; hybrid) · Pay: not listed · Found Dec 5  
+_Assistant-level apparel graphics role at adidas's Portland creation center; no minimum years of experience stated._
+
+**[Corrugated Packaging and Display Designer](https://jobs.lever.co/bcipkg/520ff4b9-7a1f-4777-92f5-a2ea4685b008)**  
+Buckeye Corrugated, Inc. (BCI) · Industrial Design · Entry-level · Full-time  
+Wooster, OH (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
+_Structural packaging and display design job at an employee-owned corrugated maker; no years of experience required._
+
+**[Architecture & Experience Designer](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Architecture---Experience-Designer_JR-202624041)**  
+General Motors · Industrial Design · Entry-level · Full-time  
+Warren, MI (GM Design, on-site) · Pay: not listed · Found Dec 5  
+_Entry-level exhibit and environment design role in GM Design, open to industrial design graduates; relocation offered._
+
+**[Graphic Designer](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Graphic-Designer_JR-202624022)**  
+General Motors · Graphic Design · Entry-level · Full-time  
+Warren, MI (GM Global Technical Center, on-site) · Pay: not listed · Found Dec 5  
+_Early-career graphics role in GM Design covering vehicle and product graphics plus event and environmental graphics; internships and school projects count toward the experience asked._
+
+**[UI/UX Design Summer Intern 2027](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809)**  
+Gentex Corporation · UI/UX & Digital Product · Internship · Summer 2027  
+Zeeland, MI · Pay: not listed · Found Dec 5  
+_Summer UX internship at an automotive and electronics maker in West Michigan, built around one defined project._
+
+**[Junior Graphic Designer Sportstyle RCC Apparel](https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Graphic-Designer-Sportstyle-RCC-Apparel_R42519)**  
+PUMA · Graphic Design · Entry-level · Full-time or part-time  
+Herzogenaurach, Germany (PUMA headquarters) · Pay: not listed · Found Dec 5  
+_Junior apparel graphics role at PUMA's German headquarters; posting in English, portfolio required._
+
+**[Design Intern](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Design-Intern_R0013669-1)**  
+Revelyst (Giro) · ID + GD · Internship · Summer 2027 (90 days from June 1, 2027)  
+Irvine, CA (headquarters) · Pay: $25/hour · Found Dec 5  
+_Paid summer internship on the cycling and outdoor design team, open to industrial, product, transportation and graphic design students._
+
+**[Animation Art Intern - Summer 2027](https://www.riotgames.com/en/j/8356855)**  
+Riot Games · Graphic Design · Internship · Summer 2027 (10–12 weeks, full-time)  
+Los Angeles, CA (posting also says remote only) · Pay: $35.48/hour · **Apply by Jan 4, 2027** · Found Dec 5  
+_Game character and creature animation internship on League of Legends or Teamfight Tactics; applicants pick one product._
+
+**[Concept Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/j/8356866)**  
+Riot Games · Graphic Design · Internship · Summer 2027 (12 weeks, full-time)  
+Los Angeles, CA (posting also says remote only) · Pay: $36.49/hour · **Apply by Jan 4, 2027** · Found Dec 5  
+_Illustration-heavy concept art internship for Teamfight Tactics, open to students graduating in 2028._
+
+**[Technical Intern - Vehicle Design Studio, Interiors](https://www.wayup.com/i-Automotive-j-Technical-Intern-Vehicle-Design-Studio-Interiors-Rivian-692479311694771/)**  
+Rivian · Industrial Design · Internship  
+Irvine, CA · Pay: $25–$33/hour · Found Dec 5  
+_Interior design internship in Rivian's vehicle studio for students graduating May 2028 to December 2029; portfolio required._
+
+**[Merchandising Displays, Design Co-op, Fall 2027](https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-FA-2027/34672)**  
+Smurfit Westrock · ID + GD · Co-op · Fall 2027  
+Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
+_Paid POP display design co-op open to ID, GD and packaging majors at one of five US sites, including West Chester, Ohio._
+
+**[Merchandising Displays, Design Co-op, Spring 2027](https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SP-2027/31769)**  
+Smurfit Westrock · ID + GD · Co-op · Spring 2027  
+Bethel, CT; Winston-Salem, NC; Marlton or Totowa, NJ; West Chester, OH; or Aston, PA (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
+_Paid POP display design co-op open to ID, GD and packaging majors at one of six US sites, including West Chester, Ohio._
+
+**[Merchandising Displays, Design Co-op, Summer 2027](https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SU-2027/31840)**  
+Smurfit Westrock · ID + GD · Co-op · Summer 2027  
+Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
+_Paid POP display design co-op open to ID, GD and packaging majors at one of five US sites, including West Chester, Ohio._
+
+**[Timberland: Associate Designer - Footwear](https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Hampshire--Stratham-Domain-Dr-HQ---TBL/Timberland--Associate-Designer---Footwear_R-20261120-0010-2)**  
+Timberland · Industrial Design · Entry-level · Full-time  
+Stratham, NH (hybrid, at least 3 days a week at HQ) · Pay: $56,000–$70,000/year · **Apply by Dec 18, 2026** · Found Dec 5  
+_Entry-level men's footwear design role at Timberland HQ asking for 0–2 years of experience; includes seasonal travel to Asia._
+
+**[Temp - Assistant Designer, Runway Footwear](https://toryburch.wd1.myworkdayjobs.com/toryburchcareers/job/New-York-NY/Temp---Assistant-Designer--Runway-Footwear_R0028859)**  
+Tory Burch · Industrial Design · Entry-level · Temporary, full-time  
+New York, NY · Pay: $26–$31/hour · Found Dec 5  
+_Temporary assistant footwear designer role on the runway team; asks for a design degree and a luxury-retail internship._
 
 **[CMG & Trend Footwear Design Intern](https://careers-crocsinc.jobs.hr.cloud.sap/job/Westwood-CMG-&-Trend-Footwear-Design-Intern-MA-02090/1455779200/)**  
 Crocs · Industrial Design · Internship · Summer 2027 (June 7 – August 13, 10 weeks)  
@@ -322,7 +398,7 @@ _On-device UI and interaction design for Shark and Ninja hardware; full-time, fi
 
 ## Industrial Design
 
-162 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (83) · [International](#industrial-design--international) (41)
+167 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (86) · [International](#industrial-design--international) (41)
 
 ### Industrial Design · Chicago area
 
@@ -354,6 +430,16 @@ _Audio products; undergrad and grad students, portfolio required._
 [Back to top](#design-job-board)
 
 ### Industrial Design · Midwest
+
+**[Corrugated Packaging and Display Designer](https://jobs.lever.co/bcipkg/520ff4b9-7a1f-4777-92f5-a2ea4685b008)**  
+Buckeye Corrugated, Inc. (BCI) · Entry-level · Full-time  
+Wooster, OH (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
+_Structural packaging and display design job at an employee-owned corrugated maker; no years of experience required._
+
+**[Architecture & Experience Designer](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Architecture---Experience-Designer_JR-202624041)**  
+General Motors · Entry-level · Full-time  
+Warren, MI (GM Design, on-site) · Pay: not listed · Found Dec 5  
+_Entry-level exhibit and environment design role in GM Design, open to industrial design graduates; relocation offered._
 
 **[CMF Designer Intern](https://careers.garmin.com/jobs/19918?lang=en-us)**  
 Garmin · Internship  
@@ -526,6 +612,21 @@ _Open to recent grads with internship experience (or 1-3 years); apply by email 
 [Back to top](#design-job-board)
 
 ### Industrial Design · Elsewhere in US
+
+**[Technical Intern - Vehicle Design Studio, Interiors](https://www.wayup.com/i-Automotive-j-Technical-Intern-Vehicle-Design-Studio-Interiors-Rivian-692479311694771/)**  
+Rivian · Internship  
+Irvine, CA · Pay: $25–$33/hour · Found Dec 5  
+_Interior design internship in Rivian's vehicle studio for students graduating May 2028 to December 2029; portfolio required._
+
+**[Timberland: Associate Designer - Footwear](https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Hampshire--Stratham-Domain-Dr-HQ---TBL/Timberland--Associate-Designer---Footwear_R-20261120-0010-2)**  
+Timberland · Entry-level · Full-time  
+Stratham, NH (hybrid, at least 3 days a week at HQ) · Pay: $56,000–$70,000/year · **Apply by Dec 18, 2026** · Found Dec 5  
+_Entry-level men's footwear design role at Timberland HQ asking for 0–2 years of experience; includes seasonal travel to Asia._
+
+**[Temp - Assistant Designer, Runway Footwear](https://toryburch.wd1.myworkdayjobs.com/toryburchcareers/job/New-York-NY/Temp---Assistant-Designer--Runway-Footwear_R0028859)**  
+Tory Burch · Entry-level · Temporary, full-time  
+New York, NY · Pay: $26–$31/hour · Found Dec 5  
+_Temporary assistant footwear designer role on the runway team; asks for a design degree and a luxury-retail internship._
 
 **[CMG & Trend Footwear Design Intern](https://careers-crocsinc.jobs.hr.cloud.sap/job/Westwood-CMG-&-Trend-Footwear-Design-Intern-MA-02090/1455779200/)**  
 Crocs · Internship · Summer 2027 (June 7 – August 13, 10 weeks)  
@@ -1152,7 +1253,7 @@ _Power tools and outdoor equipment; posting is in German._
 
 ## Graphic Design
 
-44 jobs: [Chicago area](#graphic-design--chicago-area) (4) · [Midwest](#graphic-design--midwest) (16) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (20) · [International](#graphic-design--international) (2)
+51 jobs: [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (24) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
 
@@ -1176,9 +1277,19 @@ CHAMPRO Sports · Entry-level · Full-time
 Bannockburn, IL (hybrid) · Pay: $25–$28/hour · Found Nov 10  
 _Sports uniforms and equipment graphics; asks for 2+ years of experience._
 
+**[Graphic Design Intern](https://careers.spx.com/job/Burr-Ridge-Graphic-Design-Intern-Illi-60527/1433986600/)**  
+SPX Technologies · Internship  
+Burr Ridge, IL (on-site) · Pay: not listed · Found Oct 23  
+_Industrial products company. Graphic design or visual communication majors; a Burr Ridge posting is also listed._
+
 [Back to top](#design-job-board)
 
 ### Graphic Design · Midwest
+
+**[Graphic Designer](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Graphic-Designer_JR-202624022)**  
+General Motors · Entry-level · Full-time  
+Warren, MI (GM Global Technical Center, on-site) · Pay: not listed · Found Dec 5  
+_Early-career graphics role in GM Design covering vehicle and product graphics plus event and environmental graphics; internships and school projects count toward the experience asked._
 
 **[Graphic Design Intern](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS/job/40993)**  
 LCS · Internship · Summer (12 weeks, May–August)  
@@ -1277,6 +1388,21 @@ _Fashion retail marketing design; asks for 1–2 years in a fast-paced creative 
 [Back to top](#design-job-board)
 
 ### Graphic Design · Elsewhere in US
+
+**[Assistant Graphic Designer - Creation Center Portland](https://jobs.adidas-group.com/job/Portland-Assistant-Graphic-Designer-Creation-Center-Portland-OR/1461927933/)**  
+adidas · Entry-level · Full-time  
+Portland, OR (Creation Center; hybrid) · Pay: not listed · Found Dec 5  
+_Assistant-level apparel graphics role at adidas's Portland creation center; no minimum years of experience stated._
+
+**[Animation Art Intern - Summer 2027](https://www.riotgames.com/en/j/8356855)**  
+Riot Games · Internship · Summer 2027 (10–12 weeks, full-time)  
+Los Angeles, CA (posting also says remote only) · Pay: $35.48/hour · **Apply by Jan 4, 2027** · Found Dec 5  
+_Game character and creature animation internship on League of Legends or Teamfight Tactics; applicants pick one product._
+
+**[Concept Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/j/8356866)**  
+Riot Games · Internship · Summer 2027 (12 weeks, full-time)  
+Los Angeles, CA (posting also says remote only) · Pay: $36.49/hour · **Apply by Jan 4, 2027** · Found Dec 5  
+_Illustration-heavy concept art internship for Teamfight Tactics, open to students graduating in 2028._
 
 **[Graphic Design Intern – Summer 2027](https://job-boards.greenhouse.io/nlginterns/jobs/4404977009)**  
 National Life Group · Internship · Summer 2027 (June 1 – August 6, 10 weeks)  
@@ -1378,9 +1504,19 @@ HUSH · Internship · 3 months minimum, full-time
 Brooklyn, NY · Pay: $20/hr · Found Oct 23  
 _Experiential design studio. Recent graduates only; current students aren't eligible._
 
+**[Junior Graphic Designer](https://www.storable.com/about-us/culture/careers/?gh_jid=6229546004)**  
+Storable · Entry-level · Full-time  
+Bellevue, WA (hybrid, 3 days a week in office) · Pay: $70,000–$100,000/year · Found Oct 23  
+_Software company's brand team. About 1 year of experience._
+
 [Back to top](#design-job-board)
 
 ### Graphic Design · International
+
+**[Junior Graphic Designer Sportstyle RCC Apparel](https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Graphic-Designer-Sportstyle-RCC-Apparel_R42519)**  
+PUMA · Entry-level · Full-time or part-time  
+Herzogenaurach, Germany (PUMA headquarters) · Pay: not listed · Found Dec 5  
+_Junior apparel graphics role at PUMA's German headquarters; posting in English, portfolio required._
 
 **[Communication Design Intern](https://www.teamsdesign.com/en/careers/shanghai-intern-communiation-designer)**  
 TEAMS Design · Internship  
@@ -1396,7 +1532,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-62 jobs: [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (37) · [International](#uiux--digital-product--international) (9)
+63 jobs: [Chicago area](#uiux--digital-product--chicago-area) (2) · [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (37) · [International](#uiux--digital-product--international) (9)
 
 ### UI/UX & Digital Product · Chicago area
 
@@ -1413,6 +1549,11 @@ _12-week program designing software for Shure audio products; undergrad and grad
 [Back to top](#design-job-board)
 
 ### UI/UX & Digital Product · Midwest
+
+**[UI/UX Design Summer Intern 2027](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809)**  
+Gentex Corporation · Internship · Summer 2027  
+Zeeland, MI · Pay: not listed · Found Dec 5  
+_Summer UX internship at an automotive and electronics maker in West Michigan, built around one defined project._
 
 **[UX Design Intern](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/Carmel-IN/UX-Design-Intern_R-011093)**  
 Allied Solutions · Internship · Summer 2027 (May 17 – Aug 6, 2027, 12 weeks)  
@@ -1730,7 +1871,7 @@ _UI/interaction internship for students currently enrolled full-time in an indus
 
 ## ID + GD
 
-7 jobs: [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (1) · [International](#id--gd--international) (1)
+11 jobs: [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 
 ### ID + GD · Chicago area
 
@@ -1766,6 +1907,26 @@ _Product, graphics, prints and colorways for Home and Apparel. Open to ID, GD an
 [Back to top](#design-job-board)
 
 ### ID + GD · Elsewhere in US
+
+**[Design Intern](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Design-Intern_R0013669-1)**  
+Revelyst (Giro) · Internship · Summer 2027 (90 days from June 1, 2027)  
+Irvine, CA (headquarters) · Pay: $25/hour · Found Dec 5  
+_Paid summer internship on the cycling and outdoor design team, open to industrial, product, transportation and graphic design students._
+
+**[Merchandising Displays, Design Co-op, Fall 2027](https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-FA-2027/34672)**  
+Smurfit Westrock · Co-op · Fall 2027  
+Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
+_Paid POP display design co-op open to ID, GD and packaging majors at one of five US sites, including West Chester, Ohio._
+
+**[Merchandising Displays, Design Co-op, Spring 2027](https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SP-2027/31769)**  
+Smurfit Westrock · Co-op · Spring 2027  
+Bethel, CT; Winston-Salem, NC; Marlton or Totowa, NJ; West Chester, OH; or Aston, PA (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
+_Paid POP display design co-op open to ID, GD and packaging majors at one of six US sites, including West Chester, Ohio._
+
+**[Merchandising Displays, Design Co-op, Summer 2027](https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SU-2027/31840)**  
+Smurfit Westrock · Co-op · Summer 2027  
+Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
+_Paid POP display design co-op open to ID, GD and packaging majors at one of five US sites, including West Chester, Ohio._
 
 **[Personalization Design Intern](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Personalization-Design-Intern-CO-80021/1455048800/)**  
 Crocs · Internship · Summer 2027 (June 7 – August 13, 10 weeks)  

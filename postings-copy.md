@@ -1,14 +1,119 @@
 # Copy-and-paste job list
 
-**275 open jobs** · updated Dec 5, 2026 · [readable version](postings.md)
+**292 open jobs** · updated Dec 5, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (57) · [Industrial Design](#industrial-design) (162) · [Graphic Design](#graphic-design) (44) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (7)
+Jump to: [New this week](#new-this-week) (72) · [Industrial Design](#industrial-design) (167) · [Graphic Design](#graphic-design) (51) · [UI/UX & Digital Product](#uiux--digital-product) (63) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
 Added in the last 7 days, newest first.
+
+````text
+adidas
+Assistant Graphic Designer - Creation Center Portland
+Portland, OR (Creation Center; hybrid)
+https://jobs.adidas-group.com/job/Portland-Assistant-Graphic-Designer-Creation-Center-Portland-OR/1461927933/
+````
+
+````text
+Buckeye Corrugated, Inc. (BCI)
+Corrugated Packaging and Display Designer
+Wooster, OH (on-site)
+https://jobs.lever.co/bcipkg/520ff4b9-7a1f-4777-92f5-a2ea4685b008
+````
+
+````text
+General Motors
+Architecture & Experience Designer
+Warren, MI (GM Design, on-site)
+https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Architecture---Experience-Designer_JR-202624041
+````
+
+````text
+General Motors
+Graphic Designer
+Warren, MI (GM Global Technical Center, on-site)
+https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Graphic-Designer_JR-202624022
+````
+
+````text
+Gentex Corporation
+UI/UX Design Summer Intern 2027
+Zeeland, MI
+https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809
+````
+
+````text
+PUMA
+Junior Graphic Designer Sportstyle RCC Apparel
+Herzogenaurach, Germany (PUMA headquarters)
+https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Graphic-Designer-Sportstyle-RCC-Apparel_R42519
+````
+
+````text
+Revelyst (Giro)
+Design Intern
+Irvine, CA (headquarters)
+https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Design-Intern_R0013669-1
+````
+
+````text
+Riot Games
+Animation Art Intern - Summer 2027
+Los Angeles, CA (posting also says remote only)
+https://www.riotgames.com/en/j/8356855
+````
+
+````text
+Riot Games
+Concept Art Intern, Teamfight Tactics - Summer 2027
+Los Angeles, CA (posting also says remote only)
+https://www.riotgames.com/en/j/8356866
+````
+
+````text
+Rivian
+Technical Intern - Vehicle Design Studio, Interiors
+Irvine, CA
+https://www.wayup.com/i-Automotive-j-Technical-Intern-Vehicle-Design-Studio-Interiors-Rivian-692479311694771/
+````
+
+````text
+Smurfit Westrock
+Merchandising Displays, Design Co-op, Fall 2027
+Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site)
+https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-FA-2027/34672
+````
+
+````text
+Smurfit Westrock
+Merchandising Displays, Design Co-op, Spring 2027
+Bethel, CT; Winston-Salem, NC; Marlton or Totowa, NJ; West Chester, OH; or Aston, PA (on-site)
+https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SP-2027/31769
+````
+
+````text
+Smurfit Westrock
+Merchandising Displays, Design Co-op, Summer 2027
+Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site)
+https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SU-2027/31840
+````
+
+````text
+Timberland
+Timberland: Associate Designer - Footwear
+Stratham, NH (hybrid, at least 3 days a week at HQ)
+https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Hampshire--Stratham-Domain-Dr-HQ---TBL/Timberland--Associate-Designer---Footwear_R-20261120-0010-2
+````
+
+````text
+Tory Burch
+Temp - Assistant Designer, Runway Footwear
+New York, NY
+https://toryburch.wd1.myworkdayjobs.com/toryburchcareers/job/New-York-NY/Temp---Assistant-Designer--Runway-Footwear_R0028859
+````
 
 ````text
 Crocs
@@ -414,6 +519,41 @@ https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721309006
 ## Industrial Design
 
 Newest first.
+
+````text
+Buckeye Corrugated, Inc. (BCI)
+Corrugated Packaging and Display Designer
+Wooster, OH (on-site)
+https://jobs.lever.co/bcipkg/520ff4b9-7a1f-4777-92f5-a2ea4685b008
+````
+
+````text
+General Motors
+Architecture & Experience Designer
+Warren, MI (GM Design, on-site)
+https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Architecture---Experience-Designer_JR-202624041
+````
+
+````text
+Rivian
+Technical Intern - Vehicle Design Studio, Interiors
+Irvine, CA
+https://www.wayup.com/i-Automotive-j-Technical-Intern-Vehicle-Design-Studio-Interiors-Rivian-692479311694771/
+````
+
+````text
+Timberland
+Timberland: Associate Designer - Footwear
+Stratham, NH (hybrid, at least 3 days a week at HQ)
+https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Hampshire--Stratham-Domain-Dr-HQ---TBL/Timberland--Associate-Designer---Footwear_R-20261120-0010-2
+````
+
+````text
+Tory Burch
+Temp - Assistant Designer, Runway Footwear
+New York, NY
+https://toryburch.wd1.myworkdayjobs.com/toryburchcareers/job/New-York-NY/Temp---Assistant-Designer--Runway-Footwear_R0028859
+````
 
 ````text
 Crocs
@@ -1556,6 +1696,41 @@ https://www.trig.com/careers/industrial-design-internship-design-development-tea
 Newest first.
 
 ````text
+adidas
+Assistant Graphic Designer - Creation Center Portland
+Portland, OR (Creation Center; hybrid)
+https://jobs.adidas-group.com/job/Portland-Assistant-Graphic-Designer-Creation-Center-Portland-OR/1461927933/
+````
+
+````text
+General Motors
+Graphic Designer
+Warren, MI (GM Global Technical Center, on-site)
+https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Graphic-Designer_JR-202624022
+````
+
+````text
+PUMA
+Junior Graphic Designer Sportstyle RCC Apparel
+Herzogenaurach, Germany (PUMA headquarters)
+https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Graphic-Designer-Sportstyle-RCC-Apparel_R42519
+````
+
+````text
+Riot Games
+Animation Art Intern - Summer 2027
+Los Angeles, CA (posting also says remote only)
+https://www.riotgames.com/en/j/8356855
+````
+
+````text
+Riot Games
+Concept Art Intern, Teamfight Tactics - Summer 2027
+Los Angeles, CA (posting also says remote only)
+https://www.riotgames.com/en/j/8356866
+````
+
+````text
 National Life Group
 Graphic Design Intern – Summer 2027
 Montpelier, VT or Addison, TX (on-site Mon–Thu, remote Fri)
@@ -1863,11 +2038,32 @@ Cape Town, South Africa (hybrid)
 https://jobs.lever.co/moo/f4614e24-4e9b-4c76-9373-39bbe2c9b34a
 ````
 
+````text
+SPX Technologies
+Graphic Design Intern
+Burr Ridge, IL (on-site)
+https://careers.spx.com/job/Burr-Ridge-Graphic-Design-Intern-Illi-60527/1433986600/
+````
+
+````text
+Storable
+Junior Graphic Designer
+Bellevue, WA (hybrid, 3 days a week in office)
+https://www.storable.com/about-us/culture/careers/?gh_jid=6229546004
+````
+
 [Back to top](#copy-and-paste-job-list)
 
 ## UI/UX & Digital Product
 
 Newest first.
+
+````text
+Gentex Corporation
+UI/UX Design Summer Intern 2027
+Zeeland, MI
+https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809
+````
 
 ````text
 Nebo Agency
@@ -2308,6 +2504,34 @@ https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Produc
 ## ID + GD
 
 Newest first.
+
+````text
+Revelyst (Giro)
+Design Intern
+Irvine, CA (headquarters)
+https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Design-Intern_R0013669-1
+````
+
+````text
+Smurfit Westrock
+Merchandising Displays, Design Co-op, Fall 2027
+Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site)
+https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-FA-2027/34672
+````
+
+````text
+Smurfit Westrock
+Merchandising Displays, Design Co-op, Spring 2027
+Bethel, CT; Winston-Salem, NC; Marlton or Totowa, NJ; West Chester, OH; or Aston, PA (on-site)
+https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SP-2027/31769
+````
+
+````text
+Smurfit Westrock
+Merchandising Displays, Design Co-op, Summer 2027
+Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site)
+https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SU-2027/31840
+````
 
 ````text
 Crocs
