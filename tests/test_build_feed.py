@@ -1,6 +1,5 @@
 """Tests for scripts/build_feed.py. Run: python3 -m unittest discover -s tests -v"""
 
-import copy
 import datetime as dt
 import json
 import os
