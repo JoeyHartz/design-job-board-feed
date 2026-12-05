@@ -50,6 +50,7 @@ It needs one setting, made once: **Settings → Pages → Build and deployment �
 | `watchlist/<program>/`, `watchlist/multi-program/` | Companies and job boards the daily routine checks |
 | `watchlist/_inactive/<program>/` | Watchlist entries that are switched off |
 | `watchlist/_errors/` | Watchlist entries the build couldn't use |
+| `data/registry/` | The pinned career-ops employer registry snapshot used by `scripts/discover_ats.py` (see `NOTICE.md`) |
 | `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary), `skills.md` (the weekly skills report) and `employers.md` (every employer and the whole watchlist) |
 | `logs/YYYY/MM/` | One Markdown log per build that changed something, and one per daily run |
 | `config/board.json` | Programs, allowed values, feed columns, time zone and thresholds |
@@ -159,6 +160,20 @@ These fourteen were ported from [career-ops](https://github.com/career-ops-hq/ca
 "One call per job" means at most 15 extra requests per list per day, as for SmartRecruiters. Workday and Eightfold are searched for "design", "intern" and "co-op" (up to 100 results each) instead of read whole; every other list is read whole.
 
 Not supported, by their own `robots.txt`: **Pinpoint** (every tenant site disallows all paths) and SuccessFactors **Career Site Builder** sites (their job API under `/services/` is disallowed; the older tile list on most SuccessFactors sites is allowed and is what `successfactors` reads). Those employers stay `page` or `search` entries.
+
+#### Moving search entries to job lists (watchlist proposals)
+
+Most watchlist companies are still checked by a web search. Many of them post their jobs on a job system the maintenance Action can read every night. Two pieces find those and let you switch them over in batches. Nothing changes without your tick.
+
+1. **`scripts/discover_ats.py` proposes.** For every active `search` and `page` entry it looks for a job list in three places: links already on record (the entry's `careersUrl` and its postings' links), the pinned [career-ops employer registry](NOTICE.md) in `data/registry/`, and, only if those give nothing usable, a guess at the company's Greenhouse, Lever, Ashby and SmartRecruiters address. It reads each board it finds and checks that the board really is that company, because names collide. A board is:
+   - **verified** when a link on record points at it, or a domain the board gives (its own site, its jobs' links, the registry's website) is one the entry uses;
+   - **name only** when just the board's own name matches and there is no domain to compare. These are shown but need their own tick;
+   - **not proposed** when the board names a different company or a different domain, lists no jobs, or nothing but the registry's name or a guessed address ties it to the company. Those entries are listed for follow-up with the reason, never dropped.
+   It writes `reports/watchlist-proposals.md` (and `.json`): each proposal with its evidence, how many jobs the board lists and up to five design titles. It writes nothing else.
+2. **The "Watchlist changes to review" issue approves.** Run the **Watchlist approvals** Action by hand (tick *rediscover* to run step 1 first) to open it. It shows up to 25 proposals at a time, verified first, each with **Approve**, **Reject** and **Decide later**, plus **Approve all verified**. Tick what you want, then **Apply my choices**. About a minute later the Action switches each approved entry's `method` and `sourceUrl` (its `careersUrl` is kept, and a `statusHistory` line names you and the evidence), puts rejected boards in `config/watchlist-rejected.json` so they aren't proposed again, moves "Decide later" ones to the back of the queue (`config/watchlist-deferred.json`), and starts **Build feed**. Only the method and address saved in the proposals file are used; the issue text only says which ones you ticked.
+3. **One batch at a time.** After an approval, the issue waits until the daily routine has run once (a collection log dated after the approval), so the routine reviews every job on the new lists before more are added. Then run the Action again for the next batch. The routine itself still never changes a watchlist entry.
+
+Only people in `approval.approvers` (and repo admins) can apply ticks. To refresh the registry snapshot, check out career-ops at the commit you want and run `python3 scripts/refresh_registry.py --source <checkout>`; it records the commit in `data/registry/SOURCE.json`.
 
 ## How the build works
 
@@ -288,7 +303,7 @@ python3 scripts/list_index.py
 
 - **G1:** `config/criteria.md`, steps 4–5 of `ROUTINE.md`, and `approval`, `scopeFlags`, `jobKeywords`, `jobExcludeWords` and `blockedUrlHosts` in `config/board.json` are pinned by SHA-256. A change to any of them fails the tests until the pinned hash is updated, and that needs Joey's explicit sign-off in the PR.
 - **G2:** every job list is read through `fetch_jobs.run()`, so every source gets the same title filter (`matches()`) and the same already-on-the-board check (`known_keys()`).
-- **G3, G4:** the discovery and report scripts never change `postings/` or `watchlist/`. Scripts that do so by design (the build, closing expired jobs, applying approvals) are listed by name in the test, and every new script must be added to one list or the other.
+- **G3, G4:** the discovery and report scripts never change `postings/` or `watchlist/` (`discover_ats.py` writes only to `reports/`); `watchlist_approvals.py`, which applies your ticks, is the one script that changes a watchlist entry's method and address, and its workflow checks the approver. Scripts that do so by design (the build, closing expired jobs, applying approvals) are listed by name in the test, and every new script must be added to one list or the other.
 - **G5:** `run()` drops any job whose link is on a `blockedUrlHosts` host, for every source.
 - **G6:** no job description text reaches a file or the output.
 - **G7:** the routine check above, that every new candidate is accounted for.

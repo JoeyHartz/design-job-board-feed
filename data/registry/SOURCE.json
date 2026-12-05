@@ -1,0 +1,43 @@
+{
+ "source": "https://github.com/career-ops-hq/career-ops",
+ "path": "employers/boards/",
+ "commit": "dab4bd1316106e77b7d53ead51f09d8fa3cb28de",
+ "committed": "2026-12-05",
+ "licence": "CC BY 4.0 (see LICENSE and THIRD_PARTY_NOTICES.md)",
+ "rows": 48635,
+ "rowsByAts": {
+  "applicantpro": 1272,
+  "ashby": 3809,
+  "avature": 5,
+  "breezy": 1754,
+  "clearcompany": 51,
+  "csod": 38,
+  "greenhouse": 6215,
+  "homerun": 283,
+  "jazzhr": 3091,
+  "join": 6221,
+  "lever": 2003,
+  "oraclecloud": 16,
+  "personio": 4291,
+  "phenom": 309,
+  "pinpoint": 843,
+  "recruitee": 1958,
+  "rippling": 345,
+  "smartrecruiters": 5167,
+  "successfactors": 1542,
+  "teamtailor": 2694,
+  "workable": 3185,
+  "workday": 3543
+ },
+ "fields": [
+  "ats",
+  "region",
+  "board",
+  "workday_host",
+  "careers_url",
+  "name",
+  "website"
+ ],
+ "file": "boards.ndjson.gz",
+ "sha256": "275cc1660590322e338ea88dcb75307eb494d9fb213f441b89e242a397990155"
+}
