@@ -7,8 +7,8 @@
     "GD"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "workday",
+  "sourceUrl": "https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma",
   "careersUrl": "https://about.puma.com/en/careers",
   "segment": "Footwear and apparel",
   "lastChecked": "2026-11-17",
@@ -18,6 +18,11 @@
       "date": "2026-11-10",
       "status": "active",
       "reason": "added at Joey's request"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to workday (https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma); verified by link (found via link)"
     }
   ]
 }

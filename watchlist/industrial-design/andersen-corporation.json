@@ -6,8 +6,8 @@
     "ID"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "workday",
+  "sourceUrl": "https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site",
   "careersUrl": "https://andersen.avature.net/careers",
   "segment": "Windows and doors",
   "lastChecked": "2026-11-24",
@@ -17,6 +17,11 @@
       "date": "2026-11-10",
       "status": "active",
       "reason": "added at Joey's request"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to workday (https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site); verified by link (found via link)"
     }
   ]
 }

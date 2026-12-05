@@ -7,8 +7,8 @@
     "GD"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "icims",
+  "sourceUrl": "https://careers-centricbrands.icims.com/jobs/search?ss=1",
   "careersUrl": "https://careers-centricbrands.icims.com/",
   "segment": "Fashion, footwear and accessories",
   "lastChecked": "2026-12-01",
@@ -18,6 +18,11 @@
       "date": "2026-11-30",
       "status": "active",
       "reason": "added at Joey's request: 3 postings already on the board, found through a job board or search; checked by web search"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to icims (https://careers-centricbrands.icims.com/jobs/search?ss=1); verified by link, name (found via link)"
     }
   ]
 }

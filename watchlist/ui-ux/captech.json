@@ -6,8 +6,8 @@
     "UX"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "smartrecruiters",
+  "sourceUrl": "https://api.smartrecruiters.com/v1/companies/CapTechConsulting/postings",
   "careersUrl": "",
   "segment": "Software and digital",
   "lastChecked": "2026-12-01",
@@ -17,6 +17,11 @@
       "date": "2026-11-30",
       "status": "active",
       "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; checked by web search"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to smartrecruiters (https://api.smartrecruiters.com/v1/companies/CapTechConsulting/postings); verified by link (found via link)"
     }
   ]
 }

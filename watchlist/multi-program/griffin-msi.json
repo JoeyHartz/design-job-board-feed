@@ -7,7 +7,7 @@
     "GD"
   ],
   "status": "active",
-  "method": "page",
+  "method": "jazzhr",
   "sourceUrl": "https://msichicago.applytojob.com/apply",
   "careersUrl": "https://msichicago.applytojob.com/apply",
   "segment": "Museum: exhibit design",
@@ -18,6 +18,11 @@
       "date": "2026-11-05",
       "status": "active",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from page to jazzhr (https://msichicago.applytojob.com/apply); verified by link, name (found via link)"
     }
   ]
 }

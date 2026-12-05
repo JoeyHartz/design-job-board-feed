@@ -6,8 +6,8 @@
     "ID"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "rippling",
+  "sourceUrl": "https://ats.rippling.com/krewe/jobs",
   "careersUrl": "https://ats.rippling.com/krewe",
   "segment": "Fashion, footwear and accessories",
   "lastChecked": "2026-12-03",
@@ -17,6 +17,11 @@
       "date": "2026-11-30",
       "status": "active",
       "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; checked by web search"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to rippling (https://ats.rippling.com/krewe/jobs); verified by link, name (found via link)"
     }
   ]
 }

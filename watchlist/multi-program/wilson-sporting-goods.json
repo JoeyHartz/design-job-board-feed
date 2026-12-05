@@ -7,8 +7,8 @@
     "GD"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "icims",
+  "sourceUrl": "https://careers-wilson.icims.com/jobs/search?ss=1",
   "careersUrl": "https://careers-wilson.icims.com/jobs/search?ss=1",
   "segment": "In-house ID + GD",
   "lastChecked": "2026-11-23",
@@ -23,6 +23,11 @@
       "date": "2026-11-30",
       "status": "active",
       "reason": "company renamed from \"Wilson Sporting Goods\" to \"Wilson\" to match its postings"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to icims (https://careers-wilson.icims.com/jobs/search?ss=1); verified by link (found via link)"
     }
   ]
 }

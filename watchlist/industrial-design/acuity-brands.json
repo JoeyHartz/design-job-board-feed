@@ -6,8 +6,8 @@
     "ID"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "successfactors",
+  "sourceUrl": "https://careers.acuityinc.com",
   "careersUrl": "https://careers.acuityinc.com/",
   "segment": "Lighting, Manufacturing",
   "lastChecked": "2026-11-19",
@@ -17,6 +17,11 @@
       "date": "2026-11-05",
       "status": "active",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to successfactors (https://careers.acuityinc.com); verified by domain, name (found via registry)"
     }
   ]
 }

@@ -6,8 +6,8 @@
     "ID"
   ],
   "status": "active",
-  "method": "page",
-  "sourceUrl": "https://deeplocal.applytojob.com/apply",
+  "method": "greenhouse",
+  "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/deeplocal/jobs",
   "careersUrl": "https://deeplocal.applytojob.com/apply",
   "segment": "Experiential design and fabrication",
   "lastChecked": "",
@@ -17,6 +17,11 @@
       "date": "2026-11-10",
       "status": "active",
       "reason": "added at Joey's request"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from page to greenhouse (https://boards-api.greenhouse.io/v1/boards/deeplocal/jobs); verified by link, name (found via link)"
     }
   ]
 }
