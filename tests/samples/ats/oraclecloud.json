@@ -1,0 +1,816 @@
+{
+ "method": "oraclecloud",
+ "sourceUrl": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+ "recorded": "2026-12-05",
+ "note": "Live responses; description text replaced, long lists trimmed (totals adjusted).",
+ "responses": [
+  {
+   "url": "https://ehac.fa.us6.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1,facetsList=LOCATIONS%3BWORK_LOCATIONS%3BWORKPLACE_TYPES%3BTITLES%3BCATEGORIES%3BORGANIZATIONS%3BPOSTING_DATES%3BFLEX_FIELDS,limit=200,sortBy=POSTING_DATES_DESC,offset=0&limit=200&offset=0",
+   "json": {
+    "items": [
+     {
+      "SearchId": 1,
+      "Keyword": null,
+      "CorrectedKeyword": null,
+      "UseExactKeywordFlag": false,
+      "SuggestedKeyword": null,
+      "ExecuteSpellCheckFlag": true,
+      "Location": null,
+      "LocationId": null,
+      "Radius": 0,
+      "RadiusUnit": "MI",
+      "SelectedTitlesFacet": null,
+      "SelectedCategoriesFacet": null,
+      "SelectedPostingDatesFacet": null,
+      "SelectedLocationsFacet": null,
+      "LastSelectedFacet": null,
+      "Facets": "LOCATIONS;WORK_LOCATIONS;WORKPLACE_TYPES;TITLES;CATEGORIES;ORGANIZATIONS;POSTING_DATES;FLEX_FIELDS",
+      "Offset": 0,
+      "Limit": 200,
+      "SortBy": "POSTING_DATES_DESC",
+      "TotalJobsCount": 8,
+      "Latitude": null,
+      "Longitude": null,
+      "SiteNumber": "CX_1",
+      "JobFamilyId": null,
+      "PostingStartDate": null,
+      "PostingEndDate": null,
+      "SelectedWorkLocationsFacet": null,
+      "RequisitionId": null,
+      "CandidateNumber": null,
+      "WorkLocationZipCode": null,
+      "WorkLocationCountryCode": null,
+      "SelectedFlexFieldsFacets": null,
+      "OrganizationId": null,
+      "SelectedOrganizationsFacet": null,
+      "UserTargetFacetName": null,
+      "UserTargetFacetInputTerm": null,
+      "HotJobFlag": null,
+      "WorkplaceType": null,
+      "SelectedWorkplaceTypesFacet": null,
+      "BotQRShortCode": null,
+      "requisitionList": [
+       {
+        "Id": "20766",
+        "Title": "Design Sales Specialist/Home Stylist, Part Time Flex, Portland - Pottery Barn",
+        "PostedDate": "2026-12-05",
+        "PostingEndDate": null,
+        "Language": "US",
+        "PrimaryLocationCountry": "US",
+        "GeographyId": 300000179878936,
+        "HotJobFlag": false,
+        "WorkplaceTypeCode": null,
+        "JobFamily": null,
+        "JobFunction": null,
+        "WorkerType": null,
+        "ContractType": null,
+        "ManagerLevel": null,
+        "JobSchedule": null,
+        "JobShift": null,
+        "JobType": null,
+        "StudyLevel": null,
+        "DomesticTravelRequired": null,
+        "InternationalTravelRequired": null,
+        "WorkDurationYears": null,
+        "WorkDurationMonths": null,
+        "WorkHours": null,
+        "WorkDays": null,
+        "LegalEmployer": null,
+        "BusinessUnit": null,
+        "Department": null,
+        "Organization": null,
+        "BusinessUnitId": 300000002569793,
+        "LegalEmployerId": 300000002571231,
+        "OrganizationId": 1,
+        "MediaThumbURL": null,
+        "ShortDescriptionStr": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "PrimaryLocation": "Portland, ME, United States",
+        "Distance": 1796428800000.0,
+        "TrendingFlag": false,
+        "BeFirstToApplyFlag": false,
+        "Relevancy": 9,
+        "WorkplaceType": "",
+        "ExternalQualificationsStr": null,
+        "ExternalResponsibilitiesStr": null,
+        "secondaryLocations": [],
+        "workLocation": [
+         {
+          "LocationId": 300000002831295,
+          "LocationName": "PB Maine Mall-Portland  ME",
+          "AddressLine1": "364 Maine Mall Road",
+          "AddressLine2": "W-103",
+          "AddressLine3": "Maine Mall",
+          "AddressLine4": null,
+          "Building": null,
+          "TownOrCity": "Portland",
+          "PostalCode": "04106",
+          "Country": "US",
+          "Region1": "Cumberland",
+          "Region2": "ME",
+          "Region3": null,
+          "Latitude": 43.63095,
+          "Longitude": -70.27137
+         }
+        ]
+       },
+       {
+        "Id": "21039",
+        "Title": "Design Studio Spc/Home Stylist-West Elm, La Encantada Mall, Part Time",
+        "PostedDate": "2026-12-04",
+        "PostingEndDate": null,
+        "Language": "US",
+        "PrimaryLocationCountry": "US",
+        "GeographyId": 300000179890801,
+        "HotJobFlag": false,
+        "WorkplaceTypeCode": null,
+        "JobFamily": null,
+        "JobFunction": null,
+        "WorkerType": null,
+        "ContractType": null,
+        "ManagerLevel": null,
+        "JobSchedule": null,
+        "JobShift": null,
+        "JobType": null,
+        "StudyLevel": null,
+        "DomesticTravelRequired": null,
+        "InternationalTravelRequired": null,
+        "WorkDurationYears": null,
+        "WorkDurationMonths": null,
+        "WorkHours": null,
+        "WorkDays": null,
+        "LegalEmployer": null,
+        "BusinessUnit": null,
+        "Department": null,
+        "Organization": null,
+        "BusinessUnitId": 300000002569793,
+        "LegalEmployerId": 300000002571231,
+        "OrganizationId": 1,
+        "MediaThumbURL": null,
+        "ShortDescriptionStr": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "PrimaryLocation": "Tucson, AZ, United States",
+        "Distance": 1796342400000.0,
+        "TrendingFlag": false,
+        "BeFirstToApplyFlag": false,
+        "Relevancy": 9,
+        "WorkplaceType": "",
+        "ExternalQualificationsStr": null,
+        "ExternalResponsibilitiesStr": null,
+        "secondaryLocations": [],
+        "workLocation": [
+         {
+          "LocationId": 300000009287193,
+          "LocationName": "WE-La Encantanada",
+          "AddressLine1": "2905 East Skyline Drive",
+          "AddressLine2": "Suite 111",
+          "AddressLine3": null,
+          "AddressLine4": null,
+          "Building": null,
+          "TownOrCity": "Tucson",
+          "PostalCode": "85718",
+          "Country": "US",
+          "Region1": "Pima",
+          "Region2": "AZ",
+          "Region3": null,
+          "Latitude": 32.3111,
+          "Longitude": -110.92077
+         }
+        ]
+       },
+       {
+        "Id": "21033",
+        "Title": "Assistant Store Manager - Sales & Service, Full Time, Pembroke Pines - West Elm",
+        "PostedDate": "2026-12-03",
+        "PostingEndDate": null,
+        "Language": "US",
+        "PrimaryLocationCountry": "US",
+        "GeographyId": 300000179886715,
+        "HotJobFlag": false,
+        "WorkplaceTypeCode": null,
+        "JobFamily": null,
+        "JobFunction": null,
+        "WorkerType": null,
+        "ContractType": null,
+        "ManagerLevel": null,
+        "JobSchedule": null,
+        "JobShift": null,
+        "JobType": null,
+        "StudyLevel": null,
+        "DomesticTravelRequired": null,
+        "InternationalTravelRequired": null,
+        "WorkDurationYears": null,
+        "WorkDurationMonths": null,
+        "WorkHours": null,
+        "WorkDays": null,
+        "LegalEmployer": null,
+        "BusinessUnit": null,
+        "Department": null,
+        "Organization": null,
+        "BusinessUnitId": 300000002569793,
+        "LegalEmployerId": 300000002571231,
+        "OrganizationId": 1,
+        "MediaThumbURL": null,
+        "ShortDescriptionStr": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "PrimaryLocation": "Pembroke Pines, FL, United States",
+        "Distance": 1796256000000.0,
+        "TrendingFlag": false,
+        "BeFirstToApplyFlag": false,
+        "Relevancy": 9,
+        "WorkplaceType": "",
+        "ExternalQualificationsStr": null,
+        "ExternalResponsibilitiesStr": null,
+        "secondaryLocations": [],
+        "workLocation": [
+         {
+          "LocationId": 300002912615380,
+          "LocationName": "WE Pembroke Gardens-Pembroke Pines FL",
+          "AddressLine1": "14570 SW 5th St",
+          "AddressLine2": null,
+          "AddressLine3": "The Shops at Pembroke Gardens",
+          "AddressLine4": null,
+          "Building": null,
+          "TownOrCity": "Pembroke Pines",
+          "PostalCode": "33027",
+          "Country": "US",
+          "Region1": "Broward",
+          "Region2": "FL",
+          "Region3": null,
+          "Latitude": 25.98482,
+          "Longitude": -80.34242
+         }
+        ]
+       },
+       {
+        "Id": "21032",
+        "Title": "Lead Visual, Part Time Flex, Wrentham - West Elm Outlet",
+        "PostedDate": "2026-12-03",
+        "PostingEndDate": null,
+        "Language": "US",
+        "PrimaryLocationCountry": "US",
+        "GeographyId": 300000179887801,
+        "HotJobFlag": false,
+        "WorkplaceTypeCode": null,
+        "JobFamily": null,
+        "JobFunction": null,
+        "WorkerType": null,
+        "ContractType": null,
+        "ManagerLevel": null,
+        "JobSchedule": null,
+        "JobShift": null,
+        "JobType": null,
+        "StudyLevel": null,
+        "DomesticTravelRequired": null,
+        "InternationalTravelRequired": null,
+        "WorkDurationYears": null,
+        "WorkDurationMonths": null,
+        "WorkHours": null,
+        "WorkDays": null,
+        "LegalEmployer": null,
+        "BusinessUnit": null,
+        "Department": null,
+        "Organization": null,
+        "BusinessUnitId": 300000002569793,
+        "LegalEmployerId": 300000002571231,
+        "OrganizationId": 1,
+        "MediaThumbURL": null,
+        "ShortDescriptionStr": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "PrimaryLocation": "Wrentham, MA, United States",
+        "Distance": 1796256000000.0,
+        "TrendingFlag": false,
+        "BeFirstToApplyFlag": false,
+        "Relevancy": 9,
+        "WorkplaceType": "",
+        "ExternalQualificationsStr": null,
+        "ExternalResponsibilitiesStr": null,
+        "secondaryLocations": [],
+        "workLocation": [
+         {
+          "LocationId": 300000414984467,
+          "LocationName": "WE Wrentham Village Premium Outlets-Wrentham MA",
+          "AddressLine1": "1 Outlet Blvd",
+          "AddressLine2": "Suite 0100",
+          "AddressLine3": "Wrentham Village Premium Outlets",
+          "AddressLine4": null,
+          "Building": null,
+          "TownOrCity": "Wrentham",
+          "PostalCode": "02093",
+          "Country": "US",
+          "Region1": "Norfolk",
+          "Region2": "MA",
+          "Region3": null,
+          "Latitude": 42.05998,
+          "Longitude": -71.34368
+         }
+        ]
+       },
+       {
+        "Id": "21034",
+        "Title": "Assistant Store Manager - Operation, Full Time, Pembroke Pines - West Elm",
+        "PostedDate": "2026-12-03",
+        "PostingEndDate": null,
+        "Language": "US",
+        "PrimaryLocationCountry": "US",
+        "GeographyId": 300000179886715,
+        "HotJobFlag": false,
+        "WorkplaceTypeCode": null,
+        "JobFamily": null,
+        "JobFunction": null,
+        "WorkerType": null,
+        "ContractType": null,
+        "ManagerLevel": null,
+        "JobSchedule": null,
+        "JobShift": null,
+        "JobType": null,
+        "StudyLevel": null,
+        "DomesticTravelRequired": null,
+        "InternationalTravelRequired": null,
+        "WorkDurationYears": null,
+        "WorkDurationMonths": null,
+        "WorkHours": null,
+        "WorkDays": null,
+        "LegalEmployer": null,
+        "BusinessUnit": null,
+        "Department": null,
+        "Organization": null,
+        "BusinessUnitId": 300000002569793,
+        "LegalEmployerId": 300000002571231,
+        "OrganizationId": 1,
+        "MediaThumbURL": null,
+        "ShortDescriptionStr": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "PrimaryLocation": "Pembroke Pines, FL, United States",
+        "Distance": 1796256000000.0,
+        "TrendingFlag": false,
+        "BeFirstToApplyFlag": false,
+        "Relevancy": 9,
+        "WorkplaceType": "",
+        "ExternalQualificationsStr": null,
+        "ExternalResponsibilitiesStr": null,
+        "secondaryLocations": [],
+        "workLocation": [
+         {
+          "LocationId": 300002912615380,
+          "LocationName": "WE Pembroke Gardens-Pembroke Pines FL",
+          "AddressLine1": "14570 SW 5th St",
+          "AddressLine2": null,
+          "AddressLine3": "The Shops at Pembroke Gardens",
+          "AddressLine4": null,
+          "Building": null,
+          "TownOrCity": "Pembroke Pines",
+          "PostalCode": "33027",
+          "Country": "US",
+          "Region1": "Broward",
+          "Region2": "FL",
+          "Region3": null,
+          "Latitude": 25.98482,
+          "Longitude": -80.34242
+         }
+        ]
+       },
+       {
+        "Id": "21035",
+        "Title": "Lead Visual, Full Time, Pembroke Pines - West Elm",
+        "PostedDate": "2026-12-03",
+        "PostingEndDate": null,
+        "Language": "US",
+        "PrimaryLocationCountry": "US",
+        "GeographyId": 300000179886715,
+        "HotJobFlag": false,
+        "WorkplaceTypeCode": null,
+        "JobFamily": null,
+        "JobFunction": null,
+        "WorkerType": null,
+        "ContractType": null,
+        "ManagerLevel": null,
+        "JobSchedule": null,
+        "JobShift": null,
+        "JobType": null,
+        "StudyLevel": null,
+        "DomesticTravelRequired": null,
+        "InternationalTravelRequired": null,
+        "WorkDurationYears": null,
+        "WorkDurationMonths": null,
+        "WorkHours": null,
+        "WorkDays": null,
+        "LegalEmployer": null,
+        "BusinessUnit": null,
+        "Department": null,
+        "Organization": null,
+        "BusinessUnitId": 300000002569793,
+        "LegalEmployerId": 300000002571231,
+        "OrganizationId": 1,
+        "MediaThumbURL": null,
+        "ShortDescriptionStr": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "PrimaryLocation": "Pembroke Pines, FL, United States",
+        "Distance": 1796256000000.0,
+        "TrendingFlag": false,
+        "BeFirstToApplyFlag": false,
+        "Relevancy": 9,
+        "WorkplaceType": "",
+        "ExternalQualificationsStr": null,
+        "ExternalResponsibilitiesStr": null,
+        "secondaryLocations": [],
+        "workLocation": [
+         {
+          "LocationId": 300002912615380,
+          "LocationName": "WE Pembroke Gardens-Pembroke Pines FL",
+          "AddressLine1": "14570 SW 5th St",
+          "AddressLine2": null,
+          "AddressLine3": "The Shops at Pembroke Gardens",
+          "AddressLine4": null,
+          "Building": null,
+          "TownOrCity": "Pembroke Pines",
+          "PostalCode": "33027",
+          "Country": "US",
+          "Region1": "Broward",
+          "Region2": "FL",
+          "Region3": null,
+          "Latitude": 25.98482,
+          "Longitude": -80.34242
+         }
+        ]
+       },
+       {
+        "Id": "21036",
+        "Title": "Assoc Store Mgr",
+        "PostedDate": "2026-12-03",
+        "PostingEndDate": null,
+        "Language": "US",
+        "PrimaryLocationCountry": "US",
+        "GeographyId": 300000179875131,
+        "HotJobFlag": false,
+        "WorkplaceTypeCode": null,
+        "JobFamily": null,
+        "JobFunction": null,
+        "WorkerType": null,
+        "ContractType": null,
+        "ManagerLevel": null,
+        "JobSchedule": null,
+        "JobShift": null,
+        "JobType": null,
+        "StudyLevel": null,
+        "DomesticTravelRequired": null,
+        "InternationalTravelRequired": null,
+        "WorkDurationYears": null,
+        "WorkDurationMonths": null,
+        "WorkHours": null,
+        "WorkDays": null,
+        "LegalEmployer": null,
+        "BusinessUnit": null,
+        "Department": null,
+        "Organization": null,
+        "BusinessUnitId": 300000002569793,
+        "LegalEmployerId": 300000002571231,
+        "OrganizationId": 1,
+        "MediaThumbURL": null,
+        "ShortDescriptionStr": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "PrimaryLocation": "Saint Louis, MO, United States",
+        "Distance": 1796256000000.0,
+        "TrendingFlag": false,
+        "BeFirstToApplyFlag": false,
+        "Relevancy": 9,
+        "WorkplaceType": "",
+        "ExternalQualificationsStr": null,
+        "ExternalResponsibilitiesStr": null,
+        "secondaryLocations": [],
+        "workLocation": [
+         {
+          "LocationId": 300000002815620,
+          "LocationName": "WS Plaza Frontenac-St Louis MO",
+          "AddressLine1": "260 Plaza Frontenac",
+          "AddressLine2": null,
+          "AddressLine3": "Plaza Frontenac",
+          "AddressLine4": null,
+          "Building": null,
+          "TownOrCity": "Saint Louis",
+          "PostalCode": "63131",
+          "Country": "US",
+          "Region1": "Saint Louis",
+          "Region2": "MO",
+          "Region3": null,
+          "Latitude": 38.61602,
+          "Longitude": -90.44238
+         }
+        ]
+       },
+       {
+        "Id": "21037",
+        "Title": "General Manager, Full Time, Pembroke Pines - West Elm",
+        "PostedDate": "2026-12-03",
+        "PostingEndDate": null,
+        "Language": "US",
+        "PrimaryLocationCountry": "US",
+        "GeographyId": 300000179886715,
+        "HotJobFlag": false,
+        "WorkplaceTypeCode": null,
+        "JobFamily": null,
+        "JobFunction": null,
+        "WorkerType": null,
+        "ContractType": null,
+        "ManagerLevel": null,
+        "JobSchedule": null,
+        "JobShift": null,
+        "JobType": null,
+        "StudyLevel": null,
+        "DomesticTravelRequired": null,
+        "InternationalTravelRequired": null,
+        "WorkDurationYears": null,
+        "WorkDurationMonths": null,
+        "WorkHours": null,
+        "WorkDays": null,
+        "LegalEmployer": null,
+        "BusinessUnit": null,
+        "Department": null,
+        "Organization": null,
+        "BusinessUnitId": 300000002569793,
+        "LegalEmployerId": 300000002571231,
+        "OrganizationId": 1,
+        "MediaThumbURL": null,
+        "ShortDescriptionStr": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "PrimaryLocation": "Pembroke Pines, FL, United States",
+        "Distance": 1796256000000.0,
+        "TrendingFlag": false,
+        "BeFirstToApplyFlag": false,
+        "Relevancy": 9,
+        "WorkplaceType": "",
+        "ExternalQualificationsStr": null,
+        "ExternalResponsibilitiesStr": null,
+        "secondaryLocations": [],
+        "workLocation": [
+         {
+          "LocationId": 300002912615380,
+          "LocationName": "WE Pembroke Gardens-Pembroke Pines FL",
+          "AddressLine1": "14570 SW 5th St",
+          "AddressLine2": null,
+          "AddressLine3": "The Shops at Pembroke Gardens",
+          "AddressLine4": null,
+          "Building": null,
+          "TownOrCity": "Pembroke Pines",
+          "PostalCode": "33027",
+          "Country": "US",
+          "Region1": "Broward",
+          "Region2": "FL",
+          "Region3": null,
+          "Latitude": 25.98482,
+          "Longitude": -80.34242
+         }
+        ]
+       }
+      ],
+      "categoriesFacet": [],
+      "locationsFacet": [
+       {
+        "Id": 300000000271149,
+        "Name": "United States",
+        "TotalCount": 1019
+       },
+       {
+        "Id": 300000179853493,
+        "Name": "CA, United States",
+        "TotalCount": 313
+       },
+       {
+        "Id": 300000179900034,
+        "Name": "San Francisco, CA, United States",
+        "TotalCount": 106
+       },
+       {
+        "Id": 300000179853521,
+        "Name": "NY, United States",
+        "TotalCount": 100
+       },
+       {
+        "Id": 300000179853498,
+        "Name": "FL, United States",
+        "TotalCount": 76
+       },
+       {
+        "Id": 300000179853532,
+        "Name": "TX, United States",
+        "TotalCount": 51
+       },
+       {
+        "Id": 300000179853526,
+        "Name": "OR, United States",
+        "TotalCount": 47
+       },
+       {
+        "Id": 300000179884832,
+        "Name": "Portland, OR, United States",
+        "TotalCount": 43
+       },
+       {
+        "Id": 300000179853502,
+        "Name": "IL, United States",
+        "TotalCount": 40
+       },
+       {
+        "Id": 300000179853519,
+        "Name": "NJ, United States",
+        "TotalCount": 40
+       }
+      ],
+      "postingDatesFacet": [
+       {
+        "Id": 7,
+        "Name": "Less than 7 days",
+        "TotalCount": 22
+       },
+       {
+        "Id": 30,
+        "Name": "Less than 30 days",
+        "TotalCount": 108
+       },
+       {
+        "Id": 31,
+        "Name": "Greater than 30 days",
+        "TotalCount": 971
+       }
+      ],
+      "titlesFacet": [
+       {
+        "Id": "RTSA",
+        "Name": "Retail - Selling - Associates",
+        "TotalCount": 550
+       },
+       {
+        "Id": "CORP",
+        "Name": "Corporate",
+        "TotalCount": 228
+       },
+       {
+        "Id": "RTNSA",
+        "Name": "Retail - Non-Selling - Associates",
+        "TotalCount": 168
+       },
+       {
+        "Id": "RMASMACM",
+        "Name": "Retail Management - ASM/ACM/Acting Manager",
+        "TotalCount": 93
+       },
+       {
+        "Id": "RMGM",
+        "Name": "Retail Management - GM",
+        "TotalCount": 21
+       },
+       {
+        "Id": "SC",
+        "Name": "Supply Chain",
+        "TotalCount": 12
+       },
+       {
+        "Id": "HR",
+        "Name": "Human Resources",
+        "TotalCount": 3
+       },
+       {
+        "Id": "OTHER",
+        "Name": "Others (Unknown Job Function)",
+        "TotalCount": 1
+       }
+      ],
+      "workLocationsFacet": [
+       {
+        "Id": 300000002835703,
+        "Name": "CO Washington Street NY",
+        "TotalCount": 38
+       },
+       {
+        "Id": 300000002827324,
+        "Name": "CO Ice House 1",
+        "TotalCount": 31
+       },
+       {
+        "Id": 300000002840149,
+        "Name": "CO Van Ness Ave CA",
+        "TotalCount": 31
+       },
+       {
+        "Id": 300000002829965,
+        "Name": "CO Ice House 2",
+        "TotalCount": 22
+       },
+       {
+        "Id": 300000990456903,
+        "Name": "INDIA Pune",
+        "TotalCount": 21
+       },
+       {
+        "Id": 300000002828825,
+        "Name": "CO Rejuvenation - Grand Ave",
+        "TotalCount": 18
+       },
+       {
+        "Id": 300000002828977,
+        "Name": "CO 100 North Point",
+        "TotalCount": 16
+       },
+       {
+        "Id": 300000002822878,
+        "Name": "CO Rocklin CA",
+        "TotalCount": 14
+       },
+       {
+        "Id": 300001019250295,
+        "Name": "CO Oakland CA",
+        "TotalCount": 12
+       },
+       {
+        "Id": 300002912615380,
+        "Name": "WE Pembroke Gardens-Pembroke Pines FL",
+        "TotalCount": 11
+       }
+      ],
+      "flexFieldsFacet": [],
+      "organizationsFacet": [
+       {
+        "Id": 1,
+        "Name": "Williams Sonoma Inc.",
+        "TotalCount": 1040
+       },
+       {
+        "Id": 300000002569893,
+        "Name": "REJUVENATION, INC.",
+        "TotalCount": 8
+       },
+       {
+        "Id": 300000002569793,
+        "Name": "W-S STORES, INC.",
+        "TotalCount": 4
+       },
+       {
+        "Id": 300000002861153,
+        "Name": "W-S INDIA",
+        "TotalCount": 2
+       },
+       {
+        "Id": 300000002569803,
+        "Name": "W-S DTC, INC.",
+        "TotalCount": 1
+       },
+       {
+        "Id": 300000002569943,
+        "Name": "W-S UK Limited",
+        "TotalCount": 1
+       },
+       {
+        "Id": 300000002569993,
+        "Name": "W-S PORTUGAL",
+        "TotalCount": 1
+       },
+       {
+        "Id": 300000002861043,
+        "Name": "W-S SINGAPORE",
+        "TotalCount": 1
+       },
+       {
+        "Id": 300000002861123,
+        "Name": "W-S CHINA-SHENZHEN",
+        "TotalCount": 1
+       }
+      ],
+      "workplaceTypesFacet": [
+       {
+        "Id": "ORA_ON_SITE",
+        "Name": "On-site",
+        "TotalCount": 1059
+       },
+       {
+        "Id": "ORA_HYBRID",
+        "Name": "Hybrid",
+        "TotalCount": 15
+       },
+       {
+        "Id": "ORA_REMOTE",
+        "Name": "Remote",
+        "TotalCount": 2
+       }
+      ]
+     }
+    ],
+    "count": 1,
+    "hasMore": false,
+    "limit": 200,
+    "offset": 0,
+    "links": [
+     {
+      "rel": "self",
+      "href": "https://ehac.fa.us6.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions",
+      "name": "recruitingCEJobRequisitions",
+      "kind": "collection"
+     },
+     {
+      "rel": "action",
+      "href": "https://ehac.fa.us6.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions/action/getRequisitionsLocationCoordinates",
+      "name": "getRequisitionsLocationCoordinates",
+      "kind": "other"
+     },
+     {
+      "rel": "action",
+      "href": "https://ehac.fa.us6.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions/action/getRequisitionDetailsForMap",
+      "name": "getRequisitionDetailsForMap",
+      "kind": "other"
+     }
+    ]
+   }
+  }
+ ]
+}

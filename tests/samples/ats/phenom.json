@@ -1,0 +1,805 @@
+{
+ "method": "phenom",
+ "sourceUrl": "https://careers.chewy.com/us/en",
+ "recorded": "2026-12-05",
+ "note": "Live responses; description text replaced, long lists trimmed (totals adjusted).",
+ "responses": [
+  {
+   "url": "https://careers.chewy.com/widgets",
+   "post": {
+    "lang": "en_global",
+    "deviceType": "desktop",
+    "country": "global",
+    "pageName": "search-results",
+    "ddoKey": "refineSearch",
+    "sortBy": "",
+    "subsearch": "",
+    "jobs": true,
+    "counts": true,
+    "all_fields": [
+     "category",
+     "country",
+     "city"
+    ],
+    "clearAll": false,
+    "jdsource": "facets",
+    "isSliderEnable": false,
+    "pageId": "page10",
+    "siteType": "external",
+    "keywords": "",
+    "global": true,
+    "selected_fields": {},
+    "locationData": {},
+    "size": 500,
+    "from": 0
+   },
+   "json": {
+    "refineSearch": {
+     "status": 200,
+     "hits": 218,
+     "totalHits": 8,
+     "data": {
+      "jobs": [
+       {
+        "ml_skills": [
+         "warehouse operations",
+         "distribution center management",
+         "inventory management",
+         "shipping and receiving",
+         "microsoft office",
+         "safety compliance",
+         "time keeping software",
+         "quality assurance",
+         "employee training",
+         "performance management",
+         "data analysis",
+         "employee relations",
+         "conflict resolution",
+         "stakeholder management",
+         "bilingual spanish"
+        ],
+        "type": "Full time",
+        "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "state": "Missouri",
+        "siteType": "external",
+        "multi_category": [
+         "Fulfillment Center Operations"
+        ],
+        "reqId": "R29049",
+        "city": "Belton",
+        "latitude": "38.81195",
+        "multi_location": [
+         "Belton, MO"
+        ],
+        "address": "15999 South Outer Rd., Belton, MO 64012, United States of America",
+        "applyUrl": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Belton-MO/Area-Manager_R29049/apply",
+        "ml_job_parser": {
+         "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_ats": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_keyword": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_first200": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino."
+        },
+        "cityState": "Belton, Missouri",
+        "country": "United States of America",
+        "visibilityType": "External",
+        "longitude": "-94.5319",
+        "jobId": "R29049",
+        "locale": "en_US",
+        "title": "Area Manager",
+        "jobSeqNo": "CHINUSR29049EXTERNALENUS",
+        "postedDate": "2026-08-27T00:00:00.000+0000",
+        "dateCreated": "2026-03-13T16:20:56.343+0000",
+        "cityStateCountry": "Belton, Missouri, United States of America",
+        "visibilitySiteType": [
+         "external"
+        ],
+        "employmentType": "Full time",
+        "jobVisibility": [
+         "external"
+        ],
+        "location": "Belton, MO",
+        "category": "Fulfillment Center Operations",
+        "externalApply": false,
+        "isMultiLocation": true,
+        "multi_location_array": [
+         {
+          "latlong": {
+           "lon": -94.5319,
+           "lat": 38.81195
+          },
+          "location": "Belton, MO"
+         }
+        ],
+        "isMultiCategory": true,
+        "multi_category_array": [
+         {
+          "category": "Fulfillment Center Operations"
+         }
+        ],
+        "badge": ""
+       },
+       {
+        "ml_skills": [
+         "switcher operation",
+         "trailer movement",
+         "safety compliance",
+         "order fulfillment",
+         "yard equipment inspection",
+         "loading and unloading",
+         "two-way radio operation",
+         "customer service",
+         "order picking",
+         "box making",
+         "replenishment",
+         "prioritization",
+         "organizational skills",
+         "independent work",
+         "verbal communication",
+         "written communication",
+         "heavy machinery operation",
+         "team lift operation",
+         "adaptability"
+        ],
+        "type": "Full time",
+        "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "state": "Pennsylvania",
+        "siteType": "external",
+        "multi_category": [
+         "Fulfillment Center Operations"
+        ],
+        "reqId": "R28747",
+        "city": "Jessup",
+        "latitude": "41.46869",
+        "multi_location": [
+         "Jessup, PA"
+        ],
+        "address": "37 Archbald Heights Road, Jessup, PA 18434, United States of America",
+        "applyUrl": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Jessup-PA/Switcher-Driver-I_R28747-1/apply",
+        "ml_job_parser": {
+         "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_ats": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_keyword": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_first200": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino."
+        },
+        "cityState": "Jessup, Pennsylvania",
+        "country": "United States of America",
+        "visibilityType": "External",
+        "longitude": "-75.56213",
+        "jobId": "R28747",
+        "locale": "en_US",
+        "title": "Switcher Driver I",
+        "jobSeqNo": "CHINUSR28747EXTERNALENUS",
+        "postedDate": "2026-10-02T00:00:00.000+0000",
+        "dateCreated": "2026-02-12T16:20:36.184+0000",
+        "cityStateCountry": "Jessup, Pennsylvania, United States of America",
+        "visibilitySiteType": [
+         "external"
+        ],
+        "employmentType": "Full time",
+        "jobVisibility": [
+         "external"
+        ],
+        "location": "Jessup, PA",
+        "category": "Fulfillment Center Operations",
+        "externalApply": false,
+        "isMultiLocation": true,
+        "multi_location_array": [
+         {
+          "latlong": {
+           "lon": -75.56213,
+           "lat": 41.46869
+          },
+          "location": "Jessup, PA"
+         }
+        ],
+        "isMultiCategory": true,
+        "multi_category_array": [
+         {
+          "category": "Fulfillment Center Operations"
+         }
+        ],
+        "badge": ""
+       },
+       {
+        "type": "Full time",
+        "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "state": "Pennsylvania",
+        "siteType": "external",
+        "multi_category": [
+         "Fulfillment Center Operations"
+        ],
+        "reqId": "R31074",
+        "city": "Wilkes-Barre",
+        "latitude": "41.24591",
+        "multi_location": [
+         "Wilkes-Barre, PA"
+        ],
+        "address": "600 New Commerce Boulevard, Wilkes-Barre, PA 18706, United States of America",
+        "applyUrl": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Wilkes-Barre-PA/Switcher-Driver-I_R31074/apply",
+        "cityState": "Wilkes-Barre, Pennsylvania",
+        "country": "United States of America",
+        "visibilityType": "External",
+        "longitude": "-75.88131",
+        "jobId": "R31074",
+        "locale": "en_US",
+        "title": "Switcher Driver I",
+        "jobSeqNo": "CHINUSR31074EXTERNALENUS",
+        "postedDate": "2026-10-02T00:00:00.000+0000",
+        "dateCreated": "2026-10-02T15:11:15.991+0000",
+        "cityStateCountry": "Wilkes-Barre, Pennsylvania, United States of America",
+        "visibilitySiteType": [
+         "external"
+        ],
+        "employmentType": "Full time",
+        "jobVisibility": [
+         "external"
+        ],
+        "location": "Wilkes-Barre, PA",
+        "category": "Fulfillment Center Operations",
+        "ml_skills": [
+         "switcher operation",
+         "driver’s license",
+         "safety compliance",
+         "trailer loading and unloading",
+         "order fulfillment",
+         "yard equipment inspection",
+         "two-way radio operation",
+         "order picking",
+         "customer service",
+         "organizational skills",
+         "prioritization",
+         "heavy machinery operation",
+         "verbal communication",
+         "written communication",
+         "team collaboration",
+         "adaptability"
+        ],
+        "ml_job_parser": {
+         "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_first200": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_keyword": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_ats": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino."
+        },
+        "externalApply": false,
+        "isMultiLocation": true,
+        "multi_location_array": [
+         {
+          "latlong": {
+           "lon": -75.88131,
+           "lat": 41.24591
+          },
+          "location": "Wilkes-Barre, PA"
+         }
+        ],
+        "isMultiCategory": true,
+        "multi_category_array": [
+         {
+          "category": "Fulfillment Center Operations"
+         }
+        ],
+        "badge": ""
+       },
+       {
+        "type": "Full time",
+        "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "state": "Tennessee",
+        "siteType": "external",
+        "multi_category": [
+         "Fulfillment Center Operations"
+        ],
+        "reqId": "R31075",
+        "city": "Mount Juliet",
+        "latitude": "36.20005",
+        "multi_location": [
+         "Mount Juliet, TN"
+        ],
+        "address": "1281 Couchville Pike, Mount Juliet, TN 37122-4706, United States of America",
+        "applyUrl": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Mount-Juliet-TN/Switcher-Driver-I_R31075/apply",
+        "cityState": "Mount Juliet, Tennessee",
+        "country": "United States of America",
+        "visibilityType": "External",
+        "longitude": "-86.51861",
+        "jobId": "R31075",
+        "locale": "en_US",
+        "title": "Switcher Driver I",
+        "jobSeqNo": "CHINUSR31075EXTERNALENUS",
+        "postedDate": "2026-10-02T00:00:00.000+0000",
+        "dateCreated": "2026-10-02T15:11:15.990+0000",
+        "cityStateCountry": "Mount Juliet, Tennessee, United States of America",
+        "visibilitySiteType": [
+         "external"
+        ],
+        "employmentType": "Full time",
+        "jobVisibility": [
+         "external"
+        ],
+        "location": "Mount Juliet, TN",
+        "category": "Fulfillment Center Operations",
+        "ml_skills": [
+         "switcher operation",
+         "trailer movement",
+         "safety compliance",
+         "valid driver’s license",
+         "knowledge proficiency testing",
+         "order fulfillment",
+         "yard equipment inspection",
+         "two-way radio operation",
+         "order picking",
+         "box making",
+         "loading and unloading",
+         "customer service",
+         "organizational skills",
+         "prioritization",
+         "independent work",
+         "verbal communication",
+         "written communication",
+         "heavy machinery operation",
+         "team lift operation",
+         "adaptability"
+        ],
+        "ml_job_parser": {
+         "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_first200": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_keyword": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_ats": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino."
+        },
+        "externalApply": false,
+        "isMultiLocation": true,
+        "multi_location_array": [
+         {
+          "latlong": {
+           "lon": -86.51861,
+           "lat": 36.20005
+          },
+          "location": "Mount Juliet, TN"
+         }
+        ],
+        "isMultiCategory": true,
+        "multi_category_array": [
+         {
+          "category": "Fulfillment Center Operations"
+         }
+        ],
+        "badge": ""
+       },
+       {
+        "ml_skills": [
+         "switcher operation",
+         "trailer loading and unloading",
+         "safety compliance",
+         "valid driver’s license",
+         "knowledge proficiency testing",
+         "order fulfillment",
+         "yard equipment inspection",
+         "two-way radio operation",
+         "order picking",
+         "box making",
+         "fulfillment center operations",
+         "customer service",
+         "organizational skills",
+         "prioritization",
+         "independent work",
+         "verbal communication",
+         "written communication",
+         "heavy machinery operation",
+         "team lift operation",
+         "adaptability"
+        ],
+        "type": "Full time",
+        "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "state": "Pennsylvania",
+        "siteType": "external",
+        "multi_category": [
+         "Fulfillment Center Operations"
+        ],
+        "reqId": "R31071",
+        "city": "Lewisberry",
+        "latitude": "40.13509",
+        "multi_location": [
+         "Lewisberry, PA"
+        ],
+        "address": "100 Goodman Drive, Lewisberry, PA 17339, United States of America",
+        "applyUrl": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Lewisberry-PA/Switcher-Driver-I_R31071/apply",
+        "ml_job_parser": {
+         "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_ats": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_keyword": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_first200": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino."
+        },
+        "cityState": "Lewisberry, Pennsylvania",
+        "country": "United States of America",
+        "visibilityType": "External",
+        "longitude": "-76.85969",
+        "jobId": "R31071",
+        "locale": "en_US",
+        "title": "Switcher Driver I",
+        "jobSeqNo": "CHINUSR31071EXTERNALENUS",
+        "postedDate": "2026-10-02T00:00:00.000+0000",
+        "dateCreated": "2026-10-02T14:10:36.322+0000",
+        "cityStateCountry": "Lewisberry, Pennsylvania, United States of America",
+        "visibilitySiteType": [
+         "external"
+        ],
+        "employmentType": "Full time",
+        "jobVisibility": [
+         "external"
+        ],
+        "location": "Lewisberry, PA",
+        "category": "Fulfillment Center Operations",
+        "externalApply": false,
+        "isMultiLocation": true,
+        "multi_location_array": [
+         {
+          "latlong": {
+           "lon": -76.85969,
+           "lat": 40.13509
+          },
+          "location": "Lewisberry, PA"
+         }
+        ],
+        "isMultiCategory": true,
+        "multi_category_array": [
+         {
+          "category": "Fulfillment Center Operations"
+         }
+        ],
+        "badge": ""
+       },
+       {
+        "ml_skills": [
+         "warehouse operations",
+         "distribution center management",
+         "inventory management",
+         "shipping and receiving",
+         "microsoft office",
+         "time keeping software",
+         "safety compliance",
+         "employee training",
+         "performance management",
+         "employee relations",
+         "data analysis",
+         "conflict resolution",
+         "stakeholder management",
+         "bilingual spanish"
+        ],
+        "type": "Full time",
+        "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "state": "Pennsylvania",
+        "siteType": "external",
+        "multi_category": [
+         "Fulfillment Center Operations"
+        ],
+        "reqId": "R30156",
+        "city": "Jessup",
+        "latitude": "41.46869",
+        "multi_location": [
+         "Jessup, PA"
+        ],
+        "address": "37 Archbald Heights Road, Jessup, PA 18434, United States of America",
+        "applyUrl": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Jessup-PA/Area-Manager_R30156/apply",
+        "ml_job_parser": {
+         "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_ats": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_keyword": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_first200": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino."
+        },
+        "cityState": "Jessup, Pennsylvania",
+        "country": "United States of America",
+        "visibilityType": "External",
+        "longitude": "-75.56213",
+        "jobId": "R30156",
+        "locale": "en_US",
+        "title": "Area Manager",
+        "jobSeqNo": "CHINUSR30156EXTERNALENUS",
+        "postedDate": "2026-10-15T00:00:00.000+0000",
+        "dateCreated": "2026-07-10T20:21:22.338+0000",
+        "cityStateCountry": "Jessup, Pennsylvania, United States of America",
+        "visibilitySiteType": [
+         "external"
+        ],
+        "employmentType": "Full time",
+        "jobVisibility": [
+         "external"
+        ],
+        "location": "Jessup, PA",
+        "category": "Fulfillment Center Operations",
+        "externalApply": false,
+        "isMultiLocation": true,
+        "multi_location_array": [
+         {
+          "latlong": {
+           "lon": -75.56213,
+           "lat": 41.46869
+          },
+          "location": "Jessup, PA"
+         }
+        ],
+        "isMultiCategory": true,
+        "multi_category_array": [
+         {
+          "category": "Fulfillment Center Operations"
+         }
+        ],
+        "badge": ""
+       },
+       {
+        "ml_skills": [
+         "veterinary technician i",
+         "veterinary technician ii",
+         "veterinary licensure",
+         "blood transfusion",
+         "oxygen cage management",
+         "cardiac monitoring",
+         "dentistry",
+         "wound care",
+         "catheter placement",
+         "anesthesia monitoring",
+         "standard operating procedures",
+         "standard of care",
+         "inventory management",
+         "team member training",
+         "mentoring",
+         "client communication",
+         "analytical skills",
+         "observational skills",
+         "pims administration",
+         "controlled substance management",
+         "pharmacy compliance",
+         "team support",
+         "self-development"
+        ],
+        "type": "Full time",
+        "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "state": "Florida",
+        "siteType": "external",
+        "multi_category": [
+         "Veterinary"
+        ],
+        "reqId": "R31220",
+        "city": "Boynton Beach",
+        "latitude": "26.52535",
+        "multi_location": [
+         "Boynton Beach, FL"
+        ],
+        "address": "1500 Gateway Blvd, Suite 150B, Boynton Beach, FL 33426, United States of America",
+        "applyUrl": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boynton-Beach-FL/Veterinary-Technician-II_R31220/apply",
+        "ml_job_parser": {
+         "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_ats": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_keyword": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_first200": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino."
+        },
+        "cityState": "Boynton Beach, Florida",
+        "country": "United States of America",
+        "visibilityType": "External",
+        "longitude": "-80.06643",
+        "jobId": "R31220",
+        "locale": "en_US",
+        "title": "Veterinary Technician II",
+        "jobSeqNo": "CHINUSR31220EXTERNALENUS",
+        "postedDate": "2026-10-19T00:00:00.000+0000",
+        "dateCreated": "2026-10-17T00:28:45.978+0000",
+        "cityStateCountry": "Boynton Beach, Florida, United States of America",
+        "visibilitySiteType": [
+         "external"
+        ],
+        "employmentType": "Full time",
+        "jobVisibility": [
+         "external"
+        ],
+        "location": "Boynton Beach, FL",
+        "category": "Veterinary",
+        "externalApply": false,
+        "isMultiLocation": true,
+        "multi_location_array": [
+         {
+          "latlong": {
+           "lon": -80.06643,
+           "lat": 26.52535
+          },
+          "location": "Boynton Beach, FL"
+         }
+        ],
+        "isMultiCategory": true,
+        "multi_category_array": [
+         {
+          "category": "Veterinary"
+         }
+        ],
+        "badge": ""
+       },
+       {
+        "ml_skills": [
+         "veterinary technician i skills",
+         "veterinary technician ii skills",
+         "anesthesia monitoring",
+         "blood transfusion",
+         "oxygen cage management",
+         "cardiac monitoring",
+         "wound care",
+         "catheter placement",
+         "dentistry",
+         "inventory management",
+         "team member training",
+         "client communication",
+         "standard operating procedures",
+         "standards of care",
+         "controlled substance management",
+         "pims administration",
+         "mentoring",
+         "client complaint handling",
+         "analytical skills"
+        ],
+        "type": "Full time",
+        "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+        "state": "Texas",
+        "siteType": "external",
+        "multi_category": [
+         "Veterinary"
+        ],
+        "reqId": "R31225",
+        "city": "Katy",
+        "latitude": "29.78579",
+        "multi_location": [
+         "Katy, TX"
+        ],
+        "address": "2717 Commercial Center Blvd., Ste D110, Katy, TX 77494, United States of America",
+        "applyUrl": "https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Katy-TX/Veterinary-Technician-II_R31225/apply",
+        "ml_job_parser": {
+         "descriptionTeaser": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_ats": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_keyword": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.",
+         "descriptionTeaser_first200": "Recorded description replaced: uses Figma, Adobe Illustrator and Rhino."
+        },
+        "cityState": "Katy, Texas",
+        "country": "United States of America",
+        "visibilityType": "External",
+        "longitude": "-95.8244",
+        "jobId": "R31225",
+        "locale": "en_US",
+        "title": "Veterinary Technician II",
+        "jobSeqNo": "CHINUSR31225EXTERNALENUS",
+        "postedDate": "2026-10-19T00:00:00.000+0000",
+        "dateCreated": "2026-10-17T00:28:45.981+0000",
+        "cityStateCountry": "Katy, Texas, United States of America",
+        "visibilitySiteType": [
+         "external"
+        ],
+        "employmentType": "Full time",
+        "jobVisibility": [
+         "external"
+        ],
+        "location": "Katy, TX",
+        "category": "Veterinary",
+        "externalApply": false,
+        "isMultiLocation": true,
+        "multi_location_array": [
+         {
+          "latlong": {
+           "lon": -95.8244,
+           "lat": 29.78579
+          },
+          "location": "Katy, TX"
+         }
+        ],
+        "isMultiCategory": true,
+        "multi_category_array": [
+         {
+          "category": "Veterinary"
+         }
+        ],
+        "badge": ""
+       }
+      ],
+      "aggregations": [
+       {
+        "field": "country",
+        "value": {
+         "United States of America": 214
+        }
+       },
+       {
+        "field": "city",
+        "value": {
+         "Plantation": 39,
+         "Bellevue": 36,
+         "Boston": 31,
+         "Goodyear": 12,
+         "Pittston": 12,
+         "Reno": 12,
+         "Houston": 11,
+         "Minneapolis": 9,
+         "Wilkes-Barre": 9,
+         "Jessup": 8,
+         "Belton": 7,
+         "Clayton": 7,
+         "Lewisberry": 7,
+         "Louisville": 6,
+         "Atlanta": 5,
+         "Dayton": 5,
+         "Hollywood": 5,
+         "Mount Juliet": 5,
+         "Ocala": 5,
+         "Richardson": 5,
+         "Winter Garden": 5,
+         "Miami": 4,
+         "Salisbury": 4,
+         "Boynton Beach": 3,
+         "Colorado Springs": 3,
+         "Frisco": 3,
+         "Herriman": 3,
+         "Highlands Ranch": 3,
+         "Jacksonville": 3,
+         "Katy": 3,
+         "Littleton": 3,
+         "McKinney": 3,
+         "Redmond": 3,
+         "Salt Lake City": 3,
+         "Arvada": 2,
+         "Chandler": 2,
+         "Dallas": 2,
+         "Denver": 2,
+         "Fort Collins": 2,
+         "Fort Worth": 2,
+         "Parrish": 2,
+         "Aventura": 1,
+         "Coral Gables": 1,
+         "Coral Springs": 1,
+         "Delray Beach": 1,
+         "Lutz": 1,
+         "Plymouth": 1,
+         "Scottsdale": 1,
+         "Wellington": 1,
+         "Woburn": 1
+        }
+       },
+       {
+        "field": "category",
+        "value": {
+         "Veterinary": 69,
+         "Fulfillment Center Operations": 42,
+         "Human Resources": 17,
+         "Healthcare & Pharmacy": 16,
+         "Facilities, Safety, & Real Estate": 14,
+         "Technology": 12,
+         "Merchandising & Chewy Brands": 9,
+         "Product Management & Product Design": 8,
+         "Accounting & Finance": 6,
+         "Customer Service": 6,
+         "Other": 6,
+         "Marketing & Communications": 4,
+         "Data Science & Analytics": 3,
+         "Project & Program Management": 3,
+         "Supply Chain & Transportation": 2,
+         "Legal": 1,
+         "Studios": 1
+        }
+       }
+      ],
+      "SEARCH_CONFIG": {
+       "contextualSearch": false,
+       "isSuggestionsEnabled": true
+      },
+      "suggestions": {},
+      "ui_skills_selection": null,
+      "locationData": {}
+     },
+     "eid": {
+      "trialIndex": -1,
+      "eid": "6b1463f7fc938cc82304af71",
+      "searchType": "allJobs",
+      "isMultiLingualVectorApplied": false,
+      "query": "",
+      "variant": 0,
+      "banditId": "",
+      "keywordLanguage": "en"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://careers.chewy.com/us/en/job/R29049/Area-Manager",
+   "text": "<html><body><script id=\"structural-tag\" type=\"application/ld+json\">{\"@context\": \"https://schema.org\",\"@type\": \"WebPage\",\"inLanguage\": \"en_us\",\"name\": \"job\",\"url\": \"https://careers.chewy.com/us/en/job/R29049/Area-Manager\",\"datePublished\": \"2026-02-17\",\"dateModified\": \"2026-02-17\"}</script>\n<script type=\"application/ld+json\">{\"identifier\":{\"@type\":\"PropertyValue\",\"name\":\"Chewy\",\"value\":\"R29049\"},\"hiringOrganization\":{\"@type\":\"Organization\",\"name\":\"Chewy\",\"sameAs\":\"https://careers.chewy.com/us/en\",\"url\":\"https://careers.chewy.com/us/en/job/R29049/Area-Manager\",\"logo\":\"https://assets.phenompeople.com/CareerConnectResources/prod/CHINUS/images/job_logo_config-1630667272777.jpg\"},\"jobLocation\":{\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":\"38.81195\",\"longitude\":\"-94.5319\"},\"address\":{\"postalCode\":\"64012\",\"@type\":\"PostalAddress\",\"addressRegion\":\"Missouri\",\"addressLocality\":\"Belton\",\"addressCountry\":\"United States of America\"},\"@type\":\"Place\"},\"employmentType\":[\"FULL_TIME\"],\"@type\":\"JobPosting\",\"workHours\":\"40 hours per week\",\"description\": \"Recorded description replaced: uses Figma, Adobe Illustrator and Rhino.\",\"title\":\"Area Manager\",\"datePosted\":\"2026-12-05\",\"@context\":\"http://schema.org\",\"occupationalCategory\":\"Fulfillment Center Operations\",\"directApply\":false}</script>\n<script id=\"structural-tag\" type=\"application/ld+json\">{\"@context\": \"https://schema.org\",\"@type\": \"WebPage\",\"inLanguage\": \"en_us\",\"name\": \"job\",\"url\": \"https://careers.chewy.com/us/en/job/R29049/Area-Manager\",\"datePublished\": \"2026-02-24\",\"dateModified\": \"2026-02-24\"}</script>\n<script id=\"structural-tag\" type=\"application/ld+json\">{\"@context\": \"https://schema.org\",\"@type\": \"WebPage\",\"inLanguage\": \"en_us\",\"name\": \"job\",\"url\": \"https://careers.chewy.com/us/en/job/R29049/Area-Manager\",\"datePublished\": \"2026-02-24\",\"dateModified\": \"2026-02-24\"}</script>\n<script type=\"application/ld+json\" id=\"BREADCRUMB_STRUCTURED_DATA\">{\"@context\":\"https://schema.org/\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://careers.chewy.com/us/en\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"search-results\",\"item\":\"https://careers.chewy.com/us/en/search-results\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Area Manager\",\"item\":\"https://careers.chewy.com/us/en/job/R29049/Area-Manager\"}]}</script></body></html>"
+  }
+ ]
+}

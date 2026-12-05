@@ -499,5 +499,477 @@
     "externalPath": "/job/Chicago/Accountant_JR-400005"
    }
   ]
+ },
+ "https://apply.workable.com/api/v1/widget/accounts/acme": {
+  "name": "Acme",
+  "jobs": [
+   {
+    "title": "Industrial Design Intern",
+    "shortcode": "WK0",
+    "shortlink": "https://apply.workable.com/j/WK0",
+    "city": "Chicago",
+    "state": "Illinois",
+    "country": "United States",
+    "published_on": "2026-11-20",
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+   },
+   {
+    "title": "Junior Graphic Designer",
+    "shortcode": "WK1",
+    "shortlink": "https://apply.workable.com/j/WK1",
+    "city": "Chicago",
+    "state": "Illinois",
+    "country": "United States",
+    "published_on": "2026-11-20",
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+   },
+   {
+    "title": "UX Design Intern",
+    "shortcode": "WK2",
+    "shortlink": "https://apply.workable.com/j/WK2",
+    "city": "Chicago",
+    "state": "Illinois",
+    "country": "United States",
+    "published_on": "2026-11-20",
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+   },
+   {
+    "title": "Packaging Designer",
+    "shortcode": "WK3",
+    "shortlink": "https://www.linkedin.com/jobs/view/4000000003",
+    "city": "Chicago",
+    "state": "Illinois",
+    "country": "United States",
+    "published_on": "2026-11-20",
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+   },
+   {
+    "title": "Design Release Engineer",
+    "shortcode": "WK4",
+    "shortlink": "https://apply.workable.com/j/WK4",
+    "city": "Chicago",
+    "state": "Illinois",
+    "country": "United States",
+    "published_on": "2026-11-20",
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+   },
+   {
+    "title": "Accountant",
+    "shortcode": "WK5",
+    "shortlink": "https://apply.workable.com/j/WK5",
+    "city": "Chicago",
+    "state": "Illinois",
+    "country": "United States",
+    "published_on": "2026-11-20",
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>"
+   }
+  ]
+ },
+ "https://acme.recruitee.com/api/offers/": {
+  "offers": [
+   {
+    "id": 700,
+    "title": "Industrial Design Intern",
+    "status": "published",
+    "location": "Chicago, Illinois, United States",
+    "careers_url": "https://acme.recruitee.com/o/recruitee-0",
+    "published_at": "2026-11-20 10:00:00 UTC",
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>",
+    "requirements": "<ul><li>Figma</li></ul>"
+   },
+   {
+    "id": 701,
+    "title": "Junior Graphic Designer",
+    "status": "published",
+    "location": "Chicago, Illinois, United States",
+    "careers_url": "https://acme.recruitee.com/o/recruitee-1",
+    "published_at": "2026-11-20 10:00:00 UTC",
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>",
+    "requirements": "<ul><li>Figma</li></ul>"
+   },
+   {
+    "id": 702,
+    "title": "UX Design Intern",
+    "status": "published",
+    "location": "Chicago, Illinois, United States",
+    "careers_url": "https://acme.recruitee.com/o/recruitee-2",
+    "published_at": "2026-11-20 10:00:00 UTC",
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>",
+    "requirements": "<ul><li>Figma</li></ul>"
+   },
+   {
+    "id": 703,
+    "title": "Packaging Designer",
+    "status": "published",
+    "location": "Chicago, Illinois, United States",
+    "careers_url": "https://www.linkedin.com/jobs/view/4000000003",
+    "published_at": "2026-11-20 10:00:00 UTC",
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>",
+    "requirements": "<ul><li>Figma</li></ul>"
+   },
+   {
+    "id": 704,
+    "title": "Design Release Engineer",
+    "status": "published",
+    "location": "Chicago, Illinois, United States",
+    "careers_url": "https://acme.recruitee.com/o/recruitee-4",
+    "published_at": "2026-11-20 10:00:00 UTC",
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>",
+    "requirements": "<ul><li>Figma</li></ul>"
+   },
+   {
+    "id": 705,
+    "title": "Accountant",
+    "status": "published",
+    "location": "Chicago, Illinois, United States",
+    "careers_url": "https://acme.recruitee.com/o/recruitee-5",
+    "published_at": "2026-11-20 10:00:00 UTC",
+    "description": "<p>GUARDRAIL SENTINEL description text that must never reach a file</p>",
+    "requirements": "<ul><li>Figma</li></ul>"
+   }
+  ]
+ },
+ "https://acme.breezy.hr/json": [
+  {
+   "id": "b0",
+   "name": "Industrial Design Intern",
+   "url": "https://acme.breezy.hr/p/breezy-0",
+   "published_date": "2026-11-20T10:00:00.000Z",
+   "location": {
+    "name": "Chicago, IL",
+    "is_remote": false
+   }
+  },
+  {
+   "id": "b1",
+   "name": "Junior Graphic Designer",
+   "url": "https://acme.breezy.hr/p/breezy-1",
+   "published_date": "2026-11-20T10:00:00.000Z",
+   "location": {
+    "name": "Chicago, IL",
+    "is_remote": false
+   }
+  },
+  {
+   "id": "b2",
+   "name": "UX Design Intern",
+   "url": "https://acme.breezy.hr/p/breezy-2",
+   "published_date": "2026-11-20T10:00:00.000Z",
+   "location": {
+    "name": "Chicago, IL",
+    "is_remote": false
+   }
+  },
+  {
+   "id": "b3",
+   "name": "Packaging Designer",
+   "url": "https://www.linkedin.com/jobs/view/4000000003",
+   "published_date": "2026-11-20T10:00:00.000Z",
+   "location": {
+    "name": "Chicago, IL",
+    "is_remote": false
+   }
+  },
+  {
+   "id": "b4",
+   "name": "Design Release Engineer",
+   "url": "https://acme.breezy.hr/p/breezy-4",
+   "published_date": "2026-11-20T10:00:00.000Z",
+   "location": {
+    "name": "Chicago, IL",
+    "is_remote": false
+   }
+  },
+  {
+   "id": "b5",
+   "name": "Accountant",
+   "url": "https://acme.breezy.hr/p/breezy-5",
+   "published_date": "2026-11-20T10:00:00.000Z",
+   "location": {
+    "name": "Chicago, IL",
+    "is_remote": false
+   }
+  }
+ ],
+ "https://ats.rippling.com/api/v2/board/acme/jobs": {
+  "page": 0,
+  "pageSize": 1000,
+  "totalItems": 6,
+  "totalPages": 1,
+  "items": [
+   {
+    "id": "r0",
+    "name": "Industrial Design Intern",
+    "url": "https://ats.rippling.com/acme/jobs/rippling-0",
+    "locations": [
+     {
+      "name": "Chicago, IL"
+     }
+    ]
+   },
+   {
+    "id": "r1",
+    "name": "Junior Graphic Designer",
+    "url": "https://ats.rippling.com/acme/jobs/rippling-1",
+    "locations": [
+     {
+      "name": "Chicago, IL"
+     }
+    ]
+   },
+   {
+    "id": "r2",
+    "name": "UX Design Intern",
+    "url": "https://ats.rippling.com/acme/jobs/rippling-2",
+    "locations": [
+     {
+      "name": "Chicago, IL"
+     }
+    ]
+   },
+   {
+    "id": "r3",
+    "name": "Packaging Designer",
+    "url": "https://www.linkedin.com/jobs/view/4000000003",
+    "locations": [
+     {
+      "name": "Chicago, IL"
+     }
+    ]
+   },
+   {
+    "id": "r4",
+    "name": "Design Release Engineer",
+    "url": "https://ats.rippling.com/acme/jobs/rippling-4",
+    "locations": [
+     {
+      "name": "Chicago, IL"
+     }
+    ]
+   },
+   {
+    "id": "r5",
+    "name": "Accountant",
+    "url": "https://ats.rippling.com/acme/jobs/rippling-5",
+    "locations": [
+     {
+      "name": "Chicago, IL"
+     }
+    ]
+   }
+  ]
+ },
+ "https://acme.applicantpro.com/core/jobs/77": {
+  "success": true,
+  "data": {
+   "jobCount": 6,
+   "jobs": [
+    {
+     "id": 600,
+     "title": "Industrial Design Intern",
+     "jobLocation": "Chicago, IL",
+     "startDateRef": "Nov 20, 2026"
+    },
+    {
+     "id": 601,
+     "title": "Junior Graphic Designer",
+     "jobLocation": "Chicago, IL",
+     "startDateRef": "Nov 20, 2026"
+    },
+    {
+     "id": 602,
+     "title": "UX Design Intern",
+     "jobLocation": "Chicago, IL",
+     "startDateRef": "Nov 20, 2026"
+    },
+    {
+     "id": 603,
+     "title": "Packaging Designer",
+     "jobLocation": "Chicago, IL",
+     "startDateRef": "Nov 20, 2026"
+    },
+    {
+     "id": 604,
+     "title": "Design Release Engineer",
+     "jobLocation": "Chicago, IL",
+     "startDateRef": "Nov 20, 2026"
+    },
+    {
+     "id": 605,
+     "title": "Accountant",
+     "jobLocation": "Chicago, IL",
+     "startDateRef": "Nov 20, 2026"
+    }
+   ]
+  }
+ },
+ "https://acme.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions": {
+  "hasMore": false,
+  "items": [
+   {
+    "TotalJobsCount": 6,
+    "requisitionList": [
+     {
+      "Id": "900",
+      "Title": "Industrial Design Intern",
+      "PostedDate": "2026-11-20",
+      "PrimaryLocation": "Chicago, IL, United States",
+      "ExternalURL": ""
+     },
+     {
+      "Id": "901",
+      "Title": "Junior Graphic Designer",
+      "PostedDate": "2026-11-20",
+      "PrimaryLocation": "Chicago, IL, United States",
+      "ExternalURL": ""
+     },
+     {
+      "Id": "902",
+      "Title": "UX Design Intern",
+      "PostedDate": "2026-11-20",
+      "PrimaryLocation": "Chicago, IL, United States",
+      "ExternalURL": ""
+     },
+     {
+      "Id": "903",
+      "Title": "Packaging Designer",
+      "PostedDate": "2026-11-20",
+      "PrimaryLocation": "Chicago, IL, United States",
+      "ExternalURL": "https://www.linkedin.com/jobs/view/4000000003"
+     },
+     {
+      "Id": "904",
+      "Title": "Design Release Engineer",
+      "PostedDate": "2026-11-20",
+      "PrimaryLocation": "Chicago, IL, United States",
+      "ExternalURL": ""
+     },
+     {
+      "Id": "905",
+      "Title": "Accountant",
+      "PostedDate": "2026-11-20",
+      "PrimaryLocation": "Chicago, IL, United States",
+      "ExternalURL": ""
+     }
+    ]
+   }
+  ]
+ },
+ "https://careers.acme.example/widgets": {
+  "refineSearch": {
+   "status": 200,
+   "totalHits": 6,
+   "data": {
+    "jobs": [
+     {
+      "jobId": "PH0",
+      "title": "Industrial Design Intern",
+      "location": "Chicago, IL",
+      "postedDate": "2026-11-20T00:00:00.000+0000",
+      "descriptionTeaser": "GUARDRAIL SENTINEL description text that must never reach a file"
+     },
+     {
+      "jobId": "PH1",
+      "title": "Junior Graphic Designer",
+      "location": "Chicago, IL",
+      "postedDate": "2026-11-20T00:00:00.000+0000",
+      "descriptionTeaser": "GUARDRAIL SENTINEL description text that must never reach a file"
+     },
+     {
+      "jobId": "PH2",
+      "title": "UX Design Intern",
+      "location": "Chicago, IL",
+      "postedDate": "2026-11-20T00:00:00.000+0000",
+      "descriptionTeaser": "GUARDRAIL SENTINEL description text that must never reach a file"
+     },
+     {
+      "jobId": "PH3",
+      "title": "Packaging Designer",
+      "location": "Chicago, IL",
+      "postedDate": "2026-11-20T00:00:00.000+0000",
+      "descriptionTeaser": "GUARDRAIL SENTINEL description text that must never reach a file"
+     },
+     {
+      "jobId": "PH4",
+      "title": "Design Release Engineer",
+      "location": "Chicago, IL",
+      "postedDate": "2026-11-20T00:00:00.000+0000",
+      "descriptionTeaser": "GUARDRAIL SENTINEL description text that must never reach a file"
+     },
+     {
+      "jobId": "PH5",
+      "title": "Accountant",
+      "location": "Chicago, IL",
+      "postedDate": "2026-11-20T00:00:00.000+0000",
+      "descriptionTeaser": "GUARDRAIL SENTINEL description text that must never reach a file"
+     }
+    ]
+   }
+  }
+ },
+ "https://acme.eightfold.ai/api/pcsx/search": {
+  "status": 200,
+  "data": {
+   "count": 6,
+   "positions": [
+    {
+     "id": 1443000000,
+     "name": "Industrial Design Intern",
+     "locations": [
+      "Chicago, IL, USA"
+     ],
+     "postedTs": 1795000000,
+     "positionUrl": "/careers/job/1443000000"
+    },
+    {
+     "id": 1443000001,
+     "name": "Junior Graphic Designer",
+     "locations": [
+      "Chicago, IL, USA"
+     ],
+     "postedTs": 1795000000,
+     "positionUrl": "/careers/job/1443000001"
+    },
+    {
+     "id": 1443000002,
+     "name": "UX Design Intern",
+     "locations": [
+      "Chicago, IL, USA"
+     ],
+     "postedTs": 1795000000,
+     "positionUrl": "/careers/job/1443000002"
+    },
+    {
+     "id": 1443000003,
+     "name": "Packaging Designer",
+     "locations": [
+      "Chicago, IL, USA"
+     ],
+     "postedTs": 1795000000,
+     "positionUrl": "https://www.linkedin.com/jobs/view/4000000003"
+    },
+    {
+     "id": 1443000004,
+     "name": "Design Release Engineer",
+     "locations": [
+      "Chicago, IL, USA"
+     ],
+     "postedTs": 1795000000,
+     "positionUrl": "/careers/job/1443000004"
+    },
+    {
+     "id": 1443000005,
+     "name": "Accountant",
+     "locations": [
+      "Chicago, IL, USA"
+     ],
+     "postedTs": 1795000000,
+     "positionUrl": "/careers/job/1443000005"
+    }
+   ]
+  }
+ },
+ "https://acme.eightfold.ai/api/apply/v2/jobs": {
+  "__http_error__": 403
  }
 }

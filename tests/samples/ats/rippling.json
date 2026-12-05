@@ -1,0 +1,187 @@
+{
+ "method": "rippling",
+ "sourceUrl": "https://ats.rippling.com/krewe/jobs",
+ "recorded": "2026-12-05",
+ "note": "Live responses; description text replaced, long lists trimmed (totals adjusted).",
+ "responses": [
+  {
+   "url": "https://ats.rippling.com/api/v2/board/krewe/jobs?page=0&pageSize=1000",
+   "json": {
+    "items": [
+     {
+      "id": "b42041ad-df9c-4a26-bc04-6cc67dd52b26",
+      "name": "Part-Time Sales Specialist, Abbot Kinney",
+      "url": "https://ats.rippling.com/krewe/jobs/b42041ad-df9c-4a26-bc04-6cc67dd52b26",
+      "department": {
+       "name": "1231 Abbot Kinney",
+       "displayName": "1231 Abbot Kinney"
+      },
+      "locations": [
+       {
+        "name": "Venice, CA",
+        "country": "United States",
+        "countryCode": "US",
+        "state": "California",
+        "stateCode": "CA",
+        "city": "Venice",
+        "workplaceType": "ON_SITE"
+       }
+      ],
+      "language": "en-US"
+     },
+     {
+      "id": "888a3bf9-78f1-40ac-a82e-0584d59f061d",
+      "name": "Licensed Optician",
+      "url": "https://ats.rippling.com/krewe/jobs/888a3bf9-78f1-40ac-a82e-0584d59f061d",
+      "department": {
+       "name": "2908 12th Ave South",
+       "displayName": "2908 12th Ave South"
+      },
+      "locations": [
+       {
+        "name": "Nashville, TN",
+        "country": "United States",
+        "countryCode": "US",
+        "state": "Tennessee",
+        "stateCode": "TN",
+        "city": "Nashville",
+        "workplaceType": "ON_SITE"
+       }
+      ],
+      "language": "en-US"
+     },
+     {
+      "id": "333c9027-43dc-41f5-b532-5c47dd713f63",
+      "name": "Sales Specialist",
+      "url": "https://ats.rippling.com/krewe/jobs/333c9027-43dc-41f5-b532-5c47dd713f63",
+      "department": {
+       "name": "2928 N Henderson",
+       "displayName": "2928 N Henderson"
+      },
+      "locations": [
+       {
+        "name": "Dallas, TX",
+        "country": "United States",
+        "countryCode": "US",
+        "state": "Texas",
+        "stateCode": "TX",
+        "city": "Dallas",
+        "workplaceType": "ON_SITE"
+       }
+      ],
+      "language": "en-US"
+     },
+     {
+      "id": "988f475f-3a31-4379-af02-d2384c84d099",
+      "name": "Assistant Store Leader",
+      "url": "https://ats.rippling.com/krewe/jobs/988f475f-3a31-4379-af02-d2384c84d099",
+      "department": {
+       "name": "3414 Via Oporto",
+       "displayName": "3414 Via Oporto"
+      },
+      "locations": [
+       {
+        "name": "Newport Beach, CA",
+        "country": "United States",
+        "countryCode": "US",
+        "state": "California",
+        "stateCode": "CA",
+        "city": "Newport Beach",
+        "workplaceType": "ON_SITE"
+       }
+      ],
+      "language": "en-US"
+     },
+     {
+      "id": "318b2aef-dca6-4cf6-9b20-6d409d82936a",
+      "name": "Part-Time Sales Specialist, Newport Beach",
+      "url": "https://ats.rippling.com/krewe/jobs/318b2aef-dca6-4cf6-9b20-6d409d82936a",
+      "department": {
+       "name": "3414 Via Oporto",
+       "displayName": "3414 Via Oporto"
+      },
+      "locations": [
+       {
+        "name": "Newport Beach, CA",
+        "country": "United States",
+        "countryCode": "US",
+        "state": "California",
+        "stateCode": "CA",
+        "city": "Newport Beach",
+        "workplaceType": "ON_SITE"
+       }
+      ],
+      "language": "en-US"
+     },
+     {
+      "id": "5fdd1203-a3e7-4d38-ac49-4a9cb71b46c8",
+      "name": "Store Manager - San Diego",
+      "url": "https://ats.rippling.com/krewe/jobs/5fdd1203-a3e7-4d38-ac49-4a9cb71b46c8",
+      "department": {
+       "name": "3725 Paseo Place",
+       "displayName": "3725 Paseo Place"
+      },
+      "locations": [
+       {
+        "name": "San Diego, CA",
+        "country": "United States",
+        "countryCode": "US",
+        "state": "California",
+        "stateCode": "CA",
+        "city": "San Diego",
+        "workplaceType": "ON_SITE"
+       }
+      ],
+      "language": "en-US"
+     },
+     {
+      "id": "35158ebc-bc1f-464d-8019-78f1b1e26e43",
+      "name": "Assistant Store Manager",
+      "url": "https://ats.rippling.com/krewe/jobs/35158ebc-bc1f-464d-8019-78f1b1e26e43",
+      "department": {
+       "name": "67 Gansevoort",
+       "displayName": "67 Gansevoort"
+      },
+      "locations": [
+       {
+        "name": "New York, NY",
+        "country": "United States",
+        "countryCode": "US",
+        "state": "New York",
+        "stateCode": "NY",
+        "city": "New York",
+        "workplaceType": "ON_SITE"
+       }
+      ],
+      "language": "en-US"
+     },
+     {
+      "id": "05b44d49-0e54-4d9e-8da4-6362b6a03f92",
+      "name": "Retail Market Manager NYC",
+      "url": "https://ats.rippling.com/krewe/jobs/05b44d49-0e54-4d9e-8da4-6362b6a03f92",
+      "department": {
+       "name": "67 Gansevoort",
+       "displayName": "67 Gansevoort"
+      },
+      "locations": [
+       {
+        "name": "New York, NY",
+        "country": "United States",
+        "countryCode": "US",
+        "state": "New York",
+        "stateCode": "NY",
+        "city": "New York",
+        "workplaceType": "ON_SITE"
+       }
+      ],
+      "language": "en-US"
+     }
+    ],
+    "page": 0,
+    "pageSize": 1000,
+    "totalItems": 8,
+    "totalPages": 1
+   }
+  }
+ ]
+}
