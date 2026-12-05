@@ -6,8 +6,8 @@
     "ID"
   ],
   "status": "active",
-  "method": "page",
-  "sourceUrl": "https://www.builtinchicago.org/company/zebra-technologies/jobs",
+  "method": "workday",
+  "sourceUrl": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers",
   "careersUrl": "https://www.zebra.com/us/en/about-zebra/careers.html",
   "segment": "In-house ID",
   "lastChecked": "2026-12-04",
@@ -17,6 +17,11 @@
       "date": "2026-11-05",
       "status": "active",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "active",
+      "reason": "method changed from page to workday (https://zebra.wd501.myworkdayjobs.com/Zebra_careers) at Joey's request: the Built In company page it read may not be read by a script (Built In's terms of use); zebra.com's careers page links to this Workday board, which lists 174 jobs (4 with design titles) on Dec 5, 2026"
     }
   ]
 }
