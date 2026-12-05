@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:46-06:00",
+ "generated": "2026-12-05T14:49-06:00",
  "registry": {
   "source": "https://github.com/career-ops-hq/career-ops",
   "commit": "dab4bd1316106e77b7d53ead51f09d8fa3cb28de",
@@ -8,508 +8,140 @@
  },
  "probe": true,
  "counts": {
-  "entries": 339,
-  "proposed": 55,
-  "verified": 40,
+  "entries": 317,
+  "proposed": 39,
+  "verified": 24,
   "nameOnly": 15,
-  "followUp": 284,
-  "registryNameMatches": 78
+  "followUp": 278,
+  "registryNameMatches": 68
  },
  "proposals": [
   {
-   "id": "above",
-   "company": "Above",
-   "file": "watchlist/industrial-design/above.json",
+   "id": "corsair",
+   "company": "Corsair",
+   "file": "watchlist/industrial-design/corsair.json",
    "currentMethod": "search",
-   "careersUrl": "https://above.teamtailor.com/",
+   "careersUrl": "https://www.corsair.com/us/en/careers",
    "programs": [
     "ID"
    ],
-   "method": "teamtailor",
-   "sourceUrl": "https://above.teamtailor.com",
-   "board": "teamtailor:above.teamtailor.com",
-   "via": "link",
+   "method": "oraclecloud",
+   "sourceUrl": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "board": "oraclecloud:edix.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1",
+   "via": "careers page",
    "verdict": "verified",
-   "jobCount": 4,
+   "jobCount": 59,
    "designJobs": 3,
    "sampleTitles": [
-    "Industrial Design Internship",
-    "Senior CMF Designer",
-    "UX Design Internship"
+    "Creative Strategist, Elgato",
+    "Product Experience Designer",
+    "Senior Sim Racing Industrial Designer"
    ],
    "evidence": [
-    "link: the entry's careers link"
+    "link: the employer's careers page https://www.corsair.com/us/en/careers links to it"
    ],
    "alsoSeen": []
   },
   {
-   "id": "allied-solutions",
-   "company": "Allied Solutions",
-   "file": "watchlist/ui-ux/allied-solutions.json",
+   "id": "disney",
+   "company": "Disney (Consumer Products and Live Entertainment)",
+   "file": "watchlist/multi-program/disney.json",
    "currentMethod": "search",
-   "careersUrl": "",
-   "programs": [
-    "UX"
-   ],
-   "method": "workday",
-   "sourceUrl": "https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External",
-   "board": "workday:alliedsolutions.wd501.myworkdayjobs.com/allied_external",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 37,
-   "designJobs": 1,
-   "sampleTitles": [
-    "UX Design Intern"
-   ],
-   "evidence": [
-    "link: posting allied-solutions-ux-design-intern-summer-2027 links to it",
-    "registry: career-ops lists \"Allied Solutions\" on this board (not counted as proof)"
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "andersen-corporation",
-   "company": "Andersen Corporation",
-   "file": "watchlist/industrial-design/andersen-corporation.json",
-   "currentMethod": "search",
-   "careersUrl": "https://andersen.avature.net/careers",
-   "programs": [
-    "ID"
-   ],
-   "method": "workday",
-   "sourceUrl": "https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site",
-   "board": "workday:andersen.wd12.myworkdayjobs.com/andersen_external_career_site",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 143,
-   "designJobs": 3,
-   "sampleTitles": [
-    "Design Consultant- NC/SC Region",
-    "Product Design Intern",
-    "RDI Rotational Design Program (RDP)"
-   ],
-   "evidence": [
-    "link: posting andersen-graphic-design-intern-summer-2027 links to it"
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "anduril-industries",
-   "company": "Anduril Industries",
-   "file": "watchlist/ui-ux/anduril-industries.json",
-   "currentMethod": "search",
-   "careersUrl": "",
-   "programs": [
-    "UX"
-   ],
-   "method": "greenhouse",
-   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/andurilindustries/jobs",
-   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/andurilindustries/jobs",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 2603,
-   "designJobs": 24,
-   "sampleTitles": [
-    " Leadership Development Designer & Facilitator (Manufacturing) ",
-    "2027 Brand Marketing Intern",
-    "2027 Early Career Associate Product Designer",
-    "2027 Product Designer Intern",
-    "Director of Advanced Design "
-   ],
-   "evidence": [
-    "link: posting anduril-2027-early-career-associate-product-designer links to it",
-    "name: Greenhouse's name for the board is \"Anduril Industries\"",
-    "registry: career-ops lists \"Anduril Industries\" on this board (not counted as proof)"
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "arteriors-home",
-   "company": "Arteriors Home",
-   "file": "watchlist/industrial-design/arteriors-home.json",
-   "currentMethod": "search",
-   "careersUrl": "https://careers-arteriorshome.icims.com/",
-   "programs": [
-    "ID"
-   ],
-   "method": "icims",
-   "sourceUrl": "https://careers-arteriorshome.icims.com/jobs/search?ss=1",
-   "board": "icims:careers-arteriorshome.icims.com/jobs/search",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 10,
-   "designJobs": 1,
-   "sampleTitles": [
-    "Junior Product Designer"
-   ],
-   "evidence": [
-    "link: the entry's careers link"
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "athena-global-advisors",
-   "company": "Athena Global Advisors",
-   "file": "watchlist/graphic-design/athena-global-advisors.json",
-   "currentMethod": "search",
-   "careersUrl": "https://ats.rippling.com/athena-careers",
-   "programs": [
-    "GD"
-   ],
-   "method": "rippling",
-   "sourceUrl": "https://ats.rippling.com/athena-careers/jobs",
-   "board": "rippling:ats.rippling.com/athena-careers/jobs",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 1,
-   "designJobs": 0,
-   "sampleTitles": [],
-   "evidence": [
-    "link: the entry's careers link",
-    "name: the board's page title is \"Athena / Athena Global Advisors, LLC\""
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "captech",
-   "company": "CapTech",
-   "file": "watchlist/ui-ux/captech.json",
-   "currentMethod": "search",
-   "careersUrl": "",
-   "programs": [
-    "UX"
-   ],
-   "method": "smartrecruiters",
-   "sourceUrl": "https://api.smartrecruiters.com/v1/companies/CapTechConsulting/postings",
-   "board": "smartrecruiters:api.smartrecruiters.com/v1/companies/captechconsulting/postings",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 113,
-   "designJobs": 2,
-   "sampleTitles": [
-    "Consulting Internship: UX/Product Design (Summer 2027)",
-    "Product Designer "
-   ],
-   "evidence": [
-    "link: posting captech-ux-product-design-intern-summer-2027-2 links to it"
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "centric-brands",
-   "company": "Centric Brands",
-   "file": "watchlist/multi-program/centric-brands.json",
-   "currentMethod": "search",
-   "careersUrl": "https://careers-centricbrands.icims.com/",
+   "careersUrl": "https://www.disneycareers.com/en/",
    "programs": [
     "ID",
     "GD"
    ],
-   "method": "icims",
-   "sourceUrl": "https://careers-centricbrands.icims.com/jobs/search?ss=1",
-   "board": "icims:careers-centricbrands.icims.com/jobs/search",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 146,
-   "designJobs": 19,
-   "sampleTitles": [
-    "Assistant Designer, Creative Design",
-    "Assistant, Graphic Artist",
-    "Associate Designer (Handbags)",
-    "Associate, Graphic Artist (Production Art)",
-    "Designer (Socks/Hosiery)"
-   ],
-   "evidence": [
-    "link: the entry's careers link",
-    "name: the board's page title is \"Centric Brands LLC. / Centric Brands / Centric Brands\""
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "deeplocal",
-   "company": "Deeplocal",
-   "file": "watchlist/industrial-design/deeplocal.json",
-   "currentMethod": "page",
-   "careersUrl": "https://deeplocal.applytojob.com/apply",
-   "programs": [
-    "ID"
-   ],
-   "method": "greenhouse",
-   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/deeplocal/jobs",
-   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/deeplocal/jobs",
+   "method": "workday",
+   "sourceUrl": "https://disney.wd5.myworkdayjobs.com/disneycareer",
+   "board": "workday:disney.wd5.myworkdayjobs.com/disneycareer",
    "via": "link",
    "verdict": "verified",
    "jobCount": 5,
-   "designJobs": 2,
-   "sampleTitles": [
-    "Creative Technology Director",
-    "Creative Technology Intern- Summer 2027"
-   ],
+   "designJobs": 0,
+   "sampleTitles": [],
    "evidence": [
-    "link: posting deeplocal-design-intern-winter-spring-2027 links to it",
-    "name: Greenhouse's name for the board is \"Deeplocal\"",
-    "registry: career-ops lists \"Deeplocal\" on this board (not counted as proof)"
+    "link: posting disney-graphic-design-communications-intern-spring-2027 links to it"
    ],
    "alsoSeen": [
     {
-     "method": "jazzhr",
-     "sourceUrl": "https://deeplocal.applytojob.com/apply",
+     "method": "workday",
+     "sourceUrl": "https://disney.wd5.myworkdayjobs.com/disneycareerdc",
      "via": "link",
      "verdict": "error",
      "jobCount": 0,
      "designJobs": 0,
      "sampleTitles": [],
-     "why": "ValueError: https://deeplocal.applytojob.com/apply redirected to https://www.jazzhr.com/job-seekers: the board may have closed"
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
     }
    ]
   },
   {
-   "id": "ebizcharge",
-   "company": "EBizCharge",
-   "file": "watchlist/graphic-design/ebizcharge.json",
+   "id": "hilton",
+   "company": "Hilton",
+   "file": "watchlist/graphic-design/hilton.json",
    "currentMethod": "search",
-   "careersUrl": "",
-   "programs": [
-    "GD"
-   ],
-   "method": "rippling",
-   "sourceUrl": "https://ats.rippling.com/ebizcharge/jobs",
-   "board": "rippling:ats.rippling.com/ebizcharge/jobs",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 38,
-   "designJobs": 1,
-   "sampleTitles": [
-    "Graphic Designer I"
-   ],
-   "evidence": [
-    "link: posting ebizcharge-graphic-designer-i-2 links to it",
-    "name: the board's page title is \"EBizCharge\""
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "griffin-msi",
-   "company": "Griffin Museum of Science and Industry",
-   "file": "watchlist/multi-program/griffin-msi.json",
-   "currentMethod": "page",
-   "careersUrl": "https://msichicago.applytojob.com/apply",
-   "programs": [
-    "ID",
-    "GD"
-   ],
-   "method": "jazzhr",
-   "sourceUrl": "https://msichicago.applytojob.com/apply",
-   "board": "jazzhr:msichicago.applytojob.com/apply",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 10,
-   "designJobs": 0,
-   "sampleTitles": [],
-   "evidence": [
-    "link: the entry's careers link",
-    "name: the board's page title is \"Griffin Museum of Science and Industry / Page\"",
-    "registry: career-ops lists \"Griffin Museum of Science and Industry\" on this board (not counted as proof)"
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "humanscale",
-   "company": "Humanscale",
-   "file": "watchlist/industrial-design/humanscale.json",
-   "currentMethod": "page",
-   "careersUrl": "https://www.humanscale.com/about/company-overview/careers.cfm",
-   "programs": [
-    "ID"
-   ],
-   "method": "icims",
-   "sourceUrl": "https://careers-humanscale.icims.com/jobs/search?ss=1",
-   "board": "icims:careers-humanscale.icims.com/jobs/search",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 34,
-   "designJobs": 0,
-   "sampleTitles": [],
-   "evidence": [
-    "link: posting humanscale-industrial-design-intern links to it"
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "krewe",
-   "company": "KREWE",
-   "file": "watchlist/industrial-design/krewe.json",
-   "currentMethod": "search",
-   "careersUrl": "https://ats.rippling.com/krewe",
-   "programs": [
-    "ID"
-   ],
-   "method": "rippling",
-   "sourceUrl": "https://ats.rippling.com/krewe/jobs",
-   "board": "rippling:ats.rippling.com/krewe/jobs",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 33,
-   "designJobs": 2,
-   "sampleTitles": [
-    "Senior Manager, Brand Marketing ",
-    "Spatial Designer "
-   ],
-   "evidence": [
-    "link: the entry's careers link",
-    "name: the board's page title is \"KREWE\""
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "lcs",
-   "company": "LCS",
-   "file": "watchlist/graphic-design/lcs.json",
-   "currentMethod": "search",
-   "careersUrl": "",
+   "careersUrl": "https://jobs.hilton.com/",
    "programs": [
     "GD"
    ],
    "method": "oraclecloud",
-   "sourceUrl": "https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS",
-   "board": "oraclecloud:eexs.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/lcs",
-   "via": "link",
+   "sourceUrl": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "board": "oraclecloud:efet.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1",
+   "via": "careers page",
    "verdict": "verified",
-   "jobCount": 715,
-   "designJobs": 2,
+   "jobCount": 4171,
+   "designJobs": 19,
    "sampleTitles": [
-    "Design Manager",
-    "Graphic Design Intern"
+    "Audio Visual Technician",
+    "Banquet Packaging Coordinator - Signia by Hilton San Jose",
+    "Design Manager, Global Full Service Brand Design",
+    "Design Specialist, Global Full Service Brand Design",
+    "Director, Brand F&B Concept Development Luxury & Lifestyle - Asia Pacific"
    ],
    "evidence": [
-    "link: posting lcs-graphic-design-intern-des-moines links to it"
+    "link: the employer's careers page https://jobs.hilton.com/ links to it"
    ],
    "alsoSeen": []
   },
   {
-   "id": "matic-robots",
-   "company": "Matic Robots",
-   "file": "watchlist/ui-ux/matic-robots.json",
+   "id": "plexus",
+   "company": "Plexus",
+   "file": "watchlist/industrial-design/plexus.json",
    "currentMethod": "search",
-   "careersUrl": "",
-   "programs": [
-    "UX"
-   ],
-   "method": "ashby",
-   "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/MaticRobots",
-   "board": "ashby:api.ashbyhq.com/posting-api/job-board/maticrobots",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 26,
-   "designJobs": 1,
-   "sampleTitles": [
-    "Product Design Intern"
-   ],
-   "evidence": [
-    "link: posting matic-robots-product-design-intern-menlo-park links to it",
-    "registry: career-ops lists \"Matic Robots\" on this board (not counted as proof)",
-    "note: the Ashby page title is \"Matic\", a different name (the link outweighs this)"
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "naked-wolfe",
-   "company": "Naked Wolfe",
-   "file": "watchlist/industrial-design/naked-wolfe.json",
-   "currentMethod": "search",
-   "careersUrl": "https://apply.workable.com/naked-wolfe",
+   "careersUrl": "https://www.plexus.com/careers/",
    "programs": [
     "ID"
    ],
-   "method": "workable",
-   "sourceUrl": "https://apply.workable.com/naked-wolfe",
-   "board": "workable:apply.workable.com/naked-wolfe",
-   "via": "link",
+   "method": "eightfold",
+   "sourceUrl": "https://plexus.eightfold.ai/careers?domain=plexus.com",
+   "board": "eightfold:plexus.eightfold.ai/careers?domain=plexus.com",
+   "via": "careers page",
    "verdict": "verified",
-   "jobCount": 7,
+   "jobCount": 132,
    "designJobs": 5,
    "sampleTitles": [
-    "Footwear & Accessories Designer",
-    "Graphic Designer",
-    "Head of Brand",
-    "Head of Brand & Campaigns",
-    "Junior Footwear Designer & Product Developer"
+    "Instructional Designer",
+    "Intern - Design Assurance",
+    "Intern - User Centered Design (Summer 2027)",
+    "Senior People Partner - Design Center"
    ],
    "evidence": [
-    "link: the entry's careers link",
-    "name: the board's page title is \"Naked Wolfe\""
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "national-life-group",
-   "company": "National Life Group",
-   "file": "watchlist/graphic-design/national-life-group.json",
-   "currentMethod": "search",
-   "careersUrl": "",
-   "programs": [
-    "GD"
-   ],
-   "method": "greenhouse",
-   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nlginterns/jobs",
-   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/nlginterns/jobs",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 14,
-   "designJobs": 1,
-   "sampleTitles": [
-    "Graphic Design Intern – Summer 2027"
-   ],
-   "evidence": [
-    "link: posting national-life-group-graphic-design-intern-summer-2027-greenhouse links to it",
-    "note: Greenhouse's name for the board is \"National Life Group - Interns\", a different name (the link outweighs this)"
+    "link: the employer's careers page https://www.plexus.com/careers/ links to it",
+    "name: the board's page title is \"Plexus\""
    ],
    "alsoSeen": [
     {
-     "method": "greenhouse",
-     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/nationallifeinsurancecompany/jobs",
+     "method": "lever",
+     "sourceUrl": "https://api.lever.co/v0/postings/plexus?mode=json",
      "via": "registry",
-     "verdict": "conflict",
-     "jobCount": 84,
-     "designJobs": 3,
-     "sampleTitles": [
-      "Executive Assistant – Marketing & Brand ",
-      "Graphic Design Intern – Summer 2027",
-      "Sr. Director, Life Insurance Product Innovation & Design"
-     ],
-     "why": "Greenhouse's name for the board is \"National Life Insurance Company\", a different name"
+     "verdict": "unconfirmed",
+     "jobCount": 2,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
     }
    ]
-  },
-  {
-   "id": "puma",
-   "company": "PUMA",
-   "file": "watchlist/multi-program/puma.json",
-   "currentMethod": "search",
-   "careersUrl": "https://about.puma.com/en/careers",
-   "programs": [
-    "ID",
-    "GD"
-   ],
-   "method": "workday",
-   "sourceUrl": "https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma",
-   "board": "workday:puma.wd502.myworkdayjobs.com/jobs_at_puma",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 261,
-   "designJobs": 36,
-   "sampleTitles": [
-    "Area Visual Merchandising",
-    "Art Director Creative Services",
-    "Art Director Creative Services - TEMP",
-    "Art Director – eCommerce Photography",
-    "Assistant Manager, Concept Design SEA"
-   ],
-   "evidence": [
-    "link: posting puma-junior-designer-color-materials-core-footwear links to it",
-    "registry: career-ops lists \"PUMA\" on this board (not counted as proof)"
-   ],
-   "alsoSeen": []
   },
   {
    "id": "rejuvenation",
@@ -542,6 +174,57 @@
     "west-elm",
     "williams-sonoma"
    ]
+  },
+  {
+   "id": "rightpoint",
+   "company": "Rightpoint",
+   "file": "watchlist/ui-ux/rightpoint.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.genpact.com/careers/experience",
+   "programs": [
+    "UX"
+   ],
+   "method": "jobvite",
+   "sourceUrl": "https://jobs.jobvite.com/genpactexperience",
+   "board": "jobvite:jobs.jobvite.com/genpactexperience",
+   "via": "careers page",
+   "verdict": "verified",
+   "jobCount": 23,
+   "designJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "link: the employer's careers page https://www.genpact.com/careers/experience links to it"
+   ],
+   "alsoSeen": []
+  },
+  {
+   "id": "shure",
+   "company": "Shure",
+   "file": "watchlist/industrial-design/shure.json",
+   "currentMethod": "search",
+   "careersUrl": "https://careersus-shure.icims.com/jobs/search?ss=1",
+   "programs": [
+    "ID"
+   ],
+   "method": "icims",
+   "sourceUrl": "https://careersus-shure.icims.com/jobs/search?ss=1",
+   "board": "icims:careersus-shure.icims.com/jobs/search",
+   "via": "link",
+   "verdict": "verified",
+   "jobCount": 56,
+   "designJobs": 5,
+   "sampleTitles": [
+    "Design Research Intern",
+    "Industrial Design Intern",
+    "Specialist II, Instructional Design",
+    "Specialist II, LMS Administration & Instructional Design",
+    "User Experience Design (UX) Intern"
+   ],
+   "evidence": [
+    "link: the entry's careers link",
+    "name: the board's page title is \"Shure USA\""
+   ],
+   "alsoSeen": []
   },
   {
    "id": "west-elm",
@@ -606,132 +289,6 @@
     "rejuvenation",
     "west-elm"
    ]
-  },
-  {
-   "id": "wilson-sporting-goods",
-   "company": "Wilson",
-   "file": "watchlist/multi-program/wilson-sporting-goods.json",
-   "currentMethod": "search",
-   "careersUrl": "https://careers-wilson.icims.com/jobs/search?ss=1",
-   "programs": [
-    "ID",
-    "GD"
-   ],
-   "method": "icims",
-   "sourceUrl": "https://careers-wilson.icims.com/jobs/search?ss=1",
-   "board": "icims:careers-wilson.icims.com/jobs/search",
-   "via": "link",
-   "verdict": "verified",
-   "jobCount": 48,
-   "designJobs": 3,
-   "sampleTitles": [
-    "Director of Product Design, Racquet Sports",
-    "EvoShield Design Intern",
-    "Graphic Designer, Racquet 360"
-   ],
-   "evidence": [
-    "link: the entry's careers link"
-   ],
-   "alsoSeen": [
-    {
-     "method": "successfactors",
-     "sourceUrl": "https://careers.wilsongroupau.com",
-     "via": "registry",
-     "verdict": "error",
-     "jobCount": 0,
-     "designJobs": 0,
-     "sampleTitles": [],
-     "why": "ValueError: successfactors: careers.wilsongroupau.com is a Career Site Builder site; its jobs load from https://careers.wilsongroupau.com/services/recruiting/v1/jobs, which robots.txt disallows"
-    }
-   ]
-  },
-  {
-   "id": "acuity-brands",
-   "company": "Acuity Brands",
-   "file": "watchlist/industrial-design/acuity-brands.json",
-   "currentMethod": "search",
-   "careersUrl": "https://careers.acuityinc.com/",
-   "programs": [
-    "ID"
-   ],
-   "method": "successfactors",
-   "sourceUrl": "https://careers.acuityinc.com",
-   "board": "successfactors:careers.acuityinc.com",
-   "via": "registry",
-   "verdict": "verified",
-   "jobCount": 199,
-   "designJobs": 2,
-   "sampleTitles": [
-    "Brand & Product Marketing Manager",
-    "Brand & Product Marketing Manager (Software and Services)"
-   ],
-   "evidence": [
-    "domain: the board gives acuityinc.com, which is also the entry's",
-    "name: the board's page title is \"Acuity Brands\"",
-    "registry: career-ops lists \"Acuity Inc.\" on this board (not counted as proof)"
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "adidas",
-   "company": "Adidas",
-   "file": "watchlist/industrial-design/adidas.json",
-   "currentMethod": "search",
-   "careersUrl": "https://careers.adidas-group.com/",
-   "programs": [
-    "ID"
-   ],
-   "method": "successfactors",
-   "sourceUrl": "https://jobs.adidas-group.com",
-   "board": "successfactors:jobs.adidas-group.com",
-   "via": "registry",
-   "verdict": "verified",
-   "jobCount": 924,
-   "designJobs": 73,
-   "sampleTitles": [
-    "Apparel Designer, Golf",
-    "Assistant Designer, Kids FTW",
-    "Assistant Graphic Designer - Creation Center Portland",
-    "Assistant Manager Brand Communications, FB/BB/MS",
-    "Assistant Manager Visual Merchandising"
-   ],
-   "evidence": [
-    "domain: the board gives adidas-group.com, which is also the entry's",
-    "name: the board's page title is \"adidas\"",
-    "registry: career-ops lists \"adidas Group\" on this board (not counted as proof)"
-   ],
-   "alsoSeen": []
-  },
-  {
-   "id": "coinbase",
-   "company": "Coinbase",
-   "file": "watchlist/ui-ux/coinbase.json",
-   "currentMethod": "search",
-   "careersUrl": "",
-   "programs": [
-    "UX"
-   ],
-   "method": "greenhouse",
-   "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs",
-   "board": "greenhouse:boards-api.greenhouse.io/v1/boards/coinbase/jobs",
-   "via": "registry",
-   "verdict": "verified",
-   "jobCount": 259,
-   "designJobs": 12,
-   "sampleTitles": [
-    "Brand Partnership Associate - esports, Gaming & Internet Culture",
-    "Brand Partnership Associate, Sports",
-    "Head of Creative Operations",
-    "Product Design Intern",
-    "Senior Product Creative Designer"
-   ],
-   "evidence": [
-    "link: a job on this board has the same link as one of the entry's postings",
-    "domain: the board gives coinbase.com, which is also the entry's",
-    "name: Greenhouse's name for the board is \"Coinbase\"",
-    "registry: career-ops lists \"Coinbase\" on this board (not counted as proof)"
-   ],
-   "alsoSeen": []
   },
   {
    "id": "databricks",
@@ -1119,8 +676,8 @@
    "board": "successfactors:careers.underarmour.com",
    "via": "registry",
    "verdict": "verified",
-   "jobCount": 593,
-   "designJobs": 14,
+   "jobCount": 607,
+   "designJobs": 16,
    "sampleTitles": [
     "2027 Summer Internship, Design (Apparel and Footwear)",
     "2027 Summer Internship, Store Design/Development",
@@ -1610,6 +1167,31 @@
  ],
  "followUp": [
   {
+   "id": "accenture-song",
+   "company": "Accenture Song",
+   "file": "watchlist/multi-program/accenture-song.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.accenture.com/us-en/careers/explore-careers/area-of-interest/song-careers",
+   "programs": [
+    "GD",
+    "UX"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers",
+     "via": "careers page",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 8
+  },
+  {
    "id": "afl",
    "company": "AFL",
    "file": "watchlist/graphic-design/afl.json",
@@ -1720,7 +1302,7 @@
     {
      "method": "workday",
      "sourceUrl": "https://crateandbarrel.wd1.myworkdayjobs.com/CBH",
-     "via": "link",
+     "via": "careers page",
      "verdict": "error",
      "jobCount": 0,
      "designJobs": 0,
@@ -1900,6 +1482,30 @@
    "probed": 4
   },
   {
+   "id": "jpmorganchase",
+   "company": "JPMorganChase",
+   "file": "watchlist/ui-ux/jpmorganchase.json",
+   "currentMethod": "search",
+   "careersUrl": "https://www.jpmorganchase.com/careers",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "oraclecloud",
+     "sourceUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+     "via": "careers page",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "PartialRead: oraclecloud: stopped at 25 pages (5000 of 6491 jobs) on jpmc.fa.oraclecloud.com"
+    }
+   ],
+   "probed": 4
+  },
+  {
    "id": "kaleidoscope",
    "company": "Kaleidoscope",
    "file": "watchlist/graphic-design/kaleidoscope.json",
@@ -1962,8 +1568,18 @@
    "candidates": [
     {
      "method": "workday",
-     "sourceUrl": "https://meijer.wd5.myworkdayjobs.com/meijer_stores_hourly",
-     "via": "registry",
+     "sourceUrl": "https://meijer.wd5.myworkdayjobs.com/Meijer_Stores_Hourly",
+     "via": "careers page",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+     "method": "workday",
+     "sourceUrl": "https://meijer.wd5.myworkdayjobs.com/Meijer_Market_Format",
+     "via": "careers page",
      "verdict": "error",
      "jobCount": 0,
      "designJobs": 0,
@@ -1987,7 +1603,7 @@
     {
      "method": "workday",
      "sourceUrl": "https://brunswick.wd1.myworkdayjobs.com/search",
-     "via": "link",
+     "via": "careers page",
      "verdict": "error",
      "jobCount": 0,
      "designJobs": 0,
@@ -2170,7 +1786,7 @@
      "jobCount": 0,
      "designJobs": 0,
      "sampleTitles": [],
-     "why": "URLError: <urlopen error Tunnel connection failed: 502 Bad Gateway>"
+     "why": "URLError: <urlopen error [Errno -2] Name or service not known>"
     }
    ],
    "probed": 4
@@ -2190,6 +1806,30 @@
     {
      "method": "workday",
      "sourceUrl": "https://uline.wd1.myworkdayjobs.com/Uline_Careers",
+     "via": "registry",
+     "verdict": "error",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "HTTPError: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "probed": 4
+  },
+  {
+   "id": "wellsky",
+   "company": "WellSky",
+   "file": "watchlist/ui-ux/wellsky.json",
+   "currentMethod": "search",
+   "careersUrl": "",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board couldn't be read (see the error); try again later",
+   "candidates": [
+    {
+     "method": "workday",
+     "sourceUrl": "https://wellsky.wd1.myworkdayjobs.com/WellSkyCareers",
      "via": "registry",
      "verdict": "error",
      "jobCount": 0,
@@ -2249,51 +1889,6 @@
     }
    ],
    "probed": 3
-  },
-  {
-   "id": "disney",
-   "company": "Disney (Consumer Products and Live Entertainment)",
-   "file": "watchlist/multi-program/disney.json",
-   "currentMethod": "search",
-   "careersUrl": "https://www.disneycareers.com/en/",
-   "programs": [
-    "ID",
-    "GD"
-   ],
-   "reason": "a board was found under this name, but it looks like a different company (name collision)",
-   "candidates": [
-    {
-     "method": "workday",
-     "sourceUrl": "https://disney.wd5.myworkdayjobs.com/disneycareerdc",
-     "via": "link",
-     "verdict": "error",
-     "jobCount": 0,
-     "designJobs": 0,
-     "sampleTitles": [],
-     "why": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-     "method": "workday",
-     "sourceUrl": "https://disney.wd5.myworkdayjobs.com/disneycareer",
-     "via": "link",
-     "verdict": "error",
-     "jobCount": 0,
-     "designJobs": 0,
-     "sampleTitles": [],
-     "why": "HTTPError: HTTP Error 429: Too Many Requests"
-    },
-    {
-     "method": "greenhouse",
-     "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/disney/jobs",
-     "via": "probe",
-     "verdict": "conflict",
-     "jobCount": 1,
-     "designJobs": 0,
-     "sampleTitles": [],
-     "why": "Greenhouse's name for the board is \"Sgt. Pepper's Lonely Hearts Club Band\", a different name"
-    }
-   ],
-   "probed": 4
   },
   {
    "id": "epic",
@@ -2476,6 +2071,30 @@
    "probed": 12
   },
   {
+   "id": "clique-studios",
+   "company": "Clique Studios",
+   "file": "watchlist/ui-ux/clique-studios.json",
+   "currentMethod": "page",
+   "careersUrl": "https://cliquestudios.com/careers",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board was found, but it lists no jobs right now",
+   "candidates": [
+    {
+     "method": "workable",
+     "sourceUrl": "https://apply.workable.com/clique",
+     "via": "careers page",
+     "verdict": "empty",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "the board answered but lists no jobs"
+    }
+   ],
+   "probed": 8
+  },
+  {
    "id": "glantz",
    "company": "Glantz",
    "file": "watchlist/graphic-design/glantz.json",
@@ -2498,6 +2117,30 @@
     }
    ],
    "probed": 4
+  },
+  {
+   "id": "grand-studio",
+   "company": "Grand Studio",
+   "file": "watchlist/ui-ux/grand-studio.json",
+   "currentMethod": "page",
+   "careersUrl": "https://www.grandstudio.com/careers/",
+   "programs": [
+    "UX"
+   ],
+   "reason": "a board was found, but it lists no jobs right now",
+   "candidates": [
+    {
+     "method": "jazzhr",
+     "sourceUrl": "https://grandstudio.applytojob.com/apply",
+     "via": "careers page",
+     "verdict": "empty",
+     "jobCount": 0,
+     "designJobs": 0,
+     "sampleTitles": [],
+     "why": "the board answered but lists no jobs"
+    }
+   ],
+   "probed": 8
   },
   {
    "id": "jetzero",
@@ -2727,30 +2370,6 @@
    "probed": 8
   },
   {
-   "id": "plexus",
-   "company": "Plexus",
-   "file": "watchlist/industrial-design/plexus.json",
-   "currentMethod": "search",
-   "careersUrl": "https://www.plexus.com/careers/",
-   "programs": [
-    "ID"
-   ],
-   "reason": "a board was found, but nothing on it confirms it is this company",
-   "candidates": [
-    {
-     "method": "lever",
-     "sourceUrl": "https://api.lever.co/v0/postings/plexus?mode=json",
-     "via": "registry",
-     "verdict": "unconfirmed",
-     "jobCount": 2,
-     "designJobs": 0,
-     "sampleTitles": [],
-     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
-    }
-   ],
-   "probed": 3
-  },
-  {
    "id": "salomon",
    "company": "Salomon",
    "file": "watchlist/industrial-design/salomon.json",
@@ -2857,30 +2476,6 @@
    "probed": 4
   },
   {
-   "id": "wellsky",
-   "company": "WellSky",
-   "file": "watchlist/ui-ux/wellsky.json",
-   "currentMethod": "search",
-   "careersUrl": "",
-   "programs": [
-    "UX"
-   ],
-   "reason": "a board was found, but nothing on it confirms it is this company",
-   "candidates": [
-    {
-     "method": "workday",
-     "sourceUrl": "https://wellsky.wd1.myworkdayjobs.com/WellSkyCareers",
-     "via": "registry",
-     "verdict": "unconfirmed",
-     "jobCount": 25,
-     "designJobs": 0,
-     "sampleTitles": [],
-     "why": "nothing on the board names this company or its site; only the registry or a guessed slug ties them"
-    }
-   ],
-   "probed": 4
-  },
-  {
    "id": "a2-product-development",
    "company": "A2 Product Development",
    "file": "watchlist/industrial-design/a2-product-development.json",
@@ -2888,20 +2483,6 @@
    "careersUrl": "",
    "programs": [
     "ID"
-   ],
-   "reason": "no job system found: keep it as a web search or careers-page entry",
-   "candidates": [],
-   "probed": 8
-  },
-  {
-   "id": "accenture-song",
-   "company": "Accenture Song",
-   "file": "watchlist/multi-program/accenture-song.json",
-   "currentMethod": "search",
-   "careersUrl": "https://www.accenture.com/us-en/careers/explore-careers/area-of-interest/song-careers",
-   "programs": [
-    "GD",
-    "UX"
    ],
    "reason": "no job system found: keep it as a web search or careers-page entry",
    "candidates": [],
@@ -3420,19 +3001,6 @@
    "probed": 16
   },
   {
-   "id": "clique-studios",
-   "company": "Clique Studios",
-   "file": "watchlist/ui-ux/clique-studios.json",
-   "currentMethod": "page",
-   "careersUrl": "https://cliquestudios.com/careers",
-   "programs": [
-    "UX"
-   ],
-   "reason": "no job system found: keep it as a web search or careers-page entry",
-   "candidates": [],
-   "probed": 8
-  },
-  {
    "id": "colony-brands",
    "company": "Colony Brands",
    "file": "watchlist/graphic-design/colony-brands.json",
@@ -3444,19 +3012,6 @@
    "reason": "no job system found: keep it as a web search or careers-page entry",
    "candidates": [],
    "probed": 8
-  },
-  {
-   "id": "corsair",
-   "company": "Corsair",
-   "file": "watchlist/industrial-design/corsair.json",
-   "currentMethod": "search",
-   "careersUrl": "https://www.corsair.com/us/en/careers",
-   "programs": [
-    "ID"
-   ],
-   "reason": "no job system found: keep it as a web search or careers-page entry",
-   "candidates": [],
-   "probed": 4
   },
   {
    "id": "cramer-krasselt",
@@ -3711,8 +3266,8 @@
    "id": "field-museum",
    "company": "Field Museum",
    "file": "watchlist/multi-program/field-museum.json",
-   "currentMethod": "page",
-   "careersUrl": "https://www.builtinchicago.org/company/field-museum-of-natural-history/jobs",
+   "currentMethod": "search",
+   "careersUrl": "https://www.fieldmuseum.org/landing/careers",
    "programs": [
     "ID",
     "GD"
@@ -3997,19 +3552,6 @@
    "probed": 4
   },
   {
-   "id": "grand-studio",
-   "company": "Grand Studio",
-   "file": "watchlist/ui-ux/grand-studio.json",
-   "currentMethod": "page",
-   "careersUrl": "https://www.grandstudio.com/careers/",
-   "programs": [
-    "UX"
-   ],
-   "reason": "no job system found: keep it as a web search or careers-page entry",
-   "candidates": [],
-   "probed": 8
-  },
-  {
    "id": "groupe-seb",
    "company": "Groupe SEB",
    "file": "watchlist/industrial-design/groupe-seb.json",
@@ -4138,19 +3680,6 @@
    "reason": "no job system found: keep it as a web search or careers-page entry",
    "candidates": [],
    "probed": 8
-  },
-  {
-   "id": "hilton",
-   "company": "Hilton",
-   "file": "watchlist/graphic-design/hilton.json",
-   "currentMethod": "search",
-   "careersUrl": "https://jobs.hilton.com/",
-   "programs": [
-    "GD"
-   ],
-   "reason": "no job system found: keep it as a web search or careers-page entry",
-   "candidates": [],
-   "probed": 4
   },
   {
    "id": "hollow-star-solutions",
@@ -4361,19 +3890,6 @@
    "reason": "no job system found: keep it as a web search or careers-page entry",
    "candidates": [],
    "probed": 8
-  },
-  {
-   "id": "jpmorganchase",
-   "company": "JPMorganChase",
-   "file": "watchlist/ui-ux/jpmorganchase.json",
-   "currentMethod": "search",
-   "careersUrl": "https://www.jpmorganchase.com/careers",
-   "programs": [
-    "UX"
-   ],
-   "reason": "no job system found: keep it as a web search or careers-page entry",
-   "candidates": [],
-   "probed": 4
   },
   {
    "id": "kaleidoscope-innovation",
@@ -5134,8 +4650,8 @@
    "id": "radio-flyer",
    "company": "Radio Flyer",
    "file": "watchlist/multi-program/radio-flyer.json",
-   "currentMethod": "page",
-   "careersUrl": "https://www.builtinchicago.org/company/radio-flyer/jobs",
+   "currentMethod": "search",
+   "careersUrl": "https://www.radioflyer.com/pages/careers",
    "programs": [
     "ID",
     "GD"
@@ -5209,19 +4725,6 @@
    "reason": "no job system found: keep it as a web search or careers-page entry",
    "candidates": [],
    "probed": 8
-  },
-  {
-   "id": "rightpoint",
-   "company": "Rightpoint",
-   "file": "watchlist/ui-ux/rightpoint.json",
-   "currentMethod": "search",
-   "careersUrl": "https://www.genpact.com/careers/experience",
-   "programs": [
-    "UX"
-   ],
-   "reason": "no job system found: keep it as a web search or careers-page entry",
-   "candidates": [],
-   "probed": 4
   },
   {
    "id": "rivian",
@@ -5340,19 +4843,6 @@
    "reason": "no job system found: keep it as a web search or careers-page entry",
    "candidates": [],
    "probed": 8
-  },
-  {
-   "id": "shure",
-   "company": "Shure",
-   "file": "watchlist/industrial-design/shure.json",
-   "currentMethod": "search",
-   "careersUrl": "https://careersus-shure.icims.com/jobs/search?ss=1",
-   "programs": [
-    "ID"
-   ],
-   "reason": "no job system found: keep it as a web search or careers-page entry",
-   "candidates": [],
-   "probed": 4
   },
   {
    "id": "smart-design",
@@ -5843,7 +5333,7 @@
    "company": "Zebra Technologies",
    "file": "watchlist/industrial-design/zebra-technologies.json",
    "currentMethod": "page",
-   "careersUrl": "https://www.builtinchicago.org/company/zebra-technologies/jobs",
+   "careersUrl": "https://www.zebra.com/us/en/about-zebra/careers.html",
    "programs": [
     "ID"
    ],
