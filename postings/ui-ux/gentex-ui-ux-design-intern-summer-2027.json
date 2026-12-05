@@ -17,7 +17,7 @@
   "url": "https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809",
   "source": "Watchlist · Gentex Corporation",
   "note": "Summer UX internship at an automotive and electronics maker in West Michigan, built around one defined project.",
-  "status": "pending",
+  "status": "open",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "not-stated",
@@ -34,6 +34,11 @@
       "date": "2026-12-05",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

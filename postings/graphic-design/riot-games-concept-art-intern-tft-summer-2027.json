@@ -23,7 +23,7 @@
   "url": "https://www.riotgames.com/en/j/8356866",
   "source": "Watchlist · Riot Games",
   "note": "Illustration-heavy concept art internship for Teamfight Tactics, open to students graduating in 2028.",
-  "status": "pending",
+  "status": "open",
   "eligibility": {
     "classStanding": "junior",
     "workAuthorization": "no-sponsorship",
@@ -39,6 +39,11 @@
       "date": "2026-12-05",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

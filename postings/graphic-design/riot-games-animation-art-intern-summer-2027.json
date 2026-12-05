@@ -23,7 +23,7 @@
   "url": "https://www.riotgames.com/en/j/8356855",
   "source": "Watchlist · Riot Games",
   "note": "Game character and creature animation internship on League of Legends or Teamfight Tactics; applicants pick one product.",
-  "status": "pending",
+  "status": "open",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "no-sponsorship",
@@ -39,6 +39,11 @@
       "date": "2026-12-05",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

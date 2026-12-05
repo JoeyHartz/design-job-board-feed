@@ -17,7 +17,7 @@
   "url": "https://jobs.lever.co/bcipkg/520ff4b9-7a1f-4777-92f5-a2ea4685b008",
   "source": "Watchlist · Just ID Jobs",
   "note": "Structural packaging and display design job at an employee-owned corrugated maker; no years of experience required.",
-  "status": "pending",
+  "status": "open",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "not-stated",
@@ -33,6 +33,11 @@
       "date": "2026-12-05",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

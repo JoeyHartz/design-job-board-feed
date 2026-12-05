@@ -16,7 +16,7 @@
   "url": "https://careers.spx.com/job/Burr-Ridge-Graphic-Design-Intern-Illi-60527/1433986600/",
   "source": "LinkedIn",
   "note": "Industrial products company. Graphic design or visual communication majors; a Burr Ridge posting is also listed.",
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-10-23",
   "lastUpdated": "2026-12-05",
   "lastVerified": "2026-12-05",
@@ -37,6 +37,11 @@
       "date": "2026-12-05",
       "status": "pending",
       "reason": "reopened: listed again on the employer's site, waiting for approval"
+    },
+    {
+      "date": "2026-12-05",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {
