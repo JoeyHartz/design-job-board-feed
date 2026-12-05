@@ -911,7 +911,59 @@ class Build:
             elif res == "closed" and d.get("status") != "closed":
                 mismatch.append(f"{v.get('id')} (reported closed but status is {d.get('status')})")
         rows.append(("Re-check results match the files", not mismatch, "; ".join(mismatch) or "all match"))
+        rows.append(self.candidates_accounted())
         return rows
+
+    def last_collection_date(self):
+        """Date of the routine's last run: the newest collection log dated before today ("" if none).
+        A rebuild later the same day must not narrow the window to today."""
+        dates = []
+        for f in (self.root / self.board.paths["logs"]).glob("*/*/*_collection.md"):
+            d = parse_date(f.name[:10])
+            if d is not None and d < self.today:
+                dates.append(d)
+        return max(dates).isoformat() if dates else ""
+
+    def candidates_accounted(self):
+        """G7: every job in reports/candidates.json first listed since the last run was added
+        (a posting has its link or requisition number) or is in "skipped" with its link.
+
+        A posting added under another link than the candidate's (for example the employer's
+        page for a Just ID Jobs row) is matched through "fromCandidates" in run/pending.json:
+        {"<candidate url>": "<posting id>"}."""
+        name = "Every candidate first listed since the last run is added or skipped with a reason"
+        path = self.root / "reports" / "candidates.json"
+        try:
+            report = json.loads(path.read_text(encoding="utf-8"))
+        except FileNotFoundError:
+            return (name, True, "no reports/candidates.json")
+        except (OSError, ValueError) as exc:
+            return (name, False, f"reports/candidates.json could not be read: {exc}")
+        import fetch_jobs  # same folder; imported here to keep build_feed's own imports small
+        since = self.last_collection_date() or str(report.get("date", ""))
+        p = self.pending or {}
+        keys = fetch_jobs.known_keys(self.root)
+        for s in p.get("skipped") if isinstance(p.get("skipped"), list) else []:
+            if isinstance(s, dict) and s.get("url") and str(s.get("reason", "")).strip():
+                keys |= fetch_jobs.job_keys(str(s["url"]))
+        ids = {r.id for r in self.postings if r.valid}
+        mapped = p.get("fromCandidates") if isinstance(p.get("fromCandidates"), dict) else {}
+        for cand_url, pid in mapped.items():
+            if str(pid) in ids:
+                keys |= fetch_jobs.job_keys(str(cand_url))
+        due, missing = 0, []
+        for e in report.get("entries", []) if isinstance(report.get("entries"), list) else []:
+            for j in e.get("jobs", []) if isinstance(e, dict) else []:
+                if not isinstance(j, dict) or str(j.get("firstListed", "")) < since:
+                    continue
+                due += 1
+                if not (fetch_jobs.job_keys(str(j.get("url", ""))) & keys):
+                    missing.append(f"{e.get('id')}: {j.get('title')} ({j.get('url')})")
+        detail = f"{due - len(missing)} of {due} first listed since {since or 'the report date'} accounted for"
+        if missing:
+            more = f"; and {len(missing) - 10} more" if len(missing) > 10 else ""
+            detail += "; not accounted for: " + "; ".join(missing[:10]) + more
+        return (name, not missing, detail)
 
     # -- comparison with the base commit -------------------------------------
     def compute_diff(self):

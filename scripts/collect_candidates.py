@@ -7,6 +7,8 @@ the routine. For every active watchlist entry whose method is a job system
 fetch_jobs.py's "new jobs" check: design-titled jobs whose link or requisition
 number isn't already on the board.
 
+Every job list is read through fetch_jobs.run(), the one dispatcher (guardrail G2).
+
 It writes:
   reports/candidates.json   machine-readable, for the routine
   reports/candidates.md     the same as a readable page
@@ -118,8 +120,11 @@ def check(entry, known, fetcher=None, tagger=None, carried=None, detail=None):
                 "hiddenKnown": 0, "jobs": []}
     skills = suggest_skills(entry, rows, tagger, carried or {}, detail)
     jobs = []
-    for t, loc, posted, url in rows:
+    for r in rows:
+        t, loc, posted, url = r
         job = {"title": t, "location": loc, "posted": posted, "url": url}
+        if getattr(r, "alias", ""):
+            job["_alias"] = r.alias     # in memory only: dropped before the report is written
         if url in skills:
             job["suggestedSkills"] = skills[url]
         jobs.append(job)
@@ -164,7 +169,7 @@ def previous_suggestions(root: Path, version):
 
 
 def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=4, known=None, detail=None):
-    known = fetch_jobs.known_keys() if known is None else known
+    known = fetch_jobs.known_keys(root) if known is None else known
     seen = previous_first_listed(root)
     tagger = Tagger(root)
     carried = previous_suggestions(root, tagger.version)
@@ -174,7 +179,8 @@ def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=
     for e in results:
         dates = seen.get(e["id"], {})
         for j in e["jobs"]:
-            j["firstListed"] = dates.get(j["url"]) or today.isoformat()
+            alias = j.pop("_alias", "")
+            j["firstListed"] = dates.get(j["url"]) or dates.get(alias) or today.isoformat()
         if e["status"] == "failed" and dates:
             e["carriedFirstListed"] = dates
     return {"date": today.isoformat(), "generated": now.isoformat(timespec="minutes"),
