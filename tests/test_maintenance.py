@@ -17,6 +17,8 @@ sys.path.insert(0, str(REPO / "scripts"))
 import check_links  # noqa: E402
 import close_expired  # noqa: E402
 import collect_candidates  # noqa: E402
+
+collect_candidates.SECOND_TRY_PAUSE = 0      # no real wait before the Workday second pass in tests
 import weekly_digest  # noqa: E402
 
 TODAY = dt.date(2026, 11, 6)
@@ -164,6 +166,31 @@ class CollectTests(Repo):
         first = {j["url"]: j["firstListed"] for j in rep["entries"][0]["jobs"]}
         self.assertEqual(first, {"https://x/old": "2026-11-01", "https://x/new": "2026-11-06"})
         self.assertNotIn("carriedFirstListed", rep["entries"][0])
+
+
+class WorkdaySecondPassTests(Repo):
+    """Workday lists that fail in the main pass are read once more at the end, one at a time."""
+
+    def test_failed_workday_lists_get_one_more_try(self):
+        self.watch(id="wd", company="WD Co", method="workday", sourceUrl="https://wd.wd1.myworkdayjobs.com/x")
+        self.watch(id="wd2", company="WD2 Co", method="workday", sourceUrl="https://wd2.wd1.myworkdayjobs.com/x")
+        self.watch(id="gh", company="GH Co", method="greenhouse",
+                   sourceUrl="https://boards-api.greenhouse.io/v1/boards/gh/jobs")
+        tries = {}
+
+        def fetcher(method, url, known):
+            tries[url] = tries.get(url, 0) + 1
+            if "wd2." in url or method == "greenhouse" or tries[url] == 1:
+                raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, None)
+            return ([("Design Intern", "", "", "https://x/new")], 1, 0)
+
+        rep = collect_candidates.collect(self.tmp, TODAY, NOW, fetcher=fetcher, workers=1, known=set(), retry_pause=0)
+        by_id = {e["id"]: e for e in rep["entries"]}
+        self.assertEqual((by_id["wd"]["status"], by_id["wd"]["secondTry"]), ("ok", True))
+        self.assertEqual([j["url"] for j in by_id["wd"]["jobs"]], ["https://x/new"])
+        self.assertEqual((by_id["wd2"]["status"], by_id["wd2"]["secondTry"]), ("failed", True))
+        self.assertNotIn("secondTry", by_id["gh"])                     # only Workday gets the second pass
+        self.assertEqual(tries["https://boards-api.greenhouse.io/v1/boards/gh/jobs"], 1)
 
 
 class SuggestedSkillsTests(Repo):

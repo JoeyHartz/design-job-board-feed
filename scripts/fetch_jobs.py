@@ -66,11 +66,13 @@ import argparse
 import contextlib
 import datetime as dt
 import html
+from http.cookiejar import CookieJar
 import json
 import re
 import shutil
 import subprocess
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -91,6 +93,8 @@ def paced(url):
 
 
 def http(url, data=None):
+    if data is not None and is_workday_api(url):
+        return workday_http(url, data)
     headers = {"User-Agent": UA, "Accept": "application/json"}
     body = None
     if data is not None:
@@ -103,9 +107,9 @@ def http(url, data=None):
                 return json.loads(resp.read().decode("utf-8", errors="replace"))
         except urllib.error.HTTPError as exc:
             if exc.code == 429:
-                # Workday's bot screen answers Python's urllib with 429 even on
-                # the first request, while curl gets through from the same
-                # machine. Try curl before waiting and retrying.
+                # Some hosts answer Python's urllib with 429 while curl gets through
+                # from the same machine. Try curl before waiting and retrying.
+                # (Workday has its own path: workday_http().)
                 result = curl_json(url, headers, body)
                 if result is not None:
                     return result
@@ -115,6 +119,85 @@ def http(url, data=None):
             if attempt == 2:
                 raise
         time.sleep(3 * (attempt + 1))   # temporary error: wait and retry
+
+
+# Workday's careers sites sit behind a bot screen that mostly refuses API requests made
+# without a browser session: on Dec 5, 2026 the nightly run read 1 of 62 Workday lists, and
+# rapid requests from one address were refused about three times in four, from urllib and
+# curl alike. A session opened on the careers page (its cookies kept for every request to
+# that site) and short waits after a refusal read 6 of 7 boards that had failed every night.
+WORKDAY_TRIES = 6                 # a refused request is tried this many times in all
+WORKDAY_SESSIONS = {}             # careers-site URL -> cookie-keeping opener, for this process
+_WORKDAY_LOCK = threading.Lock()
+
+
+def is_workday_api(url):
+    parts = urlsplit(url or "")
+    return (parts.hostname or "").lower().endswith(".myworkdayjobs.com") and parts.path.startswith("/wday/cxs/")
+
+
+def workday_site(api_url):
+    """https://acme.wd1.myworkdayjobs.com/Careers from .../wday/cxs/acme/Careers/jobs."""
+    parts = urlsplit(api_url)
+    segs = [x for x in parts.path.split("/") if x]
+    return f"{parts.scheme}://{parts.netloc}/{segs[3]}" if len(segs) > 3 else f"{parts.scheme}://{parts.netloc}"
+
+
+def workday_session(site):
+    """The cookie session for one careers site, opened on its careers page the first time.
+    A careers page that can't be read (or that robots.txt disallows) still leaves a session:
+    the read goes on, and the retries in workday_http() decide."""
+    with _WORKDAY_LOCK:
+        opener = WORKDAY_SESSIONS.get(site)
+        if opener is None:
+            opener = WORKDAY_SESSIONS[site] = urllib.request.build_opener(
+                urllib.request.HTTPCookieProcessor(CookieJar()))
+            fresh = True
+        else:
+            fresh = False
+    if fresh:
+        try:
+            allowed = robots_allowed(site)
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError, ValueError):
+            allowed = False
+        if allowed:
+            req = urllib.request.Request(site, headers={"User-Agent": UA, "Accept": "text/html"})
+            for attempt in range(4):
+                try:
+                    with paced(site), opener.open(req, timeout=TIMEOUT) as resp:
+                        resp.read()
+                    break
+                except urllib.error.HTTPError as exc:
+                    if exc.code != 429:
+                        break
+                except (urllib.error.URLError, TimeoutError, ConnectionError, OSError):
+                    break
+                time.sleep(2 * (attempt + 1))
+    return opener
+
+
+def workday_http(url, data):
+    """POST to a Workday job-search API in the careers site's cookie session, with the
+    headers its own page sends. A refusal (429) or a server error is retried after 2, 4,
+    6... seconds, WORKDAY_TRIES times in all; any other error is raised at once."""
+    site = workday_site(url)
+    opener = workday_session(site)
+    host = urlsplit(url).netloc
+    req = urllib.request.Request(url, data=json.dumps(data).encode("utf-8"), method="POST", headers={
+        "User-Agent": UA, "Accept": "application/json", "Content-Type": "application/json",
+        "Origin": f"{urlsplit(url).scheme}://{host}", "Referer": site})
+    for attempt in range(WORKDAY_TRIES):
+        last = attempt == WORKDAY_TRIES - 1
+        try:
+            with paced(url), opener.open(req, timeout=TIMEOUT) as resp:
+                return json.loads(resp.read().decode("utf-8", errors="replace"))
+        except urllib.error.HTTPError as exc:
+            if (exc.code != 429 and exc.code < 500) or last:
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if last:
+                raise
+        time.sleep(2 * (attempt + 1))
 
 
 def curl_json(url, headers, body=None):
