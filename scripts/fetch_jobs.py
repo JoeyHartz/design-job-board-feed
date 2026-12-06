@@ -130,6 +130,35 @@ WORKDAY_TRIES = 6                 # a refused request is tried this many times i
 WORKDAY_SESSIONS = {}             # careers-site URL -> cookie-keeping opener, for this process
 _WORKDAY_LOCK = threading.Lock()
 
+# Some nights the bot screen refuses nearly every Workday request whatever we do (Dec 5, 2026,
+# 6:41 PM run: 65 of 73 lists refused, and their retries and second pass took an hour). After
+# WORKDAY_GIVE_UP requests in a row have used up all their tries, the rest of this run's
+# Workday reads fail at once with WorkdayBlocked, not one by one through every retry.
+# A request that gets through resets the count; so does workday_reset(), before a second pass.
+WORKDAY_GIVE_UP = 4
+_workday_refused = 0
+
+
+class WorkdayBlocked(ValueError):
+    """Workday's bot screen has refused this run's last WORKDAY_GIVE_UP requests in a row."""
+
+
+def workday_reset():
+    global _workday_refused
+    with _WORKDAY_LOCK:
+        _workday_refused = 0
+
+
+def _workday_note(refused):
+    global _workday_refused
+    with _WORKDAY_LOCK:
+        _workday_refused = _workday_refused + 1 if refused else 0
+
+
+def workday_blocked():
+    with _WORKDAY_LOCK:
+        return _workday_refused >= WORKDAY_GIVE_UP
+
 
 def is_workday_api(url):
     parts = urlsplit(url or "")
@@ -179,7 +208,12 @@ def workday_session(site):
 def workday_http(url, data):
     """POST to a Workday job-search API in the careers site's cookie session, with the
     headers its own page sends. A refusal (429) or a server error is retried after 2, 4,
-    6... seconds, WORKDAY_TRIES times in all; any other error is raised at once."""
+    6... seconds, WORKDAY_TRIES times in all; any other error is raised at once. Once
+    Workday has refused WORKDAY_GIVE_UP requests in a row this run, raises WorkdayBlocked
+    without sending anything."""
+    if workday_blocked():
+        raise WorkdayBlocked(f"skipped: Workday refused the last {WORKDAY_GIVE_UP} requests in a row "
+                             "this run (its bot screen), so the rest of its lists wait for the next run")
     site = workday_site(url)
     opener = workday_session(site)
     host = urlsplit(url).netloc
@@ -190,9 +224,13 @@ def workday_http(url, data):
         last = attempt == WORKDAY_TRIES - 1
         try:
             with paced(url), opener.open(req, timeout=TIMEOUT) as resp:
-                return json.loads(resp.read().decode("utf-8", errors="replace"))
+                body = resp.read()
+            _workday_note(refused=False)
+            return json.loads(body.decode("utf-8", errors="replace"))
         except urllib.error.HTTPError as exc:
             if (exc.code != 429 and exc.code < 500) or last:
+                if exc.code == 429:
+                    _workday_note(refused=True)
                 raise
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             if last:

@@ -192,6 +192,28 @@ class WorkdaySecondPassTests(Repo):
         self.assertNotIn("secondTry", by_id["gh"])                     # only Workday gets the second pass
         self.assertEqual(tries["https://boards-api.greenhouse.io/v1/boards/gh/jobs"], 1)
 
+    def test_second_pass_starts_with_the_give_up_count_cleared(self):
+        import fetch_jobs
+        self.watch(id="wd", company="WD Co", method="workday", sourceUrl="https://wd.wd1.myworkdayjobs.com/x")
+        blocked_at_second_pass = []
+
+        def fetcher(method, url, known):
+            if blocked_at_second_pass == []:              # main pass: Workday has given up this run
+                for _ in range(fetch_jobs.WORKDAY_GIVE_UP):
+                    fetch_jobs._workday_note(refused=True)
+                blocked_at_second_pass.append(None)
+                raise fetch_jobs.WorkdayBlocked("skipped")
+            blocked_at_second_pass[0] = fetch_jobs.workday_blocked()
+            return ([("Design Intern", "", "", "https://x/new")], 1, 0)
+
+        try:
+            rep = collect_candidates.collect(self.tmp, TODAY, NOW, fetcher=fetcher, workers=1, known=set(),
+                                             retry_pause=0)
+        finally:
+            fetch_jobs.workday_reset()
+        self.assertIs(blocked_at_second_pass[0], False)
+        self.assertEqual(rep["entries"][0]["status"], "ok")
+
 
 class SuggestedSkillsTests(Repo):
     """Skill ids from job descriptions, and proof that no description text is ever written out."""
