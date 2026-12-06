@@ -23,7 +23,7 @@
   "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Product-Marketing-UX-Design-MO-63146/1426304700/",
   "source": "Hubbell Careers",
   "note": "Summer UX internship at an electrical products maker, rebuilding and documenting UI components for its design system; 3.0 GPA minimum.",
-  "status": "pending",
+  "status": "open",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "not-stated",
@@ -44,6 +44,11 @@
       "date": "2026-12-06",
       "status": "pending",
       "reason": "reopened: listed again, waiting for approval"
+    },
+    {
+      "date": "2026-12-06",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

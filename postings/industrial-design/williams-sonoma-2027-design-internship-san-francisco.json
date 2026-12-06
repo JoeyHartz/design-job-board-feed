@@ -17,7 +17,7 @@
   "url": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20125",
   "source": "Watchlist · Physical Design Internships",
   "note": "Ten-week cohort internship with Williams Sonoma, Pottery Barn or PB Kids and Teen in San Francisco; for ID undergrads graduating Spring/Fall 2027 or Spring 2028 with a 3.5 GPA.",
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-10-22",
   "lastUpdated": "2026-12-06",
   "lastVerified": "2026-12-06",
@@ -38,6 +38,11 @@
       "date": "2026-12-06",
       "status": "pending",
       "reason": "reopened: listed again, waiting for approval"
+    },
+    {
+      "date": "2026-12-06",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

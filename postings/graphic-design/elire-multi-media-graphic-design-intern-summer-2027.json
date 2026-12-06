@@ -23,7 +23,7 @@
   "url": "https://jobs.jobvite.com/elire/job/ozabBfwf",
   "source": "Web search",
   "note": "Full-time summer role on the brand team of a Minneapolis tech consulting firm; rising juniors and seniors preferred and you must be able to commute to the Minneapolis office.",
-  "status": "pending",
+  "status": "open",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "not-stated",
@@ -39,6 +39,11 @@
       "date": "2026-12-06",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-06",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

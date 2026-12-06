@@ -18,7 +18,7 @@
   "url": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20017",
   "source": "Watchlist · Rejuvenation",
   "note": "Associate print and textile designer in Pottery Barn's in-house art studio, focused on collaborations and licensing; asks for about 2 years of related experience.",
-  "status": "pending",
+  "status": "open",
   "postedAt": "2026-08-28",
   "eligibility": {
     "classStanding": "not-stated",
@@ -35,6 +35,11 @@
       "date": "2026-12-06",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-06",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {
