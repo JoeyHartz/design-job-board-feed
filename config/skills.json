@@ -1087,6 +1087,14 @@
       "category": "Making and craft",
       "programs": ["ID"],
       "match": ["machine shop"]
+    },
+    {
+      "id": "xml",
+      "name": "XML",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": [],
+      "matchCase": ["XML"]
     }
   ]
 }
