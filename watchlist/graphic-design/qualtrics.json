@@ -6,8 +6,8 @@
     "GD"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "greenhouse",
+  "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/qualtrics/jobs",
   "careersUrl": "",
   "segment": "Software and digital",
   "lastChecked": "2026-12-05",
@@ -17,6 +17,12 @@
       "date": "2026-11-30",
       "status": "active",
       "reason": "added at Joey's request: 1 posting already on the board, found through a job board or search; checked by web search"
+    },
+    {
+      "date": "2026-12-06",
+      "at": "2026-12-06T14:21-06:00",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to greenhouse (https://boards-api.greenhouse.io/v1/boards/qualtrics/jobs); name-only by name (found via registry)"
     }
   ]
 }

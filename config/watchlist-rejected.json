@@ -6,5 +6,61 @@
     "sourceUrl": "https://careers.arthrex.com",
     "date": "2026-12-05",
     "by": "JoeyHartz"
+  },
+  {
+    "id": "businessolver",
+    "company": "Businessolver",
+    "board": "greenhouse:boards-api.greenhouse.io/v1/boards/businessolver/jobs",
+    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/businessolver/jobs",
+    "date": "2026-12-06",
+    "by": "JoeyHartz"
+  },
+  {
+    "id": "cotton-citizen",
+    "company": "Cotton Citizen",
+    "board": "jazzhr:cottoncitizen.applytojob.com/apply",
+    "sourceUrl": "https://cottoncitizen.applytojob.com/apply",
+    "date": "2026-12-06",
+    "by": "JoeyHartz"
+  },
+  {
+    "id": "knowbe4",
+    "company": "KnowBe4",
+    "board": "greenhouse:boards-api.greenhouse.io/v1/boards/knowbe4/jobs",
+    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/knowbe4/jobs",
+    "date": "2026-12-06",
+    "by": "JoeyHartz"
+  },
+  {
+    "id": "monogram-group",
+    "company": "Monogram Group",
+    "board": "ashby:api.ashbyhq.com/posting-api/job-board/monogram",
+    "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/monogram",
+    "date": "2026-12-06",
+    "by": "JoeyHartz"
+  },
+  {
+    "id": "noto",
+    "company": "Noto",
+    "board": "ashby:api.ashbyhq.com/posting-api/job-board/noto",
+    "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/noto",
+    "date": "2026-12-06",
+    "by": "JoeyHartz"
+  },
+  {
+    "id": "srs-acquiom",
+    "company": "SRS Acquiom",
+    "board": "greenhouse:boards-api.greenhouse.io/v1/boards/srsacquiom/jobs",
+    "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/srsacquiom/jobs",
+    "date": "2026-12-06",
+    "by": "JoeyHartz"
+  },
+  {
+    "id": "the-bernard-group",
+    "company": "The Bernard Group",
+    "board": "ashby:api.ashbyhq.com/posting-api/job-board/bernard",
+    "sourceUrl": "https://api.ashbyhq.com/posting-api/job-board/bernard",
+    "date": "2026-12-06",
+    "by": "JoeyHartz"
   }
 ]

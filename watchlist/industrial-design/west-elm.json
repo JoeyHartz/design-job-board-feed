@@ -6,8 +6,8 @@
     "ID"
   ],
   "status": "active",
-  "method": "search",
-  "sourceUrl": "",
+  "method": "oraclecloud",
+  "sourceUrl": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "careersUrl": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
   "segment": "Furniture and home",
   "lastChecked": "2026-11-20",
@@ -17,6 +17,12 @@
       "date": "2026-11-05",
       "status": "active",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-06",
+      "at": "2026-12-06T14:21-06:00",
+      "status": "active",
+      "reason": "feed method approved by JoeyHartz in the watchlist review: method changed from search to oraclecloud (https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1); verified by link (found via link)"
     }
   ]
 }
