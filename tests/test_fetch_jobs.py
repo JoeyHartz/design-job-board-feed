@@ -109,6 +109,7 @@ class WorkdaySessionTests(unittest.TestCase):
 
     def setUp(self):
         fetch_jobs.WORKDAY_SESSIONS.clear()
+        fetch_jobs.workday_reset()
         self.sleeps = []
         self.patches = [mock.patch.object(fetch_jobs.time, "sleep", self.sleeps.append),
                         mock.patch.object(fetch_jobs, "robots_allowed", lambda url: True)]
@@ -119,6 +120,7 @@ class WorkdaySessionTests(unittest.TestCase):
         for p in self.patches:
             p.stop()
         fetch_jobs.WORKDAY_SESSIONS.clear()
+        fetch_jobs.workday_reset()
 
     def serve(self, script):
         opener = FakeOpener(script)
@@ -160,6 +162,53 @@ class WorkdaySessionTests(unittest.TestCase):
         with patch, self.assertRaises(urllib.error.HTTPError):
             fetch_jobs.workday_http(self.API, {"offset": 0})
         self.assertEqual(self.sleeps, [])
+
+    def refuse(self, times):
+        """times requests that each use up every try."""
+        fetch_jobs.WORKDAY_SESSIONS.clear()
+        n = fetch_jobs.WORKDAY_TRIES
+        opener, patch = self.serve({self.API: [429] * n * times})
+        with patch:
+            for _ in range(times):
+                with self.assertRaises(urllib.error.HTTPError):
+                    fetch_jobs.workday_http(self.API, {"offset": 0})
+        return opener
+
+    def test_stops_asking_after_enough_refusals_in_a_row(self):
+        # Dec 5, 2026: 65 of 73 lists refused, each through every retry and a second pass: an hour.
+        self.refuse(fetch_jobs.WORKDAY_GIVE_UP)
+        fetch_jobs.WORKDAY_SESSIONS.clear()
+        opener, patch = self.serve({})
+        with patch, self.assertRaises(fetch_jobs.WorkdayBlocked) as caught:
+            fetch_jobs.workday_http(self.API, {"offset": 0})
+        self.assertEqual(opener.requests, [])                       # nothing sent, no waits
+        self.assertIn("skipped: Workday refused", str(caught.exception))
+        self.assertIsInstance(caught.exception, fetch_jobs.FETCH_ERRORS)   # the list fails; the run goes on
+
+    def test_a_read_that_gets_through_resets_the_count(self):
+        self.refuse(fetch_jobs.WORKDAY_GIVE_UP - 1)
+        fetch_jobs.WORKDAY_SESSIONS.clear()
+        opener, patch = self.serve({})
+        with patch:
+            fetch_jobs.workday_http(self.API, {"offset": 0})
+        self.refuse(fetch_jobs.WORKDAY_GIVE_UP - 1)
+        self.assertFalse(fetch_jobs.workday_blocked())
+
+    def test_other_errors_do_not_count(self):
+        opener, patch = self.serve({self.API: [404] * 10})
+        with patch:
+            for _ in range(fetch_jobs.WORKDAY_GIVE_UP + 1):
+                with self.assertRaises(urllib.error.HTTPError):
+                    fetch_jobs.workday_http(self.API, {"offset": 0})
+        self.assertFalse(fetch_jobs.workday_blocked())
+
+    def test_reset_opens_it_again(self):
+        self.refuse(fetch_jobs.WORKDAY_GIVE_UP)
+        fetch_jobs.workday_reset()
+        fetch_jobs.WORKDAY_SESSIONS.clear()
+        opener, patch = self.serve({})
+        with patch:
+            self.assertEqual(fetch_jobs.workday_http(self.API, {"offset": 0})["total"], 0)
 
 
 class OtherSystemsTests(unittest.TestCase):

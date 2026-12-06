@@ -279,6 +279,7 @@ def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=
     carried = previous_suggestions(root, tagger.version)
     carried_prints, history = previous_fingerprints(root)
     todo = entries(root)
+    fetch_jobs.workday_reset()
     with ThreadPoolExecutor(max_workers=workers) as pool:
         results = list(pool.map(lambda e: check(e, known, fetcher, tagger, carried.get(e["id"]), detail,
                                                 carried_prints.get(e["id"])), todo))
@@ -286,6 +287,7 @@ def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=
     pause = SECOND_TRY_PAUSE if retry_pause is None else retry_pause
     if again and pause:
         time.sleep(pause)
+    fetch_jobs.workday_reset()          # the second pass gets its own WORKDAY_GIVE_UP refusals
     for i in again:
         e = todo[i]
         results[i] = check(e, known, fetcher, tagger, carried.get(e["id"]), detail, carried_prints.get(e["id"]))
