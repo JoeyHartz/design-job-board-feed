@@ -1,5 +1,80 @@
 [
  {
+  "id": "elire-multi-media-graphic-design-intern-summer-2027",
+  "program": "Graphic Design",
+  "title": "Summer 2027 Multi-Media Graphic Design Internship",
+  "company": "Elire",
+  "type": "Internship",
+  "term": "Summer 2027 (June 1 – August 21, 2027)",
+  "location": "Minneapolis, MN (on-site preferred)",
+  "region": "Midwest",
+  "pay": "$25/hour",
+  "apply_by": "",
+  "found": "2026-12-06",
+  "note": "Full-time summer role on the brand team of a Minneapolis tech consulting firm; rising juniors and seniors preferred and you must be able to commute to the Minneapolis office.",
+  "link": "https://jobs.jobvite.com/elire/job/ozabBfwf"
+ },
+ {
+  "id": "lucid-motors-technical-illustrator",
+  "program": "Graphic Design",
+  "title": "Technical Illustrator",
+  "company": "Lucid Motors",
+  "type": "Entry-level",
+  "term": "Full-time",
+  "location": "Fremont, CA · on-site",
+  "region": "Elsewhere in US",
+  "pay": "",
+  "apply_by": "",
+  "found": "2026-12-06",
+  "note": "Illustration role making process and how-to visuals for Lucid's vehicle documentation and training; asks for 2 years of technical illustration and a portfolio.",
+  "link": "https://lucidmotors.com/careers/search/5192582007?gh_jid=5192582007"
+ },
+ {
+  "id": "pottery-barn-associate-designer-design-studio",
+  "program": "Graphic Design",
+  "title": "Associate Designer, Design Studio - Pottery Barn",
+  "company": "Pottery Barn (Williams-Sonoma, Inc.)",
+  "type": "Entry-level",
+  "term": "Full-time",
+  "location": "San Francisco, CA · on-site",
+  "region": "Elsewhere in US",
+  "pay": "",
+  "apply_by": "",
+  "found": "2026-12-06",
+  "note": "Associate print and textile designer in Pottery Barn's in-house art studio, focused on collaborations and licensing; asks for about 2 years of related experience.",
+  "link": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20017"
+ },
+ {
+  "id": "tiktok-product-design-intern-monetization-ads-summer-2027",
+  "program": "UI/UX & Digital Product",
+  "title": "Product Design Intern (Monetization Ads) - 2027 Summer",
+  "company": "TikTok",
+  "type": "Internship",
+  "term": "Summer 2027 (12 weeks, full-time)",
+  "location": "San Jose, CA",
+  "region": "Elsewhere in US",
+  "pay": "$30/hour",
+  "apply_by": "",
+  "found": "2026-12-06",
+  "note": "Summer product design internship on TikTok's ads monetization team; applications are reviewed on a rolling basis.",
+  "link": "https://lifeattiktok.com/search/7673245417891858741"
+ },
+ {
+  "id": "west-elm-associate-designer-casual-seating",
+  "program": "Industrial Design",
+  "title": "Associate Designer, Casual Seating - West Elm",
+  "company": "West Elm (Williams-Sonoma, Inc.)",
+  "type": "Entry-level",
+  "term": "Full-time",
+  "location": "Brooklyn, NY · on-site five days a week",
+  "region": "Elsewhere in US",
+  "pay": "$75,000–$85,000/yr",
+  "apply_by": "",
+  "found": "2026-12-06",
+  "note": "Associate-level furniture design role supporting West Elm's casual seating designers; asks for at least 2 years of retail product design experience and a portfolio.",
+  "link": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19062"
+ },
+ {
   "id": "adidas-assistant-graphic-designer-portland",
   "program": "Graphic Design",
   "title": "Assistant Graphic Designer - Creation Center Portland",
@@ -3435,6 +3510,21 @@
   "link": "https://www.wayup.com/i-Engineering-j-User-Experience-Designer-Intern-HDR-Inc-318995044959383/"
  },
  {
+  "id": "hubbell-ux-design-intern-summer-2027",
+  "program": "UI/UX & Digital Product",
+  "title": "2027 Summer Intern: Product Marketing – UX Design",
+  "company": "Hubbell",
+  "type": "Internship",
+  "term": "10–12 weeks, May–Aug 2027",
+  "location": "St. Louis, MO",
+  "region": "Midwest",
+  "pay": "$22.50–29/hr",
+  "apply_by": "",
+  "found": "2026-10-23",
+  "note": "Summer UX internship at an electrical products maker, rebuilding and documenting UI components for its design system; 3.0 GPA minimum.",
+  "link": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Product-Marketing-UX-Design-MO-63146/1426304700/"
+ },
+ {
   "id": "hush-design-intern",
   "program": "Graphic Design",
   "title": "Design Intern",
@@ -4348,5 +4438,20 @@
   "found": "2026-10-22",
   "note": "Second-year coursework completed; apply by email with resume and portfolio.",
   "link": "https://www.trig.com/careers/industrial-design-internship-design-development-team"
+ },
+ {
+  "id": "williams-sonoma-2027-design-internship-san-francisco",
+  "program": "Industrial Design",
+  "title": "2027 Industrial Design Internship – San Francisco",
+  "company": "Williams-Sonoma",
+  "type": "Internship",
+  "term": "Summer 2027 (June 7 – August 13, 10 weeks)",
+  "location": "San Francisco, CA · on-site 4–5 days a week",
+  "region": "Elsewhere in US",
+  "pay": "$22–26/hr",
+  "apply_by": "",
+  "found": "2026-10-22",
+  "note": "Ten-week cohort internship with Williams Sonoma, Pottery Barn or PB Kids and Teen in San Francisco; for ID undergrads graduating Spring/Fall 2027 or Spring 2028 with a 3.5 GPA.",
+  "link": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20125"
  }
 ]

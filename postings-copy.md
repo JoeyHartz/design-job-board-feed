@@ -1,14 +1,49 @@
 # Copy-and-paste job list
 
-**290 open jobs** · updated Dec 6, 2026 · [readable version](postings.md)
+**297 open jobs** · updated Dec 6, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (66) · [Industrial Design](#industrial-design) (166) · [Graphic Design](#graphic-design) (51) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (71) · [Industrial Design](#industrial-design) (168) · [Graphic Design](#graphic-design) (54) · [UI/UX & Digital Product](#uiux--digital-product) (64) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
 Added in the last 7 days, newest first.
+
+````text
+Elire
+Summer 2027 Multi-Media Graphic Design Internship
+Minneapolis, MN (on-site preferred)
+https://jobs.jobvite.com/elire/job/ozabBfwf
+````
+
+````text
+Lucid Motors
+Technical Illustrator
+Fremont, CA · on-site
+https://lucidmotors.com/careers/search/5192582007?gh_jid=5192582007
+````
+
+````text
+Pottery Barn (Williams-Sonoma, Inc.)
+Associate Designer, Design Studio - Pottery Barn
+San Francisco, CA · on-site
+https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20017
+````
+
+````text
+TikTok
+Product Design Intern (Monetization Ads) - 2027 Summer
+San Jose, CA
+https://lifeattiktok.com/search/7673245417891858741
+````
+
+````text
+West Elm (Williams-Sonoma, Inc.)
+Associate Designer, Casual Seating - West Elm
+Brooklyn, NY · on-site five days a week
+https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19062
+````
 
 ````text
 adidas
@@ -477,6 +512,13 @@ https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a
 ## Industrial Design
 
 Newest first.
+
+````text
+West Elm (Williams-Sonoma, Inc.)
+Associate Designer, Casual Seating - West Elm
+Brooklyn, NY · on-site five days a week
+https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19062
+````
 
 ````text
 Buckeye Corrugated, Inc. (BCI)
@@ -1640,11 +1682,39 @@ Raleigh–Durham, NC · some travel
 https://www.trig.com/careers/industrial-design-internship-design-development-team
 ````
 
+````text
+Williams-Sonoma
+2027 Industrial Design Internship – San Francisco
+San Francisco, CA · on-site 4–5 days a week
+https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20125
+````
+
 [Back to top](#copy-and-paste-job-list)
 
 ## Graphic Design
 
 Newest first.
+
+````text
+Elire
+Summer 2027 Multi-Media Graphic Design Internship
+Minneapolis, MN (on-site preferred)
+https://jobs.jobvite.com/elire/job/ozabBfwf
+````
+
+````text
+Lucid Motors
+Technical Illustrator
+Fremont, CA · on-site
+https://lucidmotors.com/careers/search/5192582007?gh_jid=5192582007
+````
+
+````text
+Pottery Barn (Williams-Sonoma, Inc.)
+Associate Designer, Design Studio - Pottery Barn
+San Francisco, CA · on-site
+https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20017
+````
 
 ````text
 adidas
@@ -2008,6 +2078,13 @@ https://www.storable.com/about-us/culture/careers/?gh_jid=6229546004
 ## UI/UX & Digital Product
 
 Newest first.
+
+````text
+TikTok
+Product Design Intern (Monetization Ads) - 2027 Summer
+San Jose, CA
+https://lifeattiktok.com/search/7673245417891858741
+````
 
 ````text
 Gentex Corporation
@@ -2399,6 +2476,13 @@ HDR
 User Experience Designer Intern
 Omaha, NE
 https://www.wayup.com/i-Engineering-j-User-Experience-Designer-Intern-HDR-Inc-318995044959383/
+````
+
+````text
+Hubbell
+2027 Summer Intern: Product Marketing – UX Design
+St. Louis, MO
+https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Product-Marketing-UX-Design-MO-63146/1426304700/
 ````
 
 ````text

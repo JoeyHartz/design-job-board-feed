@@ -2,17 +2,17 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**290 open jobs** · updated Dec 6, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**297 open jobs** · updated Dec 6, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (5)
-- [New this week](#new-this-week) (66)
-- **[Industrial Design](#industrial-design)** (166): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (85) · [International](#industrial-design--international) (41)
-- **[Graphic Design](#graphic-design)** (51): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (24) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (37) · [International](#uiux--digital-product--international) (9)
+- [New this week](#new-this-week) (71)
+- **[Industrial Design](#industrial-design)** (168): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (41)
+- **[Graphic Design](#graphic-design)** (54): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (26) · [International](#graphic-design--international) (3)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (64): [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (11): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -33,6 +33,31 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 ## New this week
 
 Added in the last 7 days, newest first.
+
+**[Summer 2027 Multi-Media Graphic Design Internship](https://jobs.jobvite.com/elire/job/ozabBfwf)**  
+Elire · Graphic Design · Internship · Summer 2027 (June 1 – August 21, 2027)  
+Minneapolis, MN (on-site preferred) · Pay: $25/hour · Found Dec 6  
+_Full-time summer role on the brand team of a Minneapolis tech consulting firm; rising juniors and seniors preferred and you must be able to commute to the Minneapolis office._
+
+**[Technical Illustrator](https://lucidmotors.com/careers/search/5192582007?gh_jid=5192582007)**  
+Lucid Motors · Graphic Design · Entry-level · Full-time  
+Fremont, CA · on-site · Pay: not listed · Found Dec 6  
+_Illustration role making process and how-to visuals for Lucid's vehicle documentation and training; asks for 2 years of technical illustration and a portfolio._
+
+**[Associate Designer, Design Studio - Pottery Barn](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20017)**  
+Pottery Barn (Williams-Sonoma, Inc.) · Graphic Design · Entry-level · Full-time  
+San Francisco, CA · on-site · Pay: not listed · Found Dec 6  
+_Associate print and textile designer in Pottery Barn's in-house art studio, focused on collaborations and licensing; asks for about 2 years of related experience._
+
+**[Product Design Intern (Monetization Ads) - 2027 Summer](https://lifeattiktok.com/search/7673245417891858741)**  
+TikTok · UI/UX & Digital Product · Internship · Summer 2027 (12 weeks, full-time)  
+San Jose, CA · Pay: $30/hour · Found Dec 6  
+_Summer product design internship on TikTok's ads monetization team; applications are reviewed on a rolling basis._
+
+**[Associate Designer, Casual Seating - West Elm](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19062)**  
+West Elm (Williams-Sonoma, Inc.) · Industrial Design · Entry-level · Full-time  
+Brooklyn, NY · on-site five days a week · Pay: $75,000–$85,000/yr · Found Dec 6  
+_Associate-level furniture design role supporting West Elm's casual seating designers; asks for at least 2 years of retail product design experience and a portfolio._
 
 **[Assistant Graphic Designer - Creation Center Portland](https://jobs.adidas-group.com/job/Portland-Assistant-Graphic-Designer-Creation-Center-Portland-OR/1461927933/)**  
 adidas · Graphic Design · Entry-level · Full-time  
@@ -368,7 +393,7 @@ _Service design internship on robotaxi operations; open to service, interaction,
 
 ## Industrial Design
 
-166 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (85) · [International](#industrial-design--international) (41)
+168 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (34) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (41)
 
 ### Industrial Design · Chicago area
 
@@ -582,6 +607,11 @@ _Open to recent grads with internship experience (or 1-3 years); apply by email 
 [Back to top](#design-job-board)
 
 ### Industrial Design · Elsewhere in US
+
+**[Associate Designer, Casual Seating - West Elm](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19062)**  
+West Elm (Williams-Sonoma, Inc.) · Entry-level · Full-time  
+Brooklyn, NY · on-site five days a week · Pay: $75,000–$85,000/yr · Found Dec 6  
+_Associate-level furniture design role supporting West Elm's casual seating designers; asks for at least 2 years of retail product design experience and a portfolio._
 
 **[Technical Intern - Vehicle Design Studio, Interiors](https://www.wayup.com/i-Automotive-j-Technical-Intern-Vehicle-Design-Studio-Interiors-Rivian-692479311694771/)**  
 Rivian · Internship  
@@ -1005,6 +1035,11 @@ Trig · Internship · 14–16 weeks; at least 10 hrs/week
 Raleigh–Durham, NC · some travel · Pay: not listed · Found Oct 22  
 _Second-year coursework completed; apply by email with resume and portfolio._
 
+**[2027 Industrial Design Internship – San Francisco](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20125)**  
+Williams-Sonoma · Internship · Summer 2027 (June 7 – August 13, 10 weeks)  
+San Francisco, CA · on-site 4–5 days a week · Pay: $22–26/hr · Found Oct 22  
+_Ten-week cohort internship with Williams Sonoma, Pottery Barn or PB Kids and Teen in San Francisco; for ID undergrads graduating Spring/Fall 2027 or Spring 2028 with a 3.5 GPA._
+
 [Back to top](#design-job-board)
 
 ### Industrial Design · International
@@ -1218,7 +1253,7 @@ _Power tools and outdoor equipment; posting is in German._
 
 ## Graphic Design
 
-51 jobs: [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (24) · [International](#graphic-design--international) (3)
+54 jobs: [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (26) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
 
@@ -1250,6 +1285,11 @@ _Industrial products company. Graphic design or visual communication majors; a B
 [Back to top](#design-job-board)
 
 ### Graphic Design · Midwest
+
+**[Summer 2027 Multi-Media Graphic Design Internship](https://jobs.jobvite.com/elire/job/ozabBfwf)**  
+Elire · Internship · Summer 2027 (June 1 – August 21, 2027)  
+Minneapolis, MN (on-site preferred) · Pay: $25/hour · Found Dec 6  
+_Full-time summer role on the brand team of a Minneapolis tech consulting firm; rising juniors and seniors preferred and you must be able to commute to the Minneapolis office._
 
 **[Graphic Designer](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Graphic-Designer_JR-202624022)**  
 General Motors · Entry-level · Full-time  
@@ -1353,6 +1393,16 @@ _Fashion retail marketing design; asks for 1–2 years in a fast-paced creative 
 [Back to top](#design-job-board)
 
 ### Graphic Design · Elsewhere in US
+
+**[Technical Illustrator](https://lucidmotors.com/careers/search/5192582007?gh_jid=5192582007)**  
+Lucid Motors · Entry-level · Full-time  
+Fremont, CA · on-site · Pay: not listed · Found Dec 6  
+_Illustration role making process and how-to visuals for Lucid's vehicle documentation and training; asks for 2 years of technical illustration and a portfolio._
+
+**[Associate Designer, Design Studio - Pottery Barn](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20017)**  
+Pottery Barn (Williams-Sonoma, Inc.) · Entry-level · Full-time  
+San Francisco, CA · on-site · Pay: not listed · Found Dec 6  
+_Associate print and textile designer in Pottery Barn's in-house art studio, focused on collaborations and licensing; asks for about 2 years of related experience._
 
 **[Assistant Graphic Designer - Creation Center Portland](https://jobs.adidas-group.com/job/Portland-Assistant-Graphic-Designer-Creation-Center-Portland-OR/1461927933/)**  
 adidas · Entry-level · Full-time  
@@ -1497,7 +1547,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-62 jobs: [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (37) · [International](#uiux--digital-product--international) (9)
+64 jobs: [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
 
 ### UI/UX & Digital Product · Chicago area
 
@@ -1560,6 +1610,11 @@ HDR · Internship
 Omaha, NE · Pay: Paid (rate not listed) · Found Oct 23  
 _Engineering and architecture firm. Local candidates preferred._
 
+**[2027 Summer Intern: Product Marketing – UX Design](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Product-Marketing-UX-Design-MO-63146/1426304700/)**  
+Hubbell · Internship · 10–12 weeks, May–Aug 2027  
+St. Louis, MO · Pay: $22.50–29/hr · Found Oct 23  
+_Summer UX internship at an electrical products maker, rebuilding and documenting UI components for its design system; 3.0 GPA minimum._
+
 **[UX Design Internship – Summer 2027](https://jobs.lever.co/immuta/682fa987-3f52-4d95-8239-8e145ce04ed3)**  
 Immuta · Internship · Summer 2027  
 Columbus, OH; Boston, MA; or College Park, MD (hybrid) · Pay: $25–30/hr · Found Oct 23  
@@ -1592,6 +1647,11 @@ _Cybersecurity platform; open to freshers with 0–1 year of experience and a st
 [Back to top](#design-job-board)
 
 ### UI/UX & Digital Product · Elsewhere in US
+
+**[Product Design Intern (Monetization Ads) - 2027 Summer](https://lifeattiktok.com/search/7673245417891858741)**  
+TikTok · Internship · Summer 2027 (12 weeks, full-time)  
+San Jose, CA · Pay: $30/hour · Found Dec 6  
+_Summer product design internship on TikTok's ads monetization team; applications are reviewed on a rolling basis._
 
 **[User Experience (UX) Designer Internship](https://www.neboagency.com/careers/user-experience-ux-designer-internship/)**  
 Nebo Agency · Internship  
