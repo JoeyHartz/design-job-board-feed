@@ -9,6 +9,9 @@ import unittest
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
+# Live approval state in config/ (rejected and deferred proposals) changes as Joey ticks the
+# watchlist issue; tests start from none, so a real rejection never changes a result.
+LIVE_STATE = shutil.ignore_patterns("watchlist-rejected.json", "watchlist-deferred.json")
 sys.path.insert(0, str(REPO / "scripts"))
 
 import watchlist_approvals as wa  # noqa: E402
@@ -33,7 +36,7 @@ def proposal(i, verdict="verified"):
 class Approvals(unittest.TestCase):
     def setUp(self):
         self.root = Path(tempfile.mkdtemp(prefix="wl-approvals-"))
-        shutil.copytree(REPO / "config", self.root / "config")
+        shutil.copytree(REPO / "config", self.root / "config", ignore=LIVE_STATE)
         self.props = [proposal(i) for i in range(28)] + [proposal(90, "name-only")]
         for p in self.props:
             write_json(self.root / p["file"], {"schemaVersion": 1, "id": p["id"], "company": p["company"],
@@ -223,7 +226,7 @@ def new_proposal(i, **kw):
 class NewEmployers(unittest.TestCase):
     def setUp(self):
         self.root = Path(tempfile.mkdtemp(prefix="wl-new-"))
-        shutil.copytree(REPO / "config", self.root / "config")
+        shutil.copytree(REPO / "config", self.root / "config", ignore=LIVE_STATE)
         self.switch = [proposal(i) for i in range(2)]
         for p in self.switch:
             write_json(self.root / p["file"], {"schemaVersion": 1, "id": p["id"], "company": p["company"],

@@ -18,6 +18,9 @@ from pathlib import Path
 from unittest import mock
 
 REPO = Path(__file__).resolve().parent.parent
+# Live approval state in config/ (rejected and deferred proposals) changes as Joey ticks the
+# watchlist issue; tests start from none, so a real rejection never changes a result.
+LIVE_STATE = shutil.ignore_patterns("watchlist-rejected.json", "watchlist-deferred.json")
 sys.path.insert(0, str(REPO / "scripts"))
 
 import discover_ats as da  # noqa: E402
@@ -68,7 +71,7 @@ class Boards:
 class Repo(unittest.TestCase):
     def setUp(self):
         self.root = Path(tempfile.mkdtemp(prefix="discover-"))
-        shutil.copytree(REPO / "config", self.root / "config")
+        shutil.copytree(REPO / "config", self.root / "config", ignore=LIVE_STATE)
         (self.root / "postings").mkdir()
         (self.root / "watchlist").mkdir()
         self.registry([])
