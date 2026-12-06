@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**292 open jobs** · updated Dec 5, 2026 · [readable version](postings.md)
+**290 open jobs** · updated Dec 6, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (72) · [Industrial Design](#industrial-design) (167) · [Graphic Design](#graphic-design) (51) · [UI/UX & Digital Product](#uiux--digital-product) (63) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (66) · [Industrial Design](#industrial-design) (166) · [Graphic Design](#graphic-design) (51) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -470,48 +470,6 @@ Zoox
 Service Designer Intern [Summer 2027]
 Foster City, CA (hybrid)
 https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a
-````
-
-````text
-Above
-Industrial Design Internship
-Malmö or Stockholm, Sweden · on-site
-https://above.teamtailor.com/jobs/5040076-industrial-design-internship
-````
-
-````text
-BSH Home Appliances Group
-Mandatory Internship – Industrial Design (m/f/d)
-Munich, Germany · Siemens Design Studio
-https://jobs.bsh-group.de/46206-mandatory-internship-industrial-design-m-f-d/en/job.html
-````
-
-````text
-BSH Home Appliances Group
-Mandatory Internship User Interface Design (m/f/d)
-Munich, Germany · Siemens Design Studio
-https://jobs.bsh-group.de/46203-mandatory-internship-user-interface-design-m-f-d/en/job.html
-````
-
-````text
-Mous
-Junior Designer (Physical Products)
-London (Hoxton), UK · hybrid, at least three days a week in the office
-https://careers.mous.co/jobs/8790020-junior-designer-physical-products
-````
-
-````text
-SharkNinja
-Spring 2027: HW UX/UI Design Co-op (January through June)
-Needham, MA · on-site
-https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006
-````
-
-````text
-SharkNinja
-Summer 2027: HW UX/UI Design Intern (May through August)
-Needham, MA · on-site
-https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721309006
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -1488,13 +1446,6 @@ https://harman.wd3.myworkdayjobs.com/HARMAN/job/Shenzhen---Guangdong-China/Inter
 
 ````text
 Henkel
-Industrial Design Intern (Jan–Aug 2027)
-Trumbull, CT
-https://www.henkel-northamerica.com/careers/jobs-and-application/2239482-2239482
-````
-
-````text
-Henkel
 Industrial Design Intern (May–Dec 2027)
 Trumbull, CT
 https://www.henkel-northamerica.com/careers/jobs-and-application/2239486-2239486
@@ -2238,13 +2189,6 @@ PTC (Arena)
 UI/UX Design Intern (Summer 2027)
 San Mateo, CA
 https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-San-Mateo-CA/UI-UX-Designer-Intern--Summer-2027-_JR112956
-````
-
-````text
-McDonald's
-UX Intern
-Chicago, IL (hybrid)
-https://jobs.mcdonalds.com/job/Chicago-UX-Intern-IL-60607/1453120800/
 ````
 
 ````text

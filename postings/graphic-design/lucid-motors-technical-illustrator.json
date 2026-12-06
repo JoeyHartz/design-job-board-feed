@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "lucid-motors-technical-illustrator",
+  "title": "Technical Illustrator",
+  "company": "Lucid Motors",
+  "industry": "transportation",
+  "programs": [
+    "GD"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Fremont, CA · on-site",
+  "region": "Elsewhere in US",
+  "pay": "",
+  "deadline": "",
+  "url": "https://lucidmotors.com/careers/search/5192582007?gh_jid=5192582007",
+  "source": "Watchlist · Lucid Motors",
+  "note": "Illustration role making process and how-to visuals for Lucid's vehicle documentation and training; asks for 2 years of technical illustration and a portfolio.",
+  "status": "pending",
+  "postedAt": "2026-07-23",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
+  "firstSeen": "2026-12-06",
+  "lastUpdated": "2026-12-06",
+  "lastVerified": "2026-12-06",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-06",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Create technical illustrations for documentation and training from engineering sources, check them for accuracy, align them with brand guidelines and manage a shared illustration library.",
+    "requirements": "About 2 years of technical illustration, a design or visual arts degree (or equivalent) and a portfolio with labeled process illustrations; strong Photoshop and Illustrator, a 3D renderer such as KeyShot, Blender or Maya, markup languages such as XML, and Microsoft Office. Structured authoring tools, CMS, JIRA/Confluence and CAD-based 3D tools are a plus.",
+    "apply": "Apply on Lucid's careers site with an illustration portfolio."
+  },
+  "skills": [
+    "illustration",
+    "photoshop",
+    "illustrator",
+    "adobe-creative-cloud",
+    "keyshot",
+    "blender",
+    "maya",
+    "rendering",
+    "microsoft-office",
+    "jira"
+  ],
+  "newSkills": [
+    "XML"
+  ],
+  "newSkillCategories": {
+    "XML": "Software"
+  },
+  "previousStatus": "",
+  "errorDetail": ""
+}

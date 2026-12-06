@@ -4,7 +4,18 @@
   "title": "Intern, Product Design",
   "company": "HARMAN",
   "industry": "consumer-electronics",
-  "skills": ["adobe-creative-cloud", "rhino", "keyshot", "rendering", "color-cmf", "presentation-skills", "trend-research", "concept-development", "dfm", "collaboration"],
+  "skills": [
+    "adobe-creative-cloud",
+    "rhino",
+    "keyshot",
+    "rendering",
+    "color-cmf",
+    "presentation-skills",
+    "trend-research",
+    "concept-development",
+    "dfm",
+    "collaboration"
+  ],
   "programs": [
     "ID"
   ],
@@ -18,7 +29,11 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Audio products (JBL, Harman Kardon).",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "postedAt": "2026-09-20",
   "firstSeen": "2026-10-22",
   "lastUpdated": "2026-11-30",
@@ -32,7 +47,10 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Consumer product design experience across the full process, from trend research to manufacturing. Adobe Creative Suite, Rhinoceros and KeyShot, photoreal rendering, CMF definition and strong presentation skills. Industrial/product design degree and manufacturing knowledge are a bonus."},
+  "facts": {
+    "requirements": "Consumer product design experience across the full process, from trend research to manufacturing. Adobe Creative Suite, Rhinoceros and KeyShot, photoreal rendering, CMF definition and strong presentation skills. Industrial/product design degree and manufacturing knowledge are a bonus."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-06"
 }

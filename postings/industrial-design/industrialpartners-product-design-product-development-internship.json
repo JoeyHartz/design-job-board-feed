@@ -4,7 +4,10 @@
   "title": "Product Design / Product Development Internship",
   "company": "industrialpartners",
   "industry": "design-studios-agencies",
-  "skills": ["solidworks", "creo"],
+  "skills": [
+    "solidworks",
+    "creo"
+  ],
   "programs": [
     "ID"
   ],
@@ -18,10 +21,14 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Product design and development consultancy.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-10-22",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-25",
+  "lastVerified": "2026-12-06",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -31,7 +38,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Open to students; applicants need basic working knowledge of SolidWorks or Creo CAD. English ability is a plus."},
+  "facts": {
+    "requirements": "Open to students; applicants need basic working knowledge of SolidWorks or Creo CAD. English ability is a plus."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

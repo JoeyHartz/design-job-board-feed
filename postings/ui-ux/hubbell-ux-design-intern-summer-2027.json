@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "hubbell-ux-design-intern-summer-2027",
+  "title": "2027 Summer Intern: Product Marketing – UX Design",
+  "company": "Hubbell",
+  "industry": "medical-industrial-building",
+  "programs": [
+    "UX"
+  ],
+  "level": "Internship",
+  "term": "10–12 weeks, May–Aug 2027",
+  "cycle": "Summer 2027",
+  "location": "St. Louis, MO",
+  "region": "Midwest",
+  "pay": "$22.50–29/hr",
+  "payDetail": {
+    "low": 22.5,
+    "high": 29,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "url": "https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Product-Marketing-UX-Design-MO-63146/1426304700/",
+  "source": "Hubbell Careers",
+  "note": "Summer UX internship at an electrical products maker, rebuilding and documenting UI components for its design system; 3.0 GPA minimum.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "firstSeen": "2026-10-23",
+  "lastUpdated": "2026-12-06",
+  "lastVerified": "2026-12-06",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-11-05",
+      "status": "closed",
+      "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-06",
+      "status": "pending",
+      "reason": "reopened: listed again, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Rebuild, organize and document UI components for Hubbell's design system using atomic design, set component standards with designers, support design-operations workflows and documentation, and present to local management at the end.",
+    "requirements": "Full-time students in a related bachelor's or master's program through May–August 2027 with at least a 3.0 GPA; Microsoft Office experience is preferred and no design software is named.",
+    "apply": "Apply on Hubbell's careers site."
+  },
+  "previousStatus": "",
+  "errorDetail": "",
+  "skills": [
+    "design-systems",
+    "microsoft-office",
+    "collaboration"
+  ],
+  "postedAt": "2026-11-29"
+}

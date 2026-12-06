@@ -4,7 +4,11 @@
   "title": "UX Intern",
   "company": "McDonald's",
   "industry": "retail-consumer-brands",
-  "skills": ["figma", "sketch-app", "collaboration"],
+  "skills": [
+    "figma",
+    "sketch-app",
+    "collaboration"
+  ],
   "programs": [
     "UX"
   ],
@@ -14,19 +18,28 @@
   "location": "Chicago, IL (hybrid)",
   "region": "Chicago area",
   "pay": "$32/hour (expected)",
-  "payDetail": {"low": 32, "high": 32, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 32,
+    "high": 32,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://jobs.mcdonalds.com/job/Chicago-UX-Intern-IL-60607/1453120800/",
   "source": "Watchlist · McDonald's",
   "note": "Experience design internship in McDonald's Global Technology program for rising college seniors; Visual/Graphic Design majors are named and a portfolio is required.",
-  "status": "open",
+  "status": "closed",
   "postedAt": "2026-11-23",
-  "eligibility": {"classStanding": "senior", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "senior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-24",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-06",
   "lastVerified": "2026-11-24",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-06",
+  "closedReason": "no longer listed (re-checked 2026-12-06: page says the position has been filled)",
   "statusHistory": [
     {
       "date": "2026-11-24",
@@ -37,6 +50,11 @@
       "date": "2026-11-29",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-06",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-06: page says the position has been filled)"
     }
   ],
   "facts": {

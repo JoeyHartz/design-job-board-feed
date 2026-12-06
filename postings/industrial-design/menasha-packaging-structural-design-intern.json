@@ -4,7 +4,12 @@
   "title": "Packaging Structural Design Intern",
   "company": "Menasha",
   "industry": "packaging-print-signage",
-  "skills": ["microsoft-office", "adobe-creative-cloud", "cad-general", "collaboration"],
+  "skills": [
+    "microsoft-office",
+    "adobe-creative-cloud",
+    "cad-general",
+    "collaboration"
+  ],
   "programs": [
     "ID"
   ],
@@ -13,17 +18,26 @@
   "location": "Brampton, Ontario, Canada",
   "region": "International",
   "pay": "$25/hr",
-  "payDetail": {"low": 25, "high": 25, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 25,
+    "high": 25,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Brampton-Ontario/Packaging-Structural-Design-Intern_R15680",
   "source": "Watchlist · Physical Design Internships",
   "note": "Structural packaging and displays.",
   "status": "open",
-  "eligibility": {"classStanding": "senior", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "senior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "postedAt": "2026-09-04",
   "firstSeen": "2026-10-22",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-25",
+  "lastVerified": "2026-12-06",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -33,7 +47,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Final-year student in a packaging or industrial design related program. Needs Microsoft Office and Adobe Creative Suite proficiency; 2D and 3D design software experience is a plus. Also wants organization, teamwork, good communication and the ability to lift up to 50 lbs."},
+  "facts": {
+    "requirements": "Final-year student in a packaging or industrial design related program. Needs Microsoft Office and Adobe Creative Suite proficiency; 2D and 3D design software experience is a plus. Also wants organization, teamwork, good communication and the ability to lift up to 50 lbs."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

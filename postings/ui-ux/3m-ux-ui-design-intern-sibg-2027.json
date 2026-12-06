@@ -4,8 +4,21 @@
   "title": "Internship - 2027 Undergraduate 3M UX/UI Design Intern (SIBG)",
   "company": "3M",
   "industry": "medical-industrial-building",
-  "skills": ["figma", "adobe-creative-cloud", "miro", "solidworks", "sketchbook", "microsoft-office", "prototyping", "storytelling", "collaboration", "wireframing"],
-  "newSkills": ["Wireframing"],
+  "skills": [
+    "figma",
+    "adobe-creative-cloud",
+    "miro",
+    "solidworks",
+    "sketchbook",
+    "microsoft-office",
+    "prototyping",
+    "storytelling",
+    "collaboration",
+    "wireframing"
+  ],
+  "newSkills": [
+    "Wireframing"
+  ],
   "programs": [
     "UX"
   ],
@@ -20,7 +33,11 @@
   "source": "Watchlist · 3M",
   "note": "UX/UI design for 3M's Safety & Industrial group; 10–12 week internship. Must be authorized to work in the US without sponsorship.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
   "postedAt": "2026-10-12",
   "firstSeen": "2026-11-09",
   "lastUpdated": "2026-11-30",
@@ -44,5 +61,6 @@
     "summary": "UX/UI design intern on the Safety & Industrial team; full-time 10–12 weeks; on-site; no visa sponsorship."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-06"
 }

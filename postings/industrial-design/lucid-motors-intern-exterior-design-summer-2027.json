@@ -4,7 +4,14 @@
   "title": "Intern, Exterior Design, Summer 2027",
   "company": "Lucid Motors",
   "industry": "transportation",
-  "skills": ["hand-sketching", "photoshop", "alias", "blender", "vizcom", "presentation-skills"],
+  "skills": [
+    "hand-sketching",
+    "photoshop",
+    "alias",
+    "blender",
+    "vizcom",
+    "presentation-skills"
+  ],
   "programs": [
     "ID"
   ],
@@ -19,10 +26,14 @@
   "source": "Watchlist · leManoosh",
   "note": "Automotive exterior design internship for students currently enrolled in a Bachelor's or Master's program; visa sponsorship is not guaranteed.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-23",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-23",
+  "lastVerified": "2026-12-06",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

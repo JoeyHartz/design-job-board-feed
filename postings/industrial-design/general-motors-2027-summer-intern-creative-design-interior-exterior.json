@@ -4,7 +4,12 @@
   "title": "2027 Summer Intern – Creative Design (Interior/Exterior)",
   "company": "General Motors",
   "industry": "transportation",
-  "skills": ["photoshop", "hand-sketching", "blender", "alias"],
+  "skills": [
+    "photoshop",
+    "hand-sketching",
+    "blender",
+    "alias"
+  ],
   "programs": [
     "ID"
   ],
@@ -14,17 +19,26 @@
   "location": "Warren, MI or Pasadena, CA",
   "region": "Midwest",
   "pay": "$6,100/month",
-  "payDetail": {"low": 6100, "high": 6100, "period": "month", "currency": "USD"},
+  "payDetail": {
+    "low": 6100,
+    "high": 6100,
+    "period": "month",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://search-careers.gm.com/en/jobs/jr-202619314/2027-summer-intern-creative-design-interior-exterior/",
   "source": "Watchlist · Physical Design Internships",
   "note": "Vehicle interior and exterior design studio.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
   "postedAt": "2026-09-14",
   "firstSeen": "2026-10-22",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-23",
+  "lastVerified": "2026-12-06",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -34,7 +48,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Students working toward an industrial, product, transportation or automotive design degree, graduating Dec 2027 to May 2029. Preferred: Photoshop, strong perspective sketching, basics of 3D tools such as Blender, Sub-D or Alias, and a portfolio of three or more projects. No visa sponsorship."},
+  "facts": {
+    "requirements": "Students working toward an industrial, product, transportation or automotive design degree, graduating Dec 2027 to May 2029. Preferred: Photoshop, strong perspective sketching, basics of 3D tools such as Blender, Sub-D or Alias, and a portfolio of three or more projects. No visa sponsorship."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }
