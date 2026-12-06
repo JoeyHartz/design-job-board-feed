@@ -110,6 +110,8 @@ class WorkdaySessionTests(unittest.TestCase):
     def setUp(self):
         fetch_jobs.WORKDAY_SESSIONS.clear()
         fetch_jobs.workday_reset()
+        fetch_jobs.workday_deadline(None)
+        fetch_jobs.workday_deadline(None)
         self.sleeps = []
         self.patches = [mock.patch.object(fetch_jobs.time, "sleep", self.sleeps.append),
                         mock.patch.object(fetch_jobs, "robots_allowed", lambda url: True)]
@@ -121,6 +123,7 @@ class WorkdaySessionTests(unittest.TestCase):
             p.stop()
         fetch_jobs.WORKDAY_SESSIONS.clear()
         fetch_jobs.workday_reset()
+        fetch_jobs.workday_deadline(None)
 
     def serve(self, script):
         opener = FakeOpener(script)
@@ -201,6 +204,22 @@ class WorkdaySessionTests(unittest.TestCase):
                 with self.assertRaises(urllib.error.HTTPError):
                     fetch_jobs.workday_http(self.API, {"offset": 0})
         self.assertFalse(fetch_jobs.workday_blocked())
+
+    def test_stops_asking_once_the_time_limit_has_passed(self):
+        # Dec 5, 2026, 9:10 PM: refusals and successes alternated, the count never reached 4,
+        # and Workday took an hour. The time limit bounds it whatever the pattern.
+        fetch_jobs.workday_deadline(fetch_jobs.time.monotonic() - 1)
+        opener, patch = self.serve({})
+        with patch, self.assertRaises(fetch_jobs.WorkdayBlocked) as caught:
+            fetch_jobs.workday_http(self.API, {"offset": 0})
+        self.assertEqual(opener.requests, [])
+        self.assertIn("time limit", str(caught.exception))
+
+    def test_reads_go_on_before_the_time_limit(self):
+        fetch_jobs.workday_deadline(fetch_jobs.time.monotonic() + 60)
+        opener, patch = self.serve({})
+        with patch:
+            self.assertEqual(fetch_jobs.workday_http(self.API, {"offset": 0})["total"], 0)
 
     def test_reset_opens_it_again(self):
         self.refuse(fetch_jobs.WORKDAY_GIVE_UP)

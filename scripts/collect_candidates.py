@@ -280,6 +280,7 @@ def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=
     carried_prints, history = previous_fingerprints(root)
     todo = entries(root)
     fetch_jobs.workday_reset()
+    fetch_jobs.workday_deadline(time.monotonic() + fetch_jobs.WORKDAY_BUDGET)
     with ThreadPoolExecutor(max_workers=workers) as pool:
         results = list(pool.map(lambda e: check(e, known, fetcher, tagger, carried.get(e["id"]), detail,
                                                 carried_prints.get(e["id"])), todo))
@@ -292,6 +293,7 @@ def collect(root: Path, today: dt.date, now: dt.datetime, fetcher=None, workers=
         e = todo[i]
         results[i] = check(e, known, fetcher, tagger, carried.get(e["id"]), detail, carried_prints.get(e["id"]))
         results[i]["secondTry"] = True
+    fetch_jobs.workday_deadline(None)
     old_days = t.get("oldPostingDays", 90)
     for e in results:
         dates = seen.get(e["id"], {})

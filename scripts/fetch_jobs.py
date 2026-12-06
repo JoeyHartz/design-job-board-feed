@@ -138,6 +138,13 @@ _WORKDAY_LOCK = threading.Lock()
 WORKDAY_GIVE_UP = 4
 _workday_refused = 0
 
+# And a time limit, for nights when refusals and successes alternate (Dec 5, 2026, 9:10 PM run:
+# 44 of 73 lists refused with a success every few lists, so the count above never reached 4
+# and Workday took an hour). collect_candidates sets a deadline WORKDAY_BUDGET seconds after
+# it starts, for both passes together; after it, Workday reads fail at once with WorkdayBlocked.
+WORKDAY_BUDGET = 20 * 60
+_workday_deadline = None
+
 
 class WorkdayBlocked(ValueError):
     """Workday's bot screen has refused this run's last WORKDAY_GIVE_UP requests in a row."""
@@ -147,6 +154,18 @@ def workday_reset():
     global _workday_refused
     with _WORKDAY_LOCK:
         _workday_refused = 0
+
+
+def workday_deadline(at):
+    """Set (a time.monotonic() value) or clear (None) the time after which Workday reads stop."""
+    global _workday_deadline
+    with _WORKDAY_LOCK:
+        _workday_deadline = at
+
+
+def workday_out_of_time():
+    with _WORKDAY_LOCK:
+        return _workday_deadline is not None and time.monotonic() >= _workday_deadline
 
 
 def _workday_note(refused):
@@ -214,6 +233,9 @@ def workday_http(url, data):
     if workday_blocked():
         raise WorkdayBlocked(f"skipped: Workday refused the last {WORKDAY_GIVE_UP} requests in a row "
                              "this run (its bot screen), so the rest of its lists wait for the next run")
+    if workday_out_of_time():
+        raise WorkdayBlocked(f"skipped: Workday time limit ({WORKDAY_BUDGET // 60} minutes) reached this run, "
+                             "so the rest of its lists wait for the next run")
     site = workday_site(url)
     opener = workday_session(site)
     host = urlsplit(url).netloc

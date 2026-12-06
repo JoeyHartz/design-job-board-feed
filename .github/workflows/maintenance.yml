@@ -37,7 +37,13 @@ concurrency:
 
 jobs:
   maintain:
-    runs-on: ubuntu-latest
+    # The daily run (task daily, both or all) runs on Joey's own computer, a self-hosted runner
+    # with the label job-board: Workday's bot screen refuses many requests from GitHub's data-center
+    # machines (Dec 5, 2026: 44 to 65 of 73 Workday lists refused) and far fewer from a home
+    # connection. Everything else (the Monday digest, skills and employers) stays on GitHub's machines.
+    # If that computer is off, the daily run waits in the queue until it is back (up to 24 hours).
+    runs-on: ${{ (inputs.task == 'daily' || inputs.task == 'both' || inputs.task == 'all') && fromJSON('["self-hosted", "job-board"]') || 'ubuntu-latest' }}
+    timeout-minutes: 60
     env:
       DAILY: ${{ inputs.task == 'daily' || inputs.task == 'both' || inputs.task == 'all' }}
       DIGEST: ${{ github.event.schedule == '17 13 * * 1' || inputs.task == 'digest' || inputs.task == 'both' || inputs.task == 'all' }}
