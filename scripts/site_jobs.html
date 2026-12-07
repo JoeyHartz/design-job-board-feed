@@ -279,8 +279,30 @@
       d.appendChild(el("p", "note", "This is the board's own summary, not the employer's wording. The employer's page is the authority: check it before you apply."));
       a.appendChild(d);
     }
-    a.appendChild(el("p", "note", "Found " + nice(j.found)));
+    var foot = el("p", "note", "Found " + nice(j.found) + " · "), cp = el("button", "link", "Copy Job");
+    cp.type = "button"; cp.title = "Copy a link to this job, labelled with its location, company and title";
+    cp.addEventListener("click", function () { copyJob(j, cp); });
+    foot.appendChild(cp); a.appendChild(foot);
     return a;
+  }
+
+  // Copies the job as a hyperlink: "Location — Company: Role Title". Rich-text
+  // apps get a real link; plain-text apps get the label followed by the address.
+  function copyJob(j, btn) {
+    var label = (j.location ? j.location + " — " : "") + j.company + ": " + j.title;
+    var esc = function (t) { return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); };
+    var html = '<a href="' + esc(j.url) + '">' + esc(label) + "</a>", plain = label + "\n" + j.url;
+    var done = function (ok) { btn.textContent = ok ? "Copied" : "Couldn't copy"; setTimeout(function () { btn.textContent = "Copy Job"; }, 2000); };
+    var cb = navigator.clipboard;
+    if (cb && cb.write && window.ClipboardItem) {
+      cb.write([new ClipboardItem({
+        "text/html": new Blob([html], { type: "text/html" }),
+        "text/plain": new Blob([plain], { type: "text/plain" })
+      })]).then(function () { done(true); }, function () {
+        cb.writeText(plain).then(function () { done(true); }, function () { done(false); });
+      });
+    } else if (cb && cb.writeText) cb.writeText(plain).then(function () { done(true); }, function () { done(false); });
+    else done(false);
   }
 
   function render() {
