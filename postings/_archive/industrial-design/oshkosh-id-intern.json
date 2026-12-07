@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "oshkosh-id-intern",
+  "title": "Industrial Design Intern",
+  "company": "Oshkosh Corporation",
+  "industry": "transportation",
+  "skills": [
+    "hand-sketching",
+    "photoshop",
+    "illustrator",
+    "sketchbook",
+    "figma",
+    "alias",
+    "rhino",
+    "maya",
+    "v-ray",
+    "blender",
+    "keyshot",
+    "rendering",
+    "prototyping",
+    "model-making",
+    "dfm",
+    "trend-research"
+  ],
+  "programs": [
+    "ID"
+  ],
+  "level": "Internship",
+  "term": "",
+  "location": "Oshkosh, WI",
+  "region": "Midwest",
+  "pay": "",
+  "deadline": "",
+  "url": "https://lemanoosh.com/jobs/industrial-design-intern-34/",
+  "source": "leManoosh",
+  "note": "Specialty vehicles and equipment.",
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "firstSeen": "2026-10-22",
+  "lastUpdated": "2026-12-07",
+  "lastVerified": "2026-11-26",
+  "closedAt": "2026-12-07",
+  "closedReason": "no longer listed (re-checked 2026-12-07: listing is for the summer 2025 internship)",
+  "statusHistory": [
+    {
+      "date": "2026-11-05",
+      "status": "open",
+      "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-07",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-07: listing is for the summer 2025 internship)"
+    }
+  ],
+  "facts": {
+    "requirements": "Bachelor's student in industrial, product or transportation design with a 3.0+ GPA and a portfolio. Pluses: analog and digital sketching, Photoshop, Illustrator or SketchbookPro, Figma, 3D modeling and rendering (Alias, Rhinoceros, Maya/Vray, Blender, Keyshot), prototyping, manufacturing know-how, VR design tools."
+  },
+  "previousStatus": "",
+  "errorDetail": ""
+}

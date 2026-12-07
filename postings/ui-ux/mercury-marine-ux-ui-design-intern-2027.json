@@ -5,7 +5,16 @@
   "company": "Mercury Marine",
   "employer": "Brunswick",
   "industry": "transportation",
-  "skills": ["figma", "sketch-app", "microsoft-office", "adobe-creative-cloud", "photoshop", "illustrator", "prototyping", "storytelling"],
+  "skills": [
+    "figma",
+    "sketch-app",
+    "microsoft-office",
+    "adobe-creative-cloud",
+    "photoshop",
+    "illustrator",
+    "prototyping",
+    "storytelling"
+  ],
   "programs": [
     "UX"
   ],
@@ -15,13 +24,22 @@
   "location": "Fond du Lac, WI (on-site)",
   "region": "Midwest",
   "pay": "$18.00–$27.50 per hour",
-  "payDetail": {"low": 18, "high": 27.5, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 18,
+    "high": 27.5,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://brunswick.wd1.myworkdayjobs.com/search/job/Fond-du-Lac-WI/Mercury-Marine--UX-UI-Design-Intern_JR-051163",
   "source": "Watchlist · Brunswick",
   "note": "UX/UI for marine propulsion products; must be authorized to work in the US.",
   "status": "open",
-  "eligibility": {"classStanding": "sophomore", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "sophomore",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-09",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-25",
@@ -44,5 +62,6 @@
     "summary": "Needs full-time availability May through August 2027; UI design and HCI experience listed."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-07"
 }

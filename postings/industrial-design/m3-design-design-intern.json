@@ -18,8 +18,8 @@
   "note": "Apply by email to resume@m3design.com with \"Design Intern\" in the subject; for industrial or product design students or recent grads.",
   "status": "open",
   "firstSeen": "2026-11-09",
-  "lastUpdated": "2026-11-09",
-  "lastVerified": "2026-11-25",
+  "lastUpdated": "2026-12-07",
+  "lastVerified": "2026-12-07",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -35,8 +35,26 @@
     }
   ],
   "facts": {
-    "summary": "Studio internship: form development, 2D sketching, 3D CAD and rendering; portfolio and cover letter by email."
+    "summary": "Studio internship: form development, 2D sketching, 3D CAD and rendering; portfolio and cover letter by email.",
+    "requirements": "Asks for a portfolio of school or personal projects, Adobe creative tools and Microsoft Office, familiarity with Rhino, SolidWorks or Creo and with KeyShot or a similar renderer, plus digital sketching, form development, human factors and hands-on prototyping; a past industrial design internship is a plus. Open to bachelor's or master's students in industrial or product design and to recent graduates."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "adobe-creative-cloud",
+    "microsoft-office",
+    "rhino",
+    "solidworks",
+    "creo",
+    "keyshot",
+    "rendering",
+    "hand-sketching",
+    "prototyping",
+    "ergonomics"
+  ],
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "either"
+  }
 }

@@ -4,8 +4,21 @@
   "title": "Summer Intern - User Experience (UX)",
   "company": "Allegion",
   "industry": "medical-industrial-building",
-  "skills": ["figma", "mural", "user-research", "usability-testing", "prototyping", "accessibility", "collaboration", "information-architecture", "wireframing"],
-  "newSkills": ["Information architecture", "Wireframing"],
+  "skills": [
+    "figma",
+    "mural",
+    "user-research",
+    "usability-testing",
+    "prototyping",
+    "accessibility",
+    "collaboration",
+    "information-architecture",
+    "wireframing"
+  ],
+  "newSkills": [
+    "Information architecture",
+    "Wireframing"
+  ],
   "programs": [
     "UX"
   ],
@@ -15,13 +28,22 @@
   "location": "Golden, CO (hybrid)",
   "region": "Elsewhere in US",
   "pay": "$25–$26/hour",
-  "payDetail": {"low": 25, "high": 26, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 25,
+    "high": 26,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---User-Experience--UX-_JR37673-1",
   "source": "Watchlist · Allegion",
   "note": "UX for security and access products; no visa sponsorship.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-10",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-27",
@@ -46,5 +68,6 @@
     "apply": "Apply through Allegion's Workday site."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-07"
 }

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "tesla-internship-industrial-design-design-studio-summer-2027",
+  "title": "Internship, Industrial Design, Design Studio (Summer 2027)",
+  "company": "Tesla",
+  "industry": "transportation",
+  "programs": [
+    "ID"
+  ],
+  "level": "Internship",
+  "term": "Summer 2027 (from about May, at least 12 weeks, full-time)",
+  "cycle": "Summer 2027",
+  "location": "Hawthorne, CA (on-site)",
+  "region": "Elsewhere in US",
+  "pay": "$20–50/hour",
+  "payDetail": {
+    "low": 20,
+    "high": 50,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "url": "https://www.tesla.com/careers/search/job/291630",
+  "source": "Watchlist · leManoosh",
+  "note": "Summer internship in Tesla's Design Studio; students on CPT should confirm they can work 40 hours a week on-site.",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "deadline": "",
+  "status": "pending",
+  "firstSeen": "2026-12-07",
+  "lastUpdated": "2026-12-07",
+  "lastVerified": "2026-12-07",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-07",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Develop concepts, sketch and render ideas, build 3D CAD models, do foam sculpting and physical prototypes, make presentation visuals and help with graphic layout, working with modeling, engineering, retail and marketing teams.",
+    "requirements": "Must be enrolled in an industrial design or related degree program (recent graduates not returning to school are directed to full-time roles). Asks for Photoshop, Illustrator, SolidWorks, Alias and Rhino plus hand sketching and rendering; past internship or project experience is a plus.",
+    "apply": "Apply on Tesla's careers site (job 291630); mention leManoosh."
+  },
+  "skills": [
+    "photoshop",
+    "illustrator",
+    "solidworks",
+    "alias",
+    "rhino",
+    "hand-sketching",
+    "rendering",
+    "cad-general",
+    "model-making",
+    "prototyping",
+    "concept-development",
+    "presentation-skills"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

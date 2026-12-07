@@ -4,8 +4,23 @@
   "title": "UI/UX Design Intern (Summer 2027)",
   "company": "PTC (Arena)",
   "industry": "software-digital",
-  "skills": ["figma", "generative-ai-tools", "prototyping", "layout", "typography", "design-systems", "collaboration", "accessibility", "responsive-design", "motion-design", "illustration", "data-visualization"],
-  "newSkills": ["Data visualization"],
+  "skills": [
+    "figma",
+    "generative-ai-tools",
+    "prototyping",
+    "layout",
+    "typography",
+    "design-systems",
+    "collaboration",
+    "accessibility",
+    "responsive-design",
+    "motion-design",
+    "illustration",
+    "data-visualization"
+  ],
+  "newSkills": [
+    "Data visualization"
+  ],
   "programs": [
     "UX",
     "GD"
@@ -16,13 +31,22 @@
   "location": "San Mateo, CA",
   "region": "Elsewhere in US",
   "pay": "$32–$36 per hour",
-  "payDetail": {"low": 32, "high": 36, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 32,
+    "high": 36,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-San-Mateo-CA/UI-UX-Designer-Intern--Summer-2027-_JR112956",
   "source": "Web search",
   "note": "Visual and UI design for Arena's cloud product software; Graphic Design, Visual Design and UI/UX are named majors, and applicants need US work authorization without sponsorship.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-26",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-26",
@@ -46,5 +70,6 @@
     "apply": "Apply on PTC's Workday job page (requisition JR112956). No deadline given; applications are taken until the role is filled."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-07"
 }

@@ -4,7 +4,14 @@
   "title": "2027 Intern – Industrial Design",
   "company": "Newell Brands",
   "industry": "consumer-products",
-  "skills": ["cad-general", "rendering", "prototyping", "project-management", "collaboration", "presentation-skills"],
+  "skills": [
+    "cad-general",
+    "rendering",
+    "prototyping",
+    "project-management",
+    "collaboration",
+    "presentation-skills"
+  ],
   "programs": [
     "ID"
   ],
@@ -19,10 +26,14 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Consumer products (Rubbermaid, Sharpie, Graco and more).",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-10-22",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-26",
+  "lastVerified": "2026-12-07",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -32,7 +43,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Industrial Design bachelor's student with a 3.0+ GPA, free full-time for the 12 weeks. Wants 2D and 3D modelling and visualization, design research, prototyping, human factors, teamwork, project management and the ability to present in English."},
+  "facts": {
+    "requirements": "Industrial Design bachelor's student with a 3.0+ GPA, free full-time for the 12 weeks. Wants 2D and 3D modelling and visualization, design research, prototyping, human factors, teamwork, project management and the ability to present in English."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

@@ -19,8 +19,8 @@
   "note": "For Automotive, Product or Industrial Design majors; relocation help may be available.",
   "status": "open",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
-  "lastVerified": "2026-11-27",
+  "lastUpdated": "2026-12-07",
+  "lastVerified": "2026-12-07",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -30,7 +30,24 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Needs working knowledge of Alias, Illustrator, Photoshop and Microsoft Office/PowerPoint and a PDF portfolio (newest work first) that explains your part in each project; Google Suite, presentation skills and teamwork are preferred. Must be pursuing a bachelor's or higher in automotive, product or industrial design (or related), have finished at least freshman year by Spring 2027, be authorized to work in the US without sponsorship now or later, and be able to work full-time and relocate."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "alias",
+    "illustrator",
+    "photoshop",
+    "microsoft-office",
+    "google-workspace",
+    "presentation-skills",
+    "collaboration"
+  ],
+  "eligibility": {
+    "classStanding": "sophomore",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
+  "postedAt": "2026-09-01"
 }

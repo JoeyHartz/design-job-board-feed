@@ -4,8 +4,21 @@
   "title": "UX/UI Design Intern - Summer 2027",
   "company": "Stanley Black & Decker",
   "industry": "medical-industrial-building",
-  "skills": ["figma", "adobe-creative-cloud", "prototyping", "presentation-skills", "collaboration", "usability-testing", "design-systems", "accessibility", "design-thinking", "wireframing"],
-  "newSkills": ["Wireframing"],
+  "skills": [
+    "figma",
+    "adobe-creative-cloud",
+    "prototyping",
+    "presentation-skills",
+    "collaboration",
+    "usability-testing",
+    "design-systems",
+    "accessibility",
+    "design-thinking",
+    "wireframing"
+  ],
+  "newSkills": [
+    "Wireframing"
+  ],
   "programs": [
     "UX"
   ],
@@ -15,13 +28,22 @@
   "location": "Valley City, OH",
   "region": "Midwest",
   "pay": "Posted salary range $38,600–$62,200 per year (full-time scale)",
-  "payDetail": {"low": 38600, "high": 62200, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 38600,
+    "high": 62200,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Valley-City-OH-United-States/UX-UI-Design-Intern---Summer-2027_REQ-1000052835",
   "source": "Watchlist · Stanley Black & Decker",
   "note": "UX/UI for physical products (controls and interfaces) across DEWALT, CRAFTSMAN and other tool brands.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-09",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-25",
@@ -44,5 +66,6 @@
     "summary": "Works with designers and engineers on human-machine interfaces and controls for tools; apply on the company's Workday site."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-07"
 }

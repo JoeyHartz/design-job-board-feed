@@ -4,7 +4,11 @@
   "title": "Industrial Design Intern",
   "company": "MNML",
   "industry": "design-studios-agencies",
-  "skills": ["storytelling", "prototyping", "3d-printing"],
+  "skills": [
+    "storytelling",
+    "prototyping",
+    "3d-printing"
+  ],
   "programs": [
     "ID"
   ],
@@ -18,10 +22,14 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Product design studio; must live in the Chicago area. Confirm current openings with the studio before applying.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-10-22",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-26",
+  "lastVerified": "2026-12-07",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -31,7 +39,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Strong portfolio covering the whole design process, with visualization and storytelling ability. Also valued: time management, solving ergonomic and mechanical problems, comfort with prototyping tools and 3D printers, and openness to direction. Must live in the Chicago area."},
+  "facts": {
+    "requirements": "Strong portfolio covering the whole design process, with visualization and storytelling ability. Also valued: time management, solving ergonomic and mechanical problems, comfort with prototyping tools and 3D printers, and openness to direction. Must live in the Chicago area."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

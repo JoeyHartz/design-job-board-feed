@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "riviera-dining-group-junior-graphic-designer",
+  "title": "Junior Graphic Designer",
+  "company": "Riviera Dining Group",
+  "industry": "media-entertainment-hospitality",
+  "programs": [
+    "GD"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Miami, FL",
+  "region": "Elsewhere in US",
+  "pay": "$65,000–$75,000 per year",
+  "payDetail": {
+    "low": 65000,
+    "high": 75000,
+    "period": "year",
+    "currency": "USD"
+  },
+  "url": "https://jobs.lever.co/rivieradininggroup/ec647cc6-1867-4823-9a4b-4236647db143",
+  "source": "Watchlist · Riviera Dining Group",
+  "note": "Junior designer for a group of Miami restaurants and nightlife venues, working on menus, print collateral and social graphics; internship experience counts.",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
+  "deadline": "",
+  "status": "pending",
+  "firstSeen": "2026-12-07",
+  "lastUpdated": "2026-12-07",
+  "lastVerified": "2026-12-07",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-07",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Design and update menus, wine lists and seasonal collateral, make social, web and presentation graphics, prepare print-ready files for signage and flyers, and do retouching and light illustration.",
+    "requirements": "Asks for 1–2 years of graphic design experience (internships count), a bachelor's in graphic design or similar preferred, and a portfolio covering branding, typography, layout and digital work. InDesign is required, with Illustrator and Photoshop; After Effects, Premiere, print and prepress knowledge, and AI creative tools such as Midjourney or Adobe Firefly are pluses.",
+    "apply": "Apply on Riviera Dining Group's Lever page."
+  },
+  "skills": [
+    "indesign",
+    "illustrator",
+    "photoshop",
+    "after-effects",
+    "premiere-pro",
+    "typography",
+    "layout",
+    "branding-identity",
+    "print-production",
+    "production-prepress",
+    "illustration",
+    "generative-ai-tools",
+    "adobe-firefly"
+  ],
+  "newSkills": [
+    "Midjourney"
+  ],
+  "newSkillCategories": {
+    "Midjourney": "Software"
+  },
+  "previousStatus": "",
+  "errorDetail": ""
+}

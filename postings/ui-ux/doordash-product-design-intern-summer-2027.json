@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "doordash-product-design-intern-summer-2027",
+  "title": "Product Design, Intern (Summer 2027)",
+  "company": "DoorDash",
+  "industry": "software-digital",
+  "programs": [
+    "UX"
+  ],
+  "level": "Internship",
+  "term": "Summer 2027 (12 weeks, full-time, on-site)",
+  "cycle": "Summer 2027",
+  "postedAt": "2026-09-03",
+  "location": "San Francisco, CA or New York, NY (on-site)",
+  "region": "Elsewhere in US",
+  "pay": "$105,400–$155,000 per year national base range (as listed)",
+  "payDetail": {
+    "low": 105400,
+    "high": 155000,
+    "period": "year",
+    "currency": "USD"
+  },
+  "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8176863",
+  "source": "Watchlist · DoorDash",
+  "note": "12-week on-site product design internship on a consumer, merchant, Dasher, ads or support team; open to students graduating Fall 2027 to Summer 2028.",
+  "eligibility": {
+    "classStanding": "junior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "deadline": "",
+  "status": "pending",
+  "firstSeen": "2026-12-07",
+  "lastUpdated": "2026-12-07",
+  "lastVerified": "2026-12-07",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-07",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Take a real product project from early exploration to shipped work, prototyping with AI tools and testing with users alongside PMs, researchers and engineers.",
+    "requirements": "Must be studying design or a tech field (HCI, interaction, digital or industrial design, computer science) with graduation expected Fall 2027 to Summer 2028, and have a portfolio showing visual, interaction and user-centered design, including at least one case study using AI. Prototyping in Figma plus AI tools such as Cursor or Claude Code is expected.",
+    "apply": "Apply on DoorDash's Greenhouse page; applications are reviewed on a rolling basis. Relocation support is offered."
+  },
+  "skills": [
+    "figma",
+    "prototyping",
+    "generative-ai-tools",
+    "cursor"
+  ],
+  "newSkills": [
+    "Claude Code"
+  ],
+  "newSkillCategories": {
+    "Claude Code": "Software"
+  },
+  "previousStatus": "",
+  "errorDetail": ""
+}

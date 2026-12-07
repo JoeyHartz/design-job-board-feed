@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "doordash-product-design-entry-level-2027",
+  "title": "Product Design, Entry-Level (2027 start)",
+  "company": "DoorDash",
+  "industry": "software-digital",
+  "programs": [
+    "UX"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time, starting 2027",
+  "cycle": "Full-time",
+  "postedAt": "2026-09-10",
+  "location": "San Francisco, CA or New York, NY",
+  "region": "Elsewhere in US",
+  "pay": "$105,400–$155,000 per year national base range",
+  "payDetail": {
+    "low": 105400,
+    "high": 155000,
+    "period": "year",
+    "currency": "USD"
+  },
+  "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8188161",
+  "source": "Watchlist · DoorDash",
+  "note": "New-grad product designer role for people finishing a design or tech degree by Summer 2027; each hire gets a manager and a mentor.",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
+  "deadline": "",
+  "status": "pending",
+  "firstSeen": "2026-12-07",
+  "lastUpdated": "2026-12-07",
+  "lastVerified": "2026-12-07",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-07",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Join a core product team as a new-grad designer and own features end to end, using AI to explore directions and build high-fidelity prototypes.",
+    "requirements": "Needs a bachelor's or master's in design or a tech field (HCI, interaction, digital or industrial design, computer science) finished by Summer 2027, and a portfolio showing visual, interaction and user-centered design with at least one AI-related case study. Prototyping in Figma plus AI tools such as Cursor or Claude Code is expected.",
+    "apply": "Apply on DoorDash's Greenhouse page; applications are accepted on a rolling basis. Relocation support is available."
+  },
+  "skills": [
+    "figma",
+    "prototyping",
+    "generative-ai-tools",
+    "cursor"
+  ],
+  "newSkills": [
+    "Claude Code"
+  ],
+  "newSkillCategories": {
+    "Claude Code": "Software"
+  },
+  "previousStatus": "",
+  "errorDetail": ""
+}

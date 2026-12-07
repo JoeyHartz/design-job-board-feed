@@ -18,8 +18,8 @@
   "note": "Product design and innovation consultancy.",
   "status": "open",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-10-22",
-  "lastVerified": "2026-11-26",
+  "lastUpdated": "2026-12-07",
+  "lastVerified": "2026-12-07",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -29,7 +29,22 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Asks for strong 3D CAD, sketching, hands-on prototyping and physical mock-ups, and a portfolio of physical products (medtech, wearables or consumer electronics preferred), plus experience with client workshops, user research and interviews, an understanding of electronic product development, and fluent English. Open to current design students and to holders of a diploma or master's in design."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "cad-general",
+    "hand-sketching",
+    "prototyping",
+    "model-making",
+    "user-research",
+    "client-communication"
+  ],
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "either"
+  }
 }

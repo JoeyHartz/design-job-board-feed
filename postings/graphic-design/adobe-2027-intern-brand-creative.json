@@ -4,7 +4,14 @@
   "title": "2027 Intern - Brand Creative",
   "company": "Adobe",
   "industry": "software-digital",
-  "skills": ["adobe-creative-cloud", "typography", "layout", "generative-ai-tools", "presentation-skills", "collaboration"],
+  "skills": [
+    "adobe-creative-cloud",
+    "typography",
+    "layout",
+    "generative-ai-tools",
+    "presentation-skills",
+    "collaboration"
+  ],
   "programs": [
     "GD"
   ],
@@ -14,13 +21,22 @@
   "location": "San Francisco, CA",
   "region": "Elsewhere in US",
   "pay": "$25.00–$30.00 per hour (US range)",
-  "payDetail": {"low": 25, "high": 30, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 25,
+    "high": 30,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411",
   "source": "Watchlist · Adobe",
   "note": "Brand creative internship; for full-time bachelor's students in graphic design, branding or visual design graduating Dec 2027–Jun 2028.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-09",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-25",
@@ -43,5 +59,6 @@
     "summary": "Owns an internship-long brand project: concepts, mood boards, style frames, and creative deliverables with art directors."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-07"
 }

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "zovu-industrial-design-intern-hardware-prototyping",
+  "title": "Industrial Design Intern – Hardware Prototyping",
+  "company": "ZOVU",
+  "industry": "consumer-electronics",
+  "programs": [
+    "ID"
+  ],
+  "level": "Internship",
+  "term": "",
+  "location": "New York, NY (also listed as remote)",
+  "region": "Elsewhere in US",
+  "pay": "",
+  "url": "https://zovu.careers-page.com/jobs/fb9cb8a6-f66f-4147-952e-02c3f0d0b35c",
+  "source": "Watchlist · Physical Design Internships",
+  "note": "Startup internship designing and building the first prototype of a badge-tap time clock for restaurant staff; pay and dates are not stated.",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
+  "deadline": "",
+  "status": "pending",
+  "firstSeen": "2026-12-07",
+  "lastUpdated": "2026-12-07",
+  "lastVerified": "2026-12-07",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-07",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Sketch options with the founder, model the device housing and internal layout around a screen, speaker, mic and badge reader, build full-size mockups and a working prototype, and test it with restaurant staff.",
+    "requirements": "Asks for an industrial design, product design engineering or related background, CAD modeling of physical products (SolidWorks, Fusion 360, Rhino or Onshape), and hands-on 3D printing, model making or prototype assembly from school or personal projects. Experience with electronics enclosures, hinges, NFC readers or small displays is a plus.",
+    "apply": "Apply on ZOVU's careers page with a CV, portfolio and availability, plus one physical product you helped build: a prototype photo, your part in it and one change you made after testing."
+  },
+  "skills": [
+    "solidworks",
+    "fusion-360",
+    "rhino",
+    "onshape",
+    "hand-sketching",
+    "3d-printing",
+    "model-making",
+    "prototyping",
+    "usability-testing"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

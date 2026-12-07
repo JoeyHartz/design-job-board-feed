@@ -4,7 +4,14 @@
   "title": "Transportation Industrial Design Intern",
   "company": "Polaris",
   "industry": "transportation",
-  "skills": ["blender", "gravity-sketch", "keyshot", "alias", "photoshop", "illustrator"],
+  "skills": [
+    "blender",
+    "gravity-sketch",
+    "keyshot",
+    "alias",
+    "photoshop",
+    "illustrator"
+  ],
   "programs": [
     "ID"
   ],
@@ -13,13 +20,22 @@
   "location": "Medina, MN",
   "region": "Midwest",
   "pay": "$19.50–30.75/hr",
-  "payDetail": {"low": 19.5, "high": 30.75, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 19.5,
+    "high": 30.75,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://polaris.wd5.myworkdayjobs.com/polarisjobs/job/Medina-MN-USA/Transportation-Industrial-Design-Intern_R31551",
   "source": "Watchlist · Physical Design Internships",
   "note": "Powersports vehicles.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-10-22",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-26",
@@ -32,7 +48,10 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Student in Industrial or Transportation Design at a design school with a portfolio and 1+ years of experience; powersports background a plus. Software: Blender, Gravity Sketch, Keyshot, Alias, Photoshop, Illustrator. U.S. persons only, no visa sponsorship."},
+  "facts": {
+    "requirements": "Student in Industrial or Transportation Design at a design school with a portfolio and 1+ years of experience; powersports background a plus. Software: Blender, Gravity Sketch, Keyshot, Alias, Photoshop, Illustrator. U.S. persons only, no visa sponsorship."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-07"
 }

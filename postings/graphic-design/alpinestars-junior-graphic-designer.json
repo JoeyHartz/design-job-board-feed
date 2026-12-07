@@ -4,7 +4,20 @@
   "title": "Junior Graphic Designer",
   "company": "Alpinestars",
   "industry": "fashion-footwear-accessories",
-  "skills": ["adobe-creative-cloud", "photoshop", "illustrator", "indesign", "layout", "typography", "motion-design", "video-editing", "after-effects", "premiere-pro", "photography", "print-production"],
+  "skills": [
+    "adobe-creative-cloud",
+    "photoshop",
+    "illustrator",
+    "indesign",
+    "layout",
+    "typography",
+    "motion-design",
+    "video-editing",
+    "after-effects",
+    "premiere-pro",
+    "photography",
+    "print-production"
+  ],
   "programs": [
     "GD"
   ],
@@ -14,16 +27,25 @@
   "location": "Torrance, CA (on-site)",
   "region": "Elsewhere in US",
   "pay": "$70,000–72,000",
-  "payDetail": {"low": 70000, "high": 72000, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 70000,
+    "high": 72000,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://jobs.lever.co/alpinestars/9d277ad6-edde-4b9d-8f1b-d35f778a8f4f",
   "source": "Lever",
   "note": "Motorsport apparel and gear. 1–2 years; internships and freelance count.",
   "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-10-23",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-27",
+  "lastVerified": "2026-12-07",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -33,7 +55,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Bachelor's or equivalent in graphic design or similar, 1-2 years of design work (internships and freelance count) and a portfolio. Needs Photoshop, Illustrator, InDesign, layout and typography; After Effects, Premiere Pro, photography and print production knowledge are pluses."},
+  "facts": {
+    "requirements": "Bachelor's or equivalent in graphic design or similar, 1-2 years of design work (internships and freelance count) and a portfolio. Needs Photoshop, Illustrator, InDesign, layout and typography; After Effects, Premiere Pro, photography and print production knowledge are pluses."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

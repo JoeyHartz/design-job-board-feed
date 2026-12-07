@@ -4,7 +4,12 @@
   "title": "Industrial Design Intern",
   "company": "Munchkin",
   "industry": "toys-sports-outdoor",
-  "skills": ["illustrator", "photoshop", "solidworks", "keyshot"],
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "solidworks",
+    "keyshot"
+  ],
   "programs": [
     "ID"
   ],
@@ -18,10 +23,14 @@
   "source": "leManoosh",
   "note": "Baby and toddler products.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "not-stated"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-10-22",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-26",
+  "lastVerified": "2026-12-07",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -31,7 +40,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Proficiency in Illustrator, Photoshop, SolidWorks and KeyShot, an understanding of UX and UI, and experience developing tech-integrated or IoT products. Must work on-site in Van Nuys, CA and hold US work authorization without needing sponsorship; teamwork and organization expected."},
+  "facts": {
+    "requirements": "Proficiency in Illustrator, Photoshop, SolidWorks and KeyShot, an understanding of UX and UI, and experience developing tech-integrated or IoT products. Must work on-site in Van Nuys, CA and hold US work authorization without needing sponsorship; teamwork and organization expected."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

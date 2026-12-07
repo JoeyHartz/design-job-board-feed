@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**297 open jobs** · updated Dec 6, 2026 · [readable version](postings.md)
+**294 open jobs** · updated Dec 7, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (71) · [Industrial Design](#industrial-design) (168) · [Graphic Design](#graphic-design) (54) · [UI/UX & Digital Product](#uiux--digital-product) (64) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (54) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (54) · [UI/UX & Digital Product](#uiux--digital-product) (64) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -386,125 +386,6 @@ Stellantis
 2027 Product Design Office (PDO) – Digital and Animation Design Internship
 Auburn Hills, MI · on-site
 https://careers.stellantis.com/job/23787239/2027-product-design-office-pdo-digital-and-animation-design-internship-auburn-hills-mi/
-````
-
-````text
-Above
-UX Design Internship
-Stockholm or Malmö, Sweden (on-site)
-https://above.teamtailor.com/jobs/7468027-ux-design-internship
-````
-
-````text
-Allied Solutions
-UX Design Intern
-Carmel, IN (on-site)
-https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/Carmel-IN/UX-Design-Intern_R-011093
-````
-
-````text
-Alpinestars
-Junior Production Designer
-Torrance, CA (on-site)
-https://jobs.lever.co/alpinestars/7240c493-a92e-4628-a0d2-af2eba3aba33
-````
-
-````text
-Anduril Industries
-2027 Early Career Associate Product Designer
-Costa Mesa, CA
-https://job-boards.greenhouse.io/andurilindustries/jobs/5265088007
-````
-
-````text
-Anduril Industries
-2027 Product Designer Intern
-Costa Mesa, CA (on-site)
-https://job-boards.greenhouse.io/andurilindustries/jobs/5265097007
-````
-
-````text
-ARTEFAKT Design
-Product Design Intern
-Darmstadt, Germany
-https://lemanoosh.com/jobs/product-design-intern-11/
-````
-
-````text
-Bosch Digital (Robert Bosch GmbH)
-Praktikum im Bereich User Experience – UX-Design oder User Research (UX Internship)
-Stuttgart, Germany (hybrid)
-https://jobs.smartrecruiters.com/BoschGroup/744000164321632
-````
-
-````text
-Diablo Tools
-Digital Design Intern – AI + Automation – Summer 2027
-Atlanta, GA (on-site)
-https://jobs.smartrecruiters.com/BoschGroup/744000164349935
-````
-
-````text
-GE Appliances
-Industrial Design Internship (Year-Long)
-Louisville, KY (on-site)
-https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Industrial-Design-Internship--Year-Long-_REQ-27421
-````
-
-````text
-GE Appliances
-Interaction Design Internship (Year-Long)
-Louisville, KY (on-site)
-https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422
-````
-
-````text
-KISKA
-UX Intern
-Salzburg, Austria
-https://kiska.com/job/ux-intern
-````
-
-````text
-Procter & Gamble
-Graphic Designer – Beauty
-Cincinnati, OH
-https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Graphic-Designer---Beauty_R000154182
-````
-
-````text
-SpaceX
-CMF Designer – Color, Material, and Finish (Starlink)
-Bastrop, TX (on-site)
-https://boards.greenhouse.io/spacex/jobs/8570197002
-````
-
-````text
-SpaceX
-Graphic Designer (Starlink)
-Bastrop, TX (on-site)
-https://boards.greenhouse.io/spacex/jobs/8570230002
-````
-
-````text
-Specialized
-Early Career Level Graphic Designer
-Morgan Hill, CA (office)
-https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Level-Graphic-Designer_R0012114-1
-````
-
-````text
-Target
-Target Creative Intern – Minneapolis, MN (Starting Summer 2027)
-Minneapolis, MN
-https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Target-Creative-Intern-Minneapolis--MN--Starting-Summer-2027-_R0000480617
-````
-
-````text
-Zoox
-Service Designer Intern [Summer 2027]
-Foster City, CA (hybrid)
-https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -1564,13 +1445,6 @@ https://jobs.newellbrands.com/job/Sandy-Springs-2027-Newell-Brands-Intern-Indust
 ````
 
 ````text
-Oshkosh Corporation
-Industrial Design Intern
-Oshkosh, WI
-https://lemanoosh.com/jobs/industrial-design-intern-34/
-````
-
-````text
 Philips
 Industrial Design Internship – Shaving Experience Design
 Shenzhen, China
@@ -1624,20 +1498,6 @@ Stellantis
 2027 Product Design Office (PDO) – Auto Design Internship
 Auburn Hills, MI
 https://careers.stellantis.com/job/23787233/2027-product-design-office-pdo-auto-design-internship-auburn-hills-mi/
-````
-
-````text
-STIHL
-Engineering and Product Design Internship (Advance Development)
-Waiblingen, Germany
-https://jobs.stihl.com/job/Waiblingen-Praktikum-Technik-und-Produktdesign-in-der-Vorentwicklung-BW-71336/1379969833/
-````
-
-````text
-STIHL
-Product and Industrial Design Internship
-Waiblingen, Germany
-https://jobs.stihl.com/job/Waiblingen-Praktikum-Produkt-und-Industrie-Design-BW-71336/1421253333/
 ````
 
 ````text

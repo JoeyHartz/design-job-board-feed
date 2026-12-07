@@ -5,8 +5,18 @@
   "company": "NBCUniversal (Universal Studios Hollywood)",
   "employer": "NBCUniversal",
   "industry": "media-entertainment-hospitality",
-  "skills": ["autocad", "sketchup", "adobe-creative-cloud", "cad-general", "rendering", "collaboration", "hand-drafting"],
-  "newSkills": ["Hand drafting"],
+  "skills": [
+    "autocad",
+    "sketchup",
+    "adobe-creative-cloud",
+    "cad-general",
+    "rendering",
+    "collaboration",
+    "hand-drafting"
+  ],
+  "newSkills": [
+    "Hand drafting"
+  ],
   "programs": [
     "ID"
   ],
@@ -16,16 +26,25 @@
   "location": "Universal City, CA (on-site)",
   "region": "Elsewhere in US",
   "pay": "$22.00–$25.00 per hour",
-  "payDetail": {"low": 22, "high": 25, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 22,
+    "high": 25,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "2026-12-18",
   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904",
   "source": "Watchlist · Just ID Jobs",
   "note": "Themed-entertainment design for live theme park events; Industrial Design is a named major, and applicants must be enrolled students (sophomore or above) authorized to work in the US without sponsorship.",
   "status": "open",
-  "eligibility": {"classStanding": "sophomore", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "sophomore",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-25",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-25",
+  "lastVerified": "2026-12-07",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
