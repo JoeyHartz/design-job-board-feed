@@ -4,7 +4,17 @@
   "title": "Internships 2027/28 – Industrial Design / CMF / Transportation Design (Year Placement)",
   "company": "PriestmanGoode",
   "industry": "design-studios-agencies",
-  "skills": ["photoshop", "illustrator", "indesign", "alias", "blender", "cad-general", "materials-knowledge", "color-cmf", "generative-ai-tools"],
+  "skills": [
+    "photoshop",
+    "illustrator",
+    "indesign",
+    "alias",
+    "blender",
+    "cad-general",
+    "materials-knowledge",
+    "color-cmf",
+    "generative-ai-tools"
+  ],
   "programs": [
     "ID"
   ],
@@ -18,10 +28,14 @@
   "source": "Watchlist · leManoosh",
   "note": "Year-long paid placement in London with three tracks (Industrial Design, CMF, Transportation Design); apply by email with CV and portfolio using the subject line given on the page. No visa information is stated.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-11-27",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-27",
+  "lastVerified": "2026-12-08",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

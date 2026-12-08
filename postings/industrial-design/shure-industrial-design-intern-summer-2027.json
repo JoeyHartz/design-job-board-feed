@@ -25,8 +25,8 @@
   "note": "Audio products; undergrad and grad students, portfolio required.",
   "status": "open",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-11-11",
-  "lastVerified": "2026-11-11",
+  "lastUpdated": "2026-12-08",
+  "lastVerified": "2026-12-08",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -36,8 +36,32 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Undergraduate or graduate student, preferably in industrial design, with 3D modeling and visual communication skills (sketching, rendering, models); Rhino, KeyShot and Adobe Creative Suite, CMF experience and knowledge of injection molding, die casting and stamping are pluses. Must be authorized to work in the US; no visa sponsorship."
+  },
   "previousStatus": "",
   "errorDetail": "",
-  "lastCheckFailed": "2026-11-30"
+  "lastCheckFailed": "2026-11-30",
+  "skills": [
+    "hand-sketching",
+    "illustration",
+    "rendering",
+    "prototyping",
+    "rhino",
+    "keyshot",
+    "adobe-creative-cloud",
+    "cad-general",
+    "design-thinking",
+    "ergonomics",
+    "trend-research",
+    "color-cmf",
+    "injection-molding",
+    "materials-knowledge",
+    "presentation-skills"
+  ],
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  }
 }

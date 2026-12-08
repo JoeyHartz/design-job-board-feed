@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "duolingo-technical-animator-thrive-intern-2027",
+  "title": "Technical Animator, Thrive Intern",
+  "company": "Duolingo",
+  "industry": "software-digital",
+  "skills": [
+    "after-effects",
+    "rive",
+    "lottie",
+    "motion-design"
+  ],
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "term": "Summer 2027 (10 weeks, June 14–August 20)",
+  "cycle": "Summer 2027",
+  "location": "Pittsburgh, PA (on-site)",
+  "region": "Elsewhere in US",
+  "pay": "$34–36/hour",
+  "payDetail": {
+    "low": 34,
+    "high": 36,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "2027-01-06",
+  "postedAt": "2026-12-07",
+  "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002",
+  "source": "Watchlist · Duolingo",
+  "note": "Interactive animation internship (Rive state machines) for second-year undergrads graduating Winter 2028 to Summer 2029; portfolio or demo reel required.",
+  "eligibility": {
+    "classStanding": "sophomore",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "newSkills": [
+    "Toon Boom Harmony",
+    "Adobe Animate"
+  ],
+  "newSkillCategories": {
+    "Toon Boom Harmony": "Software",
+    "Adobe Animate": "Software"
+  },
+  "facts": {
+    "summary": "Thrive program: technical animation projects that bring Duolingo characters to life through interactive motion, with mentorship.",
+    "duties": "Build and debug Rive animation state machines, learn how animations are triggered and wired into the app, and join workshops and lectures.",
+    "requirements": "Second-year undergraduate in animation, interactive media or a related field graduating Winter 2028 or Spring/Summer 2029, with at least two college design or animation courses (transcript). Preferred: Animate, After Effects or Harmony; interest in Rive or Lottie; some basic programming logic; 3.5+ GPA.",
+    "apply": "Apply on Duolingo's careers site (Greenhouse) with a portfolio or demo reel by January 6, 2027."
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-08",
+  "lastUpdated": "2026-12-08",
+  "lastVerified": "2026-12-08",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-08",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

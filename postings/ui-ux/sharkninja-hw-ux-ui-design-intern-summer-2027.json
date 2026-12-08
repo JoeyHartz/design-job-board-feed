@@ -13,16 +13,25 @@
   "location": "Needham, MA · on-site",
   "region": "Elsewhere in US",
   "pay": "$28–$34/hour",
-  "payDetail": {"low": 28, "high": 34, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 28,
+    "high": 34,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721309006",
   "source": "Web search",
   "note": "On-device UI and interaction design for Shark and Ninja hardware; full-time, five days a week on-site, no relocation or housing help.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "either"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "either"
+  },
   "firstSeen": "2026-11-29",
   "lastUpdated": "2026-11-29",
-  "lastVerified": "2026-11-29",
+  "lastVerified": "2026-12-08",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

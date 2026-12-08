@@ -18,10 +18,14 @@
   "source": "Watchlist · Design Central",
   "note": "Product design consultancy; 0–4 years of experience, apply by email with a portfolio.",
   "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-10",
   "lastUpdated": "2026-11-29",
-  "lastVerified": "2026-11-29",
+  "lastVerified": "2026-12-08",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

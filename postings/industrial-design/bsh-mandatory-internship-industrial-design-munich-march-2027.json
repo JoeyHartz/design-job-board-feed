@@ -18,10 +18,14 @@
   "source": "Watchlist · Just ID Jobs",
   "note": "Home appliance design in the Siemens Design Studio; titled a mandatory internship, for students past their 3rd semester, 35 hours a week; very good English and/or German.",
   "status": "open",
-  "eligibility": {"classStanding": "sophomore", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "sophomore",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-29",
   "lastUpdated": "2026-11-29",
-  "lastVerified": "2026-11-29",
+  "lastVerified": "2026-12-08",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

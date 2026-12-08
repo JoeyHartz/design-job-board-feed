@@ -4,7 +4,18 @@
   "title": "Product & Web Designer Intern (2027)",
   "company": "Viget",
   "industry": "design-studios-agencies",
-  "skills": ["figma", "sketch-app", "illustrator", "photoshop", "adobe-creative-cloud", "typography", "layout", "branding-identity", "design-systems", "collaboration"],
+  "skills": [
+    "figma",
+    "sketch-app",
+    "illustrator",
+    "photoshop",
+    "adobe-creative-cloud",
+    "typography",
+    "layout",
+    "branding-identity",
+    "design-systems",
+    "collaboration"
+  ],
   "programs": [
     "UX"
   ],
@@ -14,16 +25,25 @@
   "location": "Boulder, CO (on-site)",
   "region": "Elsewhere in US",
   "pay": "$6,000 stipend for the summer",
-  "payDetail": {"low": 6000, "high": 6000, "period": "total", "currency": "USD"},
+  "payDetail": {
+    "low": 6000,
+    "high": 6000,
+    "period": "total",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://jobs.lever.co/viget/938c3301-b358-42e3-afff-123b97b6d290",
   "source": "Lever",
   "note": "Digital agency client work in web and product design; any major, juniors and seniors preferred, portfolio required. No visa sponsorship.",
   "status": "open",
-  "eligibility": {"classStanding": "first-year", "workAuthorization": "no-sponsorship", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "first-year",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-05",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-29",
+  "lastVerified": "2026-12-08",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -33,7 +53,9 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {"requirements": "Enrolled college students (juniors and seniors favored; earlier years and first-year grad students considered) with permanent US work rights, no sponsorship. Wants a strong web, brand or product design portfolio, an eye for typography, color and layout, and familiarity with Figma, Sketch, Illustrator, Photoshop."},
+  "facts": {
+    "requirements": "Enrolled college students (juniors and seniors favored; earlier years and first-year grad students considered) with permanent US work rights, no sponsorship. Wants a strong web, brand or product design portfolio, an eye for typography, color and layout, and familiarity with Figma, Sketch, Illustrator, Photoshop."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

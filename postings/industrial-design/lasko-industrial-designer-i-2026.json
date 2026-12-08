@@ -18,10 +18,14 @@
   "source": "Watchlist · Just ID Jobs",
   "note": "Home comfort appliances (fans, heaters); 0–2 years of experience.",
   "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-10",
   "lastUpdated": "2026-11-29",
-  "lastVerified": "2026-11-29",
+  "lastVerified": "2026-12-08",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

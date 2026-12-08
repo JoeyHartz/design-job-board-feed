@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**294 open jobs** · updated Dec 7, 2026 · [readable version](postings.md)
+**291 open jobs** · updated Dec 8, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (54) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (54) · [UI/UX & Digital Product](#uiux--digital-product) (64) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (42) · [Industrial Design](#industrial-design) (162) · [Graphic Design](#graphic-design) (54) · [UI/UX & Digital Product](#uiux--digital-product) (64) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -231,7 +231,7 @@ https://edometic.rec.pro.ukg.net/DOM1500DOCO/JobBoard/259a411f-7310-4bb9-8028-2a
 Konrad Group
 Associate UI/UX Designer
 New York, NY (hybrid)
-https://www.konrad.com/careers/job/associate-ui-ux-designer_8219872003
+https://www.konrad.com/careers/job/8227184003?gh_jid=8227184003
 ````
 
 ````text
@@ -302,90 +302,6 @@ Hubbell
 2027 Summer Intern: Marketing - Design
 Farmington, CT
 https://careers.hubbell.com/job/Farmington-2027-Summer-Intern-Marketing-Design-CT-06032/1427560800/
-````
-
-````text
-Adobe
-2027 Intern – Experience Design
-San Francisco or San Jose, CA
-https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804
-````
-
-````text
-Bosch eBike Systems (Robert Bosch GmbH)
-Mandatory Internship UX/UI Design and Prototyping for Connected Products
-Reutlingen, Germany · on-site
-https://jobs.smartrecruiters.com/BoschGroup/744000164546883
-````
-
-````text
-CapTech
-Consulting Internship: UX/Product Design (Summer 2027)
-Richmond, VA · on-site
-https://jobs.smartrecruiters.com/CapTechConsulting/744000159182656
-````
-
-````text
-Centric Brands
-Assistant, Graphic Artist (Kids)
-New York, NY · hybrid
-https://careers-centricbrands.icims.com/jobs/23732/assistant%2c-graphic-artist/job
-````
-
-````text
-Coinbase
-Product Design Intern
-San Francisco, CA · hybrid (US remote zone also listed)
-https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339
-````
-
-````text
-Duolingo
-Product Designer, Thrive Intern
-Pittsburgh, PA
-https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002
-````
-
-````text
-EBizCharge
-Graphic Designer I
-Irvine, CA
-https://ats.rippling.com/ebizcharge/jobs/7413e1ae-6d98-4a26-b478-e1bc2f67ba82
-````
-
-````text
-FLUID Design
-Internship Experience Design (March 2027)
-Munich, Germany · on-site
-https://join.com/companies/fluid/16926959-internship-experience-design-march-2027-m-f-d
-````
-
-````text
-Hyundai America Technical Center (Hyundai Design North America)
-CAS Design Intern (Summer 2027)
-Irvine, CA
-https://careers-americas.hyundai.com/hatci/job/Irvine-CAS-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1454604100/
-````
-
-````text
-SLIMDESIGN
-Industrial Design Internship
-Amsterdam, Netherlands
-https://lemanoosh.com/jobs/industrial-design-internship-amsterdam-5/
-````
-
-````text
-Stellantis
-2027 Product Design Office (PDO) – Color and Material Internship
-Auburn Hills, MI · on-site
-https://careers.stellantis.com/job/23787235/2027-product-design-office-pdo-color-and-material-internship/
-````
-
-````text
-Stellantis
-2027 Product Design Office (PDO) – Digital and Animation Design Internship
-Auburn Hills, MI · on-site
-https://careers.stellantis.com/job/23787239/2027-product-design-office-pdo-digital-and-animation-design-internship-auburn-hills-mi/
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -532,20 +448,6 @@ SLIMDESIGN
 Industrial Design Internship
 Amsterdam, Netherlands
 https://lemanoosh.com/jobs/industrial-design-internship-amsterdam-5/
-````
-
-````text
-Stellantis
-2027 Product Design Office (PDO) – Color and Material Internship
-Auburn Hills, MI · on-site
-https://careers.stellantis.com/job/23787235/2027-product-design-office-pdo-color-and-material-internship/
-````
-
-````text
-ARTEFAKT Design
-Product Design Intern
-Darmstadt, Germany
-https://lemanoosh.com/jobs/product-design-intern-11/
 ````
 
 ````text
@@ -1134,13 +1036,6 @@ David Yurman
 Women's Design, Design Projects Intern
 New York, NY (hybrid)
 https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Women-s-Design-Intern_R-101149
-````
-
-````text
-Noto
-Product Design Internship
-Hürth (near Cologne), Germany
-https://lemanoosh.com/jobs/product-design-internship-f-m-d-near-cologne/
 ````
 
 ````text
@@ -1978,7 +1873,7 @@ https://jobs.smartrecruiters.com/BoschGroup/744000164822636
 Konrad Group
 Associate UI/UX Designer
 New York, NY (hybrid)
-https://www.konrad.com/careers/job/associate-ui-ux-designer_8219872003
+https://www.konrad.com/careers/job/8227184003?gh_jid=8227184003
 ````
 
 ````text

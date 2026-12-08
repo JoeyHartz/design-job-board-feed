@@ -13,7 +13,12 @@
   "location": "Columbus, OH",
   "region": "Midwest",
   "pay": "$20–25/hr",
-  "payDetail": {"low": 20, "high": 25, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 20,
+    "high": 25,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://www.simplyhired.com/job/s8irLeJ_7UJNunvcZPVKqY_tfCuOTWG2BG-g-ORAv_BF0ITPR8TFfg",
   "source": "Watchlist · Physical Design Internships",
@@ -22,7 +27,7 @@
   "firstSeen": "2026-10-22",
   "lastUpdated": "2026-10-22",
   "lastVerified": "2026-10-22",
-  "lastCheckFailed": "2026-11-30",
+  "lastCheckFailed": "2026-12-08",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

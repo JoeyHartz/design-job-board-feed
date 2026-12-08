@@ -18,7 +18,11 @@
   "source": "Watchlist · Physical Design Internships",
   "note": "Prototyping and emerging-tech experiences; for rising seniors, recent grads and master's students.",
   "status": "open",
-  "eligibility": {"classStanding": "senior", "workAuthorization": "not-stated", "enrollment": "either"},
+  "eligibility": {
+    "classStanding": "senior",
+    "workAuthorization": "not-stated",
+    "enrollment": "either"
+  },
   "firstSeen": "2026-10-22",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-30",
@@ -48,5 +52,6 @@
   ],
   "newSkills": [
     "CNC fabrication"
-  ]
+  ],
+  "lastCheckFailed": "2026-12-08"
 }

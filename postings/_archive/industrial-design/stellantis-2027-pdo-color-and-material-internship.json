@@ -35,12 +35,12 @@
     "requirements": "Bachelor's student in product, automotive, material/textile design or fashion who has finished freshman year by Spring 2027; Microsoft Office; leadership and presentation skills preferred; PDF portfolio; US work authorization without sponsorship.",
     "apply": "Apply through Stellantis careers (ADP)."
   },
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-12-01",
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-08",
   "lastVerified": "2026-12-01",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-07",
+  "closedReason": "no longer listed (link gone since 2026-12-07, confirmed 2026-12-08)",
   "statusHistory": [
     {
       "date": "2026-12-01",
@@ -51,6 +51,11 @@
       "date": "2026-12-04",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-08",
+      "status": "closed",
+      "reason": "no longer listed (link gone since 2026-12-07, confirmed 2026-12-08)"
     }
   ],
   "previousStatus": "",
