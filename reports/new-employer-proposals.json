@@ -1,0 +1,73 @@
+{
+ "proposals": [
+  {
+   "kind": "new",
+   "id": "hyundai-america-technical-center",
+   "company": "Hyundai America Technical Center (Hyundai Design North America)",
+   "via": "employers report",
+   "programs": [
+    "ID"
+   ],
+   "segment": "Transportation",
+   "postings": 5,
+   "region": 0,
+   "careersUrl": "",
+   "method": "successfactors",
+   "sourceUrl": "https://careers.hmgics.com",
+   "board": "successfactors:careers.hmgics.com",
+   "verdict": "new-check-name",
+   "jobCount": 29,
+   "designJobs": 1,
+   "levelJobs": 0,
+   "sampleTitles": [
+    "UI/UX Designer"
+   ],
+   "evidence": [
+    "postings: 5 on the board (5 open), found through a job board or search",
+    "check the name: the registry calls this board \"Hyundai Motor Group Innovation Center Singapore\"",
+    "job list (verified, via registry): domain: the board gives hyundai.com, which is also the entry's",
+    "job list (verified, via registry): registry: career-ops lists \"Hyundai Motor Group Innovation Center Singapore\" on this board (not counted as proof)"
+   ]
+  },
+  {
+   "kind": "new",
+   "id": "crocs",
+   "company": "Crocs",
+   "via": "employers report",
+   "programs": [
+    "ID",
+    "GD"
+   ],
+   "segment": "Fashion, footwear and accessories",
+   "postings": 3,
+   "region": 0,
+   "careersUrl": "",
+   "method": "search",
+   "sourceUrl": "",
+   "board": "search:crocs",
+   "verdict": "new",
+   "jobCount": 0,
+   "designJobs": 0,
+   "levelJobs": 0,
+   "sampleTitles": [],
+   "evidence": [
+    "postings: 3 on the board (3 open), found through a job board or search",
+    "no job list proposed: no job system found: keep it as a web search or careers-page entry; checked by web search"
+   ]
+  }
+ ],
+ "sources": {
+  "employers report": {
+   "note": "2 employers with 2+ postings and no watchlist entry, sent through the discovery probe",
+   "registry": {
+    "source": "https://github.com/career-ops-hq/career-ops",
+    "commit": "dab4bd1316106e77b7d53ead51f09d8fa3cb28de",
+    "committed": "2026-12-05",
+    "rows": 48635
+   },
+   "generated": "2026-12-07T21:17-06:00",
+   "proposals": 2
+  }
+ },
+ "generated": "2026-12-07T21:17-06:00"
+}
