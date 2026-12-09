@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "sharkninja-cmf-designer",
+  "title": "CMF Designer",
+  "company": "SharkNinja",
+  "industry": "consumer-products",
+  "programs": [
+    "ID"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Needham, MA (hybrid, in office three days a week)",
+  "region": "Elsewhere in US",
+  "pay": "$72,300–$100,000/year",
+  "payDetail": {
+    "low": 72300,
+    "high": 100000,
+    "period": "year",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "postedAt": "2026-12-08",
+  "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731834006",
+  "source": "Watchlist · SharkNinja",
+  "note": "Asks for 1–3 years of CMF experience, so best for grads with CMF internship or co-op work.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
+  "firstSeen": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "lastVerified": "2026-12-09",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-09",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "summary": "Early-career CMF designer for Shark and Ninja home products.",
+    "duties": "Chooses colors, materials and finishes from early concepts through production, builds mood boards and specs, works with suppliers and joins design reviews.",
+    "requirements": "Bachelor's in industrial design, interaction design or a related field and 1–3 years of CMF work (consumer electronics preferred); Adobe Creative Suite, KeyShot and SolidWorks, color theory, trend forecasting and knowledge of manufacturing processes. A CMF portfolio showing process is required.",
+    "apply": "Apply on Greenhouse with a resume and a link to a CMF portfolio."
+  },
+  "previousStatus": "",
+  "errorDetail": "",
+  "skills": [
+    "adobe-creative-cloud",
+    "keyshot",
+    "solidworks",
+    "color-cmf",
+    "trend-research",
+    "materials-knowledge",
+    "dfm"
+  ]
+}

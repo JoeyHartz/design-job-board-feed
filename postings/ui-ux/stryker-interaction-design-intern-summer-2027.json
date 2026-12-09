@@ -13,17 +13,26 @@
   "location": "Redmond, WA (on-site)",
   "region": "Elsewhere in US",
   "pay": "$20–$35/hour plus housing or stipend",
-  "payDetail": {"low": 20, "high": 35, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 20,
+    "high": 35,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Redmond-Washington/Summer-2027-Internship---Interaction-Design---Washington_R572870",
   "source": "Watchlist · Stryker",
   "note": "Interaction design for medical technology products.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-10",
   "lastUpdated": "2026-11-10",
   "lastVerified": "2026-11-10",
-  "lastCheckFailed": "2026-11-30",
+  "lastCheckFailed": "2026-12-09",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

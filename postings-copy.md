@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**291 open jobs** · updated Dec 8, 2026 · [readable version](postings.md)
+**289 open jobs** · updated Dec 9, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (42) · [Industrial Design](#industrial-design) (162) · [Graphic Design](#graphic-design) (54) · [UI/UX & Digital Product](#uiux--digital-product) (64) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (37) · [Industrial Design](#industrial-design) (161) · [Graphic Design](#graphic-design) (54) · [UI/UX & Digital Product](#uiux--digital-product) (63) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -267,41 +267,6 @@ Matic Robots
 Product Design Intern
 Menlo Park, CA (on-site)
 https://jobs.ashbyhq.com/MaticRobots/655f8bb2-26f0-4324-acd6-f9c0d0d24f6b
-````
-
-````text
-Crocs
-Footwear Design Intern
-Broomfield, CO (hybrid, 4 office days a week)
-https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Footwear-Design-Intern-CO-80021/1455049900/
-````
-
-````text
-Crocs
-Personalization Design Intern
-Broomfield, CO (hybrid, 4 office days a week)
-https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Personalization-Design-Intern-CO-80021/1455048800/
-````
-
-````text
-fuseproject
-Industrial Design Intern
-San Francisco, CA (in person)
-https://lemanoosh.com/jobs/industrial-design-intern-40/
-````
-
-````text
-Garmin
-CMF Designer Intern
-Olathe, KS (Kansas City area headquarters)
-https://careers.garmin.com/jobs/19918?lang=en-us
-````
-
-````text
-Hubbell
-2027 Summer Intern: Marketing - Design
-Farmington, CT
-https://careers.hubbell.com/job/Farmington-2027-Summer-Intern-Marketing-Design-CT-06032/1427560800/
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -805,13 +770,6 @@ Crown Equipment
 Industrial Design Co-op – Summer 2027
 New Bremen, OH · on-site
 https://us-careers.crown.com/job/New-Bremen-Industrial-Design-Co-op-Summer-2027-OH-45869/1443169200/
-````
-
-````text
-Ford
-Industrial Designer – Components
-Dearborn, MI · hybrid
-https://www.careers.ford.com/en/job/dearborn/industrial-designer-components/48560/95066978448
 ````
 
 ````text
@@ -2217,13 +2175,6 @@ Databricks
 Product Design New Grad (2027 Start)
 San Francisco, CA or Seattle, WA
 https://www.databricks.com/company/careers/university-recruiting---product/product-design-new-grad-2027-start-8843577002
-````
-
-````text
-Gemini
-Product Design Intern (Winter 2027)
-New York, NY (in office 3 days/week)
-https://www.wayup.com/i-Technology-j-Product-Design-Intern-Winter-2027-Gemini-723521953728332/
 ````
 
 ````text

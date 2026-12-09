@@ -2,17 +2,17 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**291 open jobs** · updated Dec 8, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**289 open jobs** · updated Dec 9, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (4)
-- [New this week](#new-this-week) (42)
-- **[Industrial Design](#industrial-design)** (162): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (37)
+- [New this week](#new-this-week) (37)
+- **[Industrial Design](#industrial-design)** (161): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (31) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (37)
 - **[Graphic Design](#graphic-design)** (54): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (26) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (64): [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (63): [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (37) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (11): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -218,36 +218,11 @@ Matic Robots · UI/UX & Digital Product · Internship
 Menlo Park, CA (on-site) · Pay: not listed · Found Dec 3  
 _Interaction and visual design internship for a home robot's app and product experience; portfolio required, school projects welcome._
 
-**[Footwear Design Intern](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Footwear-Design-Intern-CO-80021/1455049900/)**  
-Crocs · Industrial Design · Internship · Summer 2027 (June 7 – August 13, 10 weeks)  
-Broomfield, CO (hybrid, 4 office days a week) · Pay: $20–25 (pay period not stated) · Found Dec 2  
-_Ten-week footwear design internship with a summer project presented to leadership; applicants must live and be able to work in the US._
-
-**[Personalization Design Intern](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Personalization-Design-Intern-CO-80021/1455048800/)**  
-Crocs · ID + GD · Internship · Summer 2027 (June 7 – August 13, 10 weeks)  
-Broomfield, CO (hybrid, 4 office days a week) · Pay: $20–25/hour · Found Dec 2  
-_Open to industrial, graphic and product design students; the project uses AI-assisted 3D tools for customizable products. Applicants must live and be able to work in the US._
-
-**[Industrial Design Intern](https://lemanoosh.com/jobs/industrial-design-intern-40/)**  
-fuseproject · Industrial Design · Internship · Starting early January 2027  
-San Francisco, CA (in person) · Pay: not listed · Found Dec 2  
-_In-person internship at a San Francisco design studio for senior ID students or recent grads; apply by email with a portfolio through the leManoosh listing._
-
-**[CMF Designer Intern](https://careers.garmin.com/jobs/19918?lang=en-us)**  
-Garmin · Industrial Design · Internship  
-Olathe, KS (Kansas City area headquarters) · Pay: not listed · Found Dec 2  
-_Full-time CMF internship at Garmin's US headquarters near Kansas City; generally asks for a 3.0 GPA and a portfolio of school projects._
-
-**[2027 Summer Intern: Marketing - Design](https://careers.hubbell.com/job/Farmington-2027-Summer-Intern-Marketing-Design-CT-06032/1427560800/)**  
-Hubbell · UI/UX & Digital Product · Internship · Summer 2027 (10–12 weeks)  
-Farmington, CT · Pay: $22.50–$29.00/hour · Found Dec 2  
-_Digital design and UX internship on Hubbell's marketing team; needs full-time enrollment and a 3.0 GPA, with pay set by academic standing._
-
 [Back to top](#design-job-board)
 
 ## Industrial Design
 
-162 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (37)
+161 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (31) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (37)
 
 ### Industrial Design · Chicago area
 
@@ -324,11 +299,6 @@ _Model shop co-op building prototype models for Crown's ID team; Industrial Desi
 Crown Equipment · Co-op · Summer 2027  
 New Bremen, OH · on-site · Pay: not listed · Found Nov 11  
 _Forklift and material-handling ID co-op for students in a bachelor's Industrial Design program; no visa sponsorship._
-
-**[Industrial Designer – Components](https://www.careers.ford.com/en/job/dearborn/industrial-designer-components/48560/95066978448)**  
-Ford · Entry-level · Full-time  
-Dearborn, MI · hybrid · Pay: $74,300–$166,200 per year (salary grade 6–8) · Found Nov 11  
-_Vehicle interior and component design in Ford's Dearborn studios. Asks for 1+ year of design experience and a PDF portfolio._
 
 **[Structural Designer I](https://wellfound.com/jobs/5020044-structural-designer-i)**  
 International Paper · Entry-level · Full-time  
@@ -1371,7 +1341,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-64 jobs: [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
+63 jobs: [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (37) · [International](#uiux--digital-product--international) (9)
 
 ### UI/UX & Digital Product · Chicago area
 
@@ -1646,11 +1616,6 @@ _Software for hardware testing; for students graduating in 2028 with a portfolio
 Databricks · Entry-level · Full-time, 2027 start  
 San Francisco, CA or Seattle, WA · Pay: $128,000–140,000 · Found Oct 23  
 _Graduating Fall 2026 or Spring 2027. Asks for some SQL or Python._
-
-**[Product Design Intern (Winter 2027)](https://www.wayup.com/i-Technology-j-Product-Design-Intern-Winter-2027-Gemini-723521953728332/)**  
-Gemini · Internship · Jan–Apr 2027  
-New York, NY (in office 3 days/week) · Pay: $38/hr · Found Oct 23  
-_Digital product design. Open to graphic and industrial design majors._
 
 **[Summer 2027: Product Design Intern](https://www.wayup.com/i-Accounting-j-Summer-2027-Product-Design-Intern-Intuit-223728577167752/)**  
 Intuit · Internship · Summer 2027  

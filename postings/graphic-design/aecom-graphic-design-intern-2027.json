@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "aecom-graphic-design-intern-2027",
+  "title": "Graphic Design Intern",
+  "company": "AECOM",
+  "industry": "corporate-institutions",
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "term": "From May 2027",
+  "cycle": "Summer 2027",
+  "location": "Chicago, IL; New York, NY; Los Angeles, CA; or Philadelphia, PA (hybrid)",
+  "region": "Chicago area",
+  "pay": "$29–$35/hour",
+  "payDetail": {
+    "low": 29,
+    "high": 35,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "url": "https://www.wayup.com/i-Engineering-j-Graphic-Design-Intern-AECOM-843650318834642/",
+  "source": "WayUp",
+  "note": "Advisory team internship with a Chicago option; no visa sponsorship and no relocation help.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "senior",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "current-student"
+  },
+  "firstSeen": "2026-12-09",
+  "lastUpdated": "2026-12-09",
+  "lastVerified": "2026-12-09",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-09",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "summary": "Paid graphic design internship with AECOM's Advisory group, starting May 2027.",
+    "duties": "Designs print and digital deliverables for clients and helps with website content updates.",
+    "requirements": "Bachelor's student in graphic design, visual communications, urban design or a related field with at least three years of study done (recent grads heading to a related master's may also apply); Adobe Creative Suite, especially Photoshop, Illustrator and InDesign, plus print and digital layout skills and a portfolio. No sponsorship now or later.",
+    "apply": "Apply through the WayUp listing with a design portfolio; new hires attend an in-person first-day onboarding at an AECOM office."
+  },
+  "previousStatus": "",
+  "errorDetail": "",
+  "skills": [
+    "adobe-creative-cloud",
+    "photoshop",
+    "illustrator",
+    "indesign",
+    "layout",
+    "print-production"
+  ]
+}

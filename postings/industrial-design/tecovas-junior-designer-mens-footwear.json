@@ -13,16 +13,25 @@
   "location": "Austin, TX (on-site)",
   "region": "Elsewhere in US",
   "pay": "$65,000–$70,000 a year",
-  "payDetail": {"low": 65000, "high": 70000, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 65000,
+    "high": 70000,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://job-boards.greenhouse.io/tecovas/jobs/8756968002",
   "source": "Watchlist · Just ID Jobs",
   "note": "Western boots and footwear; must live in or move to Austin.",
   "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-10",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-30",
+  "lastVerified": "2026-12-09",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

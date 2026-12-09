@@ -13,16 +13,25 @@
   "location": "Needham, MA (on-site)",
   "region": "Elsewhere in US",
   "pay": "$28–$34/hour",
-  "payDetail": {"low": 28, "high": 34, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 28,
+    "high": 34,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720355006",
   "source": "Watchlist · Just ID Jobs",
   "note": "Industrial design for home appliances.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-11-10",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-30",
+  "lastVerified": "2026-12-09",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

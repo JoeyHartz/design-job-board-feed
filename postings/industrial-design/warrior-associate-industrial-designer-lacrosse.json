@@ -18,7 +18,11 @@
   "source": "Watchlist · Just ID Jobs",
   "note": "Lacrosse equipment (sporting goods); asks for 1–3 years of experience.",
   "status": "open",
-  "eligibility": {"classStanding": "recent-graduate", "workAuthorization": "not-stated", "enrollment": "graduate"},
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
   "firstSeen": "2026-11-10",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-30",
@@ -59,5 +63,6 @@
   ],
   "newSkills": [
     "Vizcom"
-  ]
+  ],
+  "lastCheckFailed": "2026-12-09"
 }

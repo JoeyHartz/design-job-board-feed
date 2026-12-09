@@ -13,13 +13,22 @@
   "location": "Towson, MD",
   "region": "Elsewhere in US",
   "pay": "$38,600–$62,200 annualized",
-  "payDetail": {"low": 38600, "high": 62200, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 38600,
+    "high": 62200,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern---Summer-2027_REQ-1000052666",
   "source": "Watchlist · Physical Design Internships",
   "note": "Industrial design for power tools despite the title; for ID majors, no visa sponsorship.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "no-sponsorship", "enrollment": "either"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "either"
+  },
   "firstSeen": "2026-11-10",
   "lastUpdated": "2026-11-30",
   "lastVerified": "2026-11-30",
@@ -58,5 +67,6 @@
   ],
   "newSkills": [
     "Sketchbook"
-  ]
+  ],
+  "lastCheckFailed": "2026-12-09"
 }
