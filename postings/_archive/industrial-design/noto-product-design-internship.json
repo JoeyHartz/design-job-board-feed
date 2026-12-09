@@ -23,22 +23,27 @@
   "url": "https://lemanoosh.com/jobs/product-design-internship-f-m-d-near-cologne/",
   "source": "Watchlist · leManoosh",
   "note": "Product design studio; must be a mandatory part of your studies, with university confirmation. Email portfolio to jobs@noto.design.",
-  "status": "open",
+  "status": "closed",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "not-stated",
     "enrollment": "current-student"
   },
   "firstSeen": "2026-11-04",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-08",
   "lastVerified": "2026-12-04",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-08",
+  "closedReason": "deadline passed (2026-12-07)",
   "statusHistory": [
     {
       "date": "2026-11-05",
       "status": "open",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-08",
+      "status": "closed",
+      "reason": "deadline passed (2026-12-07)"
     }
   ],
   "facts": {
