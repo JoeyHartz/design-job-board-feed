@@ -192,6 +192,20 @@ class WorkdaySecondPassTests(Repo):
         self.assertNotIn("secondTry", by_id["gh"])                     # only Workday gets the second pass
         self.assertEqual(tries["https://boards-api.greenhouse.io/v1/boards/gh/jobs"], 1)
 
+    def test_collection_sets_the_workday_time_limit_and_clears_it_after(self):
+        import fetch_jobs
+        self.watch(id="wd", company="WD Co", method="workday", sourceUrl="https://wd.wd1.myworkdayjobs.com/x")
+        during = []
+
+        def fetcher(method, url, known):
+            during.append(fetch_jobs._workday_deadline)
+            return ([], 0, 0)
+
+        start = fetch_jobs.time.monotonic()
+        collect_candidates.collect(self.tmp, TODAY, NOW, fetcher=fetcher, workers=1, known=set(), retry_pause=0)
+        self.assertGreaterEqual(during[0], start + fetch_jobs.WORKDAY_BUDGET)
+        self.assertIsNone(fetch_jobs._workday_deadline)
+
     def test_second_pass_starts_with_the_give_up_count_cleared(self):
         import fetch_jobs
         self.watch(id="wd", company="WD Co", method="workday", sourceUrl="https://wd.wd1.myworkdayjobs.com/x")
