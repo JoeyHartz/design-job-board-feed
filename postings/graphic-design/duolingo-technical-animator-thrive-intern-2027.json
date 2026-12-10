@@ -49,9 +49,9 @@
     "requirements": "Second-year undergraduate in animation, interactive media or a related field graduating Winter 2028 or Spring/Summer 2029, with at least two college design or animation courses (transcript). Preferred: Animate, After Effects or Harmony; interest in Rive or Lottie; some basic programming logic; 3.5+ GPA.",
     "apply": "Apply on Duolingo's careers site (Greenhouse) with a portfolio or demo reel by January 6, 2027."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-08",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
   "lastVerified": "2026-12-08",
   "closedAt": "",
   "closedReason": "",
@@ -60,6 +60,11 @@
       "date": "2026-12-08",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

@@ -28,9 +28,9 @@
     "enrollment": "current-student"
   },
   "deadline": "",
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-07",
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-10",
   "lastVerified": "2026-12-07",
   "closedAt": "",
   "closedReason": "",
@@ -39,6 +39,11 @@
       "date": "2026-12-07",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

@@ -48,9 +48,9 @@
     "requirements": "Studying graphic design, visual communication or a related field (or equivalent self-taught education) with a portfolio; working knowledge of Illustrator, InDesign and Photoshop; Premiere Pro or After Effects familiarity or willingness to learn; basic photography and lighting a plus; print production experience a plus.",
     "apply": "Apply on Viega's careers site (job ID 18089)."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-08",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
   "lastVerified": "2026-12-08",
   "closedAt": "",
   "closedReason": "",
@@ -59,6 +59,11 @@
       "date": "2026-12-08",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

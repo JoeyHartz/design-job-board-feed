@@ -44,9 +44,9 @@
     "requirements": "High school diploma required; training in graphic communications, graphic design or printing preferred; prior prepress or print experience preferred but not required; basic Illustrator, Photoshop and Acrobat; Esko (DeskPack, ArtPro+, Plato, Automation Engine) a plus; Mac familiarity; able to work overtime and weekends.",
     "apply": "Apply on Menasha's Workday careers site, requisition R17136."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-08",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-10",
   "lastVerified": "2026-12-08",
   "closedAt": "",
   "closedReason": "",
@@ -55,6 +55,11 @@
       "date": "2026-12-08",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",
