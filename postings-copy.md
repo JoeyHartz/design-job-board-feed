@@ -1,14 +1,133 @@
 # Copy-and-paste job list
 
-**285 open jobs** · updated Dec 10, 2026 · [readable version](postings.md)
+**302 open jobs** · updated Dec 10, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (27) · [Industrial Design](#industrial-design) (160) · [Graphic Design](#graphic-design) (54) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (44) · [Industrial Design](#industrial-design) (167) · [Graphic Design](#graphic-design) (62) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
 Added in the last 7 days, newest first.
+
+````text
+HARMAN
+Intern - Graphic Design
+New York, NY (remote within the US allowed)
+https://jobsearch.harman.com/en_US/careers/JobDetail/Intern-Graphic-Design/33455
+````
+
+````text
+KiwiCo
+Product Design Specialist
+Mountain View, CA (hybrid, about 4 days on site)
+https://job-boards.greenhouse.io/kiwicoinc/jobs/5499420008
+````
+
+````text
+Riot Games
+Illustration Art Intern, Teamfight Tactics - Summer 2027
+Los Angeles, CA (posting also says remote only)
+https://www.riotgames.com/en/j/8356873
+````
+
+````text
+adidas
+Assistant Designer Footwear Color & Materials - BU Lifestyle (m/f/d)
+Herzogenaurach, Germany (on-site)
+https://jobs.adidas-group.com/job/Herzogenaurach-Assistant-Designer-Footwear-Color-&-Materials-BU-Lifestyle-%28mfd%29-BY/1454187333/
+````
+
+````text
+AECOM
+Graphic Design Intern
+Chicago, IL; New York, NY; Los Angeles, CA; or Philadelphia, PA (hybrid)
+https://www.wayup.com/i-Engineering-j-Graphic-Design-Intern-AECOM-843650318834642/
+````
+
+````text
+SharkNinja
+CMF Designer
+Needham, MA (hybrid, in office three days a week)
+https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731834006
+````
+
+````text
+Duolingo
+Motion Designer Thrive Intern
+Detroit, MI (on-site)
+https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002
+````
+
+````text
+Duolingo
+Technical Animator, Thrive Intern
+Pittsburgh, PA (on-site)
+https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002
+````
+
+````text
+Menasha
+Graphic Prepress Technician
+Neenah, WI (on-site)
+https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Neenah-Wisconsin/Graphic-Prepress-Technician_R17136
+````
+
+````text
+Viega
+Graphic Design & Creative Technology Marketing Intern - Summer 2027
+Broomfield, CO (on-site)
+https://careers.viega.com/us/en/job/18089
+````
+
+````text
+Anthropologie
+Anthropologie Visual Display Intern (Spring 2027)
+Philadelphia, PA (Navy Yard home office, on-site)
+https://homeoffice-na-urbn.icims.com/jobs/47407/anthropologie-visual-display-intern-%28spring-2027%29/job
+````
+
+````text
+DoorDash
+Product Design, Entry-Level (2027 start)
+San Francisco, CA or New York, NY
+https://job-boards.greenhouse.io/doordashusa/jobs/8188161
+````
+
+````text
+DoorDash
+Product Design, Intern (Summer 2027)
+San Francisco, CA or New York, NY (on-site)
+https://job-boards.greenhouse.io/doordashusa/jobs/8176863
+````
+
+````text
+MODYN
+Internship Product Design or CMF
+Geldermalsen, Netherlands (on-site)
+https://join.com/companies/modyn/16997634-internship-product-design-or-cmf
+````
+
+````text
+REGENT
+Human Factors Intern (Summer)
+North Kingstown, RI
+https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526
+````
+
+````text
+Riviera Dining Group
+Junior Graphic Designer
+Miami, FL
+https://jobs.lever.co/rivieradininggroup/ec647cc6-1867-4823-9a4b-4236647db143
+````
+
+````text
+Tesla
+Internship, Industrial Design, Design Studio (Summer 2027)
+Hawthorne, CA (on-site)
+https://www.tesla.com/careers/search/job/291630
+````
 
 ````text
 Elire
@@ -204,6 +323,55 @@ https://simplehuman.bamboohr.com/careers/184
 ## Industrial Design
 
 Newest first.
+
+````text
+KiwiCo
+Product Design Specialist
+Mountain View, CA (hybrid, about 4 days on site)
+https://job-boards.greenhouse.io/kiwicoinc/jobs/5499420008
+````
+
+````text
+adidas
+Assistant Designer Footwear Color & Materials - BU Lifestyle (m/f/d)
+Herzogenaurach, Germany (on-site)
+https://jobs.adidas-group.com/job/Herzogenaurach-Assistant-Designer-Footwear-Color-&-Materials-BU-Lifestyle-%28mfd%29-BY/1454187333/
+````
+
+````text
+SharkNinja
+CMF Designer
+Needham, MA (hybrid, in office three days a week)
+https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731834006
+````
+
+````text
+Anthropologie
+Anthropologie Visual Display Intern (Spring 2027)
+Philadelphia, PA (Navy Yard home office, on-site)
+https://homeoffice-na-urbn.icims.com/jobs/47407/anthropologie-visual-display-intern-%28spring-2027%29/job
+````
+
+````text
+MODYN
+Internship Product Design or CMF
+Geldermalsen, Netherlands (on-site)
+https://join.com/companies/modyn/16997634-internship-product-design-or-cmf
+````
+
+````text
+REGENT
+Human Factors Intern (Summer)
+North Kingstown, RI
+https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526
+````
+
+````text
+Tesla
+Internship, Industrial Design, Design Studio (Summer 2027)
+Hawthorne, CA (on-site)
+https://www.tesla.com/careers/search/job/291630
+````
 
 ````text
 West Elm (Williams-Sonoma, Inc.)
@@ -1332,6 +1500,62 @@ https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/
 Newest first.
 
 ````text
+HARMAN
+Intern - Graphic Design
+New York, NY (remote within the US allowed)
+https://jobsearch.harman.com/en_US/careers/JobDetail/Intern-Graphic-Design/33455
+````
+
+````text
+Riot Games
+Illustration Art Intern, Teamfight Tactics - Summer 2027
+Los Angeles, CA (posting also says remote only)
+https://www.riotgames.com/en/j/8356873
+````
+
+````text
+AECOM
+Graphic Design Intern
+Chicago, IL; New York, NY; Los Angeles, CA; or Philadelphia, PA (hybrid)
+https://www.wayup.com/i-Engineering-j-Graphic-Design-Intern-AECOM-843650318834642/
+````
+
+````text
+Duolingo
+Motion Designer Thrive Intern
+Detroit, MI (on-site)
+https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002
+````
+
+````text
+Duolingo
+Technical Animator, Thrive Intern
+Pittsburgh, PA (on-site)
+https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002
+````
+
+````text
+Menasha
+Graphic Prepress Technician
+Neenah, WI (on-site)
+https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Neenah-Wisconsin/Graphic-Prepress-Technician_R17136
+````
+
+````text
+Viega
+Graphic Design & Creative Technology Marketing Intern - Summer 2027
+Broomfield, CO (on-site)
+https://careers.viega.com/us/en/job/18089
+````
+
+````text
+Riviera Dining Group
+Junior Graphic Designer
+Miami, FL
+https://jobs.lever.co/rivieradininggroup/ec647cc6-1867-4823-9a4b-4236647db143
+````
+
+````text
 Elire
 Summer 2027 Multi-Media Graphic Design Internship
 Minneapolis, MN (on-site preferred)
@@ -1714,6 +1938,20 @@ https://www.storable.com/about-us/culture/careers/?gh_jid=6229546004
 ## UI/UX & Digital Product
 
 Newest first.
+
+````text
+DoorDash
+Product Design, Entry-Level (2027 start)
+San Francisco, CA or New York, NY
+https://job-boards.greenhouse.io/doordashusa/jobs/8188161
+````
+
+````text
+DoorDash
+Product Design, Intern (Summer 2027)
+San Francisco, CA or New York, NY (on-site)
+https://job-boards.greenhouse.io/doordashusa/jobs/8176863
+````
 
 ````text
 TikTok

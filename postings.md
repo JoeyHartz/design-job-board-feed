@@ -2,17 +2,17 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**285 open jobs** · updated Dec 10, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**302 open jobs** · updated Dec 10, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (3)
-- [New this week](#new-this-week) (27)
-- **[Industrial Design](#industrial-design)** (160): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (37)
-- **[Graphic Design](#graphic-design)** (54): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (26) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (60): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
+- [New this week](#new-this-week) (44)
+- **[Industrial Design](#industrial-design)** (167): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (92) · [International](#industrial-design--international) (39)
+- **[Graphic Design](#graphic-design)** (62): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (30) · [International](#graphic-design--international) (3)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (11): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -31,6 +31,91 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 ## New this week
 
 Added in the last 7 days, newest first.
+
+**[Intern - Graphic Design](https://jobsearch.harman.com/en_US/careers/JobDetail/Intern-Graphic-Design/33455)**  
+HARMAN · Graphic Design · Internship · Spring 2027 (12 weeks, part-time about 20 hrs/week, starting January/February 2027)  
+New York, NY (remote within the US allowed) · Pay: $19–$28/hour depending on class standing ($19 freshman to $24 senior, $28 Master's) · Found Dec 10  
+_Part-time graphic design internship on the Drops music app team; needs a 3.0 GPA and at least sophomore year completed._
+
+**[Product Design Specialist](https://job-boards.greenhouse.io/kiwicoinc/jobs/5499420008)**  
+KiwiCo · Industrial Design · Entry-level · Full-time  
+Mountain View, CA (hybrid, about 4 days on site) · Pay: not listed · Found Dec 10  
+_Physical product design for kids' hands-on projects; asks for about a year of product design experience and runs the team's kid play-testing._
+
+**[Illustration Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/j/8356873)**  
+Riot Games · Graphic Design · Internship · Summer 2027 (12 weeks, full-time)  
+Los Angeles, CA (posting also says remote only) · Pay: $40.34/hour · **Apply by Jan 4, 2027** · Found Dec 10  
+_Promotional illustration internship for Teamfight Tactics, open to students graduating in 2028; applicants may apply to only one Riot internship._
+
+**[Assistant Designer Footwear Color & Materials - BU Lifestyle (m/f/d)](https://jobs.adidas-group.com/job/Herzogenaurach-Assistant-Designer-Footwear-Color-&-Materials-BU-Lifestyle-%28mfd%29-BY/1454187333/)**  
+adidas · Industrial Design · Entry-level · Full-time  
+Herzogenaurach, Germany (on-site) · Pay: not listed · Found Dec 9  
+_Footwear color and materials role at adidas headquarters in Germany; work-permit rules aren't stated._
+
+**[Graphic Design Intern](https://www.wayup.com/i-Engineering-j-Graphic-Design-Intern-AECOM-843650318834642/)**  
+AECOM · Graphic Design · Internship · From May 2027  
+Chicago, IL; New York, NY; Los Angeles, CA; or Philadelphia, PA (hybrid) · Pay: $29–$35/hour · Found Dec 9  
+_Advisory team internship with a Chicago option; no visa sponsorship and no relocation help._
+
+**[CMF Designer](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731834006)**  
+SharkNinja · Industrial Design · Entry-level · Full-time  
+Needham, MA (hybrid, in office three days a week) · Pay: $72,300–$100,000/year · Found Dec 9  
+_Asks for 1–3 years of CMF experience, so best for grads with CMF internship or co-op work._
+
+**[Motion Designer Thrive Intern](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002)**  
+Duolingo · Graphic Design · Internship · Summer 2027 (10 weeks, June 14–August 20)  
+Detroit, MI (on-site) · Pay: $34–36/hour · **Apply by Jan 6, 2027** · Found Dec 8  
+_Early-career motion design internship for second-year undergrads (graduating Fall 2028 to Summer 2029); portfolio and transcript required._
+
+**[Technical Animator, Thrive Intern](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002)**  
+Duolingo · Graphic Design · Internship · Summer 2027 (10 weeks, June 14–August 20)  
+Pittsburgh, PA (on-site) · Pay: $34–36/hour · **Apply by Jan 6, 2027** · Found Dec 8  
+_Interactive animation internship (Rive state machines) for second-year undergrads graduating Winter 2028 to Summer 2029; portfolio or demo reel required._
+
+**[Graphic Prepress Technician](https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Neenah-Wisconsin/Graphic-Prepress-Technician_R17136)**  
+Menasha · Graphic Design · Entry-level · Full-time (3rd shift)  
+Neenah, WI (on-site) · Pay: not listed · Found Dec 8  
+_Full-time third-shift packaging prepress role that also includes platemaking; experience preferred but not required._
+
+**[Graphic Design & Creative Technology Marketing Intern - Summer 2027](https://careers.viega.com/us/en/job/18089)**  
+Viega · Graphic Design · Internship · Summer 2027 (10–12 weeks, full-time)  
+Broomfield, CO (on-site) · Pay: $21–25/hour · Found Dec 8  
+_In-house marketing design internship at a plumbing and heating products maker; the posting's deadline reads 1/3/2026, which looks like a typo, so apply soon._
+
+**[Anthropologie Visual Display Intern (Spring 2027)](https://homeoffice-na-urbn.icims.com/jobs/47407/anthropologie-visual-display-intern-%28spring-2027%29/job)**  
+Anthropologie · Industrial Design · Internship · Spring 2027 (target start January 18, 2027; full-time temporary)  
+Philadelphia, PA (Navy Yard home office, on-site) · Pay: not listed · Found Dec 7  
+_Hands-on store display internship building prototype window and interior displays; say in your application whether you can start January 18._
+
+**[Product Design, Entry-Level (2027 start)](https://job-boards.greenhouse.io/doordashusa/jobs/8188161)**  
+DoorDash · UI/UX & Digital Product · Entry-level · Full-time, starting 2027  
+San Francisco, CA or New York, NY · Pay: $105,400–$155,000 per year national base range · Found Dec 7  
+_New-grad product designer role for people finishing a design or tech degree by Summer 2027; each hire gets a manager and a mentor._
+
+**[Product Design, Intern (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8176863)**  
+DoorDash · UI/UX & Digital Product · Internship · Summer 2027 (12 weeks, full-time, on-site)  
+San Francisco, CA or New York, NY (on-site) · Pay: $105,400–$155,000 per year national base range (as listed) · Found Dec 7  
+_12-week on-site product design internship on a consumer, merchant, Dasher, ads or support team; open to students graduating Fall 2027 to Summer 2028._
+
+**[Internship Product Design or CMF](https://join.com/companies/modyn/16997634-internship-product-design-or-cmf)**  
+MODYN · Industrial Design · Internship · From February 1, 2027 (40 hours/week)  
+Geldermalsen, Netherlands (on-site) · Pay: not listed · Found Dec 7  
+_Mobility-focused design studio internship in product design or CMF, starting February 1, 2027; length and pay are not stated._
+
+**[Human Factors Intern (Summer)](https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526)**  
+REGENT · Industrial Design · Internship · Summer  
+North Kingstown, RI · Pay: Paid (rate not listed) · Found Dec 7  
+_Human factors and interface design internship for REGENT's Seaglider passenger and pilot experience; a housing stipend is offered to people relocating._
+
+**[Junior Graphic Designer](https://jobs.lever.co/rivieradininggroup/ec647cc6-1867-4823-9a4b-4236647db143)**  
+Riviera Dining Group · Graphic Design · Entry-level · Full-time  
+Miami, FL · Pay: $65,000–$75,000 per year · Found Dec 7  
+_Junior designer for a group of Miami restaurants and nightlife venues, working on menus, print collateral and social graphics; internship experience counts._
+
+**[Internship, Industrial Design, Design Studio (Summer 2027)](https://www.tesla.com/careers/search/job/291630)**  
+Tesla · Industrial Design · Internship · Summer 2027 (from about May, at least 12 weeks, full-time)  
+Hawthorne, CA (on-site) · Pay: $20–50/hour · Found Dec 7  
+_Summer internship in Tesla's Design Studio; students on CPT should confirm they can work 40 hours a week on-site._
 
 **[Summer 2027 Multi-Media Graphic Design Internship](https://jobs.jobvite.com/elire/job/ozabBfwf)**  
 Elire · Graphic Design · Internship · Summer 2027 (June 1 – August 21, 2027)  
@@ -171,7 +256,7 @@ _Hands-on model shop internship on the R&D team of a housewares brand; open to I
 
 ## Industrial Design
 
-160 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (37)
+167 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (92) · [International](#industrial-design--international) (39)
 
 ### Industrial Design · Chicago area
 
@@ -365,6 +450,31 @@ _Open to recent grads with internship experience (or 1-3 years); apply by email 
 [Back to top](#design-job-board)
 
 ### Industrial Design · Elsewhere in US
+
+**[Product Design Specialist](https://job-boards.greenhouse.io/kiwicoinc/jobs/5499420008)**  
+KiwiCo · Entry-level · Full-time  
+Mountain View, CA (hybrid, about 4 days on site) · Pay: not listed · Found Dec 10  
+_Physical product design for kids' hands-on projects; asks for about a year of product design experience and runs the team's kid play-testing._
+
+**[CMF Designer](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731834006)**  
+SharkNinja · Entry-level · Full-time  
+Needham, MA (hybrid, in office three days a week) · Pay: $72,300–$100,000/year · Found Dec 9  
+_Asks for 1–3 years of CMF experience, so best for grads with CMF internship or co-op work._
+
+**[Anthropologie Visual Display Intern (Spring 2027)](https://homeoffice-na-urbn.icims.com/jobs/47407/anthropologie-visual-display-intern-%28spring-2027%29/job)**  
+Anthropologie · Internship · Spring 2027 (target start January 18, 2027; full-time temporary)  
+Philadelphia, PA (Navy Yard home office, on-site) · Pay: not listed · Found Dec 7  
+_Hands-on store display internship building prototype window and interior displays; say in your application whether you can start January 18._
+
+**[Human Factors Intern (Summer)](https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526)**  
+REGENT · Internship · Summer  
+North Kingstown, RI · Pay: Paid (rate not listed) · Found Dec 7  
+_Human factors and interface design internship for REGENT's Seaglider passenger and pilot experience; a housing stipend is offered to people relocating._
+
+**[Internship, Industrial Design, Design Studio (Summer 2027)](https://www.tesla.com/careers/search/job/291630)**  
+Tesla · Internship · Summer 2027 (from about May, at least 12 weeks, full-time)  
+Hawthorne, CA (on-site) · Pay: $20–50/hour · Found Dec 7  
+_Summer internship in Tesla's Design Studio; students on CPT should confirm they can work 40 hours a week on-site._
 
 **[Associate Designer, Casual Seating - West Elm](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19062)**  
 West Elm (Williams-Sonoma, Inc.) · Entry-level · Full-time  
@@ -802,6 +912,16 @@ _Ten-week cohort internship with Williams Sonoma, Pottery Barn or PB Kids and Te
 
 ### Industrial Design · International
 
+**[Assistant Designer Footwear Color & Materials - BU Lifestyle (m/f/d)](https://jobs.adidas-group.com/job/Herzogenaurach-Assistant-Designer-Footwear-Color-&-Materials-BU-Lifestyle-%28mfd%29-BY/1454187333/)**  
+adidas · Entry-level · Full-time  
+Herzogenaurach, Germany (on-site) · Pay: not listed · Found Dec 9  
+_Footwear color and materials role at adidas headquarters in Germany; work-permit rules aren't stated._
+
+**[Internship Product Design or CMF](https://join.com/companies/modyn/16997634-internship-product-design-or-cmf)**  
+MODYN · Internship · From February 1, 2027 (40 hours/week)  
+Geldermalsen, Netherlands (on-site) · Pay: not listed · Found Dec 7  
+_Mobility-focused design studio internship in product design or CMF, starting February 1, 2027; length and pay are not stated._
+
 **[Junior Industrial Designer](https://careers.marshall.com/jobs/8815577-junior-industrial-designer)**  
 Marshall Group · Entry-level · Full-time  
 Stockholm, Sweden (hybrid) · Pay: not listed · Found Dec 3  
@@ -991,9 +1111,14 @@ _Product design and innovation consultancy._
 
 ## Graphic Design
 
-54 jobs: [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (26) · [International](#graphic-design--international) (3)
+62 jobs: [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (30) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
+
+**[Graphic Design Intern](https://www.wayup.com/i-Engineering-j-Graphic-Design-Intern-AECOM-843650318834642/)**  
+AECOM · Internship · From May 2027  
+Chicago, IL; New York, NY; Los Angeles, CA; or Philadelphia, PA (hybrid) · Pay: $29–$35/hour · Found Dec 9  
+_Advisory team internship with a Chicago option; no visa sponsorship and no relocation help._
 
 **[2027 Ogilvy Creative Summer Internship (Chicago)](https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005)**  
 Ogilvy · Internship · Summer 2027 (10 weeks, June–August)  
@@ -1023,6 +1148,16 @@ _Industrial products company. Graphic design or visual communication majors; a B
 [Back to top](#design-job-board)
 
 ### Graphic Design · Midwest
+
+**[Motion Designer Thrive Intern](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002)**  
+Duolingo · Internship · Summer 2027 (10 weeks, June 14–August 20)  
+Detroit, MI (on-site) · Pay: $34–36/hour · **Apply by Jan 6, 2027** · Found Dec 8  
+_Early-career motion design internship for second-year undergrads (graduating Fall 2028 to Summer 2029); portfolio and transcript required._
+
+**[Graphic Prepress Technician](https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Neenah-Wisconsin/Graphic-Prepress-Technician_R17136)**  
+Menasha · Entry-level · Full-time (3rd shift)  
+Neenah, WI (on-site) · Pay: not listed · Found Dec 8  
+_Full-time third-shift packaging prepress role that also includes platemaking; experience preferred but not required._
 
 **[Summer 2027 Multi-Media Graphic Design Internship](https://jobs.jobvite.com/elire/job/ozabBfwf)**  
 Elire · Internship · Summer 2027 (June 1 – August 21, 2027)  
@@ -1118,6 +1253,11 @@ _Automotive tech marketing team: graphics, video and social content. Premiere an
 
 ### Graphic Design · Remote
 
+**[Intern - Graphic Design](https://jobsearch.harman.com/en_US/careers/JobDetail/Intern-Graphic-Design/33455)**  
+HARMAN · Internship · Spring 2027 (12 weeks, part-time about 20 hrs/week, starting January/February 2027)  
+New York, NY (remote within the US allowed) · Pay: $19–$28/hour depending on class standing ($19 freshman to $24 senior, $28 Master's) · Found Dec 10  
+_Part-time graphic design internship on the Drops music app team; needs a 3.0 GPA and at least sophomore year completed._
+
 **[Motion Graphics Art Intern - Summer 2027](https://www.riotgames.com/en/j/8356815)**  
 Riot Games · Internship · Summer 2027, 12 weeks full-time  
 Remote (US); listed under Los Angeles, CA · Pay: $36.49/hr · **Apply by Jan 4, 2027** · Found Nov 19  
@@ -1131,6 +1271,26 @@ _Fashion retail marketing design; asks for 1–2 years in a fast-paced creative 
 [Back to top](#design-job-board)
 
 ### Graphic Design · Elsewhere in US
+
+**[Illustration Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/j/8356873)**  
+Riot Games · Internship · Summer 2027 (12 weeks, full-time)  
+Los Angeles, CA (posting also says remote only) · Pay: $40.34/hour · **Apply by Jan 4, 2027** · Found Dec 10  
+_Promotional illustration internship for Teamfight Tactics, open to students graduating in 2028; applicants may apply to only one Riot internship._
+
+**[Technical Animator, Thrive Intern](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002)**  
+Duolingo · Internship · Summer 2027 (10 weeks, June 14–August 20)  
+Pittsburgh, PA (on-site) · Pay: $34–36/hour · **Apply by Jan 6, 2027** · Found Dec 8  
+_Interactive animation internship (Rive state machines) for second-year undergrads graduating Winter 2028 to Summer 2029; portfolio or demo reel required._
+
+**[Graphic Design & Creative Technology Marketing Intern - Summer 2027](https://careers.viega.com/us/en/job/18089)**  
+Viega · Internship · Summer 2027 (10–12 weeks, full-time)  
+Broomfield, CO (on-site) · Pay: $21–25/hour · Found Dec 8  
+_In-house marketing design internship at a plumbing and heating products maker; the posting's deadline reads 1/3/2026, which looks like a typo, so apply soon._
+
+**[Junior Graphic Designer](https://jobs.lever.co/rivieradininggroup/ec647cc6-1867-4823-9a4b-4236647db143)**  
+Riviera Dining Group · Entry-level · Full-time  
+Miami, FL · Pay: $65,000–$75,000 per year · Found Dec 7  
+_Junior designer for a group of Miami restaurants and nightlife venues, working on menus, print collateral and social graphics; internship experience counts._
 
 **[Technical Illustrator](https://lucidmotors.com/careers/search/5192582007?gh_jid=5192582007)**  
 Lucid Motors · Entry-level · Full-time  
@@ -1285,7 +1445,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-60 jobs: [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
+62 jobs: [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
 
 ### UI/UX & Digital Product · Midwest
 
@@ -1371,6 +1531,16 @@ _Cybersecurity platform; open to freshers with 0–1 year of experience and a st
 [Back to top](#design-job-board)
 
 ### UI/UX & Digital Product · Elsewhere in US
+
+**[Product Design, Entry-Level (2027 start)](https://job-boards.greenhouse.io/doordashusa/jobs/8188161)**  
+DoorDash · Entry-level · Full-time, starting 2027  
+San Francisco, CA or New York, NY · Pay: $105,400–$155,000 per year national base range · Found Dec 7  
+_New-grad product designer role for people finishing a design or tech degree by Summer 2027; each hire gets a manager and a mentor._
+
+**[Product Design, Intern (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8176863)**  
+DoorDash · Internship · Summer 2027 (12 weeks, full-time, on-site)  
+San Francisco, CA or New York, NY (on-site) · Pay: $105,400–$155,000 per year national base range (as listed) · Found Dec 7  
+_12-week on-site product design internship on a consumer, merchant, Dasher, ads or support team; open to students graduating Fall 2027 to Summer 2028._
 
 **[Product Design Intern (Monetization Ads) - 2027 Summer](https://lifeattiktok.com/search/7673245417891858741)**  
 TikTok · Internship · Summer 2027 (12 weeks, full-time)  
