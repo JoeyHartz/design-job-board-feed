@@ -2,17 +2,17 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**289 open jobs** · updated Dec 9, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**288 open jobs** · updated Dec 10, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
-- [Closing soon](#closing-soon) (4)
-- [New this week](#new-this-week) (37)
+- [Closing soon](#closing-soon) (3)
+- [New this week](#new-this-week) (27)
 - **[Industrial Design](#industrial-design)** (161): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (31) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (37)
 - **[Graphic Design](#graphic-design)** (54): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (26) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (63): [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (37) · [International](#uiux--digital-product--international) (9)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (11): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -22,7 +22,6 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 
 | Apply by | Job | Company | Program |
 |---|---|---|---|
-| Dec 9 | [Product Designer, Thrive Intern](https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002) | Duolingo | UI/UX & Digital Product |
 | Dec 18 | [Product Design (Toys) Intern – Spring 2027](https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Kissimmee-FL-USA/Product-Design--Toys--Intern--Spring-2027_10160487-1) | Disney Consumer Products | Industrial Design |
 | Dec 18 | [Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904) | NBCUniversal (Universal Studios Hollywood) | Industrial Design |
 | Dec 18 | [Timberland: Associate Designer - Footwear](https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Hampshire--Stratham-Domain-Dr-HQ---TBL/Timberland--Associate-Designer---Footwear_R-20261120-0010-2) | Timberland | Industrial Design |
@@ -167,56 +166,6 @@ _Full-time new-grad product design role on software for hardware testing; for 20
 simplehuman · Industrial Design · Internship  
 Torrance, CA (on-site, full-time) · Pay: not listed · Found Dec 4  
 _Hands-on model shop internship on the R&D team of a housewares brand; open to ID or mechanical engineering students._
-
-**[Praktikum im Bereich UI/UX - Design (UI/UX Design Internship)](https://jobs.smartrecruiters.com/BoschGroup/744000164822636)**  
-Bosch Sicherheitssysteme GmbH (Bosch Building Technologies) · UI/UX & Digital Product · Internship · 6 months, start by arrangement  
-Munich, Germany · Pay: not listed · Found Dec 3  
-_Six-month UI/UX internship in Bosch's smart-building design lab; posting is in German, good English required, German a plus._
-
-**[Hyundai Design Center - Interior Designer I](https://careers-americas.hyundai.com/hatci/job/Irvine-Hyundai-Design-Center-Interior-Designer-I-CA-92618/1381053500/)**  
-Hyundai America Technical Center (Hyundai Design North America) · Industrial Design · Entry-level · Full-time  
-Irvine, CA (on-site) · Pay: $75,000–112,000 a year · Found Dec 3  
-_Entry-level vehicle interior designer role; needs a transportation design degree, automotive internship preferred, up to 20% travel._
-
-**[HDCA Integrated Solutions Design Intern (Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Irvine-HDCA-Integrated-Solutions-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1455175600/)**  
-Hyundai America Technical Center (Hyundai Design North America) · Industrial Design · Internship · Summer 2027  
-Irvine, CA · Pay: $34–36/hour · Found Dec 3  
-_Hands-on model-shop internship in Hyundai's design center turning digital designs into physical models; no visa sponsorship._
-
-**[Intern - Industrial Design (Industrial Design AI Intern)](https://edometic.rec.pro.ukg.net/DOM1500DOCO/JobBoard/259a411f-7310-4bb9-8028-2a0ef1ea43ac/OpportunityDetail?opportunityId=f3812a83-208b-42f3-b093-1364c83a5f04)**  
-Igloo Products (Dometic) · Industrial Design · Internship  
-Katy, TX (4 days in office, 1 remote) · Pay: not listed · Found Dec 3  
-_Rendering and AI-visualization internship on Igloo's cooler product team; open to rising sophomores and up or recent grads._
-
-**[Associate UI/UX Designer](https://www.konrad.com/careers/job/8227184003?gh_jid=8227184003)**  
-Konrad Group · UI/UX & Digital Product · Entry-level · Full-time  
-New York, NY (hybrid) · Pay: Estimated $70,000–80,000 a year · Found Dec 3  
-_Associate-level UI/UX role at a digital agency; apply with a portfolio of digital work._
-
-**[Graphic Design Intern](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS/job/40993)**  
-LCS · Graphic Design · Internship · Summer (12 weeks, May–August)  
-Des Moines, IA · Pay: $22.50/hour · Found Dec 3  
-_Paid full-time summer internship on a senior-living company's marketing team; sophomores and up; ends with a presentation to leadership._
-
-**[Intern, Automotive Interior Design, Summer 2027](https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007)**  
-Lucid Motors · Industrial Design · Internship · Summer 2027 (12 weeks, May–Aug or Jun–Sep)  
-Newark, CA (fully on-site) · Pay: $35–51/hour depending on location and degree level · Found Dec 3  
-_Vehicle interior design internship; portfolio required, open to bachelor's and master's students in transportation, industrial or product design._
-
-**[Junior Industrial Designer](https://careers.marshall.com/jobs/8815577-junior-industrial-designer)**  
-Marshall Group · Industrial Design · Entry-level · Full-time  
-Stockholm, Sweden (hybrid) · Pay: not listed · Found Dec 3  
-_Junior ID role for Marshall's audio products; 0–3 years' experience; relocation help includes visa or work permit support._
-
-**[User Experience Intern - Undergrad Students](https://www.mathworks.com/company/jobs/opportunities/24887-user-experience-intern-undergrad-students)**  
-MathWorks · UI/UX & Digital Product · Internship · 3 months, full-time  
-Natick, MA · Pay: $40–42/hour · Found Dec 3  
-_UX design or UX research internship for undergraduates in technical fields, HCI included; portfolio for the design track; no visa sponsorship._
-
-**[Product Design Intern](https://jobs.ashbyhq.com/MaticRobots/655f8bb2-26f0-4324-acd6-f9c0d0d24f6b)**  
-Matic Robots · UI/UX & Digital Product · Internship  
-Menlo Park, CA (on-site) · Pay: not listed · Found Dec 3  
-_Interaction and visual design internship for a home robot's app and product experience; portfolio required, school projects welcome._
 
 [Back to top](#design-job-board)
 
@@ -1341,7 +1290,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-63 jobs: [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (37) · [International](#uiux--digital-product--international) (9)
+62 jobs: [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
 
 ### UI/UX & Digital Product · Chicago area
 
@@ -1491,11 +1440,6 @@ _Consulting internship for juniors graduating Winter 2027–Spring 2028; graphic
 Coinbase · Internship · Summer 2027 (12 weeks)  
 San Francisco, CA · hybrid (US remote zone also listed) · Pay: $60/hour · Found Dec 1  
 _Summer product design internship on Coinbase's app and wallet teams; replaces the earlier LinkedIn copy of this role._
-
-**[Product Designer, Thrive Intern](https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002)**  
-Duolingo · Internship · Summer 2027 (10 weeks, June–August)  
-Pittsburgh, PA · Pay: $43–45/hour · **Apply by Dec 9, 2026** · Found Dec 1  
-_Early-career product design internship for second-year undergrads (graduating Fall 2028 to Summer 2029); transcript and portfolio required._
 
 **[2027 Early Career Associate Product Designer](https://job-boards.greenhouse.io/andurilindustries/jobs/5265088007)**  
 Anduril Industries · Entry-level · Full-time (2027 start)  

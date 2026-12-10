@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**289 open jobs** · updated Dec 9, 2026 · [readable version](postings.md)
+**288 open jobs** · updated Dec 10, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (37) · [Industrial Design](#industrial-design) (161) · [Graphic Design](#graphic-design) (54) · [UI/UX & Digital Product](#uiux--digital-product) (63) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (27) · [Industrial Design](#industrial-design) (161) · [Graphic Design](#graphic-design) (54) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -197,76 +197,6 @@ simplehuman
 Industrial Designer / Model Maker Intern
 Torrance, CA (on-site, full-time)
 https://simplehuman.bamboohr.com/careers/184
-````
-
-````text
-Bosch Sicherheitssysteme GmbH (Bosch Building Technologies)
-Praktikum im Bereich UI/UX - Design (UI/UX Design Internship)
-Munich, Germany
-https://jobs.smartrecruiters.com/BoschGroup/744000164822636
-````
-
-````text
-Hyundai America Technical Center (Hyundai Design North America)
-Hyundai Design Center - Interior Designer I
-Irvine, CA (on-site)
-https://careers-americas.hyundai.com/hatci/job/Irvine-Hyundai-Design-Center-Interior-Designer-I-CA-92618/1381053500/
-````
-
-````text
-Hyundai America Technical Center (Hyundai Design North America)
-HDCA Integrated Solutions Design Intern (Summer 2027)
-Irvine, CA
-https://careers-americas.hyundai.com/hatci/job/Irvine-HDCA-Integrated-Solutions-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1455175600/
-````
-
-````text
-Igloo Products (Dometic)
-Intern - Industrial Design (Industrial Design AI Intern)
-Katy, TX (4 days in office, 1 remote)
-https://edometic.rec.pro.ukg.net/DOM1500DOCO/JobBoard/259a411f-7310-4bb9-8028-2a0ef1ea43ac/OpportunityDetail?opportunityId=f3812a83-208b-42f3-b093-1364c83a5f04
-````
-
-````text
-Konrad Group
-Associate UI/UX Designer
-New York, NY (hybrid)
-https://www.konrad.com/careers/job/8227184003?gh_jid=8227184003
-````
-
-````text
-LCS
-Graphic Design Intern
-Des Moines, IA
-https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS/job/40993
-````
-
-````text
-Lucid Motors
-Intern, Automotive Interior Design, Summer 2027
-Newark, CA (fully on-site)
-https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007
-````
-
-````text
-Marshall Group
-Junior Industrial Designer
-Stockholm, Sweden (hybrid)
-https://careers.marshall.com/jobs/8815577-junior-industrial-designer
-````
-
-````text
-MathWorks
-User Experience Intern - Undergrad Students
-Natick, MA
-https://www.mathworks.com/company/jobs/opportunities/24887-user-experience-intern-undergrad-students
-````
-
-````text
-Matic Robots
-Product Design Intern
-Menlo Park, CA (on-site)
-https://jobs.ashbyhq.com/MaticRobots/655f8bb2-26f0-4324-acd6-f9c0d0d24f6b
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -1881,13 +1811,6 @@ Coinbase
 Product Design Intern
 San Francisco, CA · hybrid (US remote zone also listed)
 https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339
-````
-
-````text
-Duolingo
-Product Designer, Thrive Intern
-Pittsburgh, PA
-https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002
 ````
 
 ````text
