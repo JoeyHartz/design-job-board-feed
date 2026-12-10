@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "riot-games-illustration-art-intern-tft-summer-2027",
+  "title": "Illustration Art Intern, Teamfight Tactics - Summer 2027",
+  "company": "Riot Games",
+  "industry": "media-entertainment-hospitality",
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "term": "Summer 2027 (12 weeks, full-time)",
+  "cycle": "Summer 2027",
+  "location": "Los Angeles, CA (posting also says remote only)",
+  "region": "Elsewhere in US",
+  "pay": "$40.34/hour",
+  "payDetail": {
+    "low": 40.34,
+    "high": 40.34,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "2027-01-04",
+  "url": "https://www.riotgames.com/en/j/8356873",
+  "source": "Watchlist · Riot Games",
+  "note": "Promotional illustration internship for Teamfight Tactics, open to students graduating in 2028; applicants may apply to only one Riot internship.",
+  "eligibility": {
+    "classStanding": "junior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-10",
+  "lastUpdated": "2026-12-10",
+  "lastVerified": "2026-12-10",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-10",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Paint promotional illustrations of champions, themes and gameplay, support other teams with paintovers and feedback, and illustrate within the game's visual tier system.",
+    "requirements": "Students enrolled in a college, university or non-degree program and graduating in 2028, with Photoshop or similar painting tools, solid 2D fundamentals (composition, color, value) and sketching of characters, props and backgrounds; digital painting in isometric views, motion graphics, visual design or VFX, and Unity or Unreal are preferred. Must be eligible to work where they live.",
+    "apply": "Apply on Riot's careers page by Jan 4, 2027, with a portfolio showing sketches and iterations."
+  },
+  "skills": [
+    "photoshop",
+    "illustration",
+    "hand-sketching",
+    "motion-design",
+    "unity",
+    "unreal-engine"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

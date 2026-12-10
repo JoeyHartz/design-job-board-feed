@@ -23,17 +23,22 @@
   "url": "https://careersus-shure.icims.com/jobs/5003/user-experience-design-%28ux%29-intern/job",
   "source": "Shure Careers",
   "note": "12-week program designing software for Shure audio products; undergrad and grad students; housing stipend if relocating.",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-10",
   "lastVerified": "2026-12-03",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-09",
+  "closedReason": "no longer listed (link gone since 2026-12-09, confirmed 2026-12-10)",
   "statusHistory": [
     {
       "date": "2026-11-05",
       "status": "open",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "closed",
+      "reason": "no longer listed (link gone since 2026-12-09, confirmed 2026-12-10)"
     }
   ],
   "facts": {

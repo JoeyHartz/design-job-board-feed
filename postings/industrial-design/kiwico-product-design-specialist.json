@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "kiwico-product-design-specialist",
+  "title": "Product Design Specialist",
+  "company": "KiwiCo",
+  "industry": "toys-sports-outdoor",
+  "programs": [
+    "ID"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Mountain View, CA (hybrid, about 4 days on site)",
+  "region": "Elsewhere in US",
+  "pay": "",
+  "deadline": "",
+  "url": "https://job-boards.greenhouse.io/kiwicoinc/jobs/5499420008",
+  "source": "Watchlist · Just ID Jobs",
+  "note": "Physical product design for kids' hands-on projects; asks for about a year of product design experience and runs the team's kid play-testing.",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-10",
+  "lastUpdated": "2026-12-10",
+  "lastVerified": "2026-12-10",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-10",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Brainstorm, prototype, pitch and test new physical products and play experiences for kids, write product specs, handle sampling, and run the design team's kid testing program.",
+    "requirements": "About 1+ year designing physical products, SolidWorks or Fusion 360, and hands-on prototyping with laser cutting, 3D printing and hand building; Adobe Suite, user testing (ideally with kids) and a degree in industrial/product design or mechanical engineering are preferred.",
+    "apply": "Apply through KiwiCo's Greenhouse page."
+  },
+  "skills": [
+    "solidworks",
+    "fusion-360",
+    "adobe-creative-cloud",
+    "laser-cutting",
+    "3d-printing",
+    "prototyping",
+    "usability-testing",
+    "concept-development"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

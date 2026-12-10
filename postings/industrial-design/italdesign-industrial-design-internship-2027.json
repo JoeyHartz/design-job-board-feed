@@ -4,7 +4,20 @@
   "title": "Industrial Design Internship",
   "company": "Italdesign",
   "industry": "design-studios-agencies",
-  "skills": ["photoshop", "rhino", "blender", "alias", "keyshot", "microsoft-office", "hand-sketching", "rendering", "cad-general", "concept-development", "storytelling", "collaboration"],
+  "skills": [
+    "photoshop",
+    "rhino",
+    "blender",
+    "alias",
+    "keyshot",
+    "microsoft-office",
+    "hand-sketching",
+    "rendering",
+    "cad-general",
+    "concept-development",
+    "storytelling",
+    "collaboration"
+  ],
   "programs": [
     "ID"
   ],
@@ -48,5 +61,5 @@
   },
   "previousStatus": "",
   "errorDetail": "",
-  "lastCheckFailed": "2026-11-30"
+  "lastCheckFailed": "2026-12-10"
 }

@@ -4,7 +4,17 @@
   "title": "Industrial Design Intern",
   "company": "Fossil",
   "industry": "fashion-footwear-accessories",
-  "skills": ["hand-sketching", "adobe-creative-cloud", "solidworks", "keyshot", "rendering", "cad-general", "color-cmf", "presentation-skills", "storytelling"],
+  "skills": [
+    "hand-sketching",
+    "adobe-creative-cloud",
+    "solidworks",
+    "keyshot",
+    "rendering",
+    "cad-general",
+    "color-cmf",
+    "presentation-skills",
+    "storytelling"
+  ],
   "programs": [
     "ID"
   ],
@@ -26,7 +36,7 @@
   },
   "firstSeen": "2026-11-11",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-11-11",
+  "lastVerified": "2026-12-10",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

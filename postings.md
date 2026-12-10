@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**288 open jobs** · updated Dec 10, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**285 open jobs** · updated Dec 10, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -10,9 +10,9 @@ Open internships, co-ops and entry-level jobs for industrial design, graphic des
 
 - [Closing soon](#closing-soon) (3)
 - [New this week](#new-this-week) (27)
-- **[Industrial Design](#industrial-design)** (161): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (31) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (37)
+- **[Industrial Design](#industrial-design)** (160): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (37)
 - **[Graphic Design](#graphic-design)** (54): [Chicago area](#graphic-design--chicago-area) (5) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (2) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (26) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (60): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (11): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -171,7 +171,7 @@ _Hands-on model shop internship on the R&D team of a housewares brand; open to I
 
 ## Industrial Design
 
-161 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (31) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (37)
+160 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (37)
 
 ### Industrial Design · Chicago area
 
@@ -238,11 +238,6 @@ _Animatronics studio internship designing exterior skins and surfaces in 3D; the
 Milwaukee Tool · Entry-level · Full-time  
 Brookfield, WI · on-site · Pay: not listed · Found Nov 12  
 _Entry-level ID role on the Fastening tools category, separate from Milwaukee's 2027 new-grad associate program; portfolio required._
-
-**[Design Model Maker Co-op – Summer 2027](https://us-careers.crown.com/job/New-Bremen-Design-Model-Maker-Co-op-Summer-2027-OH-45869/1443184100/)**  
-Crown Equipment · Co-op · Summer 2027  
-New Bremen, OH · on-site · Pay: not listed · Found Nov 11  
-_Model shop co-op building prototype models for Crown's ID team; Industrial Design majors preferred; no visa sponsorship._
 
 **[Industrial Design Co-op – Summer 2027](https://us-careers.crown.com/job/New-Bremen-Industrial-Design-Co-op-Summer-2027-OH-45869/1443169200/)**  
 Crown Equipment · Co-op · Summer 2027  
@@ -451,7 +446,7 @@ GE Appliances · Internship · Year-long
 Louisville, KY (on-site) · Pay: not listed · Found Nov 30  
 _Year-long home appliance design internship with relocation and housing help; needs a 3.0 GPA and US work authorization without sponsorship._
 
-**[CMF Designer – Color, Material, and Finish (Starlink)](https://boards.greenhouse.io/spacex/jobs/8570197002)**  
+**[CMF Designer – Color, Material, and Finish (Starlink)](https://job-boards.greenhouse.io/spacex/jobs/8570197002)**  
 SpaceX · Entry-level · Full-time  
 Bastrop, TX (on-site) · Pay: not listed · Found Nov 30  
 _Colour, material and finish role on Starlink consumer hardware; asks for 1+ year of professional CMF experience and US-person status under export rules._
@@ -1290,16 +1285,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-62 jobs: [Chicago area](#uiux--digital-product--chicago-area) (1) · [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
-
-### UI/UX & Digital Product · Chicago area
-
-**[User Experience Design (UX) Intern](https://careersus-shure.icims.com/jobs/5003/user-experience-design-%28ux%29-intern/job)**  
-Shure · Internship · Summer 2027  
-Niles, IL (remote, onsite or hybrid) · Pay: $23–$43/hr (varies by job function and school year) · Found Oct 23  
-_12-week program designing software for Shure audio products; undergrad and grad students; housing stipend if relocating._
-
-[Back to top](#design-job-board)
+60 jobs: [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
 
 ### UI/UX & Digital Product · Midwest
 
@@ -1307,11 +1293,6 @@ _12-week program designing software for Shure audio products; undergrad and grad
 Gentex Corporation · Internship · Summer 2027  
 Zeeland, MI · Pay: not listed · Found Dec 5  
 _Summer UX internship at an automotive and electronics maker in West Michigan, built around one defined project._
-
-**[UX Design Intern](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/Carmel-IN/UX-Design-Intern_R-011093)**  
-Allied Solutions · Internship · Summer 2027 (May 17 – Aug 6, 2027, 12 weeks)  
-Carmel, IN (on-site) · Pay: not listed · Found Nov 30  
-_Full-time summer internship in the company's UXLab near Indianapolis for rising juniors and seniors; bring a portfolio to interviews._
 
 **[UX Design Internship - Summer 2027](https://www.uline.jobs/JobDetails?culture=en&jobid=R268775)**  
 Uline · Internship · Summer 2027, 12 weeks full-time  

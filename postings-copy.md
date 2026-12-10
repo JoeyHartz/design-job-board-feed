@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**288 open jobs** · updated Dec 10, 2026 · [readable version](postings.md)
+**285 open jobs** · updated Dec 10, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (27) · [Industrial Design](#industrial-design) (161) · [Graphic Design](#graphic-design) (54) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (27) · [Industrial Design](#industrial-design) (160) · [Graphic Design](#graphic-design) (54) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -356,7 +356,7 @@ https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Industri
 SpaceX
 CMF Designer – Color, Material, and Finish (Starlink)
 Bastrop, TX (on-site)
-https://boards.greenhouse.io/spacex/jobs/8570197002
+https://job-boards.greenhouse.io/spacex/jobs/8570197002
 ````
 
 ````text
@@ -686,13 +686,6 @@ Chaumet
 Assistant Designer Intern, Studio Création (Stage)
 Paris, France · on-site
 https://www.lvmh.com/en/join-us/our-job-offers/CHAU01834
-````
-
-````text
-Crown Equipment
-Design Model Maker Co-op – Summer 2027
-New Bremen, OH · on-site
-https://us-careers.crown.com/job/New-Bremen-Design-Model-Maker-Co-op-Summer-2027-OH-45869/1443184100/
 ````
 
 ````text
@@ -1828,13 +1821,6 @@ https://above.teamtailor.com/jobs/7468027-ux-design-internship
 ````
 
 ````text
-Allied Solutions
-UX Design Intern
-Carmel, IN (on-site)
-https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/Carmel-IN/UX-Design-Intern_R-011093
-````
-
-````text
 Anduril Industries
 2027 Early Career Associate Product Designer
 Costa Mesa, CA
@@ -2140,13 +2126,6 @@ Patreon
 Product Design Intern – Summer 2027
 San Francisco or New York (hybrid)
 https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849
-````
-
-````text
-Shure
-User Experience Design (UX) Intern
-Niles, IL (remote, onsite or hybrid)
-https://careersus-shure.icims.com/jobs/5003/user-experience-design-%28ux%29-intern/job
 ````
 
 ````text

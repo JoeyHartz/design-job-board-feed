@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "harman-graphic-design-intern-spring-2027",
+  "title": "Intern - Graphic Design",
+  "company": "HARMAN",
+  "industry": "software-digital",
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "term": "Spring 2027 (12 weeks, part-time about 20 hrs/week, starting January/February 2027)",
+  "cycle": "Spring 2027",
+  "location": "New York, NY (remote within the US allowed)",
+  "region": "Remote",
+  "pay": "$19–$28/hour depending on class standing ($19 freshman to $24 senior, $28 Master's)",
+  "deadline": "",
+  "url": "https://jobsearch.harman.com/en_US/careers/JobDetail/Intern-Graphic-Design/33455",
+  "source": "Watchlist · HARMAN",
+  "note": "Part-time graphic design internship on the Drops music app team; needs a 3.0 GPA and at least sophomore year completed.",
+  "eligibility": {
+    "classStanding": "junior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-10",
+  "lastUpdated": "2026-12-10",
+  "lastVerified": "2026-12-10",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-10",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Shape the visual look of music drops, design templates, stickers, artist visuals and merch, track design trends, test designs with users and present research findings.",
+    "requirements": "Bachelor's students who have finished sophomore year, with a 3.0 GPA and unrestricted US work authorization, skilled in Figma, Illustrator and Photoshop, typography, layout, mobile design and file prep for print and digital; After Effects, Blender, Procreate, merch or poster design and AI tools are a plus.",
+    "apply": "Apply on HARMAN's careers site (req R-57492-2026)."
+  },
+  "skills": [
+    "figma",
+    "illustrator",
+    "photoshop",
+    "typography",
+    "layout",
+    "after-effects",
+    "blender",
+    "procreate",
+    "generative-ai-tools",
+    "user-research",
+    "illustration"
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}
