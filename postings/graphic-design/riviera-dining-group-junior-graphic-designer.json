@@ -64,7 +64,8 @@
     "production-prepress",
     "illustration",
     "generative-ai-tools",
-    "adobe-firefly"
+    "adobe-firefly",
+    "midjourney"
   ],
   "newSkills": [
     "Midjourney"

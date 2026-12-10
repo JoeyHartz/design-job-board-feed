@@ -1095,6 +1095,13 @@
       "programs": ["GD"],
       "match": [],
       "matchCase": ["XML"]
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["midjourney"]
     }
   ]
 }

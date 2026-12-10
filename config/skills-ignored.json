@@ -2,8 +2,18 @@
   "version": 1,
   "ignored": [
     {
+      "name": "Browzwear",
+      "rejected": "2026-12-10",
+      "by": "JoeyHartz"
+    },
+    {
       "name": "Digital asset management",
       "rejected": "2026-11-30",
+      "by": "JoeyHartz"
+    },
+    {
+      "name": "GlobalVision",
+      "rejected": "2026-12-10",
       "by": "JoeyHartz"
     },
     {
@@ -14,6 +24,11 @@
     {
       "name": "Iterable",
       "rejected": "2026-11-30",
+      "by": "JoeyHartz"
+    },
+    {
+      "name": "Modo",
+      "rejected": "2026-12-10",
       "by": "JoeyHartz"
     },
     {
@@ -34,6 +49,11 @@
     {
       "name": "Smartsheet",
       "rejected": "2026-11-30",
+      "by": "JoeyHartz"
+    },
+    {
+      "name": "Toon Boom Harmony",
+      "rejected": "2026-12-10",
       "by": "JoeyHartz"
     }
   ]
