@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**302 open jobs** · updated Dec 10, 2026 · [readable version](postings.md)
+**302 open jobs** · updated Dec 11, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (44) · [Industrial Design](#industrial-design) (167) · [Graphic Design](#graphic-design) (62) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (37) · [Industrial Design](#industrial-design) (167) · [Graphic Design](#graphic-design) (62) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -267,55 +267,6 @@ Tory Burch
 Temp - Assistant Designer, Runway Footwear
 New York, NY
 https://toryburch.wd1.myworkdayjobs.com/toryburchcareers/job/New-York-NY/Temp---Assistant-Designer--Runway-Footwear_R0028859
-````
-
-````text
-Crocs
-CMG & Trend Footwear Design Intern
-Westwood, MA (hybrid, about 4 days a week in office)
-https://careers-crocsinc.jobs.hr.cloud.sap/job/Westwood-CMG-&-Trend-Footwear-Design-Intern-MA-02090/1455779200/
-````
-
-````text
-Hyundai America Technical Center (Hyundai Design North America)
-GDC Exterior Design Intern (Summer 2027)
-El Segundo, CA
-https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-Exterior-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1455676400/
-````
-
-````text
-Hyundai America Technical Center (Hyundai Design North America)
-HDC Color, Material, and Finish Intern (Summer 2027)
-Irvine, CA
-https://careers-americas.hyundai.com/hatci/job/Irvine-HDC-Color%2C-Material%2C-and-Finish-Intern-%28Internship-Summer-2027%29-CA-92618/1455676300/
-````
-
-````text
-National Life Group
-Graphic Design Intern – Summer 2027
-Montpelier, VT or Addison, TX (on-site Mon–Thu, remote Fri)
-https://job-boards.greenhouse.io/nlginterns/jobs/4404977009
-````
-
-````text
-Nebo Agency
-User Experience (UX) Designer Internship
-Atlanta, GA (hybrid or remote)
-https://www.neboagency.com/careers/user-experience-ux-designer-internship/
-````
-
-````text
-Nominal
-Product Designer – New Grad (Summer 2027)
-New York, NY; Los Angeles, CA; or Austin, TX (in office)
-https://jobs.gem.com/nominal/am9icG9zdDry9kV7vE_-FGiPtGinvtOT
-````
-
-````text
-simplehuman
-Industrial Designer / Model Maker Intern
-Torrance, CA (on-site, full-time)
-https://simplehuman.bamboohr.com/careers/184
 ````
 
 [Back to top](#copy-and-paste-job-list)

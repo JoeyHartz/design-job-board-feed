@@ -2,14 +2,14 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**302 open jobs** · updated Dec 10, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**302 open jobs** · updated Dec 11, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (3)
-- [New this week](#new-this-week) (44)
+- [New this week](#new-this-week) (37)
 - **[Industrial Design](#industrial-design)** (167): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (92) · [International](#industrial-design--international) (39)
 - **[Graphic Design](#graphic-design)** (62): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (30) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
@@ -216,41 +216,6 @@ _Entry-level men's footwear design role at Timberland HQ asking for 0–2 years 
 Tory Burch · Industrial Design · Entry-level · Temporary, full-time  
 New York, NY · Pay: $26–$31/hour · Found Dec 5  
 _Temporary assistant footwear designer role on the runway team; asks for a design degree and a luxury-retail internship._
-
-**[CMG & Trend Footwear Design Intern](https://careers-crocsinc.jobs.hr.cloud.sap/job/Westwood-CMG-&-Trend-Footwear-Design-Intern-MA-02090/1455779200/)**  
-Crocs · Industrial Design · Internship · Summer 2027 (June 7 – August 13, 10 weeks)  
-Westwood, MA (hybrid, about 4 days a week in office) · Pay: $20–25/hour · Found Dec 4  
-_Color, material and graphics internship on HEYDUDE footwear; graduation between May 2027 and May 2028 preferred._
-
-**[GDC Exterior Design Intern (Summer 2027)](https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-Exterior-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1455676400/)**  
-Hyundai America Technical Center (Hyundai Design North America) · Industrial Design · Internship · Summer 2027  
-El Segundo, CA · Pay: $34–36/hour · Found Dec 4  
-_Exterior vehicle design internship at Genesis Design California; 3.0+ GPA; no visa sponsorship._
-
-**[HDC Color, Material, and Finish Intern (Summer 2027)](https://careers-americas.hyundai.com/hatci/job/Irvine-HDC-Color%2C-Material%2C-and-Finish-Intern-%28Internship-Summer-2027%29-CA-92618/1455676300/)**  
-Hyundai America Technical Center (Hyundai Design North America) · Industrial Design · Internship · Summer 2027  
-Irvine, CA · Pay: $34–36/hour · Found Dec 4  
-_CMF internship at Hyundai's design center covering vehicle exterior, interior and component materials; no visa sponsorship._
-
-**[Graphic Design Intern – Summer 2027](https://job-boards.greenhouse.io/nlginterns/jobs/4404977009)**  
-National Life Group · Graphic Design · Internship · Summer 2027 (June 1 – August 6, 10 weeks)  
-Montpelier, VT or Addison, TX (on-site Mon–Thu, remote Fri) · Pay: $19–28/hour · Found Dec 4  
-_In-house marketing design internship at an insurer; open until filled; no visa sponsorship._
-
-**[User Experience (UX) Designer Internship](https://www.neboagency.com/careers/user-experience-ux-designer-internship/)**  
-Nebo Agency · UI/UX & Digital Product · Internship  
-Atlanta, GA (hybrid or remote) · Pay: not listed · Found Dec 4  
-_UX internship at a digital agency for students or recent grads in HCI, UX or related fields; portfolio required._
-
-**[Product Designer – New Grad (Summer 2027)](https://jobs.gem.com/nominal/am9icG9zdDry9kV7vE_-FGiPtGinvtOT)**  
-Nominal · UI/UX & Digital Product · Entry-level · Full-time, starting Summer 2027  
-New York, NY; Los Angeles, CA; or Austin, TX (in office) · Pay: not listed · Found Dec 4  
-_Full-time new-grad product design role on software for hardware testing; for 2027 (or earlier) graduates; US persons only (export control)._
-
-**[Industrial Designer / Model Maker Intern](https://simplehuman.bamboohr.com/careers/184)**  
-simplehuman · Industrial Design · Internship  
-Torrance, CA (on-site, full-time) · Pay: not listed · Found Dec 4  
-_Hands-on model shop internship on the R&D team of a housewares brand; open to ID or mechanical engineering students._
 
 [Back to top](#design-job-board)
 
