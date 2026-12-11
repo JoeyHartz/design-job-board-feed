@@ -2,16 +2,16 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**302 open jobs** · updated Dec 11, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**300 open jobs** · updated Dec 11, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (3)
-- [New this week](#new-this-week) (37)
-- **[Industrial Design](#industrial-design)** (167): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (92) · [International](#industrial-design--international) (39)
-- **[Graphic Design](#graphic-design)** (62): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (30) · [International](#graphic-design--international) (3)
+- [New this week](#new-this-week) (36)
+- **[Industrial Design](#industrial-design)** (166): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (39)
+- **[Graphic Design](#graphic-design)** (61): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (29) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (11): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
@@ -106,11 +106,6 @@ _Mobility-focused design studio internship in product design or CMF, starting Fe
 REGENT · Industrial Design · Internship · Summer  
 North Kingstown, RI · Pay: Paid (rate not listed) · Found Dec 7  
 _Human factors and interface design internship for REGENT's Seaglider passenger and pilot experience; a housing stipend is offered to people relocating._
-
-**[Junior Graphic Designer](https://jobs.lever.co/rivieradininggroup/ec647cc6-1867-4823-9a4b-4236647db143)**  
-Riviera Dining Group · Graphic Design · Entry-level · Full-time  
-Miami, FL · Pay: $65,000–$75,000 per year · Found Dec 7  
-_Junior designer for a group of Miami restaurants and nightlife venues, working on menus, print collateral and social graphics; internship experience counts._
 
 **[Internship, Industrial Design, Design Studio (Summer 2027)](https://www.tesla.com/careers/search/job/291630)**  
 Tesla · Industrial Design · Internship · Summer 2027 (from about May, at least 12 weeks, full-time)  
@@ -221,7 +216,7 @@ _Temporary assistant footwear designer role on the runway team; asks for a desig
 
 ## Industrial Design
 
-167 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (92) · [International](#industrial-design--international) (39)
+166 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (39)
 
 ### Industrial Design · Chicago area
 
@@ -820,11 +815,6 @@ Formlabs · Entry-level · Six months, full-time on-site
 Somerville, MA · Pay: $1,575–1,950/week · Found Oct 22  
 _Paid six-month fellowship suited to recent grads._
 
-**[Industrial Design Intern (Winter/Spring 2027)](https://careers.formlabs.com/job/8172232/apply/)**  
-Formlabs · Internship · Jan–Apr 2027  
-Somerville, MA · Pay: $1,350–1,675/week · Found Oct 22  
-_3D printers and materials._
-
 **[Industrial Design Intern (May–Dec 2027)](https://www.henkel-northamerica.com/careers/jobs-and-application/2239486-2239486)**  
 Henkel · Internship · May 24 – mid-Dec 2027  
 Trumbull, CT · Pay: $22–27/hr · Found Oct 22  
@@ -1076,7 +1066,7 @@ _Product design and innovation consultancy._
 
 ## Graphic Design
 
-62 jobs: [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (30) · [International](#graphic-design--international) (3)
+61 jobs: [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (29) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
 
@@ -1251,11 +1241,6 @@ _Interactive animation internship (Rive state machines) for second-year undergra
 Viega · Internship · Summer 2027 (10–12 weeks, full-time)  
 Broomfield, CO (on-site) · Pay: $21–25/hour · Found Dec 8  
 _In-house marketing design internship at a plumbing and heating products maker; the posting's deadline reads 1/3/2026, which looks like a typo, so apply soon._
-
-**[Junior Graphic Designer](https://jobs.lever.co/rivieradininggroup/ec647cc6-1867-4823-9a4b-4236647db143)**  
-Riviera Dining Group · Entry-level · Full-time  
-Miami, FL · Pay: $65,000–$75,000 per year · Found Dec 7  
-_Junior designer for a group of Miami restaurants and nightlife venues, working on menus, print collateral and social graphics; internship experience counts._
 
 **[Technical Illustrator](https://lucidmotors.com/careers/search/5192582007?gh_jid=5192582007)**  
 Lucid Motors · Entry-level · Full-time  

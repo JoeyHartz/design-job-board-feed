@@ -28,12 +28,12 @@
     "enrollment": "not-stated"
   },
   "deadline": "",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-12-07",
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "lastVerified": "2026-12-07",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-10",
+  "closedReason": "no longer listed (link check 2026-12-10, confirmed 2026-12-11)",
   "statusHistory": [
     {
       "date": "2026-12-07",
@@ -44,6 +44,11 @@
       "date": "2026-12-10",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-11",
+      "status": "closed",
+      "reason": "no longer listed (link check 2026-12-10, confirmed 2026-12-11)"
     }
   ],
   "facts": {

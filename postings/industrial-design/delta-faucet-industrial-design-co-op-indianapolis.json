@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "delta-faucet-industrial-design-co-op-indianapolis",
+  "title": "Industrial Design Co-Op",
+  "company": "Delta Faucet Company",
+  "employer": "Masco",
+  "industry": "consumer-products",
+  "skills": [
+    "hand-sketching",
+    "rendering",
+    "model-making",
+    "presentation-skills",
+    "user-research"
+  ],
+  "programs": [
+    "ID"
+  ],
+  "level": "Co-op",
+  "term": "",
+  "location": "Indianapolis, IN",
+  "region": "Midwest",
+  "pay": "$18.50/hour (hiring target)",
+  "payDetail": {
+    "low": 18.5,
+    "high": 18.5,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "postedAt": "2026-12-09",
+  "url": "https://masco.wd1.myworkdayjobs.com/masco/job/US---Indiana---Indianapolis/Industrial-Design-Co-Op_REQ55057",
+  "source": "Watchlist · Delta Faucet Company",
+  "note": "Part-time co-op on Delta's kitchen and bath product design team at its Indianapolis headquarters; start date not stated.",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-11",
+  "lastUpdated": "2026-12-11",
+  "lastVerified": "2026-12-11",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-11",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": "",
+  "facts": {
+    "requirements": "Must be working toward a BA/BS or BFA in industrial, product or furniture design. The posting names no software; the work calls for sketching, rendering, model making, presenting concepts and taking part in consumer research.",
+    "summary": "Part-time industrial design co-op styling faucets, shower, bath and accessory products for retail channels: sketches, renderings and models, presentations to internal teams and suppliers, consumer research and design patent submissions."
+  }
+}

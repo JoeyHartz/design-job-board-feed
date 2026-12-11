@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "vivid-seats-graphic-mapping-associate",
+  "title": "Graphic Mapping Associate",
+  "company": "Vivid Seats",
+  "industry": "software-digital",
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "adobe-creative-cloud",
+    "microsoft-office",
+    "layout",
+    "collaboration"
+  ],
+  "programs": [
+    "GD"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Chicago, IL or remote (hybrid model)",
+  "region": "Chicago area",
+  "pay": "From $43,000 per year",
+  "payDetail": {
+    "low": 43000,
+    "high": 43000,
+    "period": "year",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "postedAt": "2026-12-10",
+  "url": "https://job-boards.greenhouse.io/vividseatsllc/jobs/5320849007",
+  "source": "Watchlist · Vivid Seats",
+  "note": "Builds interactive venue seating charts in Illustrator for a Chicago ticket marketplace; three openings on different shift schedules.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
+  "firstSeen": "2026-12-11",
+  "lastUpdated": "2026-12-11",
+  "lastVerified": "2026-12-11",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-11",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "requirements": "Asks for an internship or about a year of professional experience, with a graphic design degree preferred. Precise vector work in Adobe Illustrator is required, plus working Photoshop, Excel for checking data, some interest in Illustrator scripting, and comfort answering questions from other teams.",
+    "summary": "Entry-level graphic role drawing and maintaining interactive seating maps for web, mobile web and app, checking them against venue details, and answering mapping questions from sellers and support agents; set shifts including some evenings and weekends."
+  },
+  "previousStatus": "",
+  "errorDetail": ""
+}

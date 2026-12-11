@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**302 open jobs** · updated Dec 11, 2026 · [readable version](postings.md)
+**300 open jobs** · updated Dec 11, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (37) · [Industrial Design](#industrial-design) (167) · [Graphic Design](#graphic-design) (62) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (36) · [Industrial Design](#industrial-design) (166) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -113,13 +113,6 @@ REGENT
 Human Factors Intern (Summer)
 North Kingstown, RI
 https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526
-````
-
-````text
-Riviera Dining Group
-Junior Graphic Designer
-Miami, FL
-https://jobs.lever.co/rivieradininggroup/ec647cc6-1867-4823-9a4b-4236647db143
 ````
 
 ````text
@@ -1235,13 +1228,6 @@ https://careers.formlabs.com/job/8028577/apply/?gh_jid=8028577
 ````
 
 ````text
-Formlabs
-Industrial Design Intern (Winter/Spring 2027)
-Somerville, MA
-https://careers.formlabs.com/job/8172232/apply/
-````
-
-````text
 General Motors
 2027 Summer Intern – Creative Design (Interior/Exterior)
 Warren, MI or Pasadena, CA
@@ -1497,13 +1483,6 @@ Viega
 Graphic Design & Creative Technology Marketing Intern - Summer 2027
 Broomfield, CO (on-site)
 https://careers.viega.com/us/en/job/18089
-````
-
-````text
-Riviera Dining Group
-Junior Graphic Designer
-Miami, FL
-https://jobs.lever.co/rivieradininggroup/ec647cc6-1867-4823-9a4b-4236647db143
 ````
 
 ````text

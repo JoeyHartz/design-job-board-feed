@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "target-ux-designer-guest-minneapolis",
+  "title": "UX Designer - Guest",
+  "company": "Target",
+  "industry": "software-digital",
+  "skills": [
+    "figma",
+    "wireframing",
+    "prototyping",
+    "journey-mapping",
+    "user-research",
+    "information-architecture",
+    "accessibility",
+    "collaboration"
+  ],
+  "programs": [
+    "UX"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Minneapolis, MN (hybrid)",
+  "region": "Midwest",
+  "pay": "$75,400–$135,700 per year",
+  "payDetail": {
+    "low": 75400,
+    "high": 135700,
+    "period": "year",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "postedAt": "2026-12-10",
+  "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Guest_R0000481680",
+  "source": "Watchlist · Target",
+  "note": "Early-career product designer on Target's guest-facing digital team at its Minneapolis headquarters, working under senior designers.",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-11",
+  "lastUpdated": "2026-12-11",
+  "lastVerified": "2026-12-11",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-11",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": "",
+  "facts": {
+    "requirements": "Asks for 1+ years of product design work or equivalent, basic UX and product design skills, Figma or similar prototyping tools, and comfort using research and data; work includes journey maps, wireframes, user flows, UI and prototypes with attention to accessibility and information architecture.",
+    "summary": "Product designer on the Guest UX team taking direction from senior designers across discovery, design, testing and handoff to engineers; hybrid at Target HQ in Minneapolis."
+  }
+}
