@@ -48,12 +48,12 @@
     "requirements": "Second-year undergraduate in design, HCI or a related field graduating Fall 2028–Summer 2029; at least two college design courses (transcript); screen design in Figma, Adobe XD, Origami or Sketch; portfolio of one or two self-driven projects.",
     "apply": "Apply on Duolingo's careers site (Greenhouse) by Dec 9, 2026."
   },
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-12-01",
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-10",
   "lastVerified": "2026-12-01",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-10",
+  "closedReason": "deadline passed (2026-12-09)",
   "statusHistory": [
     {
       "date": "2026-12-01",
@@ -64,6 +64,11 @@
       "date": "2026-12-04",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-10",
+      "status": "closed",
+      "reason": "deadline passed (2026-12-09)"
     }
   ],
   "previousStatus": "",
