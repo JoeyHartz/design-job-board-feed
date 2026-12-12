@@ -2,14 +2,14 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**300 open jobs** · updated Dec 11, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**300 open jobs** · updated Dec 12, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (3)
-- [New this week](#new-this-week) (36)
+- [New this week](#new-this-week) (21)
 - **[Industrial Design](#industrial-design)** (166): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (39)
 - **[Graphic Design](#graphic-design)** (61): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (29) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
@@ -136,81 +136,6 @@ _Summer product design internship on TikTok's ads monetization team; application
 West Elm (Williams-Sonoma, Inc.) · Industrial Design · Entry-level · Full-time  
 Brooklyn, NY · on-site five days a week · Pay: $75,000–$85,000/yr · Found Dec 6  
 _Associate-level furniture design role supporting West Elm's casual seating designers; asks for at least 2 years of retail product design experience and a portfolio._
-
-**[Assistant Graphic Designer - Creation Center Portland](https://jobs.adidas-group.com/job/Portland-Assistant-Graphic-Designer-Creation-Center-Portland-OR/1461927933/)**  
-adidas · Graphic Design · Entry-level · Full-time  
-Portland, OR (Creation Center; hybrid) · Pay: not listed · Found Dec 5  
-_Assistant-level apparel graphics role at adidas's Portland creation center; no minimum years of experience stated._
-
-**[Corrugated Packaging and Display Designer](https://jobs.lever.co/bcipkg/520ff4b9-7a1f-4777-92f5-a2ea4685b008)**  
-Buckeye Corrugated, Inc. (BCI) · Industrial Design · Entry-level · Full-time  
-Wooster, OH (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
-_Structural packaging and display design job at an employee-owned corrugated maker; no years of experience required._
-
-**[Architecture & Experience Designer](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Architecture---Experience-Designer_JR-202624041)**  
-General Motors · Industrial Design · Entry-level · Full-time  
-Warren, MI (GM Design, on-site) · Pay: not listed · Found Dec 5  
-_Entry-level exhibit and environment design role in GM Design, open to industrial design graduates; relocation offered._
-
-**[Graphic Designer](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Graphic-Designer_JR-202624022)**  
-General Motors · Graphic Design · Entry-level · Full-time  
-Warren, MI (GM Global Technical Center, on-site) · Pay: not listed · Found Dec 5  
-_Early-career graphics role in GM Design covering vehicle and product graphics plus event and environmental graphics; internships and school projects count toward the experience asked._
-
-**[UI/UX Design Summer Intern 2027](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809)**  
-Gentex Corporation · UI/UX & Digital Product · Internship · Summer 2027  
-Zeeland, MI · Pay: not listed · Found Dec 5  
-_Summer UX internship at an automotive and electronics maker in West Michigan, built around one defined project._
-
-**[Junior Graphic Designer Sportstyle RCC Apparel](https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Graphic-Designer-Sportstyle-RCC-Apparel_R42519)**  
-PUMA · Graphic Design · Entry-level · Full-time or part-time  
-Herzogenaurach, Germany (PUMA headquarters) · Pay: not listed · Found Dec 5  
-_Junior apparel graphics role at PUMA's German headquarters; posting in English, portfolio required._
-
-**[Design Intern](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Design-Intern_R0013669-1)**  
-Revelyst (Giro) · ID + GD · Internship · Summer 2027 (90 days from June 1, 2027)  
-Irvine, CA (headquarters) · Pay: $25/hour · Found Dec 5  
-_Paid summer internship on the cycling and outdoor design team, open to industrial, product, transportation and graphic design students._
-
-**[Animation Art Intern - Summer 2027](https://www.riotgames.com/en/j/8356855)**  
-Riot Games · Graphic Design · Internship · Summer 2027 (10–12 weeks, full-time)  
-Los Angeles, CA (posting also says remote only) · Pay: $35.48/hour · **Apply by Jan 4, 2027** · Found Dec 5  
-_Game character and creature animation internship on League of Legends or Teamfight Tactics; applicants pick one product._
-
-**[Concept Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/j/8356866)**  
-Riot Games · Graphic Design · Internship · Summer 2027 (12 weeks, full-time)  
-Los Angeles, CA (posting also says remote only) · Pay: $36.49/hour · **Apply by Jan 4, 2027** · Found Dec 5  
-_Illustration-heavy concept art internship for Teamfight Tactics, open to students graduating in 2028._
-
-**[Technical Intern - Vehicle Design Studio, Interiors](https://www.wayup.com/i-Automotive-j-Technical-Intern-Vehicle-Design-Studio-Interiors-Rivian-692479311694771/)**  
-Rivian · Industrial Design · Internship  
-Irvine, CA · Pay: $25–$33/hour · Found Dec 5  
-_Interior design internship in Rivian's vehicle studio for students graduating May 2028 to December 2029; portfolio required._
-
-**[Merchandising Displays, Design Co-op, Fall 2027](https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-FA-2027/34672)**  
-Smurfit Westrock · ID + GD · Co-op · Fall 2027  
-Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
-_Paid POP display design co-op open to ID, GD and packaging majors at one of five US sites, including West Chester, Ohio._
-
-**[Merchandising Displays, Design Co-op, Spring 2027](https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SP-2027/31769)**  
-Smurfit Westrock · ID + GD · Co-op · Spring 2027  
-Bethel, CT; Winston-Salem, NC; Marlton or Totowa, NJ; West Chester, OH; or Aston, PA (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
-_Paid POP display design co-op open to ID, GD and packaging majors at one of six US sites, including West Chester, Ohio._
-
-**[Merchandising Displays, Design Co-op, Summer 2027](https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SU-2027/31840)**  
-Smurfit Westrock · ID + GD · Co-op · Summer 2027  
-Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
-_Paid POP display design co-op open to ID, GD and packaging majors at one of five US sites, including West Chester, Ohio._
-
-**[Timberland: Associate Designer - Footwear](https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Hampshire--Stratham-Domain-Dr-HQ---TBL/Timberland--Associate-Designer---Footwear_R-20261120-0010-2)**  
-Timberland · Industrial Design · Entry-level · Full-time  
-Stratham, NH (hybrid, at least 3 days a week at HQ) · Pay: $56,000–$70,000/year · **Apply by Dec 18, 2026** · Found Dec 5  
-_Entry-level men's footwear design role at Timberland HQ asking for 0–2 years of experience; includes seasonal travel to Asia._
-
-**[Temp - Assistant Designer, Runway Footwear](https://toryburch.wd1.myworkdayjobs.com/toryburchcareers/job/New-York-NY/Temp---Assistant-Designer--Runway-Footwear_R0028859)**  
-Tory Burch · Industrial Design · Entry-level · Temporary, full-time  
-New York, NY · Pay: $26–$31/hour · Found Dec 5  
-_Temporary assistant footwear designer role on the runway team; asks for a design degree and a luxury-retail internship._
 
 [Back to top](#design-job-board)
 
