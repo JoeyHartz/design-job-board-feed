@@ -59,6 +59,7 @@ It needs one setting, made once: **Settings → Pages → Build and deployment �
 | `config/industries.json` | The industries a posting can be filed under, and the rules for choosing one |
 | `config/skills-ignored.json` | Proposed skill names you rejected, so they aren't proposed again (created on the first rejection) |
 | `ROUTINE.md` | Steps for the daily collection run |
+| `.claude/skills/skills-demand-tracker/` | The Claude Code skill for upkeep of the site, skills and trends: what's built, the hard rules, and the upkeep tasks |
 | `schema/` | The file formats, as JSON Schema |
 | `scripts/` | `build_feed.py` (the build), `build_site.py` (the public site) and `list_index.py` (a one-line-per-file index) |
 | `tests/` | Tests for the build, with sample files |
