@@ -2,14 +2,14 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**300 open jobs** · updated Dec 12, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**300 open jobs** · updated Dec 13, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (3)
-- [New this week](#new-this-week) (21)
+- [New this week](#new-this-week) (16)
 - **[Industrial Design](#industrial-design)** (166): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (39)
 - **[Graphic Design](#graphic-design)** (61): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (29) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
@@ -111,31 +111,6 @@ _Human factors and interface design internship for REGENT's Seaglider passenger 
 Tesla · Industrial Design · Internship · Summer 2027 (from about May, at least 12 weeks, full-time)  
 Hawthorne, CA (on-site) · Pay: $20–50/hour · Found Dec 7  
 _Summer internship in Tesla's Design Studio; students on CPT should confirm they can work 40 hours a week on-site._
-
-**[Summer 2027 Multi-Media Graphic Design Internship](https://jobs.jobvite.com/elire/job/ozabBfwf)**  
-Elire · Graphic Design · Internship · Summer 2027 (June 1 – August 21, 2027)  
-Minneapolis, MN (on-site preferred) · Pay: $25/hour · Found Dec 6  
-_Full-time summer role on the brand team of a Minneapolis tech consulting firm; rising juniors and seniors preferred and you must be able to commute to the Minneapolis office._
-
-**[Technical Illustrator](https://lucidmotors.com/careers/search/5192582007?gh_jid=5192582007)**  
-Lucid Motors · Graphic Design · Entry-level · Full-time  
-Fremont, CA · on-site · Pay: not listed · Found Dec 6  
-_Illustration role making process and how-to visuals for Lucid's vehicle documentation and training; asks for 2 years of technical illustration and a portfolio._
-
-**[Associate Designer, Design Studio - Pottery Barn](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20017)**  
-Pottery Barn (Williams-Sonoma, Inc.) · Graphic Design · Entry-level · Full-time  
-San Francisco, CA · on-site · Pay: not listed · Found Dec 6  
-_Associate print and textile designer in Pottery Barn's in-house art studio, focused on collaborations and licensing; asks for about 2 years of related experience._
-
-**[Product Design Intern (Monetization Ads) - 2027 Summer](https://lifeattiktok.com/search/7673245417891858741)**  
-TikTok · UI/UX & Digital Product · Internship · Summer 2027 (12 weeks, full-time)  
-San Jose, CA · Pay: $30/hour · Found Dec 6  
-_Summer product design internship on TikTok's ads monetization team; applications are reviewed on a rolling basis._
-
-**[Associate Designer, Casual Seating - West Elm](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19062)**  
-West Elm (Williams-Sonoma, Inc.) · Industrial Design · Entry-level · Full-time  
-Brooklyn, NY · on-site five days a week · Pay: $75,000–$85,000/yr · Found Dec 6  
-_Associate-level furniture design role supporting West Elm's casual seating designers; asks for at least 2 years of retail product design experience and a portfolio._
 
 [Back to top](#design-job-board)
 

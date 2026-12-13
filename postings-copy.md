@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**300 open jobs** · updated Dec 12, 2026 · [readable version](postings.md)
+**300 open jobs** · updated Dec 13, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (21) · [Industrial Design](#industrial-design) (166) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (16) · [Industrial Design](#industrial-design) (166) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -120,41 +120,6 @@ Tesla
 Internship, Industrial Design, Design Studio (Summer 2027)
 Hawthorne, CA (on-site)
 https://www.tesla.com/careers/search/job/291630
-````
-
-````text
-Elire
-Summer 2027 Multi-Media Graphic Design Internship
-Minneapolis, MN (on-site preferred)
-https://jobs.jobvite.com/elire/job/ozabBfwf
-````
-
-````text
-Lucid Motors
-Technical Illustrator
-Fremont, CA · on-site
-https://lucidmotors.com/careers/search/5192582007?gh_jid=5192582007
-````
-
-````text
-Pottery Barn (Williams-Sonoma, Inc.)
-Associate Designer, Design Studio - Pottery Barn
-San Francisco, CA · on-site
-https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20017
-````
-
-````text
-TikTok
-Product Design Intern (Monetization Ads) - 2027 Summer
-San Jose, CA
-https://lifeattiktok.com/search/7673245417891858741
-````
-
-````text
-West Elm (Williams-Sonoma, Inc.)
-Associate Designer, Casual Seating - West Elm
-Brooklyn, NY · on-site five days a week
-https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19062
 ````
 
 [Back to top](#copy-and-paste-job-list)
