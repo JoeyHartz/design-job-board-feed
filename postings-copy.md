@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**300 open jobs** · updated Dec 14, 2026 · [readable version](postings.md)
+**297 open jobs** · updated Dec 14, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (10) · [Industrial Design](#industrial-design) (166) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (10) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -927,13 +927,6 @@ https://www.coroflot.com/design-jobs/Junior-Industrial-Designers-A2-Product-Deve
 ````
 
 ````text
-KISKA
-Industrial Design Intern
-Salzburg, Austria
-https://lemanoosh.com/jobs/industrial-design-intern-33/
-````
-
-````text
 Milwaukee Tool
 Fall 2027: Industrial Design Co-Op
 Brookfield / Milwaukee, WI (on-site)
@@ -1786,13 +1779,6 @@ https://jobs.smartrecruiters.com/CapTechConsulting/744000159182656
 ````
 
 ````text
-Coinbase
-Product Design Intern
-San Francisco, CA · hybrid (US remote zone also listed)
-https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339
-````
-
-````text
 FLUID Design
 Internship Experience Design (March 2027)
 Munich, Germany · on-site
@@ -1930,13 +1916,6 @@ Crown Equipment
 UX Interaction Design Co-op – Summer 2027
 New Bremen, OH · on-site
 https://us-careers.crown.com/job/New-Bremen-UX-Interaction-Design-Co-op-Summer-2027-OH-45869/1443633900/
-````
-
-````text
-Pattern
-UX Design Intern – Summer 2027
-Lehi, UT · hybrid
-https://jobs.lever.co/pattern/c125d285-71d1-4af5-9ed2-b1f8884f2a2d
 ````
 
 ````text

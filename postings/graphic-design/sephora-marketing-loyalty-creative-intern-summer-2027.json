@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "company": "Sephora",
+  "industry": "retail-consumer-brands",
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "term": "June 14–August 20, 2027 (10 weeks, 36 hours/week)",
+  "cycle": "Summer 2027",
+  "location": "San Francisco, CA (hybrid)",
+  "region": "Elsewhere in US",
+  "pay": "$27/hour",
+  "payDetail": {
+    "low": 27,
+    "high": 27,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "source": "Web search",
+  "eligibility": {
+    "classStanding": "junior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "id": "sephora-marketing-loyalty-creative-intern-summer-2027",
+  "title": "Intern, Marketing, Loyalty Creative",
+  "skills": [
+    "typography",
+    "illustrator",
+    "photoshop",
+    "figma",
+    "trend-research"
+  ],
+  "url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Marketing%2C-Loyalty-Creative-CA-USA_519957/1380696355/",
+  "note": "Ten-week paid graphic design internship creating Beauty Insider loyalty campaign assets, reporting to a senior art director; for students graduating in 2027 or 2028.",
+  "facts": {
+    "summary": "Summer 2027 creative internship designing assets for Sephora's Beauty Insider loyalty program, promotions and payments.",
+    "duties": "Design and produce loyalty campaign assets from concept to production, help with quality checks, and research beauty trends, working with an art director and marketing partners.",
+    "requirements": "Graduating in 2027 or 2028; a solid graphic design and typography background; Illustrator, Photoshop and other creative tools, Figma a plus; detail-oriented with leadership experience; must live and be able to work in the US.",
+    "apply": "Apply on Sephora's careers site."
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-14",
+  "lastUpdated": "2026-12-14",
+  "lastVerified": "2026-12-14",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-14",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

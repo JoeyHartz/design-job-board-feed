@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "company": "Sephora",
+  "industry": "retail-consumer-brands",
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "term": "June 14–August 20, 2027 (10 weeks, 36 hours/week)",
+  "cycle": "Summer 2027",
+  "location": "San Francisco, CA",
+  "region": "Elsewhere in US",
+  "pay": "$27/hour",
+  "payDetail": {
+    "low": 27,
+    "high": 27,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "source": "Web search",
+  "eligibility": {
+    "classStanding": "junior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "id": "sephora-design-intern-hair-category-marketing-summer-2027",
+  "title": "Intern, Design Intern, Hair Category Marketing",
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "indesign",
+    "figma",
+    "after-effects",
+    "generative-ai-tools",
+    "trend-research"
+  ],
+  "url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design-Intern%2C-Hair-Category-Marketing-CA-USA_519957/1373842455/",
+  "note": "Ten-week paid design internship on Sephora's hair category marketing team in San Francisco for students graduating in 2027 or 2028.",
+  "facts": {
+    "summary": "Summer 2027 design internship supporting Sephora's hair category marketing team.",
+    "duties": "Help develop creative concepts and presentation materials, create and version print and digital campaign assets, organize asset handoff, and research social and design trends.",
+    "requirements": "Graduating in 2027 or 2028; Illustrator, Photoshop and InDesign, plus Figma; After Effects a plus; interest in AI tools; must live and be able to work in the US and be available June 14–August 20, 2027.",
+    "apply": "Apply on Sephora's careers site."
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-14",
+  "lastUpdated": "2026-12-14",
+  "lastVerified": "2026-12-14",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-14",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

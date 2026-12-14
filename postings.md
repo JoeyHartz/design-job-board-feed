@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**300 open jobs** · updated Dec 14, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**297 open jobs** · updated Dec 14, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -10,9 +10,9 @@ Open internships, co-ops and entry-level jobs for industrial design, graphic des
 
 - [Closing soon](#closing-soon) (3)
 - [New this week](#new-this-week) (10)
-- **[Industrial Design](#industrial-design)** (166): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (39)
+- **[Industrial Design](#industrial-design)** (165): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (38)
 - **[Graphic Design](#graphic-design)** (61): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (29) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (60): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (11): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -86,7 +86,7 @@ _In-house marketing design internship at a plumbing and heating products maker; 
 
 ## Industrial Design
 
-166 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (39)
+165 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (38)
 
 ### Industrial Design · Chicago area
 
@@ -872,11 +872,6 @@ Salomon · Internship · Six months from January/February 2027
 Annecy, France · Pay: €700/month gross (through bachelor's level) plus €300 housing assistance · Found Nov 4  
 _Outdoor footwear and gear CMF; for CMF, textile or fashion design students. Requires a school internship agreement, and non-EU applicants need a visa for it._
 
-**[Industrial Design Intern](https://lemanoosh.com/jobs/industrial-design-intern-33/)**  
-KISKA · Internship · Six months  
-Salzburg, Austria · Pay: not listed · Found Oct 23  
-_Design agency; open to students or recent grads in product/industrial design; fluent English required._
-
 **[Industrial Product Design Internship](https://www.alskar.com/internship-product-design/)**  
 ALSKAR DESIGN · Internship · At least 5 months; usually February or after summer  
 Amsterdam, Netherlands · Pay: not listed · Found Oct 22  
@@ -1265,7 +1260,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-62 jobs: [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
+60 jobs: [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
 
 ### UI/UX & Digital Product · Midwest
 
@@ -1407,11 +1402,6 @@ CapTech · Internship · Summer 2027 (June 1 – Aug 6, 2027, 10 weeks)
 Richmond, VA · on-site · Pay: $30/hour (housing stipend if over 50 miles away) · Found Dec 1  
 _Consulting internship for juniors graduating Winter 2027–Spring 2028; graphic design and web design majors among those preferred; no sponsorship._
 
-**[Product Design Intern](https://www.coinbase.com/careers/positions/8175339?gh_jid=8175339)**  
-Coinbase · Internship · Summer 2027 (12 weeks)  
-San Francisco, CA · hybrid (US remote zone also listed) · Pay: $60/hour · Found Dec 1  
-_Summer product design internship on Coinbase's app and wallet teams; replaces the earlier LinkedIn copy of this role._
-
 **[2027 Early Career Associate Product Designer](https://job-boards.greenhouse.io/andurilindustries/jobs/5265088007)**  
 Anduril Industries · Entry-level · Full-time (2027 start)  
 Costa Mesa, CA · Pay: $86,000–$114,000/year · Found Nov 30  
@@ -1466,11 +1456,6 @@ _Designs on-tool displays and interfaces for power tools and connected devices, 
 Oura · Entry-level · Full-time  
 San Francisco, CA · hybrid · Pay: $127,500–$150,000 per year (Region 1) · Found Nov 16  
 _Early-career role asking for 1–3 years of experience; ID, interaction, HCI and creative technology backgrounds are welcome._
-
-**[UX Design Intern – Summer 2027](https://jobs.lever.co/pattern/c125d285-71d1-4af5-9ed2-b1f8884f2a2d)**  
-Pattern · Internship · Summer 2027 (about 12 weeks)  
-Lehi, UT · hybrid · Pay: not listed · Found Nov 11  
-_E-commerce software UX internship for juniors or seniors in design, product design or UX with 1-2 UX case studies._
 
 **[Summer Intern - User Experience (UX)](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---User-Experience--UX-_JR37673-1)**  
 Allegion · Internship · Summer 2027  

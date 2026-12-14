@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "company": "Sephora",
+  "industry": "retail-consumer-brands",
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "term": "June 14–August 20, 2027 (10 weeks, 36 hours/week)",
+  "cycle": "Summer 2027",
+  "location": "San Francisco, CA",
+  "region": "Elsewhere in US",
+  "pay": "$27/hour",
+  "payDetail": {
+    "low": 27,
+    "high": 27,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "source": "Web search",
+  "eligibility": {
+    "classStanding": "junior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "id": "sephora-design-intern-fragrance-marketing-summer-2027",
+  "title": "Intern, Design, Fragrance Marketing",
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "indesign",
+    "figma",
+    "after-effects",
+    "presentation-skills",
+    "trend-research"
+  ],
+  "url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design%2C-Fragrance-Marketing-CA-USA_519969/1380694155/",
+  "note": "Ten-week paid design internship on Sephora's fragrance marketing creative team in San Francisco for students graduating in 2027 or 2028.",
+  "facts": {
+    "summary": "Summer 2027 design internship on Sephora's fragrance marketing team.",
+    "duties": "Help develop concepts, presentation decks and print or digital campaign assets, support creative production, and research social and marketing trends.",
+    "requirements": "Graduating in 2027 or 2028; Illustrator, Photoshop and InDesign, plus Figma; After Effects a plus; strong organization under tight deadlines; must live and be able to work in the US and be available June 14–August 20, 2027.",
+    "apply": "Apply on Sephora's careers site."
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-14",
+  "lastUpdated": "2026-12-14",
+  "lastVerified": "2026-12-14",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-14",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}
