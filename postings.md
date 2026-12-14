@@ -2,14 +2,14 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**300 open jobs** · updated Dec 13, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**300 open jobs** · updated Dec 14, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (3)
-- [New this week](#new-this-week) (16)
+- [New this week](#new-this-week) (10)
 - **[Industrial Design](#industrial-design)** (166): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (39)
 - **[Graphic Design](#graphic-design)** (61): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (29) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (62): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (38) · [International](#uiux--digital-product--international) (9)
@@ -81,36 +81,6 @@ _Full-time third-shift packaging prepress role that also includes platemaking; e
 Viega · Graphic Design · Internship · Summer 2027 (10–12 weeks, full-time)  
 Broomfield, CO (on-site) · Pay: $21–25/hour · Found Dec 8  
 _In-house marketing design internship at a plumbing and heating products maker; the posting's deadline reads 1/3/2026, which looks like a typo, so apply soon._
-
-**[Anthropologie Visual Display Intern (Spring 2027)](https://homeoffice-na-urbn.icims.com/jobs/47407/anthropologie-visual-display-intern-%28spring-2027%29/job)**  
-Anthropologie · Industrial Design · Internship · Spring 2027 (target start January 18, 2027; full-time temporary)  
-Philadelphia, PA (Navy Yard home office, on-site) · Pay: not listed · Found Dec 7  
-_Hands-on store display internship building prototype window and interior displays; say in your application whether you can start January 18._
-
-**[Product Design, Entry-Level (2027 start)](https://job-boards.greenhouse.io/doordashusa/jobs/8188161)**  
-DoorDash · UI/UX & Digital Product · Entry-level · Full-time, starting 2027  
-San Francisco, CA or New York, NY · Pay: $105,400–$155,000 per year national base range · Found Dec 7  
-_New-grad product designer role for people finishing a design or tech degree by Summer 2027; each hire gets a manager and a mentor._
-
-**[Product Design, Intern (Summer 2027)](https://job-boards.greenhouse.io/doordashusa/jobs/8176863)**  
-DoorDash · UI/UX & Digital Product · Internship · Summer 2027 (12 weeks, full-time, on-site)  
-San Francisco, CA or New York, NY (on-site) · Pay: $105,400–$155,000 per year national base range (as listed) · Found Dec 7  
-_12-week on-site product design internship on a consumer, merchant, Dasher, ads or support team; open to students graduating Fall 2027 to Summer 2028._
-
-**[Internship Product Design or CMF](https://join.com/companies/modyn/16997634-internship-product-design-or-cmf)**  
-MODYN · Industrial Design · Internship · From February 1, 2027 (40 hours/week)  
-Geldermalsen, Netherlands (on-site) · Pay: not listed · Found Dec 7  
-_Mobility-focused design studio internship in product design or CMF, starting February 1, 2027; length and pay are not stated._
-
-**[Human Factors Intern (Summer)](https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526)**  
-REGENT · Industrial Design · Internship · Summer  
-North Kingstown, RI · Pay: Paid (rate not listed) · Found Dec 7  
-_Human factors and interface design internship for REGENT's Seaglider passenger and pilot experience; a housing stipend is offered to people relocating._
-
-**[Internship, Industrial Design, Design Studio (Summer 2027)](https://www.tesla.com/careers/search/job/291630)**  
-Tesla · Industrial Design · Internship · Summer 2027 (from about May, at least 12 weeks, full-time)  
-Hawthorne, CA (on-site) · Pay: $20–50/hour · Found Dec 7  
-_Summer internship in Tesla's Design Studio; students on CPT should confirm they can work 40 hours a week on-site._
 
 [Back to top](#design-job-board)
 

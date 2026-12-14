@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**300 open jobs** · updated Dec 13, 2026 · [readable version](postings.md)
+**300 open jobs** · updated Dec 14, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (16) · [Industrial Design](#industrial-design) (166) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (10) · [Industrial Design](#industrial-design) (166) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (62) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -78,48 +78,6 @@ Viega
 Graphic Design & Creative Technology Marketing Intern - Summer 2027
 Broomfield, CO (on-site)
 https://careers.viega.com/us/en/job/18089
-````
-
-````text
-Anthropologie
-Anthropologie Visual Display Intern (Spring 2027)
-Philadelphia, PA (Navy Yard home office, on-site)
-https://homeoffice-na-urbn.icims.com/jobs/47407/anthropologie-visual-display-intern-%28spring-2027%29/job
-````
-
-````text
-DoorDash
-Product Design, Entry-Level (2027 start)
-San Francisco, CA or New York, NY
-https://job-boards.greenhouse.io/doordashusa/jobs/8188161
-````
-
-````text
-DoorDash
-Product Design, Intern (Summer 2027)
-San Francisco, CA or New York, NY (on-site)
-https://job-boards.greenhouse.io/doordashusa/jobs/8176863
-````
-
-````text
-MODYN
-Internship Product Design or CMF
-Geldermalsen, Netherlands (on-site)
-https://join.com/companies/modyn/16997634-internship-product-design-or-cmf
-````
-
-````text
-REGENT
-Human Factors Intern (Summer)
-North Kingstown, RI
-https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526
-````
-
-````text
-Tesla
-Internship, Industrial Design, Design Studio (Summer 2027)
-Hawthorne, CA (on-site)
-https://www.tesla.com/careers/search/job/291630
 ````
 
 [Back to top](#copy-and-paste-job-list)
