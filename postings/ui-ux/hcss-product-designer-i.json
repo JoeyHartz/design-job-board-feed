@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "hcss-product-designer-i",
+  "title": "Product Designer I",
+  "company": "HCSS",
+  "industry": "software-digital",
+  "programs": [
+    "UX"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Remote (US); Houston-area hires on-site in Sugar Land, TX at first",
+  "region": "Remote",
+  "pay": "",
+  "deadline": "",
+  "url": "https://jobs.gem.com/heavy-construction-systems-specialists-llc/am9icG9zdDoRG9Mm9wyfqMehtdh9PpQE",
+  "source": "LinkedIn",
+  "note": "Construction software. Design, psychology or HCI degree.",
+  "status": "pending",
+  "firstSeen": "2026-10-23",
+  "lastUpdated": "2026-12-15",
+  "lastVerified": "2026-12-15",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-11-05",
+      "status": "open",
+      "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-11-06",
+      "status": "closed",
+      "reason": "removed by Joey: LinkedIn links can't be checked automatically"
+    },
+    {
+      "date": "2026-12-15",
+      "status": "pending",
+      "reason": "reopened: listed again, waiting for approval"
+    }
+  ],
+  "facts": {
+    "summary": "Entry-level product designer on HCSS's construction software product team.",
+    "duties": "Run UX discovery and validation research with product managers, map complex construction workflows, and explore solutions through whiteboarding, wireframes and quick proofs of concept.",
+    "requirements": "Portfolio showing problem-solving from ambiguous problems to validated wireframes; rough sketching and whiteboarding, AI tools for rapid concepts, user-centered methods such as interviews and usability tests, and strong communication and facilitation. A degree in design, psychology or HCI, a bootcamp, or about 2 years of experience preferred.",
+    "apply": "Apply on HCSS's Gem job board."
+  },
+  "previousStatus": "",
+  "errorDetail": "",
+  "postedAt": "2026-10-22",
+  "skills": [
+    "user-research",
+    "usability-testing",
+    "wireframing",
+    "hand-sketching",
+    "generative-ai-tools",
+    "presentation-skills",
+    "collaboration"
+  ],
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  }
+}

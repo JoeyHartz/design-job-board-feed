@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**297 open jobs** · updated Dec 15, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**295 open jobs** · updated Dec 15, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -12,8 +12,8 @@ Open internships, co-ops and entry-level jobs for industrial design, graphic des
 - [New this week](#new-this-week) (6)
 - **[Industrial Design](#industrial-design)** (165): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (38)
 - **[Graphic Design](#graphic-design)** (61): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (29) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (60): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
-- **[ID + GD](#id--gd)** (11): [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (59): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
+- **[ID + GD](#id--gd)** (10): [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
 ## Closing soon
@@ -1240,7 +1240,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-60 jobs: [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
+59 jobs: [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
 
 ### UI/UX & Digital Product · Midwest
 
@@ -1352,7 +1352,7 @@ Nominal · Entry-level · Full-time, starting Summer 2027
 New York, NY; Los Angeles, CA; or Austin, TX (in office) · Pay: not listed · Found Dec 4  
 _Full-time new-grad product design role on software for hardware testing; for 2027 (or earlier) graduates; US persons only (export control)._
 
-**[Associate UI/UX Designer](https://www.konrad.com/careers/job/8227184003?gh_jid=8227184003)**  
+**[Associate UI/UX Designer](https://www.konrad.com/careers/job/8234853003?gh_jid=8234853003)**  
 Konrad Group · Entry-level · Full-time  
 New York, NY (hybrid) · Pay: Estimated $70,000–80,000 a year · Found Dec 3  
 _Associate-level UI/UX role at a digital agency; apply with a portfolio of digital work._
@@ -1477,11 +1477,6 @@ DICK'S Sporting Goods · Internship · Summer 2027 (May 17–Jul 29, 2027)
 Pittsburgh (Coraopolis), PA · hybrid · Pay: not listed · Found Oct 29  
 _Sporting goods retailer; for design or technology majors graduating Dec 2027–May 2028, portfolio required._
 
-**[Experience Team – Associate Product Design Internship (Summer 2027)](https://www.wayup.com/i-Technology-j-Experience-Team-Associate-Product-Design-Internships-Summer-2027-ServiceNow-793624175069164/)**  
-ServiceNow · Internship · Summer 2027  
-San Diego, CA (also Santa Clara, CA or West Palm Beach, FL) · Pay: $39.10–50.12/hr · Found Oct 28  
-_Software product design; open to design, UI/UX and graphic/visual design majors graduating May 2029 or later; portfolio required._
-
 **[Product Design Intern (2027 Start)](https://www.databricks.com/company/careers/university-recruiting---product/product-design-intern-2027-start-8787352002)**  
 Databricks · Internship · Summer 2027 (12 weeks)  
 San Francisco, CA or Seattle, WA · Pay: $34–42/hr · Found Oct 27  
@@ -1521,7 +1516,7 @@ Bosch eBike Systems (Robert Bosch GmbH) · Internship · Six months (start by ag
 Reutlingen, Germany · on-site · Pay: not listed · Found Dec 1  
 _UX/UI and prototyping internship on eBike displays and apps; must be enrolled and need a mandatory internship; business English and good German required._
 
-**[Internship Experience Design (March 2027)](https://join.com/companies/fluid/16926959-internship-experience-design-march-2027-m-f-d)**  
+**[Internship Experience Design (March 2027)](https://join.com/companies/fluid/17014191-internship-experience-design-march-2027-m-f-d)**  
 FLUID Design · Internship · Six months from March 2027  
 Munich, Germany · on-site · Pay: Paid (rate not listed) · Found Dec 1  
 _Six-month UI/experience design internship at a Munich design studio; must be an enrolled design student needing a mandatory internship; English is enough._
@@ -1560,16 +1555,7 @@ _UI/interaction internship for students currently enrolled full-time in an indus
 
 ## ID + GD
 
-11 jobs: [Chicago area](#id--gd--chicago-area) (1) · [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
-
-### ID + GD · Chicago area
-
-**[Team Sports Product Artwork Intern](https://careers-wilson.icims.com/jobs/5231/team-sports-product-artwork-intern/job)**  
-Wilson · Internship · Summer 2027, about 12 weeks  
-Chicago, IL (hybrid) · Pay: $23–$24/hr · Found Nov 19  
-_Product artwork templates for footballs, basketballs, volleyballs and soccer balls; open to graphic, industrial and product design majors._
-
-[Back to top](#design-job-board)
+10 jobs: [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 
 ### ID + GD · Midwest
 

@@ -72,5 +72,6 @@
     "apply": "Apply online through Amplify's Ashby job posting."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-15"
 }

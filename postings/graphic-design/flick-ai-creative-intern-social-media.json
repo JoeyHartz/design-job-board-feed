@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "flick-ai-creative-intern-social-media",
+  "title": "AI Creative Intern (Social Media)",
+  "company": "Flick",
+  "industry": "software-digital",
+  "skills": [
+    "figma",
+    "after-effects",
+    "premiere-pro",
+    "generative-ai-tools",
+    "motion-design",
+    "video-editing",
+    "illustration",
+    "photography"
+  ],
+  "programs": [
+    "GD"
+  ],
+  "level": "Internship",
+  "term": "",
+  "location": "Remote",
+  "region": "Remote",
+  "pay": "$20–30/hour",
+  "payDetail": {
+    "low": 20,
+    "high": 30,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "url": "https://www.ycombinator.com/companies/flick/jobs/Dfvekvd-ai-creative-intern-social-media",
+  "source": "Watchlist · Flick",
+  "note": "Remote creative internship making AI-assisted visuals, short videos and social templates; any school year can apply.",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
+  "facts": {
+    "summary": "Remote internship producing visual and motion content for a social media software startup.",
+    "duties": "Make AI-assisted campaign and launch visuals, short videos and animations, build visual systems and templates, and help coordinate the social content pipeline.",
+    "requirements": "Figma, After Effects and Premiere, plus a portfolio showing creative direction, video and AI work and a strong visual eye; a background in video editing, illustration, design, photography or film is a plus. No degree or year requirement.",
+    "apply": "Apply through Flick's Y Combinator jobs page."
+  },
+  "deadline": "",
+  "status": "pending",
+  "firstSeen": "2026-12-15",
+  "lastUpdated": "2026-12-15",
+  "lastVerified": "2026-12-15",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-15",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "previousStatus": "",
+  "errorDetail": ""
+}

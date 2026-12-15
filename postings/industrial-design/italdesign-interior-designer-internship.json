@@ -58,5 +58,6 @@
     "apply": "Apply online through Italdesign's inrecruiting posting."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-15"
 }

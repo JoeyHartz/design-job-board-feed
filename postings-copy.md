@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**297 open jobs** · updated Dec 15, 2026 · [readable version](postings.md)
+**295 open jobs** · updated Dec 15, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (6) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (6) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (59) · [ID + GD](#id--gd) (10)
 
 ## New this week
 
@@ -1705,7 +1705,7 @@ https://jobs.smartrecruiters.com/BoschGroup/744000164822636
 Konrad Group
 Associate UI/UX Designer
 New York, NY (hybrid)
-https://www.konrad.com/careers/job/8227184003?gh_jid=8227184003
+https://www.konrad.com/careers/job/8234853003?gh_jid=8234853003
 ````
 
 ````text
@@ -1754,7 +1754,7 @@ https://jobs.smartrecruiters.com/CapTechConsulting/744000159182656
 FLUID Design
 Internship Experience Design (March 2027)
 Munich, Germany · on-site
-https://join.com/companies/fluid/16926959-internship-experience-design-march-2027-m-f-d
+https://join.com/companies/fluid/17014191-internship-experience-design-march-2027-m-f-d
 ````
 
 ````text
@@ -1996,13 +1996,6 @@ https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center
 ````
 
 ````text
-ServiceNow
-Experience Team – Associate Product Design Internship (Summer 2027)
-San Diego, CA (also Santa Clara, CA or West Palm Beach, FL)
-https://www.wayup.com/i-Technology-j-Experience-Team-Associate-Product-Design-Internships-Summer-2027-ServiceNow-793624175069164/
-````
-
-````text
 Databricks
 Product Design Intern (2027 Start)
 San Francisco, CA or Seattle, WA
@@ -2111,13 +2104,6 @@ Crocs
 Personalization Design Intern
 Broomfield, CO (hybrid, 4 office days a week)
 https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Personalization-Design-Intern-CO-80021/1455048800/
-````
-
-````text
-Wilson
-Team Sports Product Artwork Intern
-Chicago, IL (hybrid)
-https://careers-wilson.icims.com/jobs/5231/team-sports-product-artwork-intern/job
 ````
 
 ````text
