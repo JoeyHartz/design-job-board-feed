@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**297 open jobs** · updated Dec 14, 2026 · [readable version](postings.md)
+**297 open jobs** · updated Dec 15, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (10) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (6) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -50,34 +50,6 @@ SharkNinja
 CMF Designer
 Needham, MA (hybrid, in office three days a week)
 https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731834006
-````
-
-````text
-Duolingo
-Motion Designer Thrive Intern
-Detroit, MI (on-site)
-https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002
-````
-
-````text
-Duolingo
-Technical Animator, Thrive Intern
-Pittsburgh, PA (on-site)
-https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002
-````
-
-````text
-Menasha
-Graphic Prepress Technician
-Neenah, WI (on-site)
-https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Neenah-Wisconsin/Graphic-Prepress-Technician_R17136
-````
-
-````text
-Viega
-Graphic Design & Creative Technology Marketing Intern - Summer 2027
-Broomfield, CO (on-site)
-https://careers.viega.com/us/en/job/18089
 ````
 
 [Back to top](#copy-and-paste-job-list)

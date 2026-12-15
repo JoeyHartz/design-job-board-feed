@@ -2,14 +2,14 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**297 open jobs** · updated Dec 14, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**297 open jobs** · updated Dec 15, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (3)
-- [New this week](#new-this-week) (10)
+- [New this week](#new-this-week) (6)
 - **[Industrial Design](#industrial-design)** (165): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (38)
 - **[Graphic Design](#graphic-design)** (61): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (29) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (60): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
@@ -61,26 +61,6 @@ _Advisory team internship with a Chicago option; no visa sponsorship and no relo
 SharkNinja · Industrial Design · Entry-level · Full-time  
 Needham, MA (hybrid, in office three days a week) · Pay: $72,300–$100,000/year · Found Dec 9  
 _Asks for 1–3 years of CMF experience, so best for grads with CMF internship or co-op work._
-
-**[Motion Designer Thrive Intern](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002)**  
-Duolingo · Graphic Design · Internship · Summer 2027 (10 weeks, June 14–August 20)  
-Detroit, MI (on-site) · Pay: $34–36/hour · **Apply by Jan 6, 2027** · Found Dec 8  
-_Early-career motion design internship for second-year undergrads (graduating Fall 2028 to Summer 2029); portfolio and transcript required._
-
-**[Technical Animator, Thrive Intern](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002)**  
-Duolingo · Graphic Design · Internship · Summer 2027 (10 weeks, June 14–August 20)  
-Pittsburgh, PA (on-site) · Pay: $34–36/hour · **Apply by Jan 6, 2027** · Found Dec 8  
-_Interactive animation internship (Rive state machines) for second-year undergrads graduating Winter 2028 to Summer 2029; portfolio or demo reel required._
-
-**[Graphic Prepress Technician](https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Neenah-Wisconsin/Graphic-Prepress-Technician_R17136)**  
-Menasha · Graphic Design · Entry-level · Full-time (3rd shift)  
-Neenah, WI (on-site) · Pay: not listed · Found Dec 8  
-_Full-time third-shift packaging prepress role that also includes platemaking; experience preferred but not required._
-
-**[Graphic Design & Creative Technology Marketing Intern - Summer 2027](https://careers.viega.com/us/en/job/18089)**  
-Viega · Graphic Design · Internship · Summer 2027 (10–12 weeks, full-time)  
-Broomfield, CO (on-site) · Pay: $21–25/hour · Found Dec 8  
-_In-house marketing design internship at a plumbing and heating products maker; the posting's deadline reads 1/3/2026, which looks like a typo, so apply soon._
 
 [Back to top](#design-job-board)
 
