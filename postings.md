@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**295 open jobs** · updated Dec 16, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**289 open jobs** · updated Dec 16, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -10,8 +10,8 @@ Open internships, co-ops and entry-level jobs for industrial design, graphic des
 
 - [Closing soon](#closing-soon) (3)
 - [New this week](#new-this-week) (3)
-- **[Industrial Design](#industrial-design)** (165): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (38)
-- **[Graphic Design](#graphic-design)** (61): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (29) · [International](#graphic-design--international) (3)
+- **[Industrial Design](#industrial-design)** (161): [Chicago area](#industrial-design--chicago-area) (4) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (90) · [International](#industrial-design--international) (36)
+- **[Graphic Design](#graphic-design)** (59): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (19) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (28) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (59): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (10): [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
@@ -51,7 +51,7 @@ _Promotional illustration internship for Teamfight Tactics, open to students gra
 
 ## Industrial Design
 
-165 jobs: [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (38)
+161 jobs: [Chicago area](#industrial-design--chicago-area) (4) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (90) · [International](#industrial-design--international) (36)
 
 ### Industrial Design · Chicago area
 
@@ -74,11 +74,6 @@ _Design research for audio products and software; for design, cognitive science 
 MNML · Internship  
 Chicago, IL (West Loop) · Pay: not listed · Found Oct 22  
 _Product design studio; must live in the Chicago area. Confirm current openings with the studio before applying._
-
-**[Industrial Design Intern (Summer 2027)](https://careersus-shure.icims.com/jobs/4991/industrial-design-intern/job)**  
-Shure · Internship · Summer 2027, 12 weeks  
-Niles, IL · hybrid · Pay: $23–$43/hr depending on job function; housing stipend if relocating · Found Oct 22  
-_Audio products; undergrad and grad students, portfolio required._
 
 [Back to top](#design-job-board)
 
@@ -461,11 +456,6 @@ Under Armour · Entry-level · Full-time
 Baltimore, MD · hybrid (4 days in office) · Pay: $60,000–$80,000 USD per year · Found Nov 12  
 _Entry apparel design role (bachelor's plus about 2 years typical); must live within commuting distance, no relocation or visa sponsorship._
 
-**[Assistant Product Designer](https://job-boards.greenhouse.io/apparatus/jobs/5597963004)**  
-Apparatus · Entry-level · Full-time  
-New York, NY · on-site · Pay: From $55,000/year · Found Nov 11  
-_Drafts custom versions of high-end lighting and furniture; asks for 1–3 years of ID experience._
-
 **[Junior Product Designer](https://careers-arteriorshome.icims.com/jobs/2105/junior-product-designer/job)**  
 Arteriors Home · Entry-level · Full-time  
 Lewisville, TX · on-site · Pay: not listed · Found Nov 11  
@@ -712,11 +702,6 @@ MODYN · Internship · From February 1, 2027 (40 hours/week)
 Geldermalsen, Netherlands (on-site) · Pay: not listed · Found Dec 7  
 _Mobility-focused design studio internship in product design or CMF, starting February 1, 2027; length and pay are not stated._
 
-**[Junior Industrial Designer](https://careers.marshall.com/jobs/8815577-junior-industrial-designer)**  
-Marshall Group · Entry-level · Full-time  
-Stockholm, Sweden (hybrid) · Pay: not listed · Found Dec 3  
-_Junior ID role for Marshall's audio products; 0–3 years' experience; relocation help includes visa or work permit support._
-
 **[Industrial Design Internship](https://lemanoosh.com/jobs/industrial-design-internship-amsterdam-5/)**  
 SLIMDESIGN · Internship  
 Amsterdam, Netherlands · Pay: €500/month · Found Dec 1  
@@ -751,11 +736,6 @@ _Posting in French; for industrial design students in their 4th or 5th year of s
 Longchamp · Entry-level · Full-time  
 Paris, France · Pay: not listed · Found Nov 16  
 _Junior role in the leather goods studio focused on accessories like belts, straps and key rings; posting is in French and asks for design-school graduates._
-
-**[Junior Leather Goods Designer](https://jobs.lever.co/mulberry/cebe5fba-8ebc-4756-b170-ac0cc0693948)**  
-Mulberry · Entry-level · Full-time, permanent  
-London, UK · hybrid · Pay: not listed · Found Nov 16  
-_Soft goods role covering handbags, small leather goods and accessories; UK-based permanent position (visa sponsorship not stated)._
 
 **[Assistant Creative Designer Intern, Events & Visual Merchandising – Watches & Fine Jewelry (Stage)](https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/STAGE--Assistant-e--Creative-Designer-vnementiel-et-VM---Horlogerie-Joaillerie--F-H-X----Mars-2027_JOBREQ00118893-3)**  
 Chanel · Internship · Six months from March 2027  
@@ -896,7 +876,7 @@ _Product design and innovation consultancy._
 
 ## Graphic Design
 
-61 jobs: [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (29) · [International](#graphic-design--international) (3)
+59 jobs: [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (19) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (28) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
 
@@ -953,11 +933,6 @@ _Full-time summer role on the brand team of a Minneapolis tech consulting firm; 
 General Motors · Entry-level · Full-time  
 Warren, MI (GM Global Technical Center, on-site) · Pay: not listed · Found Dec 5  
 _Early-career graphics role in GM Design covering vehicle and product graphics plus event and environmental graphics; internships and school projects count toward the experience asked._
-
-**[Graphic Design Intern](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS/job/40993)**  
-LCS · Internship · Summer (12 weeks, May–August)  
-Des Moines, IA · Pay: $22.50/hour · Found Dec 3  
-_Paid full-time summer internship on a senior-living company's marketing team; sophomores and up; ends with a presentation to leadership._
 
 **[2027 Product Design Office (PDO) – Digital and Animation Design Internship](https://careers.stellantis.com/job/23787239/2027-product-design-office-pdo-digital-and-animation-design-internship-auburn-hills-mi/)**  
 Stellantis · Internship · Summer 2027 (May–August)  
@@ -1151,11 +1126,6 @@ _UI motion and VFX for Nex Playground motion games, built in Unity; portfolio or
 Tesla · Internship · Winter/Spring 2027 (from about Jan 2027, at least 12 weeks)  
 Austin, TX or Palo Alto, CA (on-site) · Pay: not listed · Found Nov 18  
 _Graphic design intern on Tesla's People Content creative team making HR and recruiting visuals; portfolio required._
-
-**[2027 Newell Brands Intern – Brand Design](https://jobs.newellbrands.com/job/Sandy-Springs-2027-Newell-Brands-Intern-Brand-Design-Geor/1440159600/)**  
-Newell Brands · Internship · Summer 2027 (May 17 – Aug 6, 2027)  
-Sandy Springs (Atlanta), GA (on-site) · Pay: Paid (rate not listed) · Found Nov 17  
-_Packaging and digital brand graphics in Newell's 12-week CAMP intern program; needs a 3.0 GPA and junior or senior standing._
 
 **[NIKE, Inc. Product Graphics Design Internship](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE--Inc-Product-Graphics-Design-Internship_R-97437)**  
 Nike · Internship · 10 weeks (2027)  

@@ -30,8 +30,8 @@
     "enrollment": "graduate"
   },
   "firstSeen": "2026-11-16",
-  "lastUpdated": "2026-11-16",
-  "lastVerified": "2026-11-16",
+  "lastUpdated": "2026-12-16",
+  "lastVerified": "2026-12-16",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -54,5 +54,18 @@
   },
   "previousStatus": "",
   "errorDetail": "",
-  "lastCheckFailed": "2026-12-03"
+  "lastCheckFailed": "2026-12-03",
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "microsoft-office",
+    "illustration",
+    "hand-sketching",
+    "presentation-skills",
+    "materials-knowledge",
+    "trend-research",
+    "project-management",
+    "collaboration"
+  ],
+  "postedAt": "2026-10-22"
 }

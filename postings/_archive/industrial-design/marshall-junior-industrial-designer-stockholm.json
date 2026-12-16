@@ -35,12 +35,12 @@
     "apply": "Apply on Marshall's careers site."
   },
   "deadline": "",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-12-03",
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-16",
   "lastVerified": "2026-12-03",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-16",
+  "closedReason": "no longer listed (re-checked 2026-12-16; page says the position is no longer active)",
   "statusHistory": [
     {
       "date": "2026-12-03",
@@ -51,6 +51,11 @@
       "date": "2026-12-04",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-16",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-16; page says the position is no longer active)"
     }
   ],
   "previousStatus": "",

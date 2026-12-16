@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**295 open jobs** · updated Dec 16, 2026 · [readable version](postings.md)
+**289 open jobs** · updated Dec 16, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (3) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (59) · [ID + GD](#id--gd) (10)
+Jump to: [New this week](#new-this-week) (3) · [Industrial Design](#industrial-design) (161) · [Graphic Design](#graphic-design) (59) · [UI/UX & Digital Product](#uiux--digital-product) (59) · [ID + GD](#id--gd) (10)
 
 ## New this week
 
@@ -182,13 +182,6 @@ Lucid Motors
 Intern, Automotive Interior Design, Summer 2027
 Newark, CA (fully on-site)
 https://lucidmotors.com/careers/search/5290844007?gh_jid=5290844007
-````
-
-````text
-Marshall Group
-Junior Industrial Designer
-Stockholm, Sweden (hybrid)
-https://careers.marshall.com/jobs/8815577-junior-industrial-designer
 ````
 
 ````text
@@ -409,13 +402,6 @@ https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mooresville-NC-SSC-1999/
 ````
 
 ````text
-Mulberry
-Junior Leather Goods Designer
-London, UK · hybrid
-https://jobs.lever.co/mulberry/cebe5fba-8ebc-4756-b170-ac0cc0693948
-````
-
-````text
 Nike
 NIKE, Inc. Apparel Design Internship
 Beaverton, OR · on-site
@@ -546,13 +532,6 @@ VANMOKUM
 Internship: Industrial Product Design (February–June 2027)
 Amsterdam / Almere, Netherlands · on-site
 https://vanmokum.homerun.co/internship-industrial-product-design-february-2027-june-2027
-````
-
-````text
-Apparatus
-Assistant Product Designer
-New York, NY · on-site
-https://job-boards.greenhouse.io/apparatus/jobs/5597963004
 ````
 
 ````text
@@ -1130,13 +1109,6 @@ https://www.simplyhired.com/job/s8irLeJ_7UJNunvcZPVKqY_tfCuOTWG2BG-g-ORAv_BF0ITP
 ````
 
 ````text
-Shure
-Industrial Design Intern (Summer 2027)
-Niles, IL · hybrid
-https://careersus-shure.icims.com/jobs/4991/industrial-design-intern/job
-````
-
-````text
 Stellantis
 2027 Product Design Office (PDO) – Auto Design Internship
 Auburn Hills, MI
@@ -1311,13 +1283,6 @@ https://job-boards.greenhouse.io/nlginterns/jobs/4404977009
 ````
 
 ````text
-LCS
-Graphic Design Intern
-Des Moines, IA
-https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LCS/job/40993
-````
-
-````text
 Centric Brands
 Assistant, Graphic Artist (Kids)
 New York, NY · hybrid
@@ -1462,13 +1427,6 @@ Uline
 CGI Imaging Internship - Summer 2027
 Pleasant Prairie, WI (on-site)
 https://www.uline.jobs/JobDetails?culture=en&jobid=R268436
-````
-
-````text
-Newell Brands
-2027 Newell Brands Intern – Brand Design
-Sandy Springs (Atlanta), GA (on-site)
-https://jobs.newellbrands.com/job/Sandy-Springs-2027-Newell-Brands-Intern-Brand-Design-Geor/1440159600/
 ````
 
 ````text
