@@ -1,14 +1,196 @@
 # Copy-and-paste job list
 
-**289 open jobs** · updated Dec 16, 2026 · [readable version](postings.md)
+**315 open jobs** · updated Dec 16, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (3) · [Industrial Design](#industrial-design) (161) · [Graphic Design](#graphic-design) (59) · [UI/UX & Digital Product](#uiux--digital-product) (59) · [ID + GD](#id--gd) (10)
+Jump to: [New this week](#new-this-week) (29) · [Industrial Design](#industrial-design) (174) · [Graphic Design](#graphic-design) (69) · [UI/UX & Digital Product](#uiux--digital-product) (61) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
 Added in the last 7 days, newest first.
+
+````text
+Baxter
+UI/UX Industrial Design Co-op
+Batesville, IN · hybrid (3 days in office)
+https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/UI-UX-Industrial-Design-Co-op_JR-213561-2
+````
+
+````text
+CASE Agency
+Intern, Graphic / Packaging Design
+New York, NY · hybrid
+https://job-boards.greenhouse.io/caseagency/jobs/4025148007
+````
+
+````text
+Centric Brands
+Design Intern (Cold Weather Accessories) - Summer 2027 Internship Program
+New York, NY
+https://careers-centricbrands.icims.com/jobs/24839/design-intern-%28cold-weather-accessories%29---summer-2027-internship-program/job
+````
+
+````text
+Centric Brands
+Design Intern (Handbag) - Summer 2027 Internship Program
+New York, NY
+https://careers-centricbrands.icims.com/jobs/24838/design-intern-%28handbag%29---summer-2027-internship-program/job
+````
+
+````text
+Centric Brands
+Design Intern (Kids Apparel) - Summer 2027 Internship Program
+New York, NY
+https://careers-centricbrands.icims.com/jobs/24837/design-intern-%28kids-apparel%29---summer-2027-internship-program/job
+````
+
+````text
+Centric Brands
+Packaging Design Intern - Summer 2027 Internship Program
+New York, NY
+https://careers-centricbrands.icims.com/jobs/24836/packaging-design-intern---summer-2027-internship-program/job
+````
+
+````text
+Fanatics Collectibles
+Junior Packaging Designer
+New York, NY
+https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4528562009
+````
+
+````text
+Insomniac Media (Emo Nite)
+Emo Nite - Design Intern
+Calabasas, CA · in office
+https://wellfound.com/jobs/4856010-emo-nite-design-intern
+````
+
+````text
+Intuit
+Summer 2027: Design Technologist Intern
+Mountain View, CA · hybrid
+https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
+````
+
+````text
+JLL
+Graphic Designer
+Miami, FL · on-site
+https://jll.wd1.myworkdayjobs.com/jllcareers/job/Miami-FL/Graphic-Designer_REQ555000
+````
+
+````text
+PROPAIN Bicycles
+Junior Industrial Designer (gn) – Mountainbikes
+Vogt, Germany · on-site with 2 remote days a week
+https://propain-bikes.jobs.personio.com/job/2936700
+````
+
+````text
+Flick
+AI Creative Intern (Social Media)
+Remote
+https://www.ycombinator.com/companies/flick/jobs/Dfvekvd-ai-creative-intern-social-media
+````
+
+````text
+H&M Group
+Footwear Designer – H&M Men's
+Stockholm, Sweden
+https://jobs.smartrecruiters.com/HMGroup/744000166403659
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+GDC CMF Design Intern (Summer 2027)
+El Segundo, CA
+https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-CMF-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458245200/
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+GDC Interior Design Intern (Summer 2027)
+El Segundo, CA
+https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-Interior-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458246700/
+````
+
+````text
+Menasha
+Associate Structural Designer
+Lyndhurst, NJ (on-site)
+https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Lyndhurst-New-Jersey/Associate-Structural-Designer_R17214
+````
+
+````text
+DO & CO
+Industrial Design Intern
+Vienna, Austria (city-center office)
+https://jobs.smartrecruiters.com/DOCO1/744000166593449
+````
+
+````text
+Formlabs
+Industrial Design Intern (Summer 2027)
+Somerville, MA (on-site)
+https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744
+````
+
+````text
+Sephora
+Intern, Design, Fragrance Marketing
+San Francisco, CA
+https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design%2C-Fragrance-Marketing-CA-USA_519969/1380694155/
+````
+
+````text
+Sephora
+Intern, Design Intern, Hair Category Marketing
+San Francisco, CA
+https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design-Intern%2C-Hair-Category-Marketing-CA-USA_519957/1373842455/
+````
+
+````text
+Sephora
+Intern, Marketing, Loyalty Creative
+San Francisco, CA (hybrid)
+https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Marketing%2C-Loyalty-Creative-CA-USA_519957/1380696355/
+````
+
+````text
+Studio Storti
+Industrial Design Internship (Summer Semester 2027)
+Ludwigsburg (Stuttgart area), Germany
+https://lemanoosh.com/jobs/industrial-design-internship-summer-semester-2027/
+````
+
+````text
+Delta Faucet Company
+Industrial Design Co-Op
+Indianapolis, IN
+https://masco.wd1.myworkdayjobs.com/masco/job/US---Indiana---Indianapolis/Industrial-Design-Co-Op_REQ55057
+````
+
+````text
+Skyline Exhibits
+Exhibit Designer I
+Eagan, MN (in office)
+https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3ac0c0b7-b658-44c7-bc43-b2da9281dece&ccId=19000101_000001&jobId=600764&lang=en_US
+````
+
+````text
+Target
+UX Designer - Guest
+Minneapolis, MN (hybrid)
+https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Guest_R0000481680
+````
+
+````text
+Vivid Seats
+Graphic Mapping Associate
+Chicago, IL or remote (hybrid model)
+https://job-boards.greenhouse.io/vividseatsllc/jobs/5320849007
+````
 
 ````text
 HARMAN
@@ -36,6 +218,97 @@ https://www.riotgames.com/en/j/8356873
 ## Industrial Design
 
 Newest first.
+
+````text
+Centric Brands
+Design Intern (Cold Weather Accessories) - Summer 2027 Internship Program
+New York, NY
+https://careers-centricbrands.icims.com/jobs/24839/design-intern-%28cold-weather-accessories%29---summer-2027-internship-program/job
+````
+
+````text
+Centric Brands
+Design Intern (Handbag) - Summer 2027 Internship Program
+New York, NY
+https://careers-centricbrands.icims.com/jobs/24838/design-intern-%28handbag%29---summer-2027-internship-program/job
+````
+
+````text
+Centric Brands
+Design Intern (Kids Apparel) - Summer 2027 Internship Program
+New York, NY
+https://careers-centricbrands.icims.com/jobs/24837/design-intern-%28kids-apparel%29---summer-2027-internship-program/job
+````
+
+````text
+PROPAIN Bicycles
+Junior Industrial Designer (gn) – Mountainbikes
+Vogt, Germany · on-site with 2 remote days a week
+https://propain-bikes.jobs.personio.com/job/2936700
+````
+
+````text
+H&M Group
+Footwear Designer – H&M Men's
+Stockholm, Sweden
+https://jobs.smartrecruiters.com/HMGroup/744000166403659
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+GDC CMF Design Intern (Summer 2027)
+El Segundo, CA
+https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-CMF-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458245200/
+````
+
+````text
+Hyundai America Technical Center (Hyundai Design North America)
+GDC Interior Design Intern (Summer 2027)
+El Segundo, CA
+https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-Interior-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458246700/
+````
+
+````text
+Menasha
+Associate Structural Designer
+Lyndhurst, NJ (on-site)
+https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Lyndhurst-New-Jersey/Associate-Structural-Designer_R17214
+````
+
+````text
+DO & CO
+Industrial Design Intern
+Vienna, Austria (city-center office)
+https://jobs.smartrecruiters.com/DOCO1/744000166593449
+````
+
+````text
+Formlabs
+Industrial Design Intern (Summer 2027)
+Somerville, MA (on-site)
+https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744
+````
+
+````text
+Studio Storti
+Industrial Design Internship (Summer Semester 2027)
+Ludwigsburg (Stuttgart area), Germany
+https://lemanoosh.com/jobs/industrial-design-internship-summer-semester-2027/
+````
+
+````text
+Delta Faucet Company
+Industrial Design Co-Op
+Indianapolis, IN
+https://masco.wd1.myworkdayjobs.com/masco/job/US---Indiana---Indianapolis/Industrial-Design-Co-Op_REQ55057
+````
+
+````text
+Skyline Exhibits
+Exhibit Designer I
+Eagan, MN (in office)
+https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3ac0c0b7-b658-44c7-bc43-b2da9281dece&ccId=19000101_000001&jobId=600764&lang=en_US
+````
 
 ````text
 KiwiCo
@@ -1171,6 +1444,76 @@ https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/
 Newest first.
 
 ````text
+CASE Agency
+Intern, Graphic / Packaging Design
+New York, NY · hybrid
+https://job-boards.greenhouse.io/caseagency/jobs/4025148007
+````
+
+````text
+Centric Brands
+Packaging Design Intern - Summer 2027 Internship Program
+New York, NY
+https://careers-centricbrands.icims.com/jobs/24836/packaging-design-intern---summer-2027-internship-program/job
+````
+
+````text
+Fanatics Collectibles
+Junior Packaging Designer
+New York, NY
+https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4528562009
+````
+
+````text
+Insomniac Media (Emo Nite)
+Emo Nite - Design Intern
+Calabasas, CA · in office
+https://wellfound.com/jobs/4856010-emo-nite-design-intern
+````
+
+````text
+JLL
+Graphic Designer
+Miami, FL · on-site
+https://jll.wd1.myworkdayjobs.com/jllcareers/job/Miami-FL/Graphic-Designer_REQ555000
+````
+
+````text
+Flick
+AI Creative Intern (Social Media)
+Remote
+https://www.ycombinator.com/companies/flick/jobs/Dfvekvd-ai-creative-intern-social-media
+````
+
+````text
+Sephora
+Intern, Design, Fragrance Marketing
+San Francisco, CA
+https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design%2C-Fragrance-Marketing-CA-USA_519969/1380694155/
+````
+
+````text
+Sephora
+Intern, Design Intern, Hair Category Marketing
+San Francisco, CA
+https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design-Intern%2C-Hair-Category-Marketing-CA-USA_519957/1373842455/
+````
+
+````text
+Sephora
+Intern, Marketing, Loyalty Creative
+San Francisco, CA (hybrid)
+https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Marketing%2C-Loyalty-Creative-CA-USA_519957/1380696355/
+````
+
+````text
+Vivid Seats
+Graphic Mapping Associate
+Chicago, IL or remote (hybrid model)
+https://job-boards.greenhouse.io/vividseatsllc/jobs/5320849007
+````
+
+````text
 HARMAN
 Intern - Graphic Design
 New York, NY (remote within the US allowed)
@@ -1590,6 +1933,20 @@ https://www.storable.com/about-us/culture/careers/?gh_jid=6229546004
 Newest first.
 
 ````text
+Intuit
+Summer 2027: Design Technologist Intern
+Mountain View, CA · hybrid
+https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
+````
+
+````text
+Target
+UX Designer - Guest
+Minneapolis, MN (hybrid)
+https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Guest_R0000481680
+````
+
+````text
 DoorDash
 Product Design, Entry-Level (2027 start)
 San Francisco, CA or New York, NY
@@ -2007,6 +2364,13 @@ https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Produc
 ## ID + GD
 
 Newest first.
+
+````text
+Baxter
+UI/UX Industrial Design Co-op
+Batesville, IN · hybrid (3 days in office)
+https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/UI-UX-Industrial-Design-Co-op_JR-213561-2
+````
 
 ````text
 Revelyst (Giro)
