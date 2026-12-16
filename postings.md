@@ -2,14 +2,14 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**295 open jobs** · updated Dec 15, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**295 open jobs** · updated Dec 16, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (3)
-- [New this week](#new-this-week) (6)
+- [New this week](#new-this-week) (3)
 - **[Industrial Design](#industrial-design)** (165): [Chicago area](#industrial-design--chicago-area) (5) · [Midwest](#industrial-design--midwest) (30) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (91) · [International](#industrial-design--international) (38)
 - **[Graphic Design](#graphic-design)** (61): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (20) · [Remote](#graphic-design--remote) (3) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (29) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (59): [Midwest](#uiux--digital-product--midwest) (13) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
@@ -46,21 +46,6 @@ _Physical product design for kids' hands-on projects; asks for about a year of p
 Riot Games · Graphic Design · Internship · Summer 2027 (12 weeks, full-time)  
 Los Angeles, CA (posting also says remote only) · Pay: $40.34/hour · **Apply by Jan 4, 2027** · Found Dec 10  
 _Promotional illustration internship for Teamfight Tactics, open to students graduating in 2028; applicants may apply to only one Riot internship._
-
-**[Assistant Designer Footwear Color & Materials - BU Lifestyle (m/f/d)](https://jobs.adidas-group.com/job/Herzogenaurach-Assistant-Designer-Footwear-Color-&-Materials-BU-Lifestyle-%28mfd%29-BY/1454187333/)**  
-adidas · Industrial Design · Entry-level · Full-time  
-Herzogenaurach, Germany (on-site) · Pay: not listed · Found Dec 9  
-_Footwear color and materials role at adidas headquarters in Germany; work-permit rules aren't stated._
-
-**[Graphic Design Intern](https://www.wayup.com/i-Engineering-j-Graphic-Design-Intern-AECOM-843650318834642/)**  
-AECOM · Graphic Design · Internship · From May 2027  
-Chicago, IL; New York, NY; Los Angeles, CA; or Philadelphia, PA (hybrid) · Pay: $29–$35/hour · Found Dec 9  
-_Advisory team internship with a Chicago option; no visa sponsorship and no relocation help._
-
-**[CMF Designer](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731834006)**  
-SharkNinja · Industrial Design · Entry-level · Full-time  
-Needham, MA (hybrid, in office three days a week) · Pay: $72,300–$100,000/year · Found Dec 9  
-_Asks for 1–3 years of CMF experience, so best for grads with CMF internship or co-op work._
 
 [Back to top](#design-job-board)
 

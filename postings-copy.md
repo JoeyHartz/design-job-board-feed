@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**295 open jobs** · updated Dec 15, 2026 · [readable version](postings.md)
+**295 open jobs** · updated Dec 16, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (6) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (59) · [ID + GD](#id--gd) (10)
+Jump to: [New this week](#new-this-week) (3) · [Industrial Design](#industrial-design) (165) · [Graphic Design](#graphic-design) (61) · [UI/UX & Digital Product](#uiux--digital-product) (59) · [ID + GD](#id--gd) (10)
 
 ## New this week
 
@@ -29,27 +29,6 @@ Riot Games
 Illustration Art Intern, Teamfight Tactics - Summer 2027
 Los Angeles, CA (posting also says remote only)
 https://www.riotgames.com/en/j/8356873
-````
-
-````text
-adidas
-Assistant Designer Footwear Color & Materials - BU Lifestyle (m/f/d)
-Herzogenaurach, Germany (on-site)
-https://jobs.adidas-group.com/job/Herzogenaurach-Assistant-Designer-Footwear-Color-&-Materials-BU-Lifestyle-%28mfd%29-BY/1454187333/
-````
-
-````text
-AECOM
-Graphic Design Intern
-Chicago, IL; New York, NY; Los Angeles, CA; or Philadelphia, PA (hybrid)
-https://www.wayup.com/i-Engineering-j-Graphic-Design-Intern-AECOM-843650318834642/
-````
-
-````text
-SharkNinja
-CMF Designer
-Needham, MA (hybrid, in office three days a week)
-https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731834006
 ````
 
 [Back to top](#copy-and-paste-job-list)
