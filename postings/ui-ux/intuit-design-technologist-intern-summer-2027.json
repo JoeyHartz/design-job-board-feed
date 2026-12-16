@@ -14,7 +14,8 @@
     "generative-ai-tools",
     "design-systems",
     "accessibility",
-    "responsive-design"
+    "responsive-design",
+    "typescript"
   ],
   "newSkills": [
     "TypeScript"

@@ -1102,6 +1102,20 @@
       "category": "Software",
       "programs": ["GD"],
       "match": ["midjourney"]
+    },
+    {
+      "id": "strata-3d-cx",
+      "name": "Strata 3D CX",
+      "category": "Software",
+      "programs": ["ID", "GD", "UX"],
+      "match": ["strata 3d cx"]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "Software",
+      "programs": ["UX"],
+      "match": ["typescript"]
     }
   ]
 }
