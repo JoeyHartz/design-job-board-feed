@@ -17,9 +17,9 @@
   "url": "https://jobs.gem.com/heavy-construction-systems-specialists-llc/am9icG9zdDoRG9Mm9wyfqMehtdh9PpQE",
   "source": "LinkedIn",
   "note": "Construction software. Design, psychology or HCI degree.",
-  "status": "pending",
+  "status": "hidden",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-16",
   "lastVerified": "2026-12-15",
   "closedAt": "",
   "closedReason": "",
@@ -38,6 +38,11 @@
       "date": "2026-12-15",
       "status": "pending",
       "reason": "reopened: listed again, waiting for approval"
+    },
+    {
+      "date": "2026-12-16",
+      "status": "hidden",
+      "reason": "rejected by JoeyHartz"
     }
   ],
   "facts": {
