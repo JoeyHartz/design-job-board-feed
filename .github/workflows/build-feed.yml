@@ -61,12 +61,20 @@ jobs:
           if [ "$FORCE" = "true" ]; then args="$args --force"; fi
           python3 scripts/build_feed.py $args
 
+      # The Trends pages' numbers as files (reports/skills-dashboard.json, timing.json, pay.json), from the same
+      # files the site is about to be published from, for sites that show the same figures.
+      - name: Write Trends report files
+        id: trends
+        if: steps.build.outcome == 'success'
+        run: python3 scripts/trends_reports.py
+
       - name: Commit and push
         if: always() && steps.tests.outcome == 'success' && steps.build.outcome != 'skipped'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898237+github-actions[bot]@users.noreply.github.com"
           git add -A postings watchlist logs postings.csv postings.json postings.md postings-copy.md
+          git add reports/skills-dashboard.json reports/timing.json reports/pay.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Nothing to commit."
             exit 0

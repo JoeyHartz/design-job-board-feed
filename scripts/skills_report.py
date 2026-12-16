@@ -535,18 +535,17 @@ def to_markdown(report, board: Board):
     return "\n".join(lines)
 
 
-def to_html(report, board: Board, template: str):
-    """The dashboard page: the template with the report's numbers embedded.
-
-    It carries one anonymous row per posting (programs, month, industry and skill
-    indexes) so the page can count for any mix of filters. Posting ids, titles,
-    companies and the unmatched-terms list are left out.
+def dashboard_data(report, board: Board):
+    """The dashboard's numbers: one anonymous row per posting (programs, month, industry and skill
+    indexes) so a page can count for any mix of filters. Posting ids, titles, companies and the
+    unmatched-terms list are left out. The Skills page embeds this, and scripts/trends_reports.py
+    writes the same to reports/skills-dashboard.json for other sites to read.
     """
     skill_index = {s["id"]: i for i, s in enumerate(report["skills"])}
     programs = list(report["postings"]["byProgram"])
     months = list(report["postings"]["byMonth"])
     industry_index = {i["id"]: n for n, i in enumerate(report["industries"])}
-    data = {
+    return {
         "date": report["date"],
         "smallSampleBelow": report["smallSampleBelow"],
         "boardName": board.cfg.get("name", "job board"),
@@ -562,6 +561,11 @@ def to_html(report, board: Board, template: str):
                   industry_index.get(r["industry"], -1), int(r["hasRequirements"]) + 2 * int(r["tagged"]),
                   sorted(skill_index[s] for s in r["skills"])] for r in report["rows"]],
     }
+
+
+def to_html(report, board: Board, template: str):
+    """The dashboard page: the template with dashboard_data() embedded."""
+    data = dashboard_data(report, board)
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     # Safe inside a <script> block whatever a skill or program is called.
     blob = blob.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")

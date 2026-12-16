@@ -36,6 +36,7 @@ This repo is the only source of data. Every posting and every watchlist entry is
 - Every page is one self-contained file with no tracking and nothing loaded from outside, so "save page as" in a browser gives a working copy. Pages follow the reader's light or dark setting.
 - The name, the line about who the board is for, the maintainer and the "suggest a job" link are in `name` and `site` in `config/board.json`. The menu is the `MENU` list at the top of `scripts/build_site.py`.
 - To see the site before publishing, run `python3 scripts/build_site.py` and open `_site/index.html`.
+- **Trends as data.** Each feed build also writes the numbers the three Trends tabs embed to `reports/skills-dashboard.json`, `reports/timing.json` and `reports/pay.json` (`scripts/trends_reports.py`) and commits them, so another site can show the same figures; the Careers & Industry website's Jobs › Trends reads them. They hold one anonymous row of numbers per counted posting, with the names those numbers point to and the pages' caveats: no posting ids, titles or links. A test checks they match what the pages embed.
 
 It needs one setting, made once: **Settings → Pages → Build and deployment → Source: "GitHub Actions"**.
 
@@ -51,7 +52,7 @@ It needs one setting, made once: **Settings → Pages → Build and deployment �
 | `watchlist/_inactive/<program>/` | Watchlist entries that are switched off |
 | `watchlist/_errors/` | Watchlist entries the build couldn't use |
 | `data/registry/` | The pinned career-ops employer registry snapshot used by `scripts/discover_ats.py` and `scripts/registry_sweep.py` (see `NOTICE.md`); `data/cache/` holds the sweep's progress and is not committed |
-| `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary), `skills.md` (the weekly skills report) and `employers.md` (every employer and the whole watchlist); also `watchlist-proposals.md` and `new-employer-proposals.md` (proposals for the "Watchlist changes to review" issue) and `registry-sweep.md` (the last registry sweep) |
+| `reports/` | Written by the daily maintenance Action: `candidates.md` (new jobs from company job lists), `links.md` (open postings whose links look gone), `digest.md` (the weekly summary), `skills.md` (the weekly skills report) and `employers.md` (every employer and the whole watchlist); also `watchlist-proposals.md` and `new-employer-proposals.md` (proposals for the "Watchlist changes to review" issue) and `registry-sweep.md` (the last registry sweep). Each feed build writes `skills-dashboard.json`, `timing.json` and `pay.json`, the Trends pages' numbers |
 | `logs/YYYY/MM/` | One Markdown log per build that changed something, and one per daily run |
 | `config/board.json` | Programs, allowed values, feed columns, time zone and thresholds |
 | `config/criteria.md` | What counts as a qualifying job |
@@ -61,7 +62,7 @@ It needs one setting, made once: **Settings → Pages → Build and deployment �
 | `ROUTINE.md` | Steps for the daily collection run |
 | `.claude/skills/skills-demand-tracker/` | The Claude Code skill for upkeep of the site, skills and trends: what's built, the hard rules, and the upkeep tasks |
 | `schema/` | The file formats, as JSON Schema |
-| `scripts/` | `build_feed.py` (the build), `build_site.py` (the public site) and `list_index.py` (a one-line-per-file index) |
+| `scripts/` | `build_feed.py` (the build), `build_site.py` (the public site), `trends_reports.py` (the Trends pages' numbers as report files) and `list_index.py` (a one-line-per-file index) |
 | `tests/` | Tests for the build, with sample files |
 
 **You don't need to put a file in the right folder.** The build reads the fields and moves the file where it belongs. A file is named `<id>.json`, and the build fixes the name if it doesn't match `id`.

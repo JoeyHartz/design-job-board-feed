@@ -52,6 +52,7 @@ import new_entries  # noqa: E402
 import refresh_registry  # noqa: E402
 import registry_sweep  # noqa: E402
 import skills_report  # noqa: E402
+import trends_reports  # noqa: E402
 import weekly_digest  # noqa: E402
 
 TODAY = dt.date(2026, 12, 5)
@@ -416,6 +417,7 @@ SCRIPT_RUNS = {
     "employers_report.py": lambda r: run_main(employers_report.main, "--root", str(r), "--today", TODAY.isoformat()),
     "skills_report.py": lambda r: run_main(skills_report.main, "--root", str(r), "--today", TODAY.isoformat()),
     "weekly_digest.py": lambda r: run_main(weekly_digest.main, "--root", str(r), "--today", TODAY.isoformat()),
+    "trends_reports.py": lambda r: run_main(trends_reports.main, "--root", str(r), "--today", TODAY.isoformat()),
     "build_site.py": lambda r: run_main(build_site.main, "--root", str(r), "--out", str(r / "_site"),
                                         "--today", TODAY.isoformat()),
     "list_index.py": run_list_index,
