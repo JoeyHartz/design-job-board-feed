@@ -46,7 +46,13 @@ jobs:
     steps:
       - name: Check out
         uses: actions/checkout@v4
+        # The tip of main, not the commit that started this run: runs in the build-feed
+        # group wait for each other, and by the time this one starts an earlier one may
+        # have pushed. Building from the older commit makes generated files that clash
+        # with that push (2026-12-16: reports/skills-dashboard.json, and 26 approved
+        # postings left out of the feed).
         with:
+          ref: main
           fetch-depth: 0
 
       - name: Set up Python
