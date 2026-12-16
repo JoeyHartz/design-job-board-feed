@@ -43,9 +43,9 @@
     "requirements": "Student working toward an industrial design degree (related design or engineering degrees considered); quick hand sketching, 3D CAD, KeyShot and Adobe CC, comfort with varied prototyping methods, and awareness of engineering and manufacturing limits.",
     "apply": "Apply on the Formlabs careers page and include a portfolio."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-14",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-16",
   "lastVerified": "2026-12-14",
   "closedAt": "",
   "closedReason": "",
@@ -54,6 +54,11 @@
       "date": "2026-12-14",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-16",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",
