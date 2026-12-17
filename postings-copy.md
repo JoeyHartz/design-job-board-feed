@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**315 open jobs** · updated Dec 16, 2026 · [readable version](postings.md)
+**312 open jobs** · updated Dec 17, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (29) · [Industrial Design](#industrial-design) (174) · [Graphic Design](#graphic-design) (69) · [UI/UX & Digital Product](#uiux--digital-product) (61) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (26) · [Industrial Design](#industrial-design) (172) · [Graphic Design](#graphic-design) (69) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -192,27 +192,6 @@ Chicago, IL or remote (hybrid model)
 https://job-boards.greenhouse.io/vividseatsllc/jobs/5320849007
 ````
 
-````text
-HARMAN
-Intern - Graphic Design
-New York, NY (remote within the US allowed)
-https://jobsearch.harman.com/en_US/careers/JobDetail/Intern-Graphic-Design/33455
-````
-
-````text
-KiwiCo
-Product Design Specialist
-Mountain View, CA (hybrid, about 4 days on site)
-https://job-boards.greenhouse.io/kiwicoinc/jobs/5499420008
-````
-
-````text
-Riot Games
-Illustration Art Intern, Teamfight Tactics - Summer 2027
-Los Angeles, CA (posting also says remote only)
-https://www.riotgames.com/en/j/8356873
-````
-
 [Back to top](#copy-and-paste-job-list)
 
 ## Industrial Design
@@ -342,7 +321,7 @@ https://homeoffice-na-urbn.icims.com/jobs/47407/anthropologie-visual-display-int
 MODYN
 Internship Product Design or CMF
 Geldermalsen, Netherlands (on-site)
-https://join.com/companies/modyn/16997634-internship-product-design-or-cmf
+https://join.com/companies/modyn/17038320-internship-product-design-or-cmf
 ````
 
 ````text
@@ -983,13 +962,6 @@ https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson
 ````
 
 ````text
-Tecovas
-Junior Designer, Men's Footwear
-Austin, TX (on-site)
-https://job-boards.greenhouse.io/tecovas/jobs/8756968002
-````
-
-````text
 Under Armour
 2027 Summer Internship, Design (Apparel and Footwear)
 Baltimore, MD (hybrid or in office)
@@ -1057,13 +1029,6 @@ Salomon
 Internship – CMF Designer
 Annecy, France
 https://lemanoosh.com/jobs/internship-cmf-designer-m-f-x/
-````
-
-````text
-Shure
-Design Research Intern
-Niles, IL (hybrid)
-https://www.builtinchicago.org/job/design-research-intern/11007329
 ````
 
 ````text
@@ -2161,13 +2126,6 @@ Amplify
 Summer 2027: Product Design Intern
 Remote, US (includes 2-day in-person visit to Brooklyn, NY)
 https://jobs.ashbyhq.com/amplify/0b593144-07c5-45be-b979-6c37879e6300
-````
-
-````text
-Oura
-Hardware Interaction Designer
-San Francisco, CA · hybrid
-https://job-boards.greenhouse.io/oura/jobs/4484525009
 ````
 
 ````text

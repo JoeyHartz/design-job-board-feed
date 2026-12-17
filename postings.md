@@ -2,17 +2,17 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**315 open jobs** · updated Dec 16, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**312 open jobs** · updated Dec 17, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
-- [Closing soon](#closing-soon) (4)
-- [New this week](#new-this-week) (29)
-- **[Industrial Design](#industrial-design)** (174): [Chicago area](#industrial-design--chicago-area) (4) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (97) · [International](#industrial-design--international) (40)
+- [Closing soon](#closing-soon) (5)
+- [New this week](#new-this-week) (26)
+- **[Industrial Design](#industrial-design)** (172): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (96) · [International](#industrial-design--international) (40)
 - **[Graphic Design](#graphic-design)** (69): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (19) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (36) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (61): [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (60): [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (11): [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -26,6 +26,7 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 | Dec 18 | [Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904) | NBCUniversal (Universal Studios Hollywood) | Industrial Design |
 | Dec 18 | [Timberland: Associate Designer - Footwear](https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Hampshire--Stratham-Domain-Dr-HQ---TBL/Timberland--Associate-Designer---Footwear_R-20261120-0010-2) | Timberland | Industrial Design |
 | Dec 24 | [Industrial Design Intern](https://jobs.smartrecruiters.com/DOCO1/744000166593449) | DO & CO | Industrial Design |
+| Dec 31 | [UI/UX Design Intern (Summer 2027)](https://www.paycomonline.net/v4/ats/web.php/portal/51FD92324C8B2195D32BD3DB9EACCD81/jobs/222486) | Dimensional Innovations | ID + GD |
 
 [Back to top](#design-job-board)
 
@@ -163,26 +164,11 @@ Vivid Seats · Graphic Design · Entry-level · Full-time
 Chicago, IL or remote (hybrid model) · Pay: From $43,000 per year · Found Dec 11  
 _Builds interactive venue seating charts in Illustrator for a Chicago ticket marketplace; three openings on different shift schedules._
 
-**[Intern - Graphic Design](https://jobsearch.harman.com/en_US/careers/JobDetail/Intern-Graphic-Design/33455)**  
-HARMAN · Graphic Design · Internship · Spring 2027 (12 weeks, part-time about 20 hrs/week, starting January/February 2027)  
-New York, NY (remote within the US allowed) · Pay: $19–$28/hour depending on class standing ($19 freshman to $24 senior, $28 Master's) · Found Dec 10  
-_Part-time graphic design internship on the Drops music app team; needs a 3.0 GPA and at least sophomore year completed._
-
-**[Product Design Specialist](https://job-boards.greenhouse.io/kiwicoinc/jobs/5499420008)**  
-KiwiCo · Industrial Design · Entry-level · Full-time  
-Mountain View, CA (hybrid, about 4 days on site) · Pay: not listed · Found Dec 10  
-_Physical product design for kids' hands-on projects; asks for about a year of product design experience and runs the team's kid play-testing._
-
-**[Illustration Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/j/8356873)**  
-Riot Games · Graphic Design · Internship · Summer 2027 (12 weeks, full-time)  
-Los Angeles, CA (posting also says remote only) · Pay: $40.34/hour · **Apply by Jan 4, 2027** · Found Dec 10  
-_Promotional illustration internship for Teamfight Tactics, open to students graduating in 2028; applicants may apply to only one Riot internship._
-
 [Back to top](#design-job-board)
 
 ## Industrial Design
 
-174 jobs: [Chicago area](#industrial-design--chicago-area) (4) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (97) · [International](#industrial-design--international) (40)
+172 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (96) · [International](#industrial-design--international) (40)
 
 ### Industrial Design · Chicago area
 
@@ -195,11 +181,6 @@ _Furniture, lighting and decor design for the Kids brand; asks for a BFA in indu
 Wilson (EvoShield) · Internship · Summer 2027, about 12 weeks  
 Chicago, IL (hybrid) · Pay: $23–$24/hr · Found Nov 19  
 _Protective gear design for youth baseball and softball players; interest in the sports is a plus._
-
-**[Design Research Intern](https://www.builtinchicago.org/job/design-research-intern/11007329)**  
-Shure · Internship · Summer 2027 (12 weeks)  
-Niles, IL (hybrid) · Pay: $23–43/hr · Found Nov 4  
-_Design research for audio products and software; for design, cognitive science or research-related majors with user research experience. No visa sponsorship._
 
 **[Industrial Design Intern](https://mnml.com/careers-2026-industrial-design-intern)**  
 MNML · Internship  
@@ -717,11 +698,6 @@ Stanley Black & Decker · Internship · Summer 2027
 Towson, MD · Pay: $38,600–$62,200 annualized · Found Nov 10  
 _Industrial design for power tools despite the title; for ID majors, no visa sponsorship._
 
-**[Junior Designer, Men's Footwear](https://job-boards.greenhouse.io/tecovas/jobs/8756968002)**  
-Tecovas · Entry-level · Full-time  
-Austin, TX (on-site) · Pay: $65,000–$70,000 a year · Found Nov 10  
-_Western boots and footwear; must live in or move to Austin._
-
 **[2027 Summer Internship, Design (Apparel and Footwear)](https://careers.underarmour.com/job/Baltimore-2027-Summer-Internship%2C-Design-%28Apparel-and-Footwear%29-MD-21230/1434389000/)**  
 Under Armour · Internship · Summer 2027  
 Baltimore, MD (hybrid or in office) · Pay: not listed · Found Nov 10  
@@ -893,7 +869,7 @@ adidas · Entry-level · Full-time
 Herzogenaurach, Germany (on-site) · Pay: not listed · Found Dec 9  
 _Footwear color and materials role at adidas headquarters in Germany; work-permit rules aren't stated._
 
-**[Internship Product Design or CMF](https://join.com/companies/modyn/16997634-internship-product-design-or-cmf)**  
+**[Internship Product Design or CMF](https://join.com/companies/modyn/17038320-internship-product-design-or-cmf)**  
 MODYN · Internship · From February 1, 2027 (40 hours/week)  
 Geldermalsen, Netherlands (on-site) · Pay: not listed · Found Dec 7  
 _Mobility-focused design studio internship in product design or CMF, starting February 1, 2027; length and pay are not stated._
@@ -1441,7 +1417,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-61 jobs: [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (36) · [International](#uiux--digital-product--international) (9)
+60 jobs: [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
 
 ### UI/UX & Digital Product · Midwest
 
@@ -1642,11 +1618,6 @@ _Robotaxi rider-experience internship open to interaction, industrial, visual an
 Stanley Black & Decker · Entry-level · Full-time  
 Towson, MD (hybrid, 3 days a week on site) · Pay: $72,000–$115,900 per year · Found Nov 18  
 _Designs on-tool displays and interfaces for power tools and connected devices, and is open to industrial design and interaction design grads with 0–3 years._
-
-**[Hardware Interaction Designer](https://job-boards.greenhouse.io/oura/jobs/4484525009)**  
-Oura · Entry-level · Full-time  
-San Francisco, CA · hybrid · Pay: $127,500–$150,000 per year (Region 1) · Found Nov 16  
-_Early-career role asking for 1–3 years of experience; ID, interaction, HCI and creative technology backgrounds are welcome._
 
 **[Summer Intern - User Experience (UX)](https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---User-Experience--UX-_JR37673-1)**  
 Allegion · Internship · Summer 2027  
