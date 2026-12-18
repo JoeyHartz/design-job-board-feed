@@ -1,14 +1,77 @@
 # Copy-and-paste job list
 
-**307 open jobs** · updated Dec 18, 2026 · [readable version](postings.md)
+**316 open jobs** · updated Dec 18, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (22) · [Industrial Design](#industrial-design) (170) · [Graphic Design](#graphic-design) (66) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (31) · [Industrial Design](#industrial-design) (176) · [Graphic Design](#graphic-design) (69) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
 Added in the last 7 days, newest first.
+
+````text
+Fluke Corporation
+Industrial Design Intern
+Everett, WA · on-site (posting says remote or hybrid possible)
+https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496
+````
+
+````text
+HNI Workplace Furnishings
+Internship - Industrial Design Summer 2027
+Muscatine, IA · on-site, hybrid possible
+https://jobs.jobvite.com/hnicareers/job/oS8eBfwz
+````
+
+````text
+L&M Corrugated Container Corp.
+Designer (Corrugated)
+Platteville, WI · on-site
+https://lmcorrugatedcontainer.applytojob.com/apply/ti5Xtvj4gx/Designer-Corrugated
+````
+
+````text
+BIG - Bjarke Ingels Group
+Industrial Design Assistant
+Copenhagen, Denmark (on-site)
+https://bjarkeingelsgroup.careers.hibob.com/jobs/f995e672-7b2b-42c4-8e9f-18882d3a49f6
+````
+
+````text
+PACCAR
+Digital Marketing Design Intern - Summer 2027
+Lewisville, TX
+https://jobs.paccar.com/job/Lewisville-Digital-Marketing-Design-Intern-Summer-2027-TX-75067/1466995333/
+````
+
+````text
+Valentino
+Interior & Product Design Intern
+Milan, Italy (on-site)
+https://jobs.valentino.com/job/Milano-Interior-&-Product-Design-Intern/1465587433/
+````
+
+````text
+Valentino
+Leathergoods Design Intern
+Rome, Italy (on-site)
+https://jobs.valentino.com/job/Rome-Leathergoods-Design-Intern/1455908233/
+````
+
+````text
+Whitney Museum of American Art
+[Summer 2027] Graphic Design Intern
+New York, NY (in person)
+https://jobs.whitney.org/apply/e73AXGMBfq/Summer-2027-Graphic-Design-Intern
+````
+
+````text
+Wilson
+Team.Shop Visual Specialist
+Sparta, TN (on-site)
+https://careers-wilson.icims.com/jobs/5459/team.shop-visual-specialist/job
+````
 
 ````text
 Baxter
@@ -169,6 +232,48 @@ https://lemanoosh.com/jobs/industrial-design-internship-summer-semester-2027/
 ## Industrial Design
 
 Newest first.
+
+````text
+Fluke Corporation
+Industrial Design Intern
+Everett, WA · on-site (posting says remote or hybrid possible)
+https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496
+````
+
+````text
+HNI Workplace Furnishings
+Internship - Industrial Design Summer 2027
+Muscatine, IA · on-site, hybrid possible
+https://jobs.jobvite.com/hnicareers/job/oS8eBfwz
+````
+
+````text
+L&M Corrugated Container Corp.
+Designer (Corrugated)
+Platteville, WI · on-site
+https://lmcorrugatedcontainer.applytojob.com/apply/ti5Xtvj4gx/Designer-Corrugated
+````
+
+````text
+BIG - Bjarke Ingels Group
+Industrial Design Assistant
+Copenhagen, Denmark (on-site)
+https://bjarkeingelsgroup.careers.hibob.com/jobs/f995e672-7b2b-42c4-8e9f-18882d3a49f6
+````
+
+````text
+Valentino
+Interior & Product Design Intern
+Milan, Italy (on-site)
+https://jobs.valentino.com/job/Milano-Interior-&-Product-Design-Intern/1465587433/
+````
+
+````text
+Valentino
+Leathergoods Design Intern
+Rome, Italy (on-site)
+https://jobs.valentino.com/job/Rome-Leathergoods-Design-Intern/1455908233/
+````
 
 ````text
 Centric Brands
@@ -1365,6 +1470,27 @@ https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/
 ## Graphic Design
 
 Newest first.
+
+````text
+PACCAR
+Digital Marketing Design Intern - Summer 2027
+Lewisville, TX
+https://jobs.paccar.com/job/Lewisville-Digital-Marketing-Design-Intern-Summer-2027-TX-75067/1466995333/
+````
+
+````text
+Whitney Museum of American Art
+[Summer 2027] Graphic Design Intern
+New York, NY (in person)
+https://jobs.whitney.org/apply/e73AXGMBfq/Summer-2027-Graphic-Design-Intern
+````
+
+````text
+Wilson
+Team.Shop Visual Specialist
+Sparta, TN (on-site)
+https://careers-wilson.icims.com/jobs/5459/team.shop-visual-specialist/job
+````
 
 ````text
 CASE Agency

@@ -2,16 +2,16 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**307 open jobs** · updated Dec 18, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**316 open jobs** · updated Dec 18, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (5)
-- [New this week](#new-this-week) (22)
-- **[Industrial Design](#industrial-design)** (170): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (31) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (95) · [International](#industrial-design--international) (40)
-- **[Graphic Design](#graphic-design)** (66): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (34) · [International](#graphic-design--international) (3)
+- [New this week](#new-this-week) (31)
+- **[Industrial Design](#industrial-design)** (176): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (96) · [International](#industrial-design--international) (43)
+- **[Graphic Design](#graphic-design)** (69): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (37) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (60): [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (11): [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
@@ -33,6 +33,51 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 ## New this week
 
 Added in the last 7 days, newest first.
+
+**[Industrial Design Intern](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496)**  
+Fluke Corporation · Industrial Design · Internship · Summer 2027 (12 weeks)  
+Everett, WA · on-site (posting says remote or hybrid possible) · Pay: not listed · Found Dec 18  
+_Design enclosures for Fluke's test and measurement tools, from customer research through sketches, models and CAD; projects are matched to the intern's interests._
+
+**[Internship - Industrial Design Summer 2027](https://jobs.jobvite.com/hnicareers/job/oS8eBfwz)**  
+HNI Workplace Furnishings · Industrial Design · Internship · Summer 2027  
+Muscatine, IA · on-site, hybrid possible · Pay: Paid (rate not listed) · Found Dec 18  
+_Commercial furniture design internship on HNI's industrial design team; company housing may be available for students who need it._
+
+**[Designer (Corrugated)](https://lmcorrugatedcontainer.applytojob.com/apply/ti5Xtvj4gx/Designer-Corrugated)**  
+L&M Corrugated Container Corp. · Industrial Design · Entry-level · Full-time  
+Platteville, WI · on-site · Pay: not listed · Found Dec 18  
+_Structural corrugated packaging design role at a box plant; asks for about six months of corrugated design experience._
+
+**[Industrial Design Assistant](https://bjarkeingelsgroup.careers.hibob.com/jobs/f995e672-7b2b-42c4-8e9f-18882d3a49f6)**  
+BIG - Bjarke Ingels Group · Industrial Design · Internship · At least six months; start not stated  
+Copenhagen, Denmark (on-site) · Pay: not listed · Found Dec 17  
+_Six-month-plus internship with BIG Products, the architecture firm's furniture, lighting, mobility and installation design team; current students only._
+
+**[Digital Marketing Design Intern - Summer 2027](https://jobs.paccar.com/job/Lewisville-Digital-Marketing-Design-Intern-Summer-2027-TX-75067/1466995333/)**  
+PACCAR · Graphic Design · Internship · Summer 2027  
+Lewisville, TX · Pay: $25/hour (undergraduate); $30/hour (graduate) · Found Dec 17  
+_Marketing design internship with PACCAR Financial's brand team near Dallas; open to bachelor's students in graphic design, marketing, digital media or similar._
+
+**[Interior & Product Design Intern](https://jobs.valentino.com/job/Milano-Interior-&-Product-Design-Intern/1465587433/)**  
+Valentino · Industrial Design · Internship · Full-time internship; dates not stated  
+Milan, Italy (on-site) · Pay: €800 gross per month · Found Dec 17  
+_Store furniture and fixture design internship in Valentino's Store Planning team in Milan; asks for an industrial or interior design degree and good English._
+
+**[Leathergoods Design Intern](https://jobs.valentino.com/job/Rome-Leathergoods-Design-Intern/1455908233/)**  
+Valentino · Industrial Design · Internship · Full-time internship; dates not stated  
+Rome, Italy (on-site) · Pay: €800 gross per month · Found Dec 17  
+_Handbag design internship in Maison Valentino's women's leather goods department in Rome; asks for a fashion or accessories design degree._
+
+**[\[Summer 2027\] Graphic Design Intern](https://jobs.whitney.org/apply/e73AXGMBfq/Summer-2027-Graphic-Design-Intern)**  
+Whitney Museum of American Art · Graphic Design · Internship · Summer 2027 (June 1 – July 30, nine weeks)  
+New York, NY (in person) · Pay: $6,500 stipend · **Apply by Feb 1, 2027** · Found Dec 17  
+_Paid nine-week Hearst summer internship on the museum's Creative team; applications reviewed on a rolling basis until Feb 1._
+
+**[Team.Shop Visual Specialist](https://careers-wilson.icims.com/jobs/5459/team.shop-visual-specialist/job)**  
+Wilson · Graphic Design · Entry-level · Full-time  
+Sparta, TN (on-site) · Pay: $19–$21 per hour · Found Dec 17  
+_Production-artist job at Wilson's Sparta factory preparing approved team-uniform artwork for printing and embroidery; not a from-scratch design role._
 
 **[UI/UX Industrial Design Co-op](https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/UI-UX-Industrial-Design-Co-op_JR-213561-2)**  
 Baxter · ID + GD · Co-op  
@@ -148,7 +193,7 @@ _Six-month studio internship near Stuttgart starting March 2027 for students wit
 
 ## Industrial Design
 
-170 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (31) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (95) · [International](#industrial-design--international) (40)
+176 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (96) · [International](#industrial-design--international) (43)
 
 ### Industrial Design · Chicago area
 
@@ -170,6 +215,16 @@ _Product design studio; must live in the Chicago area. Confirm current openings 
 [Back to top](#design-job-board)
 
 ### Industrial Design · Midwest
+
+**[Internship - Industrial Design Summer 2027](https://jobs.jobvite.com/hnicareers/job/oS8eBfwz)**  
+HNI Workplace Furnishings · Internship · Summer 2027  
+Muscatine, IA · on-site, hybrid possible · Pay: Paid (rate not listed) · Found Dec 18  
+_Commercial furniture design internship on HNI's industrial design team; company housing may be available for students who need it._
+
+**[Designer (Corrugated)](https://lmcorrugatedcontainer.applytojob.com/apply/ti5Xtvj4gx/Designer-Corrugated)**  
+L&M Corrugated Container Corp. · Entry-level · Full-time  
+Platteville, WI · on-site · Pay: not listed · Found Dec 18  
+_Structural corrugated packaging design role at a box plant; asks for about six months of corrugated design experience._
 
 **[Industrial Design Co-Op](https://masco.wd1.myworkdayjobs.com/masco/job/US---Indiana---Indianapolis/Industrial-Design-Co-Op_REQ55057)**  
 Delta Faucet Company · Co-op  
@@ -337,6 +392,11 @@ _Open to recent grads with internship experience (or 1-3 years); apply by email 
 [Back to top](#design-job-board)
 
 ### Industrial Design · Elsewhere in US
+
+**[Industrial Design Intern](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496)**  
+Fluke Corporation · Internship · Summer 2027 (12 weeks)  
+Everett, WA · on-site (posting says remote or hybrid possible) · Pay: not listed · Found Dec 18  
+_Design enclosures for Fluke's test and measurement tools, from customer research through sketches, models and CAD; projects are matched to the intern's interests._
 
 **[Design Intern (Cold Weather Accessories) - Summer 2027 Internship Program](https://careers-centricbrands.icims.com/jobs/24839/design-intern-%28cold-weather-accessories%29---summer-2027-internship-program/job)**  
 Centric Brands · Internship · Summer 2027 (10 weeks, early June to mid-August)  
@@ -814,6 +874,21 @@ _Ten-week cohort internship with Williams Sonoma, Pottery Barn or PB Kids and Te
 
 ### Industrial Design · International
 
+**[Industrial Design Assistant](https://bjarkeingelsgroup.careers.hibob.com/jobs/f995e672-7b2b-42c4-8e9f-18882d3a49f6)**  
+BIG - Bjarke Ingels Group · Internship · At least six months; start not stated  
+Copenhagen, Denmark (on-site) · Pay: not listed · Found Dec 17  
+_Six-month-plus internship with BIG Products, the architecture firm's furniture, lighting, mobility and installation design team; current students only._
+
+**[Interior & Product Design Intern](https://jobs.valentino.com/job/Milano-Interior-&-Product-Design-Intern/1465587433/)**  
+Valentino · Internship · Full-time internship; dates not stated  
+Milan, Italy (on-site) · Pay: €800 gross per month · Found Dec 17  
+_Store furniture and fixture design internship in Valentino's Store Planning team in Milan; asks for an industrial or interior design degree and good English._
+
+**[Leathergoods Design Intern](https://jobs.valentino.com/job/Rome-Leathergoods-Design-Intern/1455908233/)**  
+Valentino · Internship · Full-time internship; dates not stated  
+Rome, Italy (on-site) · Pay: €800 gross per month · Found Dec 17  
+_Handbag design internship in Maison Valentino's women's leather goods department in Rome; asks for a fashion or accessories design degree._
+
 **[Junior Industrial Designer (gn) – Mountainbikes](https://propain-bikes.jobs.personio.com/job/2936700)**  
 PROPAIN Bicycles · Entry-level · Full-time  
 Vogt, Germany · on-site with 2 remote days a week · Pay: not listed · Found Dec 16  
@@ -1018,7 +1093,7 @@ _Product design and innovation consultancy._
 
 ## Graphic Design
 
-66 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (34) · [International](#graphic-design--international) (3)
+69 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (37) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
 
@@ -1178,6 +1253,21 @@ _Fashion retail marketing design; asks for 1–2 years in a fast-paced creative 
 [Back to top](#design-job-board)
 
 ### Graphic Design · Elsewhere in US
+
+**[Digital Marketing Design Intern - Summer 2027](https://jobs.paccar.com/job/Lewisville-Digital-Marketing-Design-Intern-Summer-2027-TX-75067/1466995333/)**  
+PACCAR · Internship · Summer 2027  
+Lewisville, TX · Pay: $25/hour (undergraduate); $30/hour (graduate) · Found Dec 17  
+_Marketing design internship with PACCAR Financial's brand team near Dallas; open to bachelor's students in graphic design, marketing, digital media or similar._
+
+**[\[Summer 2027\] Graphic Design Intern](https://jobs.whitney.org/apply/e73AXGMBfq/Summer-2027-Graphic-Design-Intern)**  
+Whitney Museum of American Art · Internship · Summer 2027 (June 1 – July 30, nine weeks)  
+New York, NY (in person) · Pay: $6,500 stipend · **Apply by Feb 1, 2027** · Found Dec 17  
+_Paid nine-week Hearst summer internship on the museum's Creative team; applications reviewed on a rolling basis until Feb 1._
+
+**[Team.Shop Visual Specialist](https://careers-wilson.icims.com/jobs/5459/team.shop-visual-specialist/job)**  
+Wilson · Entry-level · Full-time  
+Sparta, TN (on-site) · Pay: $19–$21 per hour · Found Dec 17  
+_Production-artist job at Wilson's Sparta factory preparing approved team-uniform artwork for printing and embroidery; not a from-scratch design role._
 
 **[Intern, Graphic / Packaging Design](https://job-boards.greenhouse.io/caseagency/jobs/4025148007)**  
 CASE Agency · Internship · About 10–14 weeks, full-time  
