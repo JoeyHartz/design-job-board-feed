@@ -72,5 +72,6 @@
   "newSkillCategories": {
     "Machine shop": "Making and craft"
   },
-  "postedAt": "2026-11-18"
+  "postedAt": "2026-11-18",
+  "lastCheckFailed": "2026-12-18"
 }

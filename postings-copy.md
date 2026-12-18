@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**312 open jobs** · updated Dec 17, 2026 · [readable version](postings.md)
+**307 open jobs** · updated Dec 18, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (26) · [Industrial Design](#industrial-design) (172) · [Graphic Design](#graphic-design) (69) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (22) · [Industrial Design](#industrial-design) (170) · [Graphic Design](#graphic-design) (66) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -162,34 +162,6 @@ Studio Storti
 Industrial Design Internship (Summer Semester 2027)
 Ludwigsburg (Stuttgart area), Germany
 https://lemanoosh.com/jobs/industrial-design-internship-summer-semester-2027/
-````
-
-````text
-Delta Faucet Company
-Industrial Design Co-Op
-Indianapolis, IN
-https://masco.wd1.myworkdayjobs.com/masco/job/US---Indiana---Indianapolis/Industrial-Design-Co-Op_REQ55057
-````
-
-````text
-Skyline Exhibits
-Exhibit Designer I
-Eagan, MN (in office)
-https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3ac0c0b7-b658-44c7-bc43-b2da9281dece&ccId=19000101_000001&jobId=600764&lang=en_US
-````
-
-````text
-Target
-UX Designer - Guest
-Minneapolis, MN (hybrid)
-https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Guest_R0000481680
-````
-
-````text
-Vivid Seats
-Graphic Mapping Associate
-Chicago, IL or remote (hybrid model)
-https://job-boards.greenhouse.io/vividseatsllc/jobs/5320849007
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -451,13 +423,6 @@ https://lemanoosh.com/jobs/industrial-design-intern-40/
 ````
 
 ````text
-Garmin
-CMF Designer Intern
-Olathe, KS (Kansas City area headquarters)
-https://careers.garmin.com/jobs/19918?lang=en-us
-````
-
-````text
 Hyundai America Technical Center (Hyundai Design North America)
 CAS Design Intern (Summer 2027)
 Irvine, CA
@@ -560,13 +525,6 @@ Specialized
 Early Career Industrial Designer
 Morgan Hill, CA (office)
 https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Industrial-Designer_R0012126
-````
-
-````text
-BMW Group Designworks
-Intern, Automotive Design - Spring 2027
-Santa Monica, CA (hybrid)
-https://jobs.bmwgroup.com/job/Santa-Monica-Intern%2C-Automotive-Design-Spring-2027-Cali/1447251833/
 ````
 
 ````text
@@ -1549,13 +1507,6 @@ https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/
 ````
 
 ````text
-adidas
-Assistant Graphic Designer - Creation Center Portland
-Portland, OR (Creation Center; hybrid)
-https://jobs.adidas-group.com/job/Portland-Assistant-Graphic-Designer-Creation-Center-Portland-OR/1461927933/
-````
-
-````text
 General Motors
 Graphic Designer
 Warren, MI (GM Global Technical Center, on-site)
@@ -1602,13 +1553,6 @@ EBizCharge
 Graphic Designer I
 Irvine, CA
 https://ats.rippling.com/ebizcharge/jobs/7413e1ae-6d98-4a26-b478-e1bc2f67ba82
-````
-
-````text
-Stellantis
-2027 Product Design Office (PDO) – Digital and Animation Design Internship
-Auburn Hills, MI · on-site
-https://careers.stellantis.com/job/23787239/2027-product-design-office-pdo-digital-and-animation-design-internship-auburn-hills-mi/
 ````
 
 ````text
@@ -1882,13 +1826,6 @@ SPX Technologies
 Graphic Design Intern
 Burr Ridge, IL (on-site)
 https://careers.spx.com/job/Burr-Ridge-Graphic-Design-Intern-Illi-60527/1433986600/
-````
-
-````text
-Storable
-Junior Graphic Designer
-Bellevue, WA (hybrid, 3 days a week in office)
-https://www.storable.com/about-us/culture/careers/?gh_jid=6229546004
 ````
 
 [Back to top](#copy-and-paste-job-list)

@@ -2,16 +2,16 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**312 open jobs** · updated Dec 17, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**307 open jobs** · updated Dec 18, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (5)
-- [New this week](#new-this-week) (26)
-- **[Industrial Design](#industrial-design)** (172): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (96) · [International](#industrial-design--international) (40)
-- **[Graphic Design](#graphic-design)** (69): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (19) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (36) · [International](#graphic-design--international) (3)
+- [New this week](#new-this-week) (22)
+- **[Industrial Design](#industrial-design)** (170): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (31) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (95) · [International](#industrial-design--international) (40)
+- **[Graphic Design](#graphic-design)** (66): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (34) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (60): [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (11): [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
@@ -144,31 +144,11 @@ Studio Storti · Industrial Design · Internship · At least 6 months from March
 Ludwigsburg (Stuttgart area), Germany · Pay: not listed · Found Dec 14  
 _Six-month studio internship near Stuttgart starting March 2027 for students with four or more semesters of ID or product design; apply by email with a PDF portfolio._
 
-**[Industrial Design Co-Op](https://masco.wd1.myworkdayjobs.com/masco/job/US---Indiana---Indianapolis/Industrial-Design-Co-Op_REQ55057)**  
-Delta Faucet Company · Industrial Design · Co-op  
-Indianapolis, IN · Pay: $18.50/hour (hiring target) · Found Dec 11  
-_Part-time co-op on Delta's kitchen and bath product design team at its Indianapolis headquarters; start date not stated._
-
-**[Exhibit Designer I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3ac0c0b7-b658-44c7-bc43-b2da9281dece&ccId=19000101_000001&jobId=600764&lang=en_US)**  
-Skyline Exhibits · Industrial Design · Entry-level · Full-time  
-Eagan, MN (in office) · Pay: $60,000–$70,000 per year · Found Dec 11  
-_Junior trade-show booth designer at an exhibit maker near Minneapolis; portfolio of 3D and graphic work required._
-
-**[UX Designer - Guest](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Designer---Guest_R0000481680)**  
-Target · UI/UX & Digital Product · Entry-level · Full-time  
-Minneapolis, MN (hybrid) · Pay: $75,400–$135,700 per year · Found Dec 11  
-_Early-career product designer on Target's guest-facing digital team at its Minneapolis headquarters, working under senior designers._
-
-**[Graphic Mapping Associate](https://job-boards.greenhouse.io/vividseatsllc/jobs/5320849007)**  
-Vivid Seats · Graphic Design · Entry-level · Full-time  
-Chicago, IL or remote (hybrid model) · Pay: From $43,000 per year · Found Dec 11  
-_Builds interactive venue seating charts in Illustrator for a Chicago ticket marketplace; three openings on different shift schedules._
-
 [Back to top](#design-job-board)
 
 ## Industrial Design
 
-172 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (96) · [International](#industrial-design--international) (40)
+170 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (31) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (95) · [International](#industrial-design--international) (40)
 
 ### Industrial Design · Chicago area
 
@@ -210,11 +190,6 @@ _Structural packaging and display design job at an employee-owned corrugated mak
 General Motors · Entry-level · Full-time  
 Warren, MI (GM Design, on-site) · Pay: not listed · Found Dec 5  
 _Entry-level exhibit and environment design role in GM Design, open to industrial design graduates; relocation offered._
-
-**[CMF Designer Intern](https://careers.garmin.com/jobs/19918?lang=en-us)**  
-Garmin · Internship  
-Olathe, KS (Kansas City area headquarters) · Pay: not listed · Found Dec 2  
-_Full-time CMF internship at Garmin's US headquarters near Kansas City; generally asks for a 3.0 GPA and a portfolio of school projects._
 
 **[Associate Product Designer - Furniture and Lighting](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Associate-Product-Designer--Furniture-and-Lighting_R0000480769)**  
 Target · Entry-level · Full-time  
@@ -537,11 +512,6 @@ _Corrugated packaging design internship at a box plant for current college stude
 Specialized · Entry-level · Full-time  
 Morgan Hill, CA (office) · Pay: not listed · Found Nov 23  
 _Associate-level industrial design role on bicycles, components and equipment; internship, co-op or academic work counts toward the 1+ year of experience._
-
-**[Intern, Automotive Design - Spring 2027](https://jobs.bmwgroup.com/job/Santa-Monica-Intern%2C-Automotive-Design-Spring-2027-Cali/1447251833/)**  
-BMW Group Designworks · Internship · Spring 2027 (Jan 11 – May 14, 2027)  
-Santa Monica, CA (hybrid) · Pay: $25.30/hr (undergraduate); $32.20/hr (graduate) · Found Nov 20  
-_Full-time transportation design internship for students who have completed at least 60 credit hours with a 3.0+ GPA; no relocation help._
 
 **[Industrial Designer, CMF](https://www.weaverobotics.com/careers/ed12571e-6c37-40b2-abc5-2aa43c7ba57c)**  
 Weave Robotics · Internship · Six months from January 2027  
@@ -1048,7 +1018,7 @@ _Product design and innovation consultancy._
 
 ## Graphic Design
 
-69 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (19) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (36) · [International](#graphic-design--international) (3)
+66 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (34) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
 
@@ -1110,11 +1080,6 @@ _Full-time summer role on the brand team of a Minneapolis tech consulting firm; 
 General Motors · Entry-level · Full-time  
 Warren, MI (GM Global Technical Center, on-site) · Pay: not listed · Found Dec 5  
 _Early-career graphics role in GM Design covering vehicle and product graphics plus event and environmental graphics; internships and school projects count toward the experience asked._
-
-**[2027 Product Design Office (PDO) – Digital and Animation Design Internship](https://careers.stellantis.com/job/23787239/2027-product-design-office-pdo-digital-and-animation-design-internship-auburn-hills-mi/)**  
-Stellantis · Internship · Summer 2027 (May–August)  
-Auburn Hills, MI · on-site · Pay: Paid (rate not listed) · Found Dec 1  
-_Visualization and animation internship in Stellantis' design office; open to transportation, visual communication, graphic, UX or animation design students past freshman year; no sponsorship._
 
 **[Graphic Designer – Beauty](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Graphic-Designer---Beauty_R000154182)**  
 Procter & Gamble · Entry-level · Full-time  
@@ -1279,11 +1244,6 @@ Pottery Barn (Williams-Sonoma, Inc.) · Entry-level · Full-time
 San Francisco, CA · on-site · Pay: not listed · Found Dec 6  
 _Associate print and textile designer in Pottery Barn's in-house art studio, focused on collaborations and licensing; asks for about 2 years of related experience._
 
-**[Assistant Graphic Designer - Creation Center Portland](https://jobs.adidas-group.com/job/Portland-Assistant-Graphic-Designer-Creation-Center-Portland-OR/1461927933/)**  
-adidas · Entry-level · Full-time  
-Portland, OR (Creation Center; hybrid) · Pay: not listed · Found Dec 5  
-_Assistant-level apparel graphics role at adidas's Portland creation center; no minimum years of experience stated._
-
 **[Animation Art Intern - Summer 2027](https://www.riotgames.com/en/j/8356855)**  
 Riot Games · Internship · Summer 2027 (10–12 weeks, full-time)  
 Los Angeles, CA (posting also says remote only) · Pay: $35.48/hour · **Apply by Jan 4, 2027** · Found Dec 5  
@@ -1388,11 +1348,6 @@ _Broadcast news graphics. Sophomores and above; a Spring 2027 session is also po
 HUSH · Internship · 3 months minimum, full-time  
 Brooklyn, NY · Pay: $20/hr · Found Oct 23  
 _Experiential design studio. Recent graduates only; current students aren't eligible._
-
-**[Junior Graphic Designer](https://www.storable.com/about-us/culture/careers/?gh_jid=6229546004)**  
-Storable · Entry-level · Full-time  
-Bellevue, WA (hybrid, 3 days a week in office) · Pay: $70,000–$100,000/year · Found Oct 23  
-_Software company's brand team. About 1 year of experience._
 
 [Back to top](#design-job-board)
 

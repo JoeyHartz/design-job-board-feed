@@ -17,12 +17,12 @@
   "url": "https://www.storable.com/about-us/culture/careers/?gh_jid=6229546004",
   "source": "LinkedIn",
   "note": "Software company's brand team. About 1 year of experience.",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-18",
   "lastVerified": "2026-12-05",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-18",
+  "closedReason": "no longer listed (re-checked 2026-12-18)",
   "statusHistory": [
     {
       "date": "2026-11-05",
@@ -43,6 +43,11 @@
       "date": "2026-12-05",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-18",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-18)"
     }
   ],
   "facts": {

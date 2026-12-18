@@ -18,8 +18,8 @@
   "note": "Product development consultancy; rolling applications.",
   "status": "open",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-11-23",
-  "lastVerified": "2026-12-05",
+  "lastUpdated": "2026-12-18",
+  "lastVerified": "2026-12-18",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -29,7 +29,23 @@
       "reason": "imported from artifact"
     }
   ],
-  "facts": {},
+  "facts": {
+    "requirements": "Asks for a student on a relevant engineering degree with a strong academic record, a portfolio and A-level grades; the work covers CAD detailing, design for manufacture and assembly, hands-on prototyping, testing and presenting to clients. The application asks about the right to work in the UK."
+  },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "cad-general",
+    "dfm",
+    "prototyping",
+    "presentation-skills",
+    "client-communication"
+  ],
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "cycle": "Rolling",
+  "postedAt": "2026-10-01"
 }
