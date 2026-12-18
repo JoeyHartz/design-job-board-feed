@@ -1116,6 +1116,21 @@
       "category": "Software",
       "programs": ["UX"],
       "match": ["typescript"]
+    },
+    {
+      "id": "adobe-express",
+      "name": "Adobe Express",
+      "category": "Software",
+      "programs": ["GD"],
+      "match": ["adobe express"]
+    },
+    {
+      "id": "cape",
+      "name": "CAPE",
+      "category": "Software",
+      "programs": ["ID"],
+      "match": [],
+      "matchCase": ["CAPE"]
     }
   ]
 }
