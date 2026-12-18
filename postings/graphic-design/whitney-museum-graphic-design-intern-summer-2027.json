@@ -45,9 +45,9 @@
     "requirements": "Enrolled in an undergraduate or graduate graphic design, communication design or related program with at least two years of coursework done. Needs InDesign, Illustrator and Photoshop, good typography and layout, and a portfolio; Figma is a plus.",
     "apply": "Apply on the Whitney's job site with resume, cover letter and portfolio by February 1, 2027."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-17",
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "lastVerified": "2026-12-17",
   "closedAt": "",
   "closedReason": "",
@@ -56,6 +56,11 @@
       "date": "2026-12-17",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-18",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

@@ -41,9 +41,9 @@
     "requirements": "High school diploma (associate's degree or equivalent experience preferred) and at least one year using Adobe Illustrator or another vector tool. Production or order-processing experience, a sharp eye for color and detail, and the ability to follow artwork specs are wanted.",
     "apply": "Apply online through Wilson's iCIMS careers site."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-17",
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "lastVerified": "2026-12-17",
   "closedAt": "",
   "closedReason": "",
@@ -52,6 +52,11 @@
       "date": "2026-12-17",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-18",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

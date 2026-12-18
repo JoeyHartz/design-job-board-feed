@@ -42,9 +42,9 @@
     "requirements": "Current industrial, product or furniture design student with at least two years of design school done (master's graduates can't be interns under Danish rules), free for six months or more. Strong 3D modeling in Rhino; SolidWorks, KeyShot, Grasshopper and Blender welcome; basic Photoshop, Illustrator and InDesign; AI prompting and hands-on prototyping valued.",
     "apply": "Upload a CV and portfolio on BIG's careers site; applications without a portfolio aren't considered."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-17",
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "lastVerified": "2026-12-17",
   "closedAt": "",
   "closedReason": "",
@@ -53,6 +53,11 @@
       "date": "2026-12-17",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-18",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

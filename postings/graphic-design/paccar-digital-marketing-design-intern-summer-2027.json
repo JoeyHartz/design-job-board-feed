@@ -49,9 +49,9 @@
     "requirements": "Working toward a bachelor's in graphic design, marketing, communications, digital media, advertising or similar. Needs Photoshop, Illustrator and InDesign plus PowerPoint, Word and Excel, social media familiarity and basic marketing sense; Canva, Adobe Express, Premiere Pro or After Effects and social analytics know-how are a plus.",
     "apply": "Apply online through PACCAR's careers site."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-17",
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "lastVerified": "2026-12-17",
   "closedAt": "",
   "closedReason": "",
@@ -60,6 +60,11 @@
       "date": "2026-12-17",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-18",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",

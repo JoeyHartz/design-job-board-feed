@@ -17,7 +17,7 @@
   "url": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496",
   "source": "Watchlist · Just ID Jobs",
   "note": "Design enclosures for Fluke's test and measurement tools, from customer research through sketches, models and CAD; projects are matched to the intern's interests.",
-  "status": "pending",
+  "status": "open",
   "postedAt": "2026-12-15",
   "eligibility": {
     "classStanding": "not-stated",
@@ -34,6 +34,11 @@
       "date": "2026-12-18",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-18",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "facts": {

@@ -41,9 +41,9 @@
     "requirements": "A degree in fashion design, accessories design or similar. Good iPad drawing, Illustrator, Photoshop and InDesign, strong organization and attention to detail, and an interest in luxury leather goods.",
     "apply": "Apply online through Valentino's careers site."
   },
-  "status": "pending",
+  "status": "open",
   "firstSeen": "2026-12-17",
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "lastVerified": "2026-12-17",
   "closedAt": "",
   "closedReason": "",
@@ -52,6 +52,11 @@
       "date": "2026-12-17",
       "status": "pending",
       "reason": "added, waiting for approval"
+    },
+    {
+      "date": "2026-12-18",
+      "status": "open",
+      "reason": "approved by JoeyHartz"
     }
   ],
   "previousStatus": "",
