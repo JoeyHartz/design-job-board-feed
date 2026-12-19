@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**316 open jobs** · updated Dec 18, 2026 · [readable version](postings.md)
+**313 open jobs** · updated Dec 19, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (31) · [Industrial Design](#industrial-design) (176) · [Graphic Design](#graphic-design) (69) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (31) · [Industrial Design](#industrial-design) (173) · [Graphic Design](#graphic-design) (69) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -444,13 +444,6 @@ https://www.wayup.com/i-Automotive-j-Technical-Intern-Vehicle-Design-Studio-Inte
 ````
 
 ````text
-Timberland
-Timberland: Associate Designer - Footwear
-Stratham, NH (hybrid, at least 3 days a week at HQ)
-https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Hampshire--Stratham-Domain-Dr-HQ---TBL/Timberland--Associate-Designer---Footwear_R-20261120-0010-2
-````
-
-````text
 Tory Burch
 Temp - Assistant Designer, Runway Footwear
 New York, NY
@@ -595,13 +588,6 @@ SharkNinja
 Spring 2027: Industrial Design Co-op (January through June) – New York, NY
 New York, NY · on-site 5 days a week
 https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006
-````
-
-````text
-NBCUniversal (Universal Studios Hollywood)
-Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027
-Universal City, CA (on-site)
-https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904
 ````
 
 ````text
@@ -1253,13 +1239,6 @@ Dimensional Innovations
 Innovation Lab Intern (Summer 2027)
 Overland Park, KS
 https://www.paycomonline.net/v4/ats/web.php/portal/51FD92324C8B2195D32BD3DB9EACCD81/jobs/223201
-````
-
-````text
-Disney Consumer Products
-Product Design (Toys) Intern – Spring 2027
-Kissimmee, FL
-https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Kissimmee-FL-USA/Product-Design--Toys--Intern--Spring-2027_10160487-1
 ````
 
 ````text

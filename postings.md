@@ -2,15 +2,15 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**316 open jobs** · updated Dec 18, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**313 open jobs** · updated Dec 19, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
-- [Closing soon](#closing-soon) (5)
+- [Closing soon](#closing-soon) (2)
 - [New this week](#new-this-week) (31)
-- **[Industrial Design](#industrial-design)** (176): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (96) · [International](#industrial-design--international) (43)
+- **[Industrial Design](#industrial-design)** (173): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (93) · [International](#industrial-design--international) (43)
 - **[Graphic Design](#graphic-design)** (69): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (37) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (60): [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (11): [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
@@ -22,9 +22,6 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 
 | Apply by | Job | Company | Program |
 |---|---|---|---|
-| Dec 18 | [Product Design (Toys) Intern – Spring 2027](https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Kissimmee-FL-USA/Product-Design--Toys--Intern--Spring-2027_10160487-1) | Disney Consumer Products | Industrial Design |
-| Dec 18 | [Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904) | NBCUniversal (Universal Studios Hollywood) | Industrial Design |
-| Dec 18 | [Timberland: Associate Designer - Footwear](https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Hampshire--Stratham-Domain-Dr-HQ---TBL/Timberland--Associate-Designer---Footwear_R-20261120-0010-2) | Timberland | Industrial Design |
 | Dec 24 | [Industrial Design Intern](https://jobs.smartrecruiters.com/DOCO1/744000166593449) | DO & CO | Industrial Design |
 | Dec 31 | [UI/UX Design Intern (Summer 2027)](https://www.paycomonline.net/v4/ats/web.php/portal/51FD92324C8B2195D32BD3DB9EACCD81/jobs/222486) | Dimensional Innovations | ID + GD |
 
@@ -193,7 +190,7 @@ _Six-month studio internship near Stuttgart starting March 2027 for students wit
 
 ## Industrial Design
 
-176 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (96) · [International](#industrial-design--international) (43)
+173 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (93) · [International](#industrial-design--international) (43)
 
 ### Industrial Design · Chicago area
 
@@ -468,11 +465,6 @@ Rivian · Internship
 Irvine, CA · Pay: $25–$33/hour · Found Dec 5  
 _Interior design internship in Rivian's vehicle studio for students graduating May 2028 to December 2029; portfolio required._
 
-**[Timberland: Associate Designer - Footwear](https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Hampshire--Stratham-Domain-Dr-HQ---TBL/Timberland--Associate-Designer---Footwear_R-20261120-0010-2)**  
-Timberland · Entry-level · Full-time  
-Stratham, NH (hybrid, at least 3 days a week at HQ) · Pay: $56,000–$70,000/year · **Apply by Dec 18, 2026** · Found Dec 5  
-_Entry-level men's footwear design role at Timberland HQ asking for 0–2 years of experience; includes seasonal travel to Asia._
-
 **[Temp - Assistant Designer, Runway Footwear](https://toryburch.wd1.myworkdayjobs.com/toryburchcareers/job/New-York-NY/Temp---Assistant-Designer--Runway-Footwear_R0028859)**  
 Tory Burch · Entry-level · Temporary, full-time  
 New York, NY · Pay: $26–$31/hour · Found Dec 5  
@@ -552,11 +544,6 @@ _Forklift and material-handling ID co-op at Crown's Kinston, NC site for student
 SharkNinja · Co-op · January–June 2027  
 New York, NY · on-site 5 days a week · Pay: $30–$36/hour · Found Nov 27  
 _New York-based requisition of the Spring 2027 ID co-op (the Needham, MA one is listed separately); one line in the posting still says Needham, so confirm the location with the recruiter._
-
-**[Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904)**  
-NBCUniversal (Universal Studios Hollywood) · Internship · Summer 2027 (Jun 7 – Aug 13 for semester schools; Jun 21 – Aug 27 for quarter schools)  
-Universal City, CA (on-site) · Pay: $22.00–$25.00 per hour · **Apply by Dec 18, 2026** · Found Nov 25  
-_Themed-entertainment design for live theme park events; Industrial Design is a named major, and applicants must be enrolled students (sophomore or above) authorized to work in the US without sponsorship._
 
 **[Intern, Exterior Design, Summer 2027](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007)**  
 Lucid Motors · Internship · Summer 2027 (12 weeks, May–August or June–September)  
@@ -812,10 +799,6 @@ _Juniors or seniors; email cover letter, resume and portfolio to the studio._
 Box Clever · Internship · 3–6 months, starts Nov 2026  
 San Francisco, CA · Pay: not listed · Found Oct 22  
 _Good fit for a student taking a semester off or a recent grad._
-
-**[Product Design (Toys) Intern – Spring 2027](https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Kissimmee-FL-USA/Product-Design--Toys--Intern--Spring-2027_10160487-1)**  
-Disney Consumer Products · Internship · Jan–Jun 2027, full-time  
-Kissimmee, FL · Pay: $23/hr · **Apply by Dec 18, 2026** · Found Oct 22
 
 **[Industrial Design Fellowship](https://careers.formlabs.com/job/8028577/apply/?gh_jid=8028577)**  
 Formlabs · Entry-level · Six months, full-time on-site  
