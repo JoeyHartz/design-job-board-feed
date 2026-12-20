@@ -1,6 +1,6 @@
 # Copy-and-paste job list
 
-**313 open jobs** · updated Dec 19, 2026 · [readable version](postings.md)
+**313 open jobs** · updated Dec 20, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
