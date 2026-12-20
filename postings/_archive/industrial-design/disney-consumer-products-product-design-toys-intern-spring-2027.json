@@ -43,7 +43,7 @@
   "url": "https://disney.wd5.myworkdayjobs.com/disneycareerdc/job/Kissimmee-FL-USA/Product-Design--Toys--Intern--Spring-2027_10160487-1",
   "source": "Watchlist · Physical Design Internships",
   "note": "",
-  "status": "open",
+  "status": "closed",
   "eligibility": {
     "classStanding": "senior",
     "workAuthorization": "no-sponsorship",
@@ -51,15 +51,20 @@
   },
   "postedAt": "2026-10-19",
   "firstSeen": "2026-10-22",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-19",
   "lastVerified": "2026-11-24",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-19",
+  "closedReason": "deadline passed (2026-12-18)",
   "statusHistory": [
     {
       "date": "2026-11-05",
       "status": "open",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-19",
+      "status": "closed",
+      "reason": "deadline passed (2026-12-18)"
     }
   ],
   "facts": {
