@@ -9,39 +9,106 @@
     "ID"
    ],
    "segment": "Transportation",
-   "postings": 5,
+   "postings": 7,
    "region": 0,
    "careersUrl": "",
    "method": "successfactors",
    "sourceUrl": "https://careers.hmgics.com",
    "board": "successfactors:careers.hmgics.com",
    "verdict": "new-check-name",
-   "jobCount": 28,
+   "jobCount": 27,
    "designJobs": 1,
    "levelJobs": 0,
    "sampleTitles": [
     "UI/UX Designer"
    ],
    "evidence": [
-    "postings: 5 on the board (5 open), found through a job board or search",
+    "postings: 7 on the board (7 open), found through a job board or search",
     "check the name: the registry calls this board \"Hyundai Motor Group Innovation Center Singapore\"",
     "job list (verified, via registry): domain: the board gives hyundai.com, which is also the entry's",
     "job list (verified, via registry): registry: career-ops lists \"Hyundai Motor Group Innovation Center Singapore\" on this board (not counted as proof)"
+   ]
+  },
+  {
+   "kind": "new",
+   "id": "sephora",
+   "company": "Sephora",
+   "via": "employers report",
+   "programs": [
+    "GD"
+   ],
+   "segment": "Retail and consumer brands",
+   "postings": 3,
+   "region": 0,
+   "careersUrl": "",
+   "method": "successfactors",
+   "sourceUrl": "https://jobs.sephora.com",
+   "board": "successfactors:jobs.sephora.com",
+   "verdict": "new",
+   "jobCount": 679,
+   "designJobs": 9,
+   "levelJobs": 0,
+   "sampleTitles": [
+    "Graphic Designer",
+    "Head of Marketing Animation",
+    "Manager, Brand Marketing (Contract)",
+    "Permanent Contract - Brand Marketing Group Manager (M/W/X)",
+    "Senior Brand Media Manager - 12 Month Fixed Term Contract"
+   ],
+   "evidence": [
+    "postings: 3 on the board (3 open), found through a job board or search",
+    "job list (verified, via registry): domain: the board gives sephora.com, which is also the entry's",
+    "job list (verified, via registry): name: the board's page title is \"Sephora\"",
+    "job list (verified, via registry): registry: career-ops lists \"Sephora\" on this board (not counted as proof)"
+   ]
+  },
+  {
+   "kind": "new",
+   "id": "valentino",
+   "company": "Valentino",
+   "via": "employers report",
+   "programs": [
+    "ID"
+   ],
+   "segment": "Fashion, footwear and accessories",
+   "postings": 2,
+   "region": 0,
+   "careersUrl": "",
+   "method": "successfactors",
+   "sourceUrl": "https://jobs.valentino.com",
+   "board": "successfactors:jobs.valentino.com",
+   "verdict": "new",
+   "jobCount": 61,
+   "designJobs": 5,
+   "levelJobs": 4,
+   "sampleTitles": [
+    "Graphic Design Intern",
+    "Interior & Product Design Intern",
+    "Leathergoods Design Intern",
+    "Man Knit & Jersey Design Intern",
+    "Store Manager - Serravalle Designer Outlet"
+   ],
+   "evidence": [
+    "postings: 2 on the board (2 open), found through a job board or search",
+    "job list (verified, via registry): link: a job on this board has the same link as one of the entry's postings",
+    "job list (verified, via registry): domain: the board gives valentino.com, which is also the entry's",
+    "job list (verified, via registry): name: the board's page title is \"Life the Maison / Valentino\"",
+    "job list (verified, via registry): registry: career-ops lists \"Valentino\" on this board (not counted as proof)"
    ]
   }
  ],
  "sources": {
   "employers report": {
-   "note": "1 employers with 2+ postings and no watchlist entry, sent through the discovery probe",
+   "note": "3 employers with 2+ postings and no watchlist entry, sent through the discovery probe",
    "registry": {
     "source": "https://github.com/career-ops-hq/career-ops",
     "commit": "dab4bd1316106e77b7d53ead51f09d8fa3cb28de",
     "committed": "2026-12-05",
     "rows": 48635
    },
-   "generated": "2026-12-15T04:51-06:00",
-   "proposals": 1
+   "generated": "2026-12-21T15:42-06:00",
+   "proposals": 3
   }
  },
- "generated": "2026-12-15T04:51-06:00"
+ "generated": "2026-12-21T15:42-06:00"
 }
