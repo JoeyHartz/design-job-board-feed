@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**313 open jobs** · updated Dec 20, 2026 · [readable version](postings.md)
+**307 open jobs** · updated Dec 21, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (31) · [Industrial Design](#industrial-design) (173) · [Graphic Design](#graphic-design) (69) · [UI/UX & Digital Product](#uiux--digital-product) (60) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (25) · [Industrial Design](#industrial-design) (170) · [Graphic Design](#graphic-design) (68) · [UI/UX & Digital Product](#uiux--digital-product) (58) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -183,48 +183,6 @@ Menasha
 Associate Structural Designer
 Lyndhurst, NJ (on-site)
 https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Lyndhurst-New-Jersey/Associate-Structural-Designer_R17214
-````
-
-````text
-DO & CO
-Industrial Design Intern
-Vienna, Austria (city-center office)
-https://jobs.smartrecruiters.com/DOCO1/744000166593449
-````
-
-````text
-Formlabs
-Industrial Design Intern (Summer 2027)
-Somerville, MA (on-site)
-https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744
-````
-
-````text
-Sephora
-Intern, Design, Fragrance Marketing
-San Francisco, CA
-https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design%2C-Fragrance-Marketing-CA-USA_519969/1380694155/
-````
-
-````text
-Sephora
-Intern, Design Intern, Hair Category Marketing
-San Francisco, CA
-https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design-Intern%2C-Hair-Category-Marketing-CA-USA_519957/1373842455/
-````
-
-````text
-Sephora
-Intern, Marketing, Loyalty Creative
-San Francisco, CA (hybrid)
-https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Marketing%2C-Loyalty-Creative-CA-USA_519957/1380696355/
-````
-
-````text
-Studio Storti
-Industrial Design Internship (Summer Semester 2027)
-Ludwigsburg (Stuttgart area), Germany
-https://lemanoosh.com/jobs/industrial-design-internship-summer-semester-2027/
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -885,20 +843,6 @@ https://keytechinc.hire.trakstar.com/jobs/fk0hb45/
 ````
 
 ````text
-Naked Wolfe
-Footwear & Accessories Designer
-London, UK · on-site
-https://apply.workable.com/naked-wolfe/jobs/view/9654AD3C19
-````
-
-````text
-Naked Wolfe
-Junior Footwear Designer & Product Developer
-Los Angeles (West Hollywood), CA · on-site
-https://apply.workable.com/naked-wolfe/jobs/view/A50EE1AB83
-````
-
-````text
 PA Consulting (Essential Design)
 2027 Graduate Industrial Designer
 Bray, Co. Wicklow, Ireland · on-site
@@ -1249,13 +1193,6 @@ https://careers.formlabs.com/job/8028577/apply/?gh_jid=8028577
 ````
 
 ````text
-General Motors
-2027 Summer Intern – Creative Design (Interior/Exterior)
-Warren, MI or Pasadena, CA
-https://search-careers.gm.com/en/jobs/jr-202619314/2027-summer-intern-creative-design-interior-exterior/
-````
-
-````text
 HARMAN
 Intern, Industrial Design
 Shenzhen, China
@@ -1273,7 +1210,7 @@ https://harman.wd3.myworkdayjobs.com/HARMAN/job/Shenzhen---Guangdong-China/Inter
 Henkel
 Industrial Design Intern (May–Dec 2027)
 Trumbull, CT
-https://www.henkel-northamerica.com/careers/jobs-and-application/2239486-2239486
+https://www.henkel.com/careers/find-your-job-apply/2239486-2239486
 ````
 
 ````text
@@ -1850,13 +1787,6 @@ https://disney.wd5.myworkdayjobs.com/en-US/disneycareer/job/Lake-Buena-Vista-FL-
 ````
 
 ````text
-Polaris
-Digital Animation Intern
-Medina, MN
-https://polaris.wd5.myworkdayjobs.com/PolarisJobs/job/Medina-MN-USA/Digital-Animation-Intern_R31552
-````
-
-````text
 Rogue Fitness
 Junior Graphic Designer
 Columbus, OH (on-site)
@@ -2315,20 +2245,6 @@ HDR
 User Experience Designer Intern
 Omaha, NE
 https://www.wayup.com/i-Engineering-j-User-Experience-Designer-Intern-HDR-Inc-318995044959383/
-````
-
-````text
-Hubbell
-2027 Summer Intern: Product Marketing – UX Design
-St. Louis, MO
-https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Product-Marketing-UX-Design-MO-63146/1426304700/
-````
-
-````text
-Immuta
-UX Design Internship – Summer 2027
-Columbus, OH; Boston, MA; or College Park, MD (hybrid)
-https://jobs.lever.co/immuta/682fa987-3f52-4d95-8239-8e145ce04ed3
 ````
 
 ````text

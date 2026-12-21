@@ -4,7 +4,14 @@
   "title": "Footwear & Accessories Designer",
   "company": "Naked Wolfe",
   "industry": "fashion-footwear-accessories",
-  "skills": ["hand-sketching", "cad-general", "illustrator", "procreate", "rhino", "materials-knowledge"],
+  "skills": [
+    "hand-sketching",
+    "cad-general",
+    "illustrator",
+    "procreate",
+    "rhino",
+    "materials-knowledge"
+  ],
   "programs": [
     "ID"
   ],
@@ -14,18 +21,27 @@
   "location": "London, UK · on-site",
   "region": "International",
   "pay": "£35,000–£45,000 per year",
-  "payDetail": {"low": 35000, "high": 45000, "period": "year", "currency": "GBP"},
+  "payDetail": {
+    "low": 35000,
+    "high": 45000,
+    "period": "year",
+    "currency": "GBP"
+  },
   "deadline": "",
   "url": "https://apply.workable.com/naked-wolfe/jobs/view/9654AD3C19",
   "source": "Watchlist · Just ID Jobs",
   "note": "London version of the junior footwear role; asks for 1–2 years or a strong footwear-focused graduate portfolio, on-site five days a week.",
-  "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-11-11",
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-21",
   "lastVerified": "2026-12-11",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-18",
+  "closedReason": "no longer listed (link check 2026-12-18, confirmed 2026-12-21; link gone since 2026-12-18)",
   "statusHistory": [
     {
       "date": "2026-11-11",
@@ -36,6 +52,11 @@
       "date": "2026-11-11",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-21",
+      "status": "closed",
+      "reason": "no longer listed (link check 2026-12-18, confirmed 2026-12-21; link gone since 2026-12-18)"
     }
   ],
   "facts": {

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "dept-associate-visual-design-us-remote",
+  "title": "Associate, Visual Design – Creative",
+  "company": "DEPT",
+  "industry": "design-studios-agencies",
+  "skills": [
+    "figma",
+    "adobe-creative-cloud",
+    "google-workspace",
+    "typography",
+    "branding-identity",
+    "presentation-skills",
+    "collaboration"
+  ],
+  "programs": [
+    "GD"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Remote (US), must live within 50 miles of New York, NY",
+  "region": "Remote",
+  "pay": "$53,000–$68,000/yr (New York range)",
+  "payDetail": {
+    "low": 53000,
+    "high": 68000,
+    "period": "year",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "postedAt": "2026-12-18",
+  "url": "https://job-boards.greenhouse.io/dept/jobs/8500798",
+  "source": "Watchlist · Dogstudio / DEPT",
+  "note": "Associate-level agency visual designer; asks for at least 1 year of agency experience; remote but limited to the New York tri-state area.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
+  "firstSeen": "2026-12-21",
+  "lastUpdated": "2026-12-21",
+  "lastVerified": "2026-12-21",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-21",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "requirements": "At least 1 year of agency experience and a design bachelor's (or equivalent experience); strong Figma, Adobe Creative Suite and Google Workspace; visual, digital, brand and typography skills and the ability to present design choices.",
+    "summary": "Makes social graphics, email templates, decks, website components and product UI visuals to brand guidelines, and prepares developer-ready asset kits."
+  }
+}

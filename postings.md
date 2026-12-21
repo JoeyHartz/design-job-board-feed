@@ -2,17 +2,17 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**313 open jobs** · updated Dec 20, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**307 open jobs** · updated Dec 21, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
-- [Closing soon](#closing-soon) (2)
-- [New this week](#new-this-week) (31)
-- **[Industrial Design](#industrial-design)** (173): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (93) · [International](#industrial-design--international) (43)
-- **[Graphic Design](#graphic-design)** (69): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (37) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (60): [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
+- [Closing soon](#closing-soon) (6)
+- [New this week](#new-this-week) (25)
+- **[Industrial Design](#industrial-design)** (170): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (92) · [International](#industrial-design--international) (42)
+- **[Graphic Design](#graphic-design)** (68): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (37) · [International](#graphic-design--international) (3)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (58): [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
 - **[ID + GD](#id--gd)** (11): [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -24,6 +24,10 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 |---|---|---|---|
 | Dec 24 | [Industrial Design Intern](https://jobs.smartrecruiters.com/DOCO1/744000166593449) | DO & CO | Industrial Design |
 | Dec 31 | [UI/UX Design Intern (Summer 2027)](https://www.paycomonline.net/v4/ats/web.php/portal/51FD92324C8B2195D32BD3DB9EACCD81/jobs/222486) | Dimensional Innovations | ID + GD |
+| Jan 4 | [Illustration Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/j/8356873) | Riot Games | Graphic Design |
+| Jan 4 | [Animation Art Intern - Summer 2027](https://www.riotgames.com/en/j/8356855) | Riot Games | Graphic Design |
+| Jan 4 | [Concept Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/j/8356866) | Riot Games | Graphic Design |
+| Jan 4 | [Motion Graphics Art Intern - Summer 2027](https://www.riotgames.com/en/j/8356815) | Riot Games | Graphic Design |
 
 [Back to top](#design-job-board)
 
@@ -156,41 +160,11 @@ Menasha · Industrial Design · Entry-level · Full-time
 Lyndhurst, NJ (on-site) · Pay: not listed · Found Dec 15  
 _Entry-level structural packaging and display design role (0–2 years); on-site five days a week._
 
-**[Industrial Design Intern](https://jobs.smartrecruiters.com/DOCO1/744000166593449)**  
-DO & CO · Industrial Design · Internship · About 6 months, full-time  
-Vienna, Austria (city-center office) · Pay: €2,100/month (gross) · **Apply by Dec 24, 2026** · Found Dec 14  
-_Six-month internship at a hospitality and catering group in Vienna for ID students with at least two years of study done; send a PDF portfolio by December 24._
-
-**[Industrial Design Intern (Summer 2027)](https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744)**  
-Formlabs · Industrial Design · Internship · Summer 2027 (May/June to August 21), full-time  
-Somerville, MA (on-site) · Pay: $1,350–$1,675/week · Found Dec 14  
-_Full-time summer ID internship on a 3D-printer maker's hardware design team; a portfolio is required with the application._
-
-**[Intern, Design, Fragrance Marketing](https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design%2C-Fragrance-Marketing-CA-USA_519969/1380694155/)**  
-Sephora · Graphic Design · Internship · June 14–August 20, 2027 (10 weeks, 36 hours/week)  
-San Francisco, CA · Pay: $27/hour · Found Dec 14  
-_Ten-week paid design internship on Sephora's fragrance marketing creative team in San Francisco for students graduating in 2027 or 2028._
-
-**[Intern, Design Intern, Hair Category Marketing](https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design-Intern%2C-Hair-Category-Marketing-CA-USA_519957/1373842455/)**  
-Sephora · Graphic Design · Internship · June 14–August 20, 2027 (10 weeks, 36 hours/week)  
-San Francisco, CA · Pay: $27/hour · Found Dec 14  
-_Ten-week paid design internship on Sephora's hair category marketing team in San Francisco for students graduating in 2027 or 2028._
-
-**[Intern, Marketing, Loyalty Creative](https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Marketing%2C-Loyalty-Creative-CA-USA_519957/1380696355/)**  
-Sephora · Graphic Design · Internship · June 14–August 20, 2027 (10 weeks, 36 hours/week)  
-San Francisco, CA (hybrid) · Pay: $27/hour · Found Dec 14  
-_Ten-week paid graphic design internship creating Beauty Insider loyalty campaign assets, reporting to a senior art director; for students graduating in 2027 or 2028._
-
-**[Industrial Design Internship (Summer Semester 2027)](https://lemanoosh.com/jobs/industrial-design-internship-summer-semester-2027/)**  
-Studio Storti · Industrial Design · Internship · At least 6 months from March 2027  
-Ludwigsburg (Stuttgart area), Germany · Pay: not listed · Found Dec 14  
-_Six-month studio internship near Stuttgart starting March 2027 for students with four or more semesters of ID or product design; apply by email with a PDF portfolio._
-
 [Back to top](#design-job-board)
 
 ## Industrial Design
 
-173 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (33) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (93) · [International](#industrial-design--international) (43)
+170 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (92) · [International](#industrial-design--international) (42)
 
 ### Industrial Design · Chicago area
 
@@ -321,11 +295,6 @@ _Experiential and environmental design firm; for rising seniors, recent grads an
 Dimensional Innovations · Internship · Summer 2027  
 Overland Park, KS · Pay: Hourly (amount not listed) · Found Oct 22  
 _Prototyping and emerging-tech experiences; for rising seniors, recent grads and master's students._
-
-**[2027 Summer Intern – Creative Design (Interior/Exterior)](https://search-careers.gm.com/en/jobs/jr-202619314/2027-summer-intern-creative-design-interior-exterior/)**  
-General Motors · Internship · Summer 2027 (May/June start)  
-Warren, MI or Pasadena, CA · Pay: $6,100/month · Found Oct 22  
-_Vehicle interior and exterior design studio._
 
 **[Home Product Design Intern](https://careers.kohls.com/internships/design-art-creative)**  
 Kohl's · Internship · 2027  
@@ -645,11 +614,6 @@ Key Tech · Internship · Spring 2027 (January–April)
 Baltimore, MD · on-site · Pay: USD 24–28/hour · Found Nov 11  
 _Medical-device industrial design internship; the combined posting says Key Tech is hiring for a Spring 2027 (January–April) intern and will review summer applications in the spring._
 
-**[Junior Footwear Designer & Product Developer](https://apply.workable.com/naked-wolfe/jobs/view/A50EE1AB83)**  
-Naked Wolfe · Entry-level · Full-time  
-Los Angeles (West Hollywood), CA · on-site · Pay: $70,000–$100,000 per year · Found Nov 11  
-_Asks for 1–2 years in footwear or a strong footwear-focused graduate portfolio; on-site five days a week._
-
 **[Industrial Designer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8570369002?gh_jid=8570369002)**  
 SpaceX · Entry-level · Full-time  
 Bastrop, TX · on-site · Pay: not listed · Found Nov 11  
@@ -805,7 +769,7 @@ Formlabs · Entry-level · Six months, full-time on-site
 Somerville, MA · Pay: $1,575–1,950/week · Found Oct 22  
 _Paid six-month fellowship suited to recent grads._
 
-**[Industrial Design Intern (May–Dec 2027)](https://www.henkel-northamerica.com/careers/jobs-and-application/2239486-2239486)**  
+**[Industrial Design Intern (May–Dec 2027)](https://www.henkel.com/careers/find-your-job-apply/2239486-2239486)**  
 Henkel · Internship · May 24 – mid-Dec 2027  
 Trumbull, CT · Pay: $22–27/hr · Found Oct 22  
 _Consumer brands; housing stipend or relocation support._
@@ -992,11 +956,6 @@ Italdesign · Internship · 6 months
 Moncalieri (Turin), Italy · on-site · Pay: not listed · Found Nov 11  
 _Six-month internship in Italdesign's Industrial Design Department for new graduates; fluent Italian and English (B2+) required._
 
-**[Footwear & Accessories Designer](https://apply.workable.com/naked-wolfe/jobs/view/9654AD3C19)**  
-Naked Wolfe · Entry-level · Full-time  
-London, UK · on-site · Pay: £35,000–£45,000 per year · Found Nov 11  
-_London version of the junior footwear role; asks for 1–2 years or a strong footwear-focused graduate portfolio, on-site five days a week._
-
 **[2027 Graduate Industrial Designer](https://jobs.smartrecruiters.com/PAConsulting/744000157847011)**  
 PA Consulting (Essential Design) · Entry-level · Full-time, 2027 graduate start  
 Bray, Co. Wicklow, Ireland · on-site · Pay: not listed · Found Nov 11  
@@ -1076,7 +1035,7 @@ _Product design and innovation consultancy._
 
 ## Graphic Design
 
-69 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (18) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (37) · [International](#graphic-design--international) (3)
+68 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (37) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
 
@@ -1188,11 +1147,6 @@ _Marketing graphic design co-op working on brochures, spec sheets and launch mat
 Andersen · Internship · Summer 2027  
 Bayport, MN · Pay: $22–$24/hour · Found Nov 10  
 _Windows and doors brand; summer intern cohort._
-
-**[Digital Animation Intern](https://polaris.wd5.myworkdayjobs.com/PolarisJobs/job/Medina-MN-USA/Digital-Animation-Intern_R31552)**  
-Polaris · Internship  
-Medina, MN · Pay: $19.50–$30.75/hour · Found Nov 10  
-_2D/3D animation and visualization in the Polaris design studio; must be a U.S. person._
 
 **[Junior Graphic Designer](https://roguefitness.wd1.myworkdayjobs.com/RogueFitness_External_Careers/job/Columbus-Ohio/Junior-Graphic-Designer_R-102974)**  
 Rogue Fitness · Entry-level · Full-time  
@@ -1445,7 +1399,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-60 jobs: [Midwest](#uiux--digital-product--midwest) (14) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
+58 jobs: [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
 
 ### UI/UX & Digital Product · Midwest
 
@@ -1498,16 +1452,6 @@ _10-week paid internship for students working toward a 4-year degree in HCI, des
 HDR · Internship  
 Omaha, NE · Pay: Paid (rate not listed) · Found Oct 23  
 _Engineering and architecture firm. Local candidates preferred._
-
-**[2027 Summer Intern: Product Marketing – UX Design](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Product-Marketing-UX-Design-MO-63146/1426304700/)**  
-Hubbell · Internship · 10–12 weeks, May–Aug 2027  
-St. Louis, MO · Pay: $22.50–29/hr · Found Oct 23  
-_Summer UX internship at an electrical products maker, rebuilding and documenting UI components for its design system; 3.0 GPA minimum._
-
-**[UX Design Internship – Summer 2027](https://jobs.lever.co/immuta/682fa987-3f52-4d95-8239-8e145ce04ed3)**  
-Immuta · Internship · Summer 2027  
-Columbus, OH; Boston, MA; or College Park, MD (hybrid) · Pay: $25–30/hr · Found Oct 23  
-_Data security software. Portfolio strong in visual design, research or front-end._
 
 **[User Experience (UX) Designer I](https://builtin.com/job/user-experience-ux-designer-i/11791741)**  
 O'Reilly Auto Parts · Entry-level · Full-time  
