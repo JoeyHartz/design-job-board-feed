@@ -2,17 +2,17 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**307 open jobs** · updated Dec 21, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**303 open jobs** · updated Dec 22, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
 - [Closing soon](#closing-soon) (6)
-- [New this week](#new-this-week) (25)
-- **[Industrial Design](#industrial-design)** (170): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (92) · [International](#industrial-design--international) (42)
-- **[Graphic Design](#graphic-design)** (68): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (37) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (58): [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
+- [New this week](#new-this-week) (20)
+- **[Industrial Design](#industrial-design)** (168): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (90) · [International](#industrial-design--international) (42)
+- **[Graphic Design](#graphic-design)** (67): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (36) · [International](#graphic-design--international) (3)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (57): [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (8)
 - **[ID + GD](#id--gd)** (11): [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -135,36 +135,11 @@ PROPAIN Bicycles · Industrial Design · Entry-level · Full-time
 Vogt, Germany · on-site with 2 remote days a week · Pay: not listed · Found Dec 16  
 _Permanent junior mountain bike designer role at PROPAIN's Vogt office; 0–2 years of experience; very good German required._
 
-**[AI Creative Intern (Social Media)](https://www.ycombinator.com/companies/flick/jobs/Dfvekvd-ai-creative-intern-social-media)**  
-Flick · Graphic Design · Internship  
-Remote · Pay: $20–30/hour · Found Dec 15  
-_Remote creative internship making AI-assisted visuals, short videos and social templates; any school year can apply._
-
-**[Footwear Designer – H&M Men's](https://jobs.smartrecruiters.com/HMGroup/744000166403659)**  
-H&M Group · Industrial Design · Entry-level · Full-time  
-Stockholm, Sweden · Pay: not listed · Found Dec 15  
-_Men's footwear designer role at H&M's Stockholm head office; asks for 1–2 years of footwear design experience; materials in English._
-
-**[GDC CMF Design Intern (Summer 2027)](https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-CMF-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458245200/)**  
-Hyundai America Technical Center (Hyundai Design North America) · Industrial Design · Internship · Summer 2027  
-El Segundo, CA · Pay: $34–36/hour · Found Dec 15  
-_Color, material and finish internship at Genesis Design California; 3.0+ GPA and full-time enrollment required._
-
-**[GDC Interior Design Intern (Summer 2027)](https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-Interior-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458246700/)**  
-Hyundai America Technical Center (Hyundai Design North America) · Industrial Design · Internship · Summer 2027  
-El Segundo, CA · Pay: $34–36/hour · Found Dec 15  
-_Vehicle interior design internship at Genesis Design California; 3.0+ GPA and full-time enrollment required._
-
-**[Associate Structural Designer](https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Lyndhurst-New-Jersey/Associate-Structural-Designer_R17214)**  
-Menasha · Industrial Design · Entry-level · Full-time  
-Lyndhurst, NJ (on-site) · Pay: not listed · Found Dec 15  
-_Entry-level structural packaging and display design role (0–2 years); on-site five days a week._
-
 [Back to top](#design-job-board)
 
 ## Industrial Design
 
-170 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (92) · [International](#industrial-design--international) (42)
+168 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (90) · [International](#industrial-design--international) (42)
 
 ### Industrial Design · Chicago area
 
@@ -644,11 +619,6 @@ L.L.Bean · Entry-level · Full-time
 Freeport, ME (hybrid) · Pay: $65,800–$82,200 a year · Found Nov 10  
 _Outdoor hard goods; asks for 1–3 years of experience and relocation to Maine._
 
-**[Industrial Designer I](https://job-boards.greenhouse.io/laskoproducts/jobs/5272267007)**  
-Lasko Products · Entry-level · Full-time  
-West Chester, PA · Pay: not listed · Found Nov 10  
-_Home comfort appliances (fans, heaters); 0–2 years of experience._
-
 **[Footwear Color Designer I](https://newbalance.wd1.myworkdayjobs.com/Careers/job/Lawrence-MA-Corp/Footwear-Color-Designer-I_R41517)**  
 New Balance · Entry-level · Full-time  
 Lawrence, MA (hybrid) · Pay: $86,800–$137,200 a year · Found Nov 10  
@@ -778,11 +748,6 @@ _Consumer brands; housing stipend or relocation support._
 Munchkin · Internship  
 Los Angeles, CA · Pay: not listed · Found Oct 22  
 _Baby and toddler products._
-
-**[2027 Intern – Industrial Design](https://jobs.newellbrands.com/job/Sandy-Springs-2027-Newell-Brands-Intern-Industrial-Design-Geor/1440145300/)**  
-Newell Brands · Internship · May 17 – Aug 6, 2027  
-Sandy Springs, GA · Pay: Paid · Found Oct 22  
-_Consumer products (Rubbermaid, Sharpie, Graco and more)._
 
 **[Internship, CMF Design, Design Studio (Winter/Spring 2027)](https://www.tesla.com/careers/search/job/internship-cmf-design-design-studio-winter-spring-2027-279012)**  
 Tesla · Internship · About Jan – May 2027  
@@ -1035,7 +1000,7 @@ _Product design and innovation consultancy._
 
 ## Graphic Design
 
-68 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (37) · [International](#graphic-design--international) (3)
+67 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (36) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
 
@@ -1261,11 +1226,6 @@ Viega · Internship · Summer 2027 (10–12 weeks, full-time)
 Broomfield, CO (on-site) · Pay: $21–25/hour · Found Dec 8  
 _In-house marketing design internship at a plumbing and heating products maker; the posting's deadline reads 1/3/2026, which looks like a typo, so apply soon._
 
-**[Technical Illustrator](https://lucidmotors.com/careers/search/5192582007?gh_jid=5192582007)**  
-Lucid Motors · Entry-level · Full-time  
-Fremont, CA · on-site · Pay: not listed · Found Dec 6  
-_Illustration role making process and how-to visuals for Lucid's vehicle documentation and training; asks for 2 years of technical illustration and a portfolio._
-
 **[Associate Designer, Design Studio - Pottery Barn](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20017)**  
 Pottery Barn (Williams-Sonoma, Inc.) · Entry-level · Full-time  
 San Francisco, CA · on-site · Pay: not listed · Found Dec 6  
@@ -1399,7 +1359,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-58 jobs: [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (9)
+57 jobs: [Midwest](#uiux--digital-product--midwest) (12) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (35) · [International](#uiux--digital-product--international) (8)
 
 ### UI/UX & Digital Product · Midwest
 
@@ -1511,7 +1471,7 @@ Nominal · Entry-level · Full-time, starting Summer 2027
 New York, NY; Los Angeles, CA; or Austin, TX (in office) · Pay: not listed · Found Dec 4  
 _Full-time new-grad product design role on software for hardware testing; for 2027 (or earlier) graduates; US persons only (export control)._
 
-**[Associate UI/UX Designer](https://www.konrad.com/careers/job/8234853003?gh_jid=8234853003)**  
+**[Associate UI/UX Designer](https://www.konrad.com/careers/job/8240185003?gh_jid=8240185003)**  
 Konrad Group · Entry-level · Full-time  
 New York, NY (hybrid) · Pay: Estimated $70,000–80,000 a year · Found Dec 3  
 _Associate-level UI/UX role at a digital agency; apply with a portfolio of digital work._
@@ -1684,11 +1644,6 @@ _Paid UX internship at a Swedish innovation studio, with visa and work-permit su
 Bosch Digital (Robert Bosch GmbH) · Internship · Six months from March 2027  
 Stuttgart, Germany (hybrid) · Pay: not listed · Found Nov 30  
 _Posting is in German and asks for fluent German and very good English; choose a UX design or a user research seat when applying._
-
-**[UX Intern](https://kiska.com/job/ux-intern)**  
-KISKA · Internship · Six months  
-Salzburg, Austria · Pay: not listed · Found Nov 30  
-_Six-month UX internship at a design agency in Salzburg, open to students and recent graduates; fluent English needed._
 
 **[Mandatory Internship User Interface Design (m/f/d)](https://jobs.bsh-group.de/46203-mandatory-internship-user-interface-design-m-f-d/en/job.html)**  
 BSH Home Appliances Group · Internship · From March 2027  

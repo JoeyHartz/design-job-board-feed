@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**307 open jobs** · updated Dec 21, 2026 · [readable version](postings.md)
+**303 open jobs** · updated Dec 22, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (25) · [Industrial Design](#industrial-design) (170) · [Graphic Design](#graphic-design) (68) · [UI/UX & Digital Product](#uiux--digital-product) (58) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (20) · [Industrial Design](#industrial-design) (168) · [Graphic Design](#graphic-design) (67) · [UI/UX & Digital Product](#uiux--digital-product) (57) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -148,41 +148,6 @@ PROPAIN Bicycles
 Junior Industrial Designer (gn) – Mountainbikes
 Vogt, Germany · on-site with 2 remote days a week
 https://propain-bikes.jobs.personio.com/job/2936700
-````
-
-````text
-Flick
-AI Creative Intern (Social Media)
-Remote
-https://www.ycombinator.com/companies/flick/jobs/Dfvekvd-ai-creative-intern-social-media
-````
-
-````text
-H&M Group
-Footwear Designer – H&M Men's
-Stockholm, Sweden
-https://jobs.smartrecruiters.com/HMGroup/744000166403659
-````
-
-````text
-Hyundai America Technical Center (Hyundai Design North America)
-GDC CMF Design Intern (Summer 2027)
-El Segundo, CA
-https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-CMF-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458245200/
-````
-
-````text
-Hyundai America Technical Center (Hyundai Design North America)
-GDC Interior Design Intern (Summer 2027)
-El Segundo, CA
-https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-Interior-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458246700/
-````
-
-````text
-Menasha
-Associate Structural Designer
-Lyndhurst, NJ (on-site)
-https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Lyndhurst-New-Jersey/Associate-Structural-Designer_R17214
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -906,13 +871,6 @@ https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Associate-De
 ````
 
 ````text
-Lasko Products
-Industrial Designer I
-West Chester, PA
-https://job-boards.greenhouse.io/laskoproducts/jobs/5272267007
-````
-
-````text
 New Balance
 Footwear Color Designer I
 Lawrence, MA (hybrid)
@@ -1277,13 +1235,6 @@ https://lemanoosh.com/jobs/industrial-design-intern-35/
 ````
 
 ````text
-Newell Brands
-2027 Intern – Industrial Design
-Sandy Springs, GA
-https://jobs.newellbrands.com/job/Sandy-Springs-2027-Newell-Brands-Intern-Industrial-Design-Geor/1440145300/
-````
-
-````text
 Philips
 Industrial Design Internship – Shaving Experience Design
 Shenzhen, China
@@ -1532,13 +1483,6 @@ Elire
 Summer 2027 Multi-Media Graphic Design Internship
 Minneapolis, MN (on-site preferred)
 https://jobs.jobvite.com/elire/job/ozabBfwf
-````
-
-````text
-Lucid Motors
-Technical Illustrator
-Fremont, CA · on-site
-https://lucidmotors.com/careers/search/5192582007?gh_jid=5192582007
 ````
 
 ````text
@@ -1936,7 +1880,7 @@ https://jobs.smartrecruiters.com/BoschGroup/744000164822636
 Konrad Group
 Associate UI/UX Designer
 New York, NY (hybrid)
-https://www.konrad.com/careers/job/8234853003?gh_jid=8234853003
+https://www.konrad.com/careers/job/8240185003?gh_jid=8240185003
 ````
 
 ````text
@@ -2021,13 +1965,6 @@ GE Appliances
 Interaction Design Internship (Year-Long)
 Louisville, KY (on-site)
 https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422
-````
-
-````text
-KISKA
-UX Intern
-Salzburg, Austria
-https://kiska.com/job/ux-intern
 ````
 
 ````text

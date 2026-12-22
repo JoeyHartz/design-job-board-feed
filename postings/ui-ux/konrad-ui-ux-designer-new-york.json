@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "konrad-ui-ux-designer-new-york",
+  "title": "UI/UX Designer",
+  "company": "Konrad Group",
+  "industry": "design-studios-agencies",
+  "skills": ["figma", "adobe-creative-cloud", "prototyping", "typography", "user-research", "usability-testing", "design-thinking", "presentation-skills", "collaboration"],
+  "programs": [
+    "UX"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "New York, NY",
+  "region": "Elsewhere in US",
+  "pay": "",
+  "deadline": "",
+  "url": "https://www.konrad.com/careers/job/8240188003?gh_jid=8240188003",
+  "source": "Watchlist · Konrad Group",
+  "note": "Experience designer role at a digital consultancy asking for 1–3 years of UI/UX experience, a step above Konrad's associate role.",
+  "status": "pending",
+  "postedAt": "2026-12-21",
+  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "firstSeen": "2026-12-22",
+  "lastUpdated": "2026-12-22",
+  "lastVerified": "2026-12-22",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-22",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "summary": "Experience designer (UI/UX) at Konrad's New York office designing mobile, tablet and web products for client brands.",
+    "duties": "Join design thinking workshops, run user research and user tests, design interactive experiences, and work with developers and consultants on technical and business needs.",
+    "requirements": "1–3 years of UI/UX design experience, a strong eye for typography and visual hierarchy, visual and interaction design skills, deep knowledge of Figma, Adobe Creative Suite and prototyping tools, and a portfolio of digital projects.",
+    "apply": "Apply on Konrad's careers site with a resume and portfolio."
+  },
+  "previousStatus": "",
+  "errorDetail": ""
+}
