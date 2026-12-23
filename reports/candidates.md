@@ -1,6 +1,6 @@
-# Candidate jobs: 2026-12-21
+# Candidate jobs: 2026-12-22
 
-Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists checked, 68 failed, 1435 design-titled jobs not yet on the board, **35 first listed today**. Titles are only a first filter: the routine qualifies each one, starting with jobs first listed since its last run. Suggested skills are keyword matches from the job's description, for the routine to check, not a final list. Flags never remove a job: **old** means the employer posted it more than 90 days ago (open these last), **reopened** names a closed posting listed again (re-vet it and reopen that file), and **possible repost** means its description nearly matches another employer's (often an agency).
+Generated 2026-12-22T20:10-06:00 by the daily maintenance Action. 184 job lists checked, 73 failed, 1426 design-titled jobs not yet on the board, **47 first listed today**. Titles are only a first filter: the routine qualifies each one, starting with jobs first listed since its last run. Suggested skills are keyword matches from the job's description, for the routine to check, not a final list. Flags never remove a job: **old** means the employer posted it more than 90 days ago (open these last), **reopened** names a closed posting listed again (re-vet it and reopen that file), and **possible repost** means its description nearly matches another employer's (often an agency).
 
 | Entry | Company | Result | New jobs | Already on board |
 |---|---|---|---:|---:|
@@ -10,9 +10,9 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | alpinestars | Alpinestars | ok | 1 | 2 |
 | athena-global-advisors | Athena Global Advisors | failed: HTTPError: HTTP Error 403: Forbidden | 0 | 0 |
 | berlin-packaging | Berlin Packaging | ok | 0 | 0 |
-| cannondesign | CannonDesign | ok | 27 | 0 |
+| cannondesign | CannonDesign | ok | 26 | 0 |
 | clear-channel-outdoor | Clear Channel Outdoor | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
-| cresco-labs | Cresco Labs | ok | 12 | 0 |
+| cresco-labs | Cresco Labs | ok | 10 | 0 |
 | david-and-goliath | David&Goliath | ok | 0 | 0 |
 | ddb-chicago | DDB Chicago | ok | 0 | 0 |
 | duolingo | Duolingo | ok | 11 | 2 |
@@ -23,27 +23,27 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | home-chef | Home Chef | ok | 0 | 0 |
 | hush | HUSH | ok | 8 | 1 |
 | icf-next | ICF Next | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
-| jack-morton-worldwide | Jack Morton Worldwide | ok | 8 | 0 |
+| jack-morton-worldwide | Jack Morton Worldwide | ok | 7 | 0 |
 | jll | JLL | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | lcs | LCS | ok | 1 | 0 |
 | matte-projects | MATTE Projects | ok | 4 | 0 |
 | moo | MOO | ok | 1 | 1 |
-| national-life-group | National Life Group | ok | 0 | 1 |
+| national-life-group | National Life Group | ok | 0 | 0 |
 | nex | Nex | ok | 4 | 1 |
-| ogilvy | Ogilvy (Chicago) | ok | 24 | 2 |
+| ogilvy | Ogilvy (Chicago) | ok | 27 | 2 |
 | okeefe-reinhard-and-paul | O'Keefe Reinhard & Paul | ok | 0 | 0 |
 | qualtrics | Qualtrics | ok | 7 | 0 |
 | reingold | Reingold | ok | 0 | 0 |
-| riot-games | Riot Games | ok | 34 | 0 |
+| riot-games | Riot Games | ok | 33 | 0 |
 | riviera-dining-group | Riviera Dining Group | ok | 1 | 0 |
 | someoddpilot | Someoddpilot | ok | 0 | 0 |
 | storable | Storable | ok | 0 | 1 |
 | vsa-partners | VSA Partners | ok | 3 | 0 |
 | 3m | 3M | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | abbott | Abbott | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
-| above | Above | ok | 2 | 1 |
-| acuity-brands | Acuity Brands | ok | 1 | 0 |
-| adidas | Adidas | ok | 81 | 0 |
+| above | Above | ok | 5 | 1 |
+| acuity-brands | Acuity Brands | ok | 2 | 0 |
+| adidas | Adidas | ok | 76 | 0 |
 | airbus | Airbus | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | allegion | Allegion | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | andersen-corporation | Andersen Corporation | ok | 4 | 1 |
@@ -54,51 +54,51 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | baxter | Baxter | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | belkin | Belkin | ok | 1 | 0 |
 | bosch | Bosch | ok | 70 | 2 |
-| bose | Bose | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
+| bose | Bose | ok | 5 | 0 |
 | brunswick | Brunswick | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | cambridge-consultants | Cambridge Consultants | ok | 2 | 0 |
 | caterpillar | Caterpillar | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | chanel | Chanel | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
-| cinmar-grandin-road-qvc-group | Cinmar / Grandin Road (QVC Group) | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
+| cinmar-grandin-road-qvc-group | Cinmar / Grandin Road (QVC Group) | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | corsair | Corsair | ok | 2 | 2 |
-| david-yurman | David Yurman | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
+| david-yurman | David Yurman | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | deeplocal | Deeplocal | ok | 2 | 0 |
-| delta-faucet-company | Delta Faucet Company | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
+| delta-faucet-company | Delta Faucet Company | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | delve | Delve | ok | 0 | 0 |
-| dick-s-sporting-goods | Dick's Sporting Goods | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
+| dick-s-sporting-goods | Dick's Sporting Goods | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | dnam-brands | DNAM Brands | ok | 5 | 1 |
 | earthbound-brands | Earthbound Brands | ok | 0 | 0 |
-| electrolux-group | Electrolux Group | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
-| essential-design | Essential Design (PA Consulting) | ok | 7 | 1 |
-| fiskars | Fiskars | ok | 0 | 0 |
+| electrolux-group | Electrolux Group | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
+| essential-design | Essential Design (PA Consulting) | ok | 6 | 1 |
+| fiskars | Fiskars | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | formlabs | Formlabs | ok | 8 | 2 |
-| ge | GE | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
-| generac | Generac | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
-| general-motors | General Motors | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
-| gentex-corporation | Gentex Corporation | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
+| ge | GE | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
+| generac | Generac | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
+| general-motors | General Motors | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
+| gentex-corporation | Gentex Corporation | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | harley-davidson | Harley-Davidson | ok | 1 | 0 |
 | humanscale | Humanscale | failed: URLError: <urlopen error [Errno -2] Name or service not known> | 0 | 0 |
-| just-id-jobs | Just ID Jobs | ok | 178 | 58 |
+| just-id-jobs | Just ID Jobs | ok | 179 | 59 |
 | keen-footwear | KEEN Footwear | ok | 3 | 0 |
 | kia-hyundai-america-technical-center | Kia (Hyundai America Technical Center) | ok | 1 | 0 |
 | krewe | KREWE | failed: HTTPError: HTTP Error 403: Forbidden | 0 | 0 |
-| l-l-bean | L.L.Bean | ok | 5 | 1 |
+| l-l-bean | L.L.Bean | ok | 6 | 1 |
 | lasko-products | Lasko Products | ok | 0 | 0 |
-| lego | LEGO | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
-| logitech | Logitech | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
+| lego | LEGO | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
+| logitech | Logitech | ok | 10 | 0 |
 | longchamp | Longchamp | ok | 1 | 1 |
-| lowes | Lowe's | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
+| lowes | Lowe's | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | lucid-motors | Lucid Motors | ok | 29 | 2 |
-| madewell | Madewell | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
-| mattel | Mattel | ok | 7 | 0 |
-| medline | Medline | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
+| madewell | Madewell | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
+| mattel | Mattel | ok | 13 | 0 |
+| medline | Medline | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | menasha | Menasha | ok | 3 | 5 |
-| millerknoll | MillerKnoll | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
+| millerknoll | MillerKnoll | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | morph | Morph | ok | 0 | 1 |
-| motorola-solutions | Motorola Solutions | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
+| motorola-solutions | Motorola Solutions | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | mulberry | Mulberry | ok | 2 | 0 |
 | naked-wolfe | Naked Wolfe | ok | 0 | 0 |
-| new-balance | New Balance | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
+| new-balance | New Balance | failed: HTTPError: HTTP Error 429: Too Many Requests | 0 | 0 |
 | newdealdesign | NewDealDesign | ok | 0 | 0 |
 | newell-brands | Newell Brands | ok | 14 | 0 |
 | nike | Nike | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
@@ -108,7 +108,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | plexus | Plexus | ok | 4 | 0 |
 | polaris | Polaris | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | product-ventures | Product Ventures | ok | 2 | 0 |
-| rejuvenation | Rejuvenation | ok | 180 | 4 |
+| rejuvenation | Rejuvenation | ok | 176 | 4 |
 | revelyst-giro | Revelyst (Giro) | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | rogue-fitness | Rogue Fitness | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | samsung | Samsung | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
@@ -131,57 +131,57 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | w-c-bradley-co-char-broil | W.C. Bradley Co. (Char-Broil) | ok | 0 | 0 |
 | warrior-sports | Warrior Sports | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | weber | Weber | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
-| west-elm | West Elm | ok | 180 | 4 |
-| williams-sonoma | Williams-Sonoma | ok | 180 | 4 |
+| west-elm | West Elm | ok | 176 | 4 |
+| williams-sonoma | Williams-Sonoma | ok | 176 | 4 |
 | woom | woom | ok | 1 | 0 |
-| zebra-technologies | Zebra Technologies | ok | 3 | 0 |
+| zebra-technologies | Zebra Technologies | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | centric-brands | Centric Brands | failed: URLError: <urlopen error [Errno -2] Name or service not known> | 0 | 0 |
 | conagra-brands | Conagra Brands | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | daimler-truck-north-america | Daimler Truck North America | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | disney | Disney (Consumer Products and Live Entertainment) | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
-| dogstudio-dept | Dogstudio / DEPT | ok | 48 | 1 |
+| dogstudio-dept | Dogstudio / DEPT | ok | 53 | 1 |
 | e-l-f-beauty | e.l.f. Beauty | ok | 3 | 0 |
 | gemini | Gemini | ok | 0 | 0 |
 | griffin-msi | Griffin Museum of Science and Industry | ok | 0 | 0 |
 | ideo | IDEO | ok | 7 | 0 |
-| kohls | Kohl's | ok | 5 | 0 |
+| kohls | Kohl's | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | kraft-heinz | Kraft Heinz | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | mars-wrigley | Mars Wrigley | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | procter-and-gamble | Procter & Gamble | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | ptc-arena | PTC (Arena) | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | puma | PUMA | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | rush-street-interactive | Rush Street Interactive | ok | 2 | 0 |
-| sharkninja | SharkNinja | ok | 12 | 7 |
+| sharkninja | SharkNinja | ok | 13 | 7 |
 | target | Target | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | teague | Teague | ok | 2 | 0 |
 | wilson-sporting-goods | Wilson | failed: URLError: <urlopen error [Errno -2] Name or service not known> | 0 | 0 |
 | zoox | Zoox | ok | 7 | 3 |
 | airbnb | Airbnb | ok | 7 | 0 |
-| allied-solutions | Allied Solutions | ok | 0 | 0 |
+| allied-solutions | Allied Solutions | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | amplify | Amplify | ok | 0 | 0 |
-| anduril-industries | Anduril Industries | ok | 22 | 0 |
+| anduril-industries | Anduril Industries | ok | 23 | 0 |
 | captech | CapTech | ok | 0 | 1 |
 | chowbus | Chowbus | ok | 0 | 0 |
 | coinbase | Coinbase | ok | 8 | 0 |
 | databricks | Databricks | ok | 5 | 0 |
-| doordash | DoorDash | ok | 13 | 2 |
+| doordash | DoorDash | ok | 14 | 2 |
 | duke-energy | Duke Energy | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
-| expedia-group | Expedia Group | ok | 8 | 0 |
+| expedia-group | Expedia Group | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | figma | Figma | ok | 17 | 0 |
-| grubhub | Grubhub | ok | 0 | 0 |
+| grubhub | Grubhub | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | hubbell | Hubbell | ok | 10 | 1 |
 | huron | Huron | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | hy-vee | Hy-Vee | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | immuta | Immuta | ok | 0 | 0 |
-| konrad-group | Konrad Group | ok | 9 | 0 |
+| konrad-group | Konrad Group | ok | 7 | 2 |
 | manulife | Manulife | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | matic-robots | Matic Robots | ok | 0 | 1 |
-| oura | Oura | ok | 6 | 0 |
+| oura | Oura | ok | 5 | 0 |
 | patreon | Patreon | ok | 1 | 0 |
 | pattern | Pattern | ok | 6 | 0 |
 | rightpoint | Rightpoint | ok | 0 | 0 |
 | roblox | Roblox | ok | 3 | 0 |
-| salesforce | Salesforce | ok | 5 | 0 |
+| salesforce | Salesforce | failed: WorkdayBlocked: skipped: Workday refused the last 4 requests in a row this run (its bot screen), so the rest of its lists wait for the next run | 0 | 0 |
 | servicenow | ServiceNow | ok | 0 | 0 |
 | solace | Solace | ok | 0 | 0 |
 | the-athletic-new-york-times | The Athletic (New York Times) | ok | 1 | 0 |
@@ -199,11 +199,11 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Assistant / Associate Specialist, Digital Brand Experience - A&F |  | Posted 3 Days Ago | 2026-12-18 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Assistant---Associate-Specialist--Digital-Brand-Experience---A-F_JR104389-1) |  |  |
-| Assistant / Associate Digital Brand Experience - Hollister | Columbus, Ohio | Posted 3 Days Ago | 2026-12-18 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Assistant---Associate-Digital-Brand-Experience---Hollister_JR104398) |  |  |
-| Design Director, A&F Women's Dresses | Columbus, Ohio | Posted 5 Days Ago | 2026-12-16 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Design-Director--A-F-Women-s-Dresses_JR103924) |  |  |
-| Assistant Analyst, Brand & Customer Analytics  - A&F Co. | Columbus, Ohio | Posted 13 Days Ago | 2026-12-08 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Assistant-Analyst--Brand---Customer-Analytics----A-F-Co_JR104231) |  |  |
-| Digital Product Designer, Web - A&F Co. | Columbus, Ohio | Posted 13 Days Ago | 2026-12-08 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Digital-Product-Designer--Web---A-F-Co_JR103811) |  |  |
+| Assistant / Associate Specialist, Digital Brand Experience - A&F |  | Posted 4 Days Ago | 2026-12-18 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Assistant---Associate-Specialist--Digital-Brand-Experience---A-F_JR104389-1) |  |  |
+| Assistant / Associate Digital Brand Experience - Hollister | Columbus, Ohio | Posted 4 Days Ago | 2026-12-18 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Assistant---Associate-Digital-Brand-Experience---Hollister_JR104398) |  |  |
+| Design Director, A&F Women's Dresses | Columbus, Ohio | Posted 6 Days Ago | 2026-12-16 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Design-Director--A-F-Women-s-Dresses_JR103924) |  |  |
+| Assistant Analyst, Brand & Customer Analytics  - A&F Co. | Columbus, Ohio | Posted 14 Days Ago | 2026-12-08 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Assistant-Analyst--Brand---Customer-Analytics----A-F-Co_JR104231) |  |  |
+| Digital Product Designer, Web - A&F Co. | Columbus, Ohio | Posted 14 Days Ago | 2026-12-08 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Digital-Product-Designer--Web---A-F-Co_JR103811) |  |  |
 | Design Director, Non-Apparel - A&F | Columbus, Ohio | Posted 30+ Days Ago | 2026-11-30 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Design-Director--Non-Apparel---A-F_JR104133) |  |  |
 | A&F Co. Design Sophomore Summit - Summer 2027 |  | Posted 30+ Days Ago | 2026-11-30 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/A-F-Co-Design-Sophomore-Summit---Summer-2027_JR103734) |  |  |
 | 2026-2027 Design Leadership Development Program – Full Time and Summer Internship | Columbus, Ohio | Posted 30+ Days Ago | 2026-11-30 | [link](https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/XMLNAME-2026-2027-Design-Leadership-Development-Program---Full-Time-and-Summer-Internship_JR103686) |  |  |
@@ -236,14 +236,13 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Interior Designer III | Houston, TX | 2025-12-03 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8318794002) | old | adobe-creative-cloud, microsoft-office, hand-sketching, presentation-skills, client-communication, collaboration, marketing, enscape |
 | Lighting Designer III | Chicago, IL; Houston, TX | 2026-07-20 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8635749002) | old | rhino, autocad, adobe-creative-cloud, microsoft-office, layout, client-communication, collaboration, miro |
 | Lighting Designer III | St. Louis, MO | 2026-10-01 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8861510002) |  | rhino, autocad, adobe-creative-cloud, microsoft-office, layout, client-communication, collaboration, miro |
+| Project Designer IV | St. Louis, MO | 2026-06-30 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8612547002) | old | rhino, v-ray, adobe-creative-cloud, microsoft-office, rendering, cad-general, concept-development, presentation-skills, client-communication, collaboration, grasshopper, enscape |
 | Project Designer IV | Dallas, TX | 2026-06-30 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8612524002) | old | rhino, v-ray, adobe-creative-cloud, microsoft-office, rendering, cad-general, concept-development, presentation-skills, client-communication, collaboration, grasshopper, enscape |
 | Project Designer IV | Houston, TX | 2026-06-30 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8612484002) | old | rhino, v-ray, adobe-creative-cloud, microsoft-office, rendering, cad-general, concept-development, presentation-skills, client-communication, collaboration, grasshopper, enscape |
-| Project Designer IV | St. Louis, MO | 2026-06-30 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8612547002) | old | rhino, v-ray, adobe-creative-cloud, microsoft-office, rendering, cad-general, concept-development, presentation-skills, client-communication, collaboration, grasshopper, enscape |
-| Project Designer V | Houston, TX | 2026-07-02 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8617804002) | old | rhino, v-ray, adobe-creative-cloud, microsoft-office, rendering, cad-general, concept-development, presentation-skills, client-communication, collaboration, grasshopper, enscape |
 | Project Designer V | Dallas, TX | 2026-07-02 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8617794002) | old | rhino, v-ray, adobe-creative-cloud, microsoft-office, rendering, cad-general, concept-development, presentation-skills, client-communication, collaboration, grasshopper, enscape |
+| Project Designer V | Houston, TX | 2026-07-02 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8617804002) | old | rhino, v-ray, adobe-creative-cloud, microsoft-office, rendering, cad-general, concept-development, presentation-skills, client-communication, collaboration, grasshopper, enscape |
 | Project Interior Designer IV | Dallas, TX | 2026-10-26 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8916641002) |  | adobe-creative-cloud, microsoft-office, presentation-skills, client-communication, collaboration, marketing, enscape |
 | Project Interior Designer V | St. Louis, MO | 2026-09-16 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8815345002) | old | adobe-creative-cloud, microsoft-office, branding-identity, presentation-skills, client-communication, collaboration, storytelling, marketing, enscape |
-| Project Interior Designer V | United States - Remote | 2026-09-10 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8794192002) | old | adobe-creative-cloud, microsoft-office, branding-identity, presentation-skills, client-communication, collaboration, storytelling, marketing, enscape |
 | Regional Design Director - Central Region | United States - Remote | 2025-08-08 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8112519002) | old | concept-development, presentation-skills, client-communication, collaboration, storytelling, marketing |
 | Sr. Project Designer | Dallas, TX; Houston, TX | 2026-06-14 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8591155002) | old | adobe-creative-cloud, microsoft-office, rendering, cad-general, concept-development, presentation-skills, client-communication, collaboration |
 | Technical Designer III | Dallas, TX; Houston, TX; St. Louis, MO | 2026-05-01 | 2026-11-10 | [link](http://www.cannondesign.com/careers/?gh_jid=8530079002) | old | adobe-creative-cloud, microsoft-office, hand-sketching, presentation-skills, client-communication, collaboration, marketing, enscape |
@@ -252,14 +251,12 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Packaging Agent | Fall River, MA | 2026-12-21 | **2026-12-21** | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8995248002) |  | packaging, dfm |
+| Packaging Agent | Fall River, MA | 2026-12-21 | 2026-12-21 | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8995248002) |  | packaging, dfm |
 | Packaging Agent | Joliet, IL | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8992699002) |  | packaging, dfm |
 | Packaging Agent | Indiantown, FL | 2025-10-13 | 2026-11-30 | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8210132002) | old | packaging, dfm |
 | Packaging Agent | Uxbridge, MA | 2026-11-19 | 2026-11-30 | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8949829002) |  | packaging, dfm |
-| Packaging Agent - 1st Shift | Yellow Springs, OH | 2026-10-09 | 2026-11-30 | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8881976002) |  | packaging, dfm |
-| Packaging Agent - 2nd Shift | Yellow Springs, OH | 2026-10-09 | 2026-11-30 | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8881979002) |  | packaging, dfm |
 | Packaging Agent - 2nd Shift | Brookville, PA | 2026-11-30 | 2026-11-30 | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8961962002) |  | packaging, dfm |
-| Packaging Agent - 2nd Shift | Fall River, MA | 2026-07-23 | 2026-11-30 | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8647972002) | old | packaging, dfm |
+| Packaging Agent - 2nd Shift | Yellow Springs, OH | 2026-10-09 | 2026-11-30 | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8881979002) |  | packaging, dfm |
 | Packaging Agent - Flower | Indiantown, FL | 2026-09-24 | 2026-11-30 | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8843151002) |  | packaging, dfm |
 | Packaging Agent - RollPro Operator | Indiantown, FL | 2026-10-30 | 2026-11-30 | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8925079002) |  | packaging |
 | Packaging Manager | Brookville, PA | 2026-09-16 | 2026-11-30 | [link](https://job-boards.greenhouse.io/crescolabs/jobs/8811510002) | old | packaging, collaboration, dfm |
@@ -274,7 +271,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Associate Creative Director | New York, NY | 2026-11-13 | 2026-12-05 | [link](https://careers.duolingo.com/jobs/8943317002?gh_jid=8943317002) |  | video-editing, branding-identity, concept-development, presentation-skills, collaboration, storytelling, marketing |
 | Director of Learning Design, Language Learning | New York, NY; Pittsburgh, PA | 2026-12-01 | 2026-12-05 | [link](https://careers.duolingo.com/jobs/8967441002?gh_jid=8967441002) |  | collaboration |
 | Learning Designer, Indian Languages | Pittsburgh, PA | 2026-12-03 | 2026-12-05 | [link](https://careers.duolingo.com/jobs/8971749002?gh_jid=8971749002) |  | collaboration |
-| Senior Creative, Social | New York, NY; Pittsburgh, PA | 2026-09-22 | 2026-12-05 | [link](https://careers.duolingo.com/jobs/8810661002?gh_jid=8810661002) |  | video-editing, concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing |
+| Senior Creative, Social | New York, NY; Pittsburgh, PA | 2026-09-22 | 2026-12-05 | [link](https://careers.duolingo.com/jobs/8810661002?gh_jid=8810661002) | old | video-editing, concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing |
 | Senior Learning Designer, Indian Languages | Pittsburgh, PA | 2026-08-17 | 2026-12-05 | [link](https://careers.duolingo.com/jobs/8722385002?gh_jid=8722385002) | old | concept-development, collaboration |
 | Senior Product Designer | Beijing, China | 2026-08-04 | 2026-12-05 | [link](https://careers.duolingo.com/jobs/8675713002?gh_jid=8675713002) | old | prototyping, motion-design, collaboration |
 | Senior Product Designer | New York, NY; Pittsburgh, PA | 2026-04-01 | 2026-12-05 | [link](https://careers.duolingo.com/jobs/8489189002?gh_jid=8489189002) | old | prototyping, motion-design, collaboration |
@@ -285,13 +282,13 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Manager, Brand & Lifestyle Relations, Basketball | West Hollywood, California, United States | 2026-12-21 | **2026-12-21** | [link](https://job-boards.greenhouse.io/excelsportsmanagement/jobs/4766196005) |  | microsoft-office, trend-research, client-communication, collaboration, marketing |
+| Manager, Brand & Lifestyle Relations, Basketball | West Hollywood, California, United States | 2026-12-21 | 2026-12-21 | [link](https://job-boards.greenhouse.io/excelsportsmanagement/jobs/4766196005) |  | microsoft-office, trend-research, client-communication, collaboration, marketing |
 
 ## Hilton (hilton)
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Senior Manager, Brand Sales & Commercial Integration | McLean, VA, United States · Dallas, TX, United States · United States | 2026-12-21 | **2026-12-21** | [link](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236011) |  |  |
+| Senior Manager, Brand Sales & Commercial Integration | McLean, VA, United States · Dallas, TX, United States · United States | 2026-12-21 | 2026-12-21 | [link](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236011) |  |  |
 | Director, Brand Performance Support, Extended Stay | Memphis, TN, United States · McLean, VA, United States | 2026-12-18 | 2026-12-18 | [link](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/228703) |  |  |
 | Graphic Designer / Content Creator | Doha, Qatar | 2026-12-15 | 2026-12-15 | [link](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235179) |  |  |
 | Graphic Designer | Phuket, Thailand | 2026-12-14 | 2026-12-14 | [link](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/233978) |  |  |
@@ -328,8 +325,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Executive Creative Director | Boston, Massachusetts, United States; Chicago, IL; Denver, Colorado, United States; New York, New York, United States; San Francisco, California, United States | 2026-12-21 | **2026-12-21** | [link](https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4562102009) |  | microsoft-office, concept-development, presentation-skills, client-communication, storytelling, marketing |
-| Design Director - 3D | Boston, Massachusetts, United States; Chicago, IL; Detroit, Michigan, United States; New York, New York, United States; San Francisco, California, United States | 2026-10-19 | 2026-12-06 | [link](https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4457906009) |  | hand-sketching, rendering, concept-development, trend-research, presentation-skills, client-communication, collaboration, marketing |
+| Executive Creative Director | Boston, Massachusetts, United States; Chicago, IL; Denver, Colorado, United States; New York, New York, United States; San Francisco, California, United States | 2026-12-21 | 2026-12-21 | [link](https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4562102009) |  | microsoft-office, concept-development, presentation-skills, client-communication, storytelling, marketing |
 | Environmental Designer -  Healthcare | Dayton, New Jersey, United States | 2026-06-26 | 2026-12-06 | [link](https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4249462009) | old | v-ray, 3ds-max, unreal-engine, adobe-creative-cloud, microsoft-office, rendering, concept-development, trend-research, presentation-skills, client-communication, collaboration, marketing |
 | Executive Producer (Brand Experiences /Events) | Singapore | 2026-08-12 | 2026-12-06 | [link](https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4355534009) | old | concept-development, presentation-skills, client-communication, collaboration, marketing |
 | Senior Environmental Designer -  Healthcare | Oakville, Ontario, Canada | 2026-11-06 | 2026-12-06 | [link](https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4484524009) |  | v-ray, 3ds-max, microsoft-office, rendering, concept-development, trend-research, presentation-skills, client-communication, collaboration, marketing |
@@ -371,6 +367,9 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
+| Creative Lead | Barcelona, Spain | 2026-10-29 | **2026-12-22** | [link](https://www.ogilvy.com/careers/4748884005?gh_jid=4748884005) |  | concept-development, trend-research, presentation-skills, client-communication, collaboration, storytelling, marketing |
+| Creative Supervisor | Barcelona, Spain | 2026-10-01 | **2026-12-22** | [link](https://www.ogilvy.com/careers/4739562005?gh_jid=4739562005) |  | presentation-skills, client-communication, collaboration, marketing |
+| Social Creative | London, United Kingdom | 2026-12-22 | **2026-12-22** | [link](https://www.ogilvy.com/careers/4766659005?gh_jid=4766659005) |  | adobe-creative-cloud, microsoft-office, keynote, typography, layout, illustration, concept-development, trend-research, presentation-skills, client-communication, collaboration, marketing, print-production |
 | Creative Group Head | Jakarta Selatan, Indonesia | 2023-06-01 | 2026-12-18 | [link](https://www.ogilvy.com/careers/4278192005?gh_jid=4278192005) | old | illustrator, photoshop, after-effects, adobe-creative-cloud, microsoft-office, keynote, concept-development, presentation-skills, client-communication, collaboration, marketing, html-css |
 | Art Director | Jakarta Selatan, Indonesia | 2026-12-17 | 2026-12-17 | [link](https://www.ogilvy.com/careers/4761665005?gh_jid=4761665005) |  | illustrator, photoshop, typography, layout, illustration, branding-identity, concept-development, presentation-skills, client-communication, collaboration, storytelling, marketing, print-production |
 | Art Director | London, United Kingdom | 2026-12-15 | 2026-12-15 | [link](https://www.ogilvy.com/careers/4762165005?gh_jid=4762165005) |  | illustrator, photoshop, indesign, after-effects, premiere-pro, adobe-creative-cloud, figma, typography, layout, presentation-skills, client-communication, collaboration, storytelling, marketing |
@@ -392,19 +391,19 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Art Director | Makati City,Philippines | 2026-10-27 | 2026-11-10 | [link](https://www.ogilvy.com/careers/4748334005?gh_jid=4748334005) |  | photoshop, indesign, motion-design, video-editing, concept-development, trend-research, client-communication, collaboration, marketing |
 | Creative internships (Dutch speaking) | Amsterdam, Netherlands | 2024-07-03 | 2026-11-10 | [link](https://www.ogilvy.com/careers/4440083005?gh_jid=4440083005) | old | illustrator, photoshop, after-effects, premiere-pro, adobe-creative-cloud, trend-research, client-communication, collaboration, marketing |
 | Graphic Designer | Makati City,Philippines | 2026-11-09 | 2026-11-10 | [link](https://www.ogilvy.com/careers/4752591005?gh_jid=4752591005) |  | illustrator, photoshop, indesign, adobe-creative-cloud, rendering, typography, layout, branding-identity, client-communication, collaboration, marketing, production-prepress, print-production |
-| Senior Art Director | New York, New York | 2026-05-07 | 2026-11-10 | [link](https://www.ogilvy.com/careers/4662589005?gh_jid=4662589005) | old | illustrator, photoshop, indesign, adobe-creative-cloud, video-editing, branding-identity, concept-development, client-communication, collaboration, marketing, print-production |
 | Senior Art Director | Toronto, Canada | 2026-11-06 | 2026-11-10 | [link](https://www.ogilvy.com/careers/4751655005?gh_jid=4751655005) |  | illustrator, photoshop, indesign, after-effects, figma, microsoft-office, keynote, cad-general, typography, layout, concept-development, trend-research, client-communication, collaboration, marketing |
 | Senior Art Director | Makati City,Philippines | 2025-10-07 | 2026-11-10 | [link](https://www.ogilvy.com/careers/4617084005?gh_jid=4617084005) | old | client-communication, collaboration, marketing |
+| Senior Art Director | New York, New York | 2026-05-07 | 2026-11-10 | [link](https://www.ogilvy.com/careers/4662589005?gh_jid=4662589005) | old | illustrator, photoshop, indesign, adobe-creative-cloud, video-editing, branding-identity, concept-development, client-communication, collaboration, marketing, print-production |
 
 ## Qualtrics (qualtrics)
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Associate Instructional Designer | Seattle, Washington,  United States | 2026-10-14 | 2026-12-06 | [link](https://www.qualtrics.com/careers/us/en/job/8283643?gh_jid=8283643) |  | video-editing, concept-development, client-communication, marketing, storyboarding, technical-writing, canva |
+| Associate Instructional Designer | Dallas, Texas, United States | 2026-10-14 | 2026-12-06 | [link](https://www.qualtrics.com/careers/us/en/job/8283644?gh_jid=8283644) |  | video-editing, concept-development, client-communication, marketing, storyboarding, technical-writing, canva |
 | Associate Instructional Designer | Provo, Utah, United States | 2026-10-08 | 2026-12-06 | [link](https://www.qualtrics.com/careers/us/en/job/8264929?gh_jid=8264929) |  | video-editing, concept-development, client-communication, marketing, storyboarding, technical-writing, canva |
 | Associate Instructional Designer | Chicago, Illinois, United States | 2026-10-15 | 2026-12-06 | [link](https://www.qualtrics.com/careers/us/en/job/8287265?gh_jid=8287265) |  | video-editing, concept-development, client-communication, marketing, storyboarding, technical-writing, canva |
 | Associate Instructional Designer | Reston, Virginia, United States | 2026-10-15 | 2026-12-06 | [link](https://www.qualtrics.com/careers/us/en/job/8287261?gh_jid=8287261) |  | video-editing, concept-development, client-communication, marketing, storyboarding, technical-writing, canva |
-| Associate Instructional Designer | Dallas, Texas, United States | 2026-10-14 | 2026-12-06 | [link](https://www.qualtrics.com/careers/us/en/job/8283644?gh_jid=8283644) |  | video-editing, concept-development, client-communication, marketing, storyboarding, technical-writing, canva |
+| Associate Instructional Designer | Seattle, Washington,  United States | 2026-10-14 | 2026-12-06 | [link](https://www.qualtrics.com/careers/us/en/job/8283643?gh_jid=8283643) |  | video-editing, concept-development, client-communication, marketing, storyboarding, technical-writing, canva |
 | Director, UX Design | Reston, Virginia, United States | 2026-11-23 | 2026-12-06 | [link](https://www.qualtrics.com/careers/us/en/job/8402753?gh_jid=8402753) |  | figma, user-research, usability-testing, design-thinking, trend-research, presentation-skills, client-communication, collaboration, marketing, generative-ai-tools, cursor |
 | Sr Director, UX Design | Seattle, Washington,  United States | 2026-11-23 | 2026-12-06 | [link](https://www.qualtrics.com/careers/us/en/job/8403198?gh_jid=8403198) |  | figma, user-research, usability-testing, design-thinking, trend-research, presentation-skills, client-communication, collaboration, marketing, generative-ai-tools, cursor |
 
@@ -429,7 +428,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Director, Marketing Creative Direction - Unpublished R&D Product | Los Angeles, USA | 2026-12-02 | 2026-12-05 | [link](https://www.riotgames.com/en/work-with-us/job/8244016?gh_jid=8244016) |  | motion-design, video-editing, marketing, storyboarding |
 | Game Designer, Combat - Unpublished R&D Product (Contract) | Shanghai, China | 2025-07-24 | 2026-12-05 | [link](https://www.riotgames.com/en/work-with-us/job/7102266?gh_jid=7102266) | old | unreal-engine |
 | Game Designer, System - Unpublished R&D Product (Contract) | Guangzhou, China | 2026-05-18 | 2026-12-05 | [link](https://www.riotgames.com/en/work-with-us/job/7921706?gh_jid=7921706) | old |  |
-| Illustration Artist - Riftbound | Shanghai, China | 2026-11-03 | 2026-12-05 | [link](https://www.riotgames.com/en/work-with-us/job/8348724?gh_jid=8348724) |  | hand-sketching, typography, illustration, video-editing, color-cmf, collaboration, storytelling, production-prepress, print-production |
 | Marketing Creative Director III | Los Angeles, USA | 2026-12-02 | 2026-12-05 | [link](https://www.riotgames.com/en/work-with-us/job/8400949?gh_jid=8400949) |  | illustration, motion-design, video-editing, concept-development, project-management, collaboration, storytelling, marketing |
 | Motion Graphics Art Intern - Summer 2027 | Los Angeles, USA | 2026-11-10 | 2026-12-05 | [link](https://www.riotgames.com/en/work-with-us/job/8356815?gh_jid=8356815) |  | blender, cinema-4d, maya, unreal-engine, unity, photoshop, after-effects, figma, motion-design, concept-development, collaboration, lottie, spine, trapcode |
 | Principal Animation Artist - Unpublished R&D Product | Shanghai, China | 2026-10-14 | 2026-12-05 | [link](https://www.riotgames.com/en/work-with-us/job/8279692?gh_jid=8279692) |  | maya, unreal-engine, motion-design, video-editing, concept-development, collaboration |
@@ -465,6 +463,9 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
+| Digital UX Designer | Stockholm, Sweden · Malmö, Sweden | 2026-12-22 | **2026-12-22** | [link](https://above.teamtailor.com/jobs/8933944-digital-ux-designer) |  | prototyping, user-research, design-thinking, client-communication, collaboration |
+| Senior Visual Designer | Stockholm, Sweden · Malmö, Sweden | 2026-12-22 | **2026-12-22** | [link](https://above.teamtailor.com/jobs/8933221-senior-visual-designer) |  | figma, prototyping, typography, layout, motion-design, concept-development, presentation-skills, client-communication, collaboration, design-systems |
+| Visual Designer | Stockholm, Sweden · Malmö, Sweden | 2026-12-22 | **2026-12-22** | [link](https://above.teamtailor.com/jobs/8933173-visual-designer) |  | figma, prototyping, typography, layout, motion-design, concept-development, collaboration, design-systems |
 | Digital Product Designer | Chicago, United States | 2026-12-17 | 2026-12-17 | [link](https://above.teamtailor.com/jobs/8907133-digital-product-designer) |  | prototyping, typography, layout, motion-design, concept-development, presentation-skills, client-communication, collaboration, storytelling, design-systems |
 | Senior CMF Designer | Malmö, Sweden · Stockholm, Sweden | 2026-12-04 | 2026-12-05 | [link](https://above.teamtailor.com/jobs/8841424-senior-cmf-designer) |  | keyshot, figma, rendering, cad-general, packaging, color-cmf, trend-research, presentation-skills, client-communication, collaboration, storytelling, dfm |
 
@@ -472,102 +473,98 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
+| Senior Director of Brand and Product Marketing, Luminaires | Conyers |  | **2026-12-22** | [link](https://careers.acuityinc.com/job/Conyers-Senior-Director-of-Brand-and-Product-Marketing%2C-Luminaires-GA-30012/1460877000/) |  |  |
 | Brand & Product Marketing Manager (Software and Services) | Conyers |  | 2026-12-05 | [link](https://careers.acuityinc.com/job/Conyers-Brand-&-Product-Marketing-Manager-%28Software-and-Services%29-GA-30012/1451817600/) |  |  |
 
 ## Adidas (adidas)
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| In Store Visual Merchandiser - adidas Factory outlet La Roca | Barcelona |  | **2026-12-21** | [link](https://jobs.adidas-group.com/job/Barcelona-In-Store-Visual-Merchandiser-adidas-Factory-outlet-La-Roca-Catalunya/1468204733/) |  | layout, marketing |
-| In Store Visual Merchandiser - adidas Factory Outlet La Jonquera | La Jonquera |  | **2026-12-21** | [link](https://jobs.adidas-group.com/job/La-Jonquera-In-Store-Visual-Merchandiser-adidas-Factory-Outlet-La-Jonquera-Catalunya/1468207833/) |  | layout, marketing |
-| Flagship Visual Merchandiser Expert (Full Time), adidas LDN Flagship Store, Oxford St. | London |  | **2026-12-21** | [link](https://jobs.adidas-group.com/job/London-Flagship-Visual-Merchandiser-Expert-%28Full-Time%29%2C-adidas-LDN-Flagship-Store%2C-Oxford-St_/1468196633/) |  |  |
-| Visual Merchandising Manager - V&A Waterfront | Cape Town |  | **2026-12-21** | [link](https://jobs.adidas-group.com/job/Cape-Town-Visual-Merchandising-Manager-V&A-Waterfront-WC/1468230433/) |  | microsoft-office, layout, concept-development, presentation-skills, collaboration, marketing |
-| Visual Merchandiser Specialist, adidas, London (Talent Community) | London |  | **2026-12-21** | [link](https://jobs.adidas-group.com/job/London-Visual-Merchandiser-Specialist%2C-adidas%2C-London-%28Talent-Community%29-LND/1468377733/) |  |  |
-| Visual Merchandiser (In Store) - Customs Street Concept Store, Auckland | Auckland |  | **2026-12-21** | [link](https://jobs.adidas-group.com/job/Auckland-Visual-Merchandiser-%28In-Store%29-Customs-Street-Concept-Store%2C-Auckland-AUK/1468057733/) |  | layout, trend-research, presentation-skills, collaboration |
-| Sr. Manager Brand Communications |  |  | **2026-12-21** | [link](https://jobs.adidas-group.com/job/Sao-Paulo-Sr_-Manager-Brand-Communications-Sao/1466487633/) |  | trend-research, collaboration, storytelling, marketing |
-| Visual Merchandising Specialist adidas (H/F/D) Saint-Maximin | France |  | **2026-12-21** | [link](https://jobs.adidas-group.com/job/France-Visual-Merchandising-Specialist-adidas-%28HFD%29-Saint-Maximin/1416363833/) |  | client-communication |
-| Assistant Manager, Originals Brand Partnerships | Shanghai |  | **2026-12-21** | [link](https://jobs.adidas-group.com/job/Shanghai-Assistant-Manager%2C-Originals-Brand-Partnerships-SH/1454530133/) |  |  |
-| visual merchandising retail Lead - Atlanta Outlet Shoppes, 6276, Woodstock, GA | Woodstock |  | **2026-12-21** | [link](https://jobs.adidas-group.com/job/Woodstock-visual-merchandising-retail-Lead-Atlanta-Outlet-Shoppes%2C-6276%2C-Woodstock%2C-GA-NY/1429837933/) |  |  |
-| Senior Designer APP (m/f/d) Creative Direction - BU Lifestyle | Herzogenaurach |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Herzogenaurach-Senior-Designer-APP-%28mfd%29-Creative-Direction-BU-Lifestyle-BY/1456848733/) |  | microsoft-office, concept-development, presentation-skills, collaboration, storytelling, production-prepress |
-| Sr. Designer Creative Direction Expression - BU Lifestyle (m/f/d) |  |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Herzogenaurach-Sr_-Designer-Creative-Direction-Expression-BU-Lifestyle-%28mfd%29-BY/1456849333/) |  | concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing, production-prepress |
+| Asst. Manager Brand Communications, ORI |  |  | **2026-12-22** | [link](https://jobs.adidas-group.com/job/Shanghai-Asst_-Manager-Brand-Communications%2C-ORI-SH/1459571533/) |  | trend-research, collaboration, marketing |
+| Visual Merchandising Expert adidas (H/F/D) | Miramas |  | **2026-12-22** | [link](https://jobs.adidas-group.com/job/Miramas-Visual-Merchandising-Expert-adidas-%28HFD%29/1420720833/) |  | microsoft-office, client-communication, collaboration |
+| Flagship Visual Merchandiser Floor Manager, adidas LDN Flagship Store, Oxford St. | London |  | **2026-12-22** | [link](https://jobs.adidas-group.com/job/London-Flagship-Visual-Merchandiser-Floor-Manager%2C-adidas-LDN-Flagship-Store%2C-Oxford-St_/1458080833/) |  | presentation-skills, collaboration |
+| Visual Merchandiser adidas (H/F/D) - Villefontaine | France |  | **2026-12-22** | [link](https://jobs.adidas-group.com/job/France-Visual-Merchandiser-adidas-%28HFD%29-Villefontaine/1397042933/) |  | microsoft-office, client-communication, collaboration |
+| Manager, Brand Partners - Singapore | Singapore |  | **2026-12-22** | [link](https://jobs.adidas-group.com/job/Singapore-Manager%2C-Brand-Partners-Singapore-Sing/1448418333/) |  | microsoft-office, presentation-skills, collaboration, marketing |
+| Flagship Visual Merchandiser Expert (Full Time), adidas LDN Flagship Store, Oxford St. | London |  | 2026-12-21 | [link](https://jobs.adidas-group.com/job/London-Flagship-Visual-Merchandiser-Expert-%28Full-Time%29%2C-adidas-LDN-Flagship-Store%2C-Oxford-St_/1468196633/) |  |  |
+| Visual Merchandiser (In Store) - Customs Street Concept Store, Auckland | Auckland |  | 2026-12-21 | [link](https://jobs.adidas-group.com/job/Auckland-Visual-Merchandiser-%28In-Store%29-Customs-Street-Concept-Store%2C-Auckland-AUK/1468057733/) |  | layout, trend-research, presentation-skills, collaboration |
+| In Store Visual Merchandiser - adidas Factory Outlet La Jonquera | La Jonquera |  | 2026-12-21 | [link](https://jobs.adidas-group.com/job/La-Jonquera-In-Store-Visual-Merchandiser-adidas-Factory-Outlet-La-Jonquera-Catalunya/1468207833/) |  | layout, marketing |
+| Visual Merchandiser Specialist, adidas, London (Talent Community) | London |  | 2026-12-21 | [link](https://jobs.adidas-group.com/job/London-Visual-Merchandiser-Specialist%2C-adidas%2C-London-%28Talent-Community%29-LND/1468377733/) |  |  |
+| Sr. Manager Brand Communications |  |  | 2026-12-21 | [link](https://jobs.adidas-group.com/job/Sao-Paulo-Sr_-Manager-Brand-Communications-Sao/1466487633/) |  | trend-research, collaboration, storytelling, marketing |
+| Visual Merchandising Specialist adidas (H/F/D) Saint-Maximin | France |  | 2026-12-21 | [link](https://jobs.adidas-group.com/job/France-Visual-Merchandising-Specialist-adidas-%28HFD%29-Saint-Maximin/1416363833/) |  | client-communication |
+| Assistant Manager, Originals Brand Partnerships | Shanghai |  | 2026-12-21 | [link](https://jobs.adidas-group.com/job/Shanghai-Assistant-Manager%2C-Originals-Brand-Partnerships-SH/1454530133/) |  | microsoft-office, concept-development, presentation-skills, collaboration, marketing |
+| visual merchandising retail Lead - Atlanta Outlet Shoppes, 6276, Woodstock, GA | Woodstock |  | 2026-12-21 | [link](https://jobs.adidas-group.com/job/Woodstock-visual-merchandising-retail-Lead-Atlanta-Outlet-Shoppes%2C-6276%2C-Woodstock%2C-GA-NY/1429837933/) |  | microsoft-office, collaboration |
 | Visual Merchandising Specialist adidas (H/F/D) | Beaucouze |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Beaucouze-Visual-Merchandising-Specialist-adidas-%28HFD%29/1383174333/) |  | microsoft-office, client-communication, collaboration |
 | Visual Merchandiser (In Store) - South Wharf DFO, VIC | Melbourne |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Melbourne-Visual-Merchandiser-%28In-Store%29-South-Wharf-DFO%2C-VIC-VIC/1466131133/) |  | layout, trend-research, presentation-skills, collaboration |
 | Senior Manager Retail Design Concept | Shanghai |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Shanghai-Senior-Manager-Retail-Design-Concept-SH/1466222433/) |  | design-thinking, concept-development, presentation-skills, collaboration, storytelling |
-| Senior Designer APP FOS | Shanghai |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Shanghai-Senior-Designer-APP-FOS-SH/1462810333/) |  |  |
+| Senior Designer APP FOS | Shanghai |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Shanghai-Senior-Designer-APP-FOS-SH/1462810333/) |  | trend-research |
 | Retail Assistant Operations/Stockroom (m/f/d) 28-35h/Woche, befristet - Brand Flagship Store Berlin | Berlin |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Berlin-Retail-Assistant-OperationsStockroom-%28mfd%29-28-35hWoche%2C-befristet-Brand-Flagship-Store-Berlin-BE/1393125833/) |  |  |
-| Senior Manager Retail Design Experience | Shanghai |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Shanghai-Senior-Manager-Retail-Design-Experience-SH/1413577733/) |  |  |
 | Designer FTW SPW | Shanghai |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Shanghai-Designer-FTW-SPW-SH/1461050733/) |  |  |
 | Assistant Manager Brand Communications, FB/BB/MS | Shanghai |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Shanghai-Assistant-Manager-Brand-Communications%2C-FBBBMS-SH/1460938233/) |  |  |
 | VISUAL MERCHANDISER (M/W/D) BCS FRANKFURT | Frankfurt |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Frankfurt-VISUAL-MERCHANDISER-%28MWD%29-BCS-FRANKFURT/1451793133/) |  |  |
 | Visual Merchandiser - Maasmechelen | Brussels |  | 2026-12-20 | [link](https://jobs.adidas-group.com/job/Brussels-Visual-Merchandiser-Maasmechelen/1389562133/) |  |  |
-| In-Store Visual Merchandising Manager adidas (H/F/D) Champs-Elysées | Paris |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Paris-In-Store-Visual-Merchandising-Manager-adidas-%28HFD%29-Champs-Elys%C3%A9es/1430841433/) |  | concept-development |
-| Senior Apparel Designer, Creation Center Tokyo | Tokyo |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Tokyo-Senior-Apparel-Designer%2C-Creation-Center-Tokyo-Toky/1409648733/) |  | illustrator, photoshop, microsoft-office, hand-sketching, rendering, prototyping, concept-development, trend-research, presentation-skills, marketing |
-| Specialist, Brand Activation & Consumer Experience (Made For You) | Hanoi |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Hanoi-Specialist%2C-Brand-Activation-&-Consumer-Experience-%28Made-For-You%29-64/1430031033/) |  | concept-development, marketing |
 | Visual Merchandiser Champion adidas (Full Time) - New Opening Top Parks Outlet Heraklion | Heraklion |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Heraklion-Visual-Merchandiser-Champion-adidas-%28Full-Time%29-New-Opening-Top-Parks-Outlet-Heraklion-Cret/1450861833/) |  |  |
+| Specialist, Brand Activation & Consumer Experience (Made For You) | Hanoi |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Hanoi-Specialist%2C-Brand-Activation-&-Consumer-Experience-%28Made-For-You%29-64/1430031033/) |  | concept-development, marketing |
 | Assistant Designer, Kids FTW | Shanghai |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Shanghai-Assistant-Designer%2C-Kids-FTW-SH/1440758133/) |  | illustrator, photoshop, hand-sketching, branding-identity, presentation-skills, storytelling, marketing |
 | Director Experience Design - adidas Running App | Amsterdam |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Amsterdam-Director-Experience-Design-adidas-Running-App-NH/1458709333/) |  | prototyping, concept-development, problem-framing |
 | Designer - Apparel Kids SMU - temp. until 05/30/2028 - BU Lifestyle (m/f/d) | Herzogenaurach |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Herzogenaurach-Designer-Apparel-Kids-SMU-temp_-until-05302028-BU-Lifestyle-%28mfd%29-BY/1454188433/) |  | rhino, clo-3d, illustrator, photoshop, hand-sketching, concept-development, trend-research, presentation-skills, marketing |
 | Senior Graphic Designer | Kwun Tong |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Kwun-Tong-Senior-Graphic-Designer/1467520633/) |  | illustrator, photoshop, indesign, adobe-creative-cloud, concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing |
-| Visual Merchandiser (In Store) - Hornby Factory Outlet, Christchurch | Christchurch |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Christchurch-Visual-Merchandiser-%28In-Store%29-Hornby-Factory-Outlet%2C-Christchurch-CAN/1467526633/) |  | layout, trend-research, presentation-skills, collaboration |
 | Visual Merchandiser (In Store) - Manawa Bay Factory Outlet, Auckland | Auckland |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Auckland-Visual-Merchandiser-%28In-Store%29-Manawa-Bay-Factory-Outlet%2C-Auckland-AUK/1467526333/) |  | layout, trend-research, presentation-skills, collaboration |
+| Visual Merchandiser (In Store) - Hornby Factory Outlet, Christchurch | Christchurch |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Christchurch-Visual-Merchandiser-%28In-Store%29-Hornby-Factory-Outlet%2C-Christchurch-CAN/1467526633/) |  | layout, trend-research, presentation-skills, collaboration |
 | Visual Merchandising - Lelystad | Lelystad |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Lelystad-Visual-Merchandising-Lelystad-FL/1467892633/) |  |  |
 | UX Researcher | Amsterdam |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Amsterdam-UX-Researcher-NH/1466369233/) |  | hand-sketching, user-research, usability-testing, presentation-skills, collaboration, python |
 | Visual Merchandiser (1 year contract) | Ho Chi Minh City |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Ho-Chi-Minh-City-Visual-Merchandiser-%281-year-contract%29-65/1273835101/) |  | branding-identity, concept-development, print-production |
 | Senior Designer, KIDS FTW | Shanghai |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Shanghai-Senior-Designer%2C-KIDS-FTW-SH/1428098633/) |  | color-cmf, concept-development, trend-research, presentation-skills, collaboration, marketing |
-| Senior Manager Product Safety & Compliance - Focus on Electronics and Packaging (m/f/d) | Herzogenaurach |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Herzogenaurach-Senior-Manager-Product-Safety-&-Compliance-Focus-on-Electronics-and-Packaging-%28mfd%29-BY/1457205933/) |  |  |
 | Manager Legal Counsel - Brand Partnerships & Marketing (m/f/d) | Herzogenaurach |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Herzogenaurach-Manager-Legal-Counsel-Brand-Partnerships-&-Marketing-%28mfd%29-BY/1457205733/) |  |  |
 | Designer Color & Materials Footwear - Bu Running (m/f/d) | Herzogenaurach |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Herzogenaurach-Designer-Color-&-Materials-Footwear-Bu-Running-%28mfd%29-BY/1457253733/) |  | rhino, clo-3d, illustrator, photoshop, microsoft-office, color-cmf, concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing, print-production |
+| Senior Manager Product Safety & Compliance - Focus on Electronics and Packaging (m/f/d) | Herzogenaurach |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Herzogenaurach-Senior-Manager-Product-Safety-&-Compliance-Focus-on-Electronics-and-Packaging-%28mfd%29-BY/1457205933/) |  |  |
 | District Omni - Visual Merchandiser (Manila, Cebu) | Manila |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Manila-District-Omni-Visual-Merchandiser-%28Manila%2C-Cebu%29-00/1390182233/) |  | microsoft-office, layout, presentation-skills, collaboration, marketing |
 | Visual Merchandiser (m/f/d) - FO Bremen - 28-35h/Woche | Bremen |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Bremen-Visual-Merchandiser-%28mfd%29-FO-Bremen-28-35hWoche-HB/1465088933/) |  | trend-research |
+| Sales Assistant & Visual Merchandiser (m/f/d) - FO Wertheim | Wertheim |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Wertheim-Sales-Assistant-&-Visual-Merchandiser-%28mfd%29-FO-Wertheim-BW/1456083333/) |  | microsoft-office, marketing |
+| Visual Merchandiser (Part Time 30h) - New Opening Brugnato 5Terre Outlet | Brugnato |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Brugnato-Visual-Merchandiser-%28Part-Time-30h%29-New-Opening-Brugnato-5Terre-Outlet-SP/1455940433/) |  | microsoft-office, layout, presentation-skills, collaboration, storytelling, marketing |
 | Director Design APP Lifestyle | Shanghai |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Shanghai-Director-Design-APP-Lifestyle-SH/1455852133/) |  |  |
 | Senior Manager Golf BU Brand Marketing | Tokyo |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Tokyo-Senior-Manager-Golf-BU-Brand-Marketing-Toky/1455839833/) |  | trend-research, presentation-skills, collaboration, marketing |
-| Visual Merchandiser (Part Time 30h) - New Opening Brugnato 5Terre Outlet | Brugnato |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Brugnato-Visual-Merchandiser-%28Part-Time-30h%29-New-Opening-Brugnato-5Terre-Outlet-SP/1455940433/) |  | microsoft-office, layout, presentation-skills, collaboration, storytelling, marketing |
-| Sales Assistant & Visual Merchandiser (m/f/d) - FO Wertheim | Wertheim |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Wertheim-Sales-Assistant-&-Visual-Merchandiser-%28mfd%29-FO-Wertheim-BW/1456083333/) |  | microsoft-office, marketing |
 | Apparel Designer, Golf | Carlsbad |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Carlsbad-Apparel-Designer%2C-Golf-CA/1446418833/) |  | adobe-creative-cloud, hand-sketching, prototyping, color-cmf, concept-development, trend-research, presentation-skills, collaboration, marketing, dfm, print-production, garment-construction |
-| Visual Merchandiser - Milano Corso Vittorio Emanuele | Milan |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Milan-Visual-Merchandiser-Milano-Corso-Vittorio-Emanuele/1455727733/) |  | microsoft-office, layout, presentation-skills, collaboration, storytelling, marketing |
-| Director, Brand Activation | Melbourne |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Melbourne-Director%2C-Brand-Activation-VIC/1464088733/) |  | microsoft-office, presentation-skills, collaboration, storytelling, marketing |
 | Senior Designer APP TEAMWEAR | Shanghai |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Shanghai-Senior-Designer-APP-TEAMWEAR-SH/1464123233/) |  | concept-development, trend-research, presentation-skills, collaboration, storytelling, dfm, garment-construction |
+| Director, Brand Activation | Melbourne |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Melbourne-Director%2C-Brand-Activation-VIC/1464088733/) |  | microsoft-office, presentation-skills, collaboration, storytelling, marketing |
 | Designer - US Sports Apparel & Graphics | Portland |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Portland-Designer-US-Sports-Apparel-&-Graphics-OR/1464401633/) |  | blender, clo-3d, illustrator, photoshop, sketch-app, microsoft-office, hand-sketching, rendering, cad-general, typography, concept-development, trend-research, presentation-skills, client-communication, collaboration, marketing, technical-drawings, garment-construction |
-| Senior Specialist Brand Communication & Activation | Istanbul |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Istanbul-Senior-Specialist-Brand-Communication-&-Activation-Ista/1463716733/) |  |  |
-| In Store Visual Merchandiser - Factory Outlet de Vila do Conde | Porto |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Porto-In-Store-Visual-Merchandiser-Factory-Outlet-de-Vila-do-Conde-13/1435729633/) |  |  |
-| Manager, Brand Communication - Originals, Brand adidas | Seoul |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Seoul-Manager%2C-Brand-Communication-Originals%2C-Brand-adidas/1454989333/) |  |  |
-| Visual Merchandising Specialist adidas (H/F/D) - Avignon | France |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/France-Visual-Merchandising-Specialist-adidas-%28HFD%29-Avignon/1425095133/) |  |  |
-| Senior Designer - US Sports Apparel & Graphics | Portland |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Portland-Senior-Designer-US-Sports-Apparel-&-Graphics-OR/1463650533/) |  |  |
-| Brand Communication,Student On-the-Job Trainee | Manila |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Manila-Brand-Communication%2CStudent-On-the-Job-Trainee-00/1434753733/) |  |  |
+| Senior Specialist Brand Communication & Activation | Istanbul |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Istanbul-Senior-Specialist-Brand-Communication-&-Activation-Ista/1463716733/) |  | trend-research, collaboration, storytelling, marketing |
+| In Store Visual Merchandiser - Factory Outlet de Vila do Conde | Porto |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Porto-In-Store-Visual-Merchandiser-Factory-Outlet-de-Vila-do-Conde-13/1435729633/) |  | layout, marketing |
+| Manager, Brand Communication - Originals, Brand adidas | Seoul |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Seoul-Manager%2C-Brand-Communication-Originals%2C-Brand-adidas/1454989333/) |  | microsoft-office, concept-development, presentation-skills, collaboration, marketing |
+| Visual Merchandising Specialist adidas (H/F/D) - Avignon | France |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/France-Visual-Merchandising-Specialist-adidas-%28HFD%29-Avignon/1425095133/) |  | microsoft-office, client-communication, collaboration |
+| Senior Designer - US Sports Apparel & Graphics | Portland |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Portland-Senior-Designer-US-Sports-Apparel-&-Graphics-OR/1463650533/) |  | blender, clo-3d, illustrator, photoshop, sketch-app, microsoft-office, hand-sketching, cad-general, typography, branding-identity, concept-development, trend-research, presentation-skills, client-communication, collaboration, marketing, technical-drawings, garment-construction |
+| Brand Communication,Student On-the-Job Trainee | Manila |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Manila-Brand-Communication%2CStudent-On-the-Job-Trainee-00/1434753733/) |  | microsoft-office, branding-identity, marketing |
 | Assistant Manager Visual Merchandising | Taipei |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Taipei-Assistant-Manager-Visual-Merchandising/1461977033/) |  |  |
-| Senior Designer Apparel Sportswear | Shanghai |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Shanghai-Senior-Designer-Apparel-Sportswear-SH/1392283933/) |  |  |
 | P/T Retail Visual Merchandising Associate - New York Broadway, 6508, New York City, NY |  |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/New-York-City-PT-Retail-Visual-Merchandising-Associate-New-York-Broadway%2C-6508%2C-New-York-City%2C-NY-NY/1251546101/) |  |  |
+| Senior Designer Apparel Sportswear | Shanghai |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Shanghai-Senior-Designer-Apparel-Sportswear-SH/1392283933/) |  |  |
 | VISUAL MERCHANDISER - CANNOCK | Cannock |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Cannock-VISUAL-MERCHANDISER-CANNOCK/1380155433/) |  |  |
 | RETAIL ASSISTANT (M/W/D) BEFRISTET - BRAND CONCEPT STORE FRANKFURT | Frankfurt |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Frankfurt-RETAIL-ASSISTANT-%28MWD%29-BEFRISTET-BRAND-CONCEPT-STORE-FRANKFURT/1391909333/) |  |  |
-| Manager Brand Comms Training & Sportswear | Mexico City |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Mexico-City-Manager-Brand-Comms-Training-&-Sportswear-Ciud/1460812333/) |  |  |
-| Visual Merchandiser (m/w/d) Wertheim | Wertheim |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Wertheim-Visual-Merchandiser-%28mwd%29-Wertheim-BW/1460520433/) |  |  |
 | Senior Design Director, FTW Creative Direction - BU Lifestyle | Herzogenaurach |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Herzogenaurach-Senior-Design-Director%2C-FTW-Creative-Direction-BU-Lifestyle-BY/1460592333/) |  |  |
-| Design Director (m/f/d) Creative Direction - BU Lifestyle | Herzogenaurach |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Herzogenaurach-Design-Director-%28mfd%29-Creative-Direction-BU-Lifestyle-BY/1460083233/) |  |  |
-| Stockroom Manager - adidas Brand Center Paseo de Gracia | Barcelona |  | 2026-12-17 | [link](https://jobs.adidas-group.com/job/Barcelona-Stockroom-Manager-adidas-Brand-Center-Paseo-de-Gracia-Catalunya/1467344333/) |  |  |
+| Visual Merchandiser (m/w/d) Wertheim | Wertheim |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Wertheim-Visual-Merchandiser-%28mwd%29-Wertheim-BW/1460520433/) |  |  |
+| Manager Brand Comms Training & Sportswear | Mexico City |  | 2026-12-18 | [link](https://jobs.adidas-group.com/job/Mexico-City-Manager-Brand-Comms-Training-&-Sportswear-Ciud/1460812333/) |  |  |
 | Senior Technical Designer & Product Creation SEA | Ho Chi Minh City |  | 2026-12-17 | [link](https://jobs.adidas-group.com/job/Ho-Chi-Minh-City-Senior-Technical-Designer-&-Product-Creation-SEA-65/1467123733/) |  | hand-sketching, rendering, concept-development, presentation-skills, collaboration, storytelling, marketing, technical-drawings |
+| Stockroom Manager - adidas Brand Center Paseo de Gracia | Barcelona |  | 2026-12-17 | [link](https://jobs.adidas-group.com/job/Barcelona-Stockroom-Manager-adidas-Brand-Center-Paseo-de-Gracia-Catalunya/1467344333/) |  |  |
 | Designer - Kids Apparel - temp. until 12/31/2027 - BU Lifestyle (m/f/d) | Herzogenaurach |  | 2026-12-17 | [link](https://jobs.adidas-group.com/job/Herzogenaurach-Designer-Kids-Apparel-temp_-until-12312027-BU-Lifestyle-%28mfd%29-BY/1467184533/) |  | rhino, clo-3d, illustrator, photoshop, hand-sketching, concept-development, trend-research, presentation-skills, marketing |
 | Designer - Kids Apparel - temp. until 31.12.2027 - BU Lifestyle (m/f/d) | Herzogenaurach |  | 2026-12-17 | [link](https://jobs.adidas-group.com/job/Herzogenaurach-Designer-Kids-Apparel-temp_-until-31_12_2027-BU-Lifestyle-%28mfd%29-BY/1467185233/) |  | rhino, clo-3d, illustrator, photoshop, hand-sketching, concept-development, trend-research, presentation-skills, marketing |
 | Visual Merchandising Retail Lead - Great Lakes Crossings, 6295, Auburn Hills, MI | Auburn Hills |  | 2026-12-15 | [link](https://jobs.adidas-group.com/job/Auburn-Hills-Visual-Merchandising-Retail-Lead-Great-Lakes-Crossings%2C-6295%2C-Auburn-Hills%2C-MI-MI/1439656333/) |  | microsoft-office, collaboration |
 | SALES ASSISTANT 12-MONTH TEMPORARY FULL TIME, FACTORY OUTLET, DESIGNER OUTLET ATHENS, SPATA | Athens |  | 2026-12-07 | [link](https://jobs.adidas-group.com/job/Athens-SALES-ASSISTANT-12-MONTH-TEMPORARY-FULL-TIME%2C-FACTORY-OUTLET%2C-DESIGNER-OUTLET-ATHENS%2C-SPATA/1458002833/) |  |  |
-| Sales Associate-Designer Outlet Loulé Part time | Portugal |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Portugal-Sales-Associate-Designer-Outlet-Loul%C3%A9-Part-time/1398295033/) |  |  |
+| VISUAL MERCHANDISER CHAMPION, FACTORY OUTLET, DESIGNER OUTLET ATHENS, SPATA | Athens |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Athens-VISUAL-MERCHANDISER-CHAMPION%2C-FACTORY-OUTLET%2C-DESIGNER-OUTLET-ATHENS%2C-SPATA/1448007033/) |  |  |
 | Visual Merchandising Lead - Queens Center, 6564, New York City, NY | Elmhurst |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Elmhurst-Visual-Merchandising-Lead-Queens-Center%2C-6564%2C-New-York-City%2C-NY-NY/1439658033/) |  | microsoft-office, collaboration |
 | Visual Merchandising Retail Lead | Kansas City |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Kansas-City-Visual-Merchandising-Retail-Lead-KS/1449621033/) |  | microsoft-office, presentation-skills |
-| VISUAL MERCHANDISER CHAMPION, FACTORY OUTLET, DESIGNER OUTLET ATHENS, SPATA | Athens |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Athens-VISUAL-MERCHANDISER-CHAMPION%2C-FACTORY-OUTLET%2C-DESIGNER-OUTLET-ATHENS%2C-SPATA/1448007033/) |  |  |
+| Sales Associate-Designer Outlet Loulé Part time | Portugal |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Portugal-Sales-Associate-Designer-Outlet-Loul%C3%A9-Part-time/1398295033/) |  |  |
 | Manager, Brand Communications Originals SEA | Singapore |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Singapore-Manager%2C-Brand-Communications-Originals-SEA-Sing/1458165933/) |  | photoshop, microsoft-office, concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing, canva |
 | Director, Kids Footwear Design | Shanghai |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Shanghai-Director%2C-Kids-Footwear-Design-SH/1280787801/) |  | illustrator, photoshop, microsoft-office, hand-sketching, rendering, concept-development, trend-research, presentation-skills, marketing |
 | Retail Assistant (m/f/d) 28-35h/Woche, befristet - ADIDAS Brand Flagship Store BERLIN | Berlin |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Berlin-Retail-Assistant-%28mfd%29-28-35hWoche%2C-befristet-ADIDAS-Brand-Flagship-Store-BERLIN-BE/1388362433/) |  |  |
-| Retail Assistant (m/f/d) 28-35h/Woche, befristet - ADIDAS Brand Flagship Store BERLIN | Berlin |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Berlin-Retail-Assistant-%28mfd%29-28-35hWoche%2C-befristet-ADIDAS-Brand-Flagship-Store-BERLIN-BE/1388362133/) |  |  |
 | Retail Assistant (m/f/d) 28-35h/Woche, befristet - ADIDAS Brand Flagship Store BERLIN | Berlin |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Berlin-Retail-Assistant-%28mfd%29-28-35hWoche%2C-befristet-ADIDAS-Brand-Flagship-Store-BERLIN-BE/1388363833/) |  |  |
-| Visual Merchandiser (1 year contract) | Hanoi |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Hanoi-Visual-Merchandiser-%281-year-contract%29-64/1274215701/) |  | branding-identity, concept-development, print-production |
+| Retail Assistant (m/f/d) 28-35h/Woche, befristet - ADIDAS Brand Flagship Store BERLIN | Berlin |  | 2026-12-05 | [link](https://jobs.adidas-group.com/job/Berlin-Retail-Assistant-%28mfd%29-28-35hWoche%2C-befristet-ADIDAS-Brand-Flagship-Store-BERLIN-BE/1388362133/) |  |  |
 
 ## Andersen Corporation (andersen-corporation)
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Design Consultant | Bethlehem, PA | Posted 3 Days Ago | 2026-12-15 | [link](https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Bethlehem-PA/Design-Consultant_R-9430) |  |  |
-| Design Consultant | Roseville, MN | Posted 3 Days Ago | 2026-12-09 | [link](https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Roseville-MN/Design-Consultant_R-9488) |  |  |
+| Design Consultant | Bethlehem, PA | Posted 4 Days Ago | 2026-12-15 | [link](https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Bethlehem-PA/Design-Consultant_R-9430) |  |  |
+| Design Consultant | Roseville, MN | Posted 4 Days Ago | 2026-12-09 | [link](https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Roseville-MN/Design-Consultant_R-9488) |  |  |
 | RDI Rotational Design Program (RDP) | Bayport, MN | Posted 30+ Days Ago | 2026-12-05 | [link](https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Bayport-MN/RDI-Rotational-Design-Program--RDP-_R-8103) |  |  |
-| Design Consultant- NC/SC Region | 4 Locations | Posted Today | 2026-12-05 | [link](https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Garner-NC/Design-Consultant--NC-SC-Region_R-1049) |  |  |
+| Design Consultant- NC/SC Region | 4 Locations | Posted Yesterday | 2026-12-05 | [link](https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Garner-NC/Design-Consultant--NC-SC-Region_R-1049) |  |  |
 
 ## Apparatus (apparatus)
 
@@ -602,16 +599,17 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Associate PR & Brand Engagement Manager | Hemel Hempstead | Posted 3 Days Ago | 2026-12-18 | [link](https://belkin.wd5.myworkdayjobs.com/belkin_careers/job/Hemel-Hempstead/Associate-Social-Media-Manager--EMEA_10013242) |  |  |
+| Associate PR & Brand Engagement Manager | Hemel Hempstead | Posted 4 Days Ago | 2026-12-18 | [link](https://belkin.wd5.myworkdayjobs.com/belkin_careers/job/Hemel-Hempstead/Associate-Social-Media-Manager--EMEA_10013242) |  |  |
 
 ## Bosch (bosch)
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PCD)  MID-TO-SENIOR LEVEL PRODUCT DESIGNER (UX/UI) – 36574 | Campinas, SP, br | 2026-12-21 | **2026-12-21** | [link](https://jobs.smartrecruiters.com/BoschGroup/744000168305209) |  | illustrator, photoshop, figma, prototyping, typography, color-cmf, user-research, usability-testing, design-thinking, presentation-skills, client-communication, collaboration, accessibility, design-systems, miro, wireframing, information-architecture |
+| Working Student - Design & Communication | Timișoara, TM, ro | 2026-12-22 | **2026-12-22** | [link](https://jobs.smartrecruiters.com/BoschGroup/744000168506840) |  | illustrator, indesign, video-editing, branding-identity, presentation-skills, marketing, html-css |
+| Praktikum UX/UI Design (w/m/div.) | Wien, Wien, at | 2026-12-22 | **2026-12-22** | [link](https://jobs.smartrecruiters.com/BoschGroup/744000168479372) |  | figma, sketch-app, adobe-xd, usability-testing, axure |
+| VAGA AFIRMATIVA PARA PESSOAS COM DEFICIÊNCIA (PCD)  MID-TO-SENIOR LEVEL PRODUCT DESIGNER (UX/UI) – 36574 | Campinas, SP, br | 2026-12-21 | 2026-12-21 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000168305209) |  | illustrator, photoshop, figma, prototyping, typography, color-cmf, user-research, usability-testing, design-thinking, presentation-skills, client-communication, collaboration, accessibility, design-systems, miro, wireframing, information-architecture |
 | IN_RBIN_Assistant Manager / Deputy Manager – Mechanical Design - Special Purpose Machines and Assembly Automation | Bengaluru, Karnataka, in | 2026-12-18 | 2026-12-18 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000167802249) |  | inventor, cad-general, trend-research, collaboration, dfm, technical-drawings |
 | Project Manager - Sustainable Packaging (f/m/d) 100% -  REF302946I | Solothurn/Zuchwil, ch | 2026-12-17 | 2026-12-17 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000167709379) |  | packaging, concept-development, project-management, collaboration |
-| Praktikum UX/UI Design (w/m/div.) | Wien, Wien, at | 2026-12-17 | 2026-12-17 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000167630889) |  | figma, sketch-app, adobe-xd, usability-testing, axure |
 | AI Solution Designer | Timișoara, TM, ro | 2026-12-14 | 2026-12-14 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166880989) |  | figma, prototyping, concept-development, collaboration, wireframing |
 | [보쉬코리아] Vehicle Motion Product Manager for Hyundai Sales | Yongin, kr | 2026-12-14 | 2026-12-14 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166875898) |  | motion-design, concept-development, trend-research, presentation-skills, project-management, collaboration, marketing |
 | [보쉬코리아] Vehicle Motion Sales Manager for Hyundai Sales | Yongin, kr | 2026-12-14 | 2026-12-14 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000166875568) |  | motion-design |
@@ -659,7 +657,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Concepteur Digital Design (H/F/N) | Valbonne, Provence-Alpes-Côte d'Azur, fr | 2026-08-07 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000142063789) | old | client-communication, collaboration, python |
 | Software Factory Architect (Lead Developer) – Vehicle Motion (VM) | bangalore, in | 2026-08-06 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000141868181) | old | motion-design, collaboration, python |
 | Mechanical Design Expert 机械设计专家_VM | Jinan, cn | 2026-07-24 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000139546049) | old | microsoft-office, cad-general, collaboration, dfm, technical-drawings |
-| IN_Bosch Rexroth India_Manager / Senior Manager_Design | Sanand, GJ, in | 2026-07-22 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000139042800) | old | collaboration |
 | ECU Mechanics Designer - ADAS | hosur road bangalore, in | 2026-07-22 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000138993928) | old | creo, cad-general, layout, dfm, technical-drawings, injection-molding, sheet-metal |
 | 涡旋设计专家Scroll Design Expert_PS-TS | Shanghai, cn | 2026-07-07 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000136236343) | old | concept-development, collaboration, dfm |
 | IN_Bosch Rexroth India_Deputy Manager / Manager_Design | Sanand, GJ, in | 2026-07-03 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000135645449) | old | creo, autocad, project-management |
@@ -668,16 +665,26 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Lead Designer / Line Concept Planner_ EM | Suzhou, Jiangsu, cn | 2026-06-17 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000132560496) | old | cad-general, layout, concept-development, dfm |
 | [BD] Senior Front-End Developer - UX Driven | Ho Chi Minh, vn | 2026-05-28 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000128907151) | old | figma, sketch-app, adobe-xd, prototyping, layout, usability-testing, collaboration, html-css, accessibility, angular, react, information-architecture, a-b-testing, data-visualization, typescript |
 | Global learning design & development expert | Barcelona, BARCELONA, es | 2026-05-20 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000127387652) | old |  |
-| Research Scientist on Vehicle Motion and Energy Management /车辆运动与能量管理研发科学家_CR | Shanghai, Shanghai, cn | 2026-05-15 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000126633589) | old |  |
+| Research Scientist on Vehicle Motion and Energy Management /车辆运动与能量管理研发科学家_CR | Shanghai, Shanghai, cn | 2026-05-15 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000126633589) | old | model-making, concept-development, trend-research, collaboration |
 | Software Designer CDD(Converter& Charger) 复杂驱动软件工程师（充电器与转换器)_EM | Shanghai, Shanghai, cn | 2026-05-09 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000125449479) | old |  |
-| Power Electronics Designer(System)_ EM | Shanghai, Shanghai, cn | 2026-04-29 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000123707299) | old |  |
-| Lead Designer(eAxle)_ EM | Shanghai, Shanghai, cn | 2026-03-10 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000113715583) | old |  |
+| Power Electronics Designer(System)_ EM | Shanghai, Shanghai, cn | 2026-04-29 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000123707299) | old | concept-development |
+| Lead Designer(eAxle)_ EM | Shanghai, Shanghai, cn | 2026-03-10 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000113715583) | old | catia, nx, cad-general |
 | Vehicle Motion应用软件开发工程师_BCSC | Wuxi, Jiangsu, cn | 2026-01-13 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000103306260) | old |  |
-| Vehicle Motion System&Architect/底盘域控系统架构_VM | Suzhou, Jiangsu, cn | 2025-12-22 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000100032711) | old |  |
-| Data Modeler | Hong Kong, cn | 2025-07-23 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000072204816) | old |  |
+| Vehicle Motion System&Architect/底盘域控系统架构_VM | Suzhou, Jiangsu, cn | 2025-12-22 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000100032711) | old | project-management, collaboration |
+| Data Modeler | Hong Kong, cn | 2025-07-23 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000072204816) | old | concept-development, trend-research, collaboration, sql |
 | eAxle mechanic designer/电驱桥机械设计工程师_南昌 | Nanchang, cn | 2025-07-22 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000071938344) | old |  |
-| Senior UX Expert - Service Design (Logistics/Finance/HR, etc.)_GS | Shanghai, Shanghai, cn | 2025-03-10 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000046807705) | old |  |
-| [PS-SC] Powertrain ECU/VCU Software System Designer / パワートレイン ECU/VCU ソフトウェアシステムデザイナー | Yokohama, Kanagawa, jp | 2024-06-04 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/743999992008345) | old |  |
+| Senior UX Expert - Service Design (Logistics/Finance/HR, etc.)_GS | Shanghai, Shanghai, cn | 2025-03-10 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/744000046807705) | old | prototyping, user-research, usability-testing, design-thinking, concept-development, collaboration, html-css, a-b-testing |
+| [PS-SC] Powertrain ECU/VCU Software System Designer / パワートレイン ECU/VCU ソフトウェアシステムデザイナー | Yokohama, Kanagawa, jp | 2024-06-04 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/BoschGroup/743999992008345) | old | concept-development |
+
+## Bose (bose)
+
+| Title | Location | Posted | First listed | Link | Flags | Suggested skills |
+|---|---|---|---|---|---|---|
+| Visual Designer | US, NY - Manhattan | Posted Today | 2026-12-20 | [link](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-NY---Manhattan/Visual-Designer_R29451) |  |  |
+| Luxury Brand Activation & Partnerships Manager | US, NY - Manhattan | Posted Today | 2026-12-20 | [link](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-NY---Manhattan/Manager--Luxury-Marketing-Partnerships_R29090-1) |  |  |
+| Project Manager, Packaging | US, NY - Manhattan | Posted Today | 2026-12-20 | [link](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-NY---Manhattan/Project-Manager--Packaging_R29456) |  |  |
+| Senior Global Process Owner – Design to Launch | 2 Locations | Posted Today | 2026-11-06 | [link](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Senior-Global-Process-Owner---Design-to-Launch_R29161) |  |  |
+| Brand Manager | 2 Locations | Posted 30+ Days Ago | 2026-11-06 | [link](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Brand-Manager_R29205) |  |  |
 
 ## Cambridge Consultants (cambridge-consultants)
 
@@ -715,7 +722,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
 | Service Designer | London, ENGLAND, gb | 2026-11-30 | 2026-11-30 | [link](https://jobs.smartrecruiters.com/PAConsulting/744000164291999) |  | prototyping, concept-development, presentation-skills, client-communication, miro |
-| UX/UI Designer | London, gb | 2026-11-25 | 2026-11-25 | [link](https://jobs.smartrecruiters.com/PAConsulting/744000163733094) |  | figma, prototyping, concept-development, presentation-skills, client-communication, design-systems, miro |
 | Design Lead (UX/UI) | London, gb | 2026-11-25 | 2026-11-25 | [link](https://jobs.smartrecruiters.com/PAConsulting/744000163726229) |  | hand-sketching, prototyping, user-research, design-thinking, concept-development, presentation-skills, client-communication, design-systems |
 | 2027 Industrial Placement - Industrial Designer - Bray (Ireland) | Bray, ie | 2026-10-26 | 2026-11-10 | [link](https://jobs.smartrecruiters.com/PAConsulting/744000157848021) |  | rhino, solidworks, keyshot, adobe-creative-cloud, figma, hand-sketching, rendering, prototyping, model-making, cad-general, user-research, concept-development, trend-research, presentation-skills, client-communication, collaboration, dfm, miro |
 | Consulting Director - Design Practice Lead - HLS / C&M (US) | Boston, MA, us | 2026-10-02 | 2026-11-10 | [link](https://jobs.smartrecruiters.com/PAConsulting/744000153215984) |  | user-research, design-thinking, concept-development, trend-research, client-communication, collaboration |
@@ -726,7 +732,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Talent Brand Intern (Summer 2027) | Somerville, MA | 2026-12-21 | **2026-12-21** | [link](https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495) |  | microsoft-office, 3d-printing, video-editing, branding-identity, project-management, marketing, google-workspace |
+| Talent Brand Intern (Summer 2027) | Somerville, MA | 2026-12-21 | 2026-12-21 | [link](https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495) |  | microsoft-office, 3d-printing, video-editing, branding-identity, project-management, marketing, google-workspace |
 | 1st Shift Packaging Specialist | Millbury, OH | 2026-12-10 | 2026-12-10 | [link](https://careers.formlabs.com/job/8473206/apply/?gh_jid=8473206) |  | prototyping, 3d-printing, video-editing, packaging, dfm |
 | 2nd Shift Packaging Specialist | Millbury, OH | 2026-12-10 | 2026-12-10 | [link](https://careers.formlabs.com/job/8473207/apply/?gh_jid=8473207) |  | prototyping, 3d-printing, video-editing, packaging, dfm |
 | Packaging Specialist | Millbury, OH | 2026-12-10 | 2026-12-10 | [link](https://careers.formlabs.com/job/8356707/apply/?gh_jid=8356707) |  | prototyping, 3d-printing, video-editing, packaging, dfm |
@@ -745,8 +751,22 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Junior Designer Innovation Footwear | PUMA Way Headquarters | 2026-12-21 | **2026-12-21** | [link](https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Designer-Innovation-Footwear_R44953) |  | user-research |
-| Product Design Consultant - Human Factors | Cambridge, Cambridgeshire | 2026-12-21 | **2026-12-21** | [link](https://careers.sagentia.com/en/postings/628a67af-1caf-4d3e-8298-0ae45dcaae91) |  | solidworks, creo, illustrator, photoshop, adobe-xd, hand-sketching, prototyping |
+| Industrial Design Intern | Schaumburg, IL | 2026-12-22 | **2026-12-22** | [link](https://justidjobs.com/jobs/2614f610-4110-48ac-9b4a-3bc7ce0cfda3) |  | keyshot, hand-sketching, rendering, cad-general, color-cmf, concept-development |
+| Product Designer (Remote \| $40–$140/hr) | New York, United States | 2026-12-22 | **2026-12-22** | [link](https://justidjobs.com/jobs/49311390-3bda-47fd-aa5d-3e063ac151a2) |  | rhino, fusion-360, blender, keyshot, adobe-creative-cloud, hand-sketching, rendering |
+| CMF Designer Intern | Olathe, KS, US | 2026-12-22 | **2026-12-22** | [link](https://www.garmin.com/en-US/careers/job-listings/#cmf-designer-intern) |  |  |
+| Designer Industriel junior(e) | Victoriaville, Quebec, Canada | 2026-12-22 | **2026-12-22** | [link](https://justidjobs.com/jobs/260d8fc5-8fab-457c-acc3-e97ca064ad2e) |  | illustrator, photoshop, microsoft-office, prototyping, technical-drawings, artioscad |
+| Product - Associate Footwear Designer | Needham, MA | 2026-12-21 | **2026-12-22** | [link](https://justidjobs.com/jobs/95b20dff-42c3-4f97-9a22-46a9cda98c03) |  | illustrator, photoshop, microsoft-office, hand-sketching, rendering, cad-general, technical-drawings |
+| Diseñador/a de packaging | Gandía, Valencian Community, Spain | 2026-12-21 | **2026-12-22** | [link](https://justidjobs.com/jobs/53065243-b694-4272-a656-1e121f81b73c) |  | rhino, solidworks, autocad, adobe-creative-cloud, prototyping |
+| Jr. Industrial Designer - Hybrid | Englewood, CO | 2026-12-18 | **2026-12-22** | [link](https://justidjobs.com/jobs/01aa1369-e2fc-4a32-98c6-e1adf1fe904d) |  | rhino, solidworks, keyshot, illustrator, photoshop, hand-sketching, injection-molding |
+| Associate Designer - Accessories | Irvine, CA | 2026-12-18 | **2026-12-22** | [link](https://justidjobs.com/jobs/0405b4fc-2277-4972-8e80-b88c56b6c594) |  | illustrator, photoshop, indesign, hand-sketching, cad-general, technical-drawings |
+| Product Design Intern | Stamford, CT | 2026-12-18 | **2026-12-22** | [link](https://justidjobs.com/jobs/a094918a-eda5-42cc-83fa-aadc1906d75e) |  | solidworks, fusion-360, keyshot, illustrator, photoshop, hand-sketching, prototyping, 3d-printing |
+| Industrial Designer (Entry Level) | Madison, WI | 2026-12-17 | **2026-12-22** | [link](https://justidjobs.com/jobs/3b435660-966b-4ada-80f3-8a968f444441) |  | solidworks, fusion-360, keyshot, adobe-creative-cloud, hand-sketching, cad-general, user-research, usability-testing |
+| Digital Modeler | Dearborn, MI | 2026-12-17 | **2026-12-22** | [link](https://justidjobs.com/jobs/3ef4b4af-6850-490c-a03c-b90755b6856b) |  | rhino, alias, blender, gravity-sketch, adobe-creative-cloud, cad-general |
+| Concept Designer – Art, Accessories &amp; Lighting (WINTER) | Surrey, British Columbia, Canada | 2026-12-17 | **2026-12-22** | [link](https://justidjobs.com/jobs/46f05a6a-584c-48bc-98f7-28177467bb3d) |  | hand-sketching, prototyping |
+| Footwear Designer - H&M Mens | Stockholm, Stockholm County, Sweden | 2026-12-17 | **2026-12-22** | [link](https://justidjobs.com/jobs/55525bde-520c-4d75-b279-e7c67984ccd0) |  | adobe-creative-cloud, hand-sketching, technical-drawings |
+| Product Design Graduation Internship | Amsterdam, North Holland, Netherlands | 2026-12-17 | **2026-12-22** | [link](https://justidjobs.com/jobs/b4b9eba5-17f2-4396-8c96-d1d1f1663c5d) |  | fusion-360, keyshot, prototyping, cad-general, usability-testing |
+| Industrial Designer - Themed Entertainment | Tinley Park, IL | 2026-12-15 | **2026-12-22** | [link](https://justidjobs.com/jobs/992a120f-c081-4635-b2a4-4f4e48973eec) |  | rhino, solidworks, fusion-360, blender, autocad, zbrush, adobe-creative-cloud |
+| Product Design Consultant - Human Factors | Cambridge, Cambridgeshire | 2026-12-21 | 2026-12-21 | [link](https://careers.sagentia.com/en/postings/628a67af-1caf-4d3e-8298-0ae45dcaae91) |  | solidworks, creo, illustrator, photoshop, adobe-xd, hand-sketching, prototyping |
 | Structural Designer | Eighty Four, PA | 2026-12-16 | 2026-12-17 | [link](https://justidjobs.com/jobs/21640d99-e439-4c07-8c06-778c716a6b7e) |  | microsoft-office, cad-general |
 | Internship - Industrial Design Summer 2027 | Muscatine, IA | 2026-12-16 | 2026-12-17 | [link](https://justidjobs.com/jobs/822fa7c4-780b-4455-8a1f-2a5c772e6e4e) |  | rhino, solidworks, creo, keyshot, hand-sketching |
 | Shoes Designer Intern - MARCH 2027 | Paris, Île-de-France, France | 2026-12-15 | 2026-12-17 | [link](https://justidjobs.com/jobs/14d5dd1b-3923-4a09-a8d5-a58e6f79adbb) |  | illustrator, photoshop, indesign, prototyping |
@@ -754,7 +774,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Industrial Design Intern | Everett, WA | 2026-12-15 | 2026-12-17 | [link](https://justidjobs.com/jobs/723581f7-ceae-4df0-bc09-e71052b19757) |  | hand-sketching, cad-general, user-research |
 | Automotive Industrial Design Intern | Lisle, IL | 2026-12-15 | 2026-12-17 | [link](https://justidjobs.com/jobs/c25a58ac-7ed7-4023-860a-43eec95ca2ad) |  | alias, photoshop, microsoft-office, hand-sketching, rendering |
 | GDC - CMF Design Intern (Internship - Summer 2027) | El Segundo, CA | 2026-12-14 | 2026-12-17 | [link](https://justidjobs.com/jobs/2d73046e-786d-4ed3-abcd-1c857e636a01) |  | rhino, blender, keyshot, illustrator, photoshop |
-| Product Design Specialist | Mountain View, CA | 2026-12-14 | 2026-12-17 | [link](https://justidjobs.com/jobs/4b89b058-92db-48cd-aef1-83f5dc32e200) |  | solidworks, fusion-360, adobe-creative-cloud, prototyping, 3d-printing, usability-testing, laser-cutting |
 | Junior Industrial Designers | New York, NY | 2026-12-14 | 2026-12-17 | [link](https://justidjobs.com/jobs/65fb64ac-3938-4689-af59-b3b3646c2a0d) |  | solidworks, blender, keyshot, photoshop, hand-sketching, 3d-printing, vizcom |
 | CMF Design Intern | Lisle, IL | 2026-12-14 | 2026-12-17 | [link](https://justidjobs.com/jobs/f25c2e68-3e9a-4c98-ba03-59c0d1ae8b1a) |  | keyshot, adobe-creative-cloud, microsoft-office |
 | GDC - Interior Design Intern (Internship - Summer 2027) | El Segundo, CA | 2026-12-14 | 2026-12-17 | [link](https://justidjobs.com/jobs/fc2ab6fa-d995-4262-be63-d8f333d34b4e) |  | rhino, blender, keyshot, illustrator, photoshop, hand-sketching |
@@ -764,7 +783,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Corrugated Designer | Platteville, WI | 2026-12-12 | 2026-12-17 | [link](https://justidjobs.com/jobs/9dbcc749-ff74-4154-b293-fe3d263e1b6b) |  | artioscad, cape |
 | Designer | Kansas City, MO | 2026-12-12 | 2026-12-17 | [link](https://justidjobs.com/jobs/f3b3b4eb-974c-43e7-b34f-b07d68f9106c) |  | illustrator, photoshop, artioscad |
 | Designer (Corrugated) | Platteville, WI | 2026-12-11 | 2026-12-17 | [link](https://justidjobs.com/jobs/79847813-e629-4321-9aa4-287889631a79) |  | artioscad, cape |
-| Design Intern | Austin, TX | 2026-12-11 | 2026-12-17 | [link](https://justidjobs.com/jobs/95ad8b5e-08c0-4602-9bae-2622d0438a65) |  | rhino, keyshot, zbrush, illustrator, photoshop |
 | Assistant Designer | New York, NY | 2026-12-11 | 2026-12-17 | [link](https://justidjobs.com/jobs/ac1cb67e-3eba-45fe-825f-0bc7e04d8929) |  | illustrator, photoshop, microsoft-office, hand-sketching, cad-general |
 | Digital Rendering and Animation Designer Intern | Lisle, IL | 2026-12-11 | 2026-12-17 | [link](https://justidjobs.com/jobs/ad787d10-abde-4e66-899e-b270ade7f61c) |  | alias, blender, maya, vred, unreal-engine, adobe-creative-cloud, rendering, uv-mapping |
 | Industrial Designer | Elmhurst, IL | 2026-12-11 | 2026-12-17 | [link](https://justidjobs.com/jobs/c94accc4-8cc8-4a61-9dab-ff2850edb0f4) |  | solidworks, keyshot, illustrator, photoshop, microsoft-office, hand-sketching, prototyping, coreldraw |
@@ -773,13 +791,10 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Junior Designer - Homeware Product (Bedding, Textiles, Lighting, Hardgoods) | London, England, United Kingdom | 2026-12-15 | 2026-12-16 | [link](https://justidjobs.com/jobs/783d720c-895a-43dc-8e0e-e1a6a96034db) |  | rhino, illustrator, photoshop, microsoft-office, technical-drawings |
 | Leathergoods Design Intern | Rome, Latium, Italy | 2026-12-15 | 2026-12-16 | [link](https://justidjobs.com/jobs/8629bafe-2ca7-4164-9804-d1851bb5c401) |  | illustrator, photoshop, indesign, hand-sketching |
 | Industrial Design Assistant | Copenhagen, Capital Region of Denmark, Denmark | 2026-12-15 | 2026-12-16 | [link](https://justidjobs.com/jobs/3a82be3c-e37b-44d4-a4dc-7491df1d1949) |  | rhino, solidworks, blender, keyshot, illustrator, photoshop, prototyping, grasshopper |
-| Assistant Technical Designer – Men’s Accessories | New York, New York, USA (Corporate Headquarters) | 2026-12-15 | 2026-12-16 | [link](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Assistant-Technical-Designer---Men-s-Accessories_JR25043) |  | illustrator, photoshop, technical-drawings |
 | DESIGNER DE CHAUSSURES POUR FEMMES / Footwear Designer | Greater Montreal Metropolitan Area | 2026-12-14 | 2026-12-16 | [link](https://justidjobs.com/jobs/483af4dd-d238-44c0-b1da-ea77ebafe6d9) |  | illustrator, photoshop, technical-drawings |
 | Interior & Product Design Intern | Milan, Lombardy, Italy | 2026-12-12 | 2026-12-16 | [link](https://justidjobs.com/jobs/656c8551-f0a9-4142-82da-5ad810985c1b) |  | rhino, blender, v-ray, autocad, 3ds-max, adobe-creative-cloud, cad-general, technical-drawings |
 | Design Intern | Amsterdam, North Holland, Netherlands | 2026-12-15 | 2026-12-15 | [link](https://justidjobs.com/jobs/3dcff98c-490b-4ce2-94c9-c1e842f9a8e4) |  | rhino, solidworks, fusion-360, adobe-creative-cloud, prototyping |
 | Internship product design or CMF | Geldermalsen, Gelderland, Netherlands | 2026-12-15 | 2026-12-15 | [link](https://justidjobs.com/jobs/6e9fae9f-cbff-4e07-9c39-906588723cc4) |  |  |
-| Junior Industrial Designer (gn) – Mountainbikes | Vogt, Baden-Württemberg, Germany | 2026-12-15 | 2026-12-15 | [link](https://justidjobs.com/jobs/c37f9641-de33-40d9-9e81-35beee1d7a6d) |  | solidworks, keyshot, adobe-creative-cloud, hand-sketching, prototyping, model-making, cad-general |
-| Junior Designer Training Footwear | Herzogenaurach, Bavaria, Germany | 2026-12-14 | 2026-12-15 | [link](https://justidjobs.com/jobs/049be843-da0e-48ac-ae33-36efc712e8fc) |  | illustrator, photoshop, color-cmf, trend-research, presentation-skills |
 | Industrial Design Internship (Summer Semester 2027) | Ludwigsburg, Baden-Württemberg, Germany | 2026-12-14 | 2026-12-15 | [link](https://justidjobs.com/jobs/bafb301d-fdd9-498f-96de-5d730a555491) |  | rhino, blender, keyshot, adobe-creative-cloud, hand-sketching, rendering |
 | Industrial Design Intern | Bangalore, India | 2026-12-14 | 2026-12-15 | [link](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) |  | rhino, solidworks, illustrator, photoshop, after-effects, hand-sketching |
 | Intern - Personal Systems Trends & CMF | Palo Alto, California, United States of America | 2026-12-11 | 2026-12-11 | [link](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Palo-Alto-California-United-States-of-America/Intern---Personal-Systems-Trends---CMF_3171770-1) |  | keyshot, illustrator, photoshop, indesign, prototyping, cad-general |
@@ -808,7 +823,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Packaging Designer | Cornwall, Ontario, Canada | 2026-12-09 | 2026-12-09 | [link](https://justidjobs.com/jobs/42a33c41-a96d-4436-8f6f-92aab5dbc75d) |  | autocad, inventor, illustrator, prototyping |
 | Estagiário de design industrial | Atibaia, São Paulo, Brazil | 2026-12-08 | 2026-12-09 | [link](https://justidjobs.com/jobs/d153fe9c-f765-443a-ab22-cf512603a86a) |  | prototyping, cad-general, concept-development |
 | Industrial Design Apprentice | Singapore, Singapore | 2026-11-30 | 2026-12-06 | [link](https://justidjobs.com/jobs/2e1b147a-257b-4eea-b36e-bf3babb84fb9) |  | rhino, solidworks, fusion-360, keyshot, hand-sketching, 3d-printing, color-cmf, clay-modeling |
-| Jewelry Designer | Jaipur, Rajasthan, India | 2026-12-04 | 2026-12-05 | [link](https://justidjobs.com/jobs/cd25d55a-97cd-4232-a8c5-10c2af6d97da) |  | rhino, autocad, illustrator, hand-sketching, technical-drawings |
 | Assistant Professor, Industrial Design | Blacksburg, VA | 2026-12-04 | 2026-12-05 | [link](https://www.coroflot.com/design-jobs/Assistant-Professor-Industrial-Design-Virginia-Tech-College-of-Architecture-Arts-and-Design-Blacksburg-VA-687403) |  |  |
 | Product Design Industry Placement 2027 | London, England, United Kingdom | 2026-12-04 | 2026-12-05 | [link](https://justidjobs.com/jobs/15936a5c-69f1-4b1e-9999-cdc0e7d4ba4c) |  | solidworks, keyshot, illustrator, photoshop, hand-sketching, prototyping, 3d-printing, color-cmf |
 | Associate Designer, Hardlines | United States | 2026-12-03 | 2026-12-05 | [link](https://justidjobs.com/jobs/2e0191a2-8972-4bfd-82fd-3e28708e5d88) |  | rhino, keyshot, illustrator, photoshop, indesign, technical-drawings, midjourney |
@@ -846,20 +860,16 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | CMF Designer \| Home Appliances | Amsterdam, North Holland, Netherlands | 2026-11-25 | 2026-11-27 | [link](https://justidjobs.com/jobs/32dafe34-2d1c-40aa-92b7-3dbe73a0bc85) |  | keyshot, color-cmf, trend-research, dfm |
 | Industrial Design Co-op - Summer 2027 | Kinston, NC | 2026-11-24 | 2026-11-27 | [link](https://justidjobs.com/jobs/a3f88c03-c8ca-4f8a-b358-6e3175d64d1b) |  | hand-sketching, rendering, prototyping, cad-general, user-research, dfm |
 | STAGE - Designer – H/F | Vélizy-Villacoublay | 2026-11-24 | 2026-11-27 | [link](https://thales.wd3.myworkdayjobs.com/careers/job/Vlizy-Villacoublay/STAGE---Designer---H-F_R0342677-1) |  | hand-sketching, rendering, prototyping, user-research, storyboarding |
-| Mandatory Internship – Industrial Design (m/f/d) | Munich, Bavaria, Germany | 2026-11-23 | 2026-11-27 | [link](https://justidjobs.com/jobs/18aa8db4-69d7-46b8-9c12-877678bbeae6) |  | rhino, solidworks, keyshot, adobe-creative-cloud, hand-sketching, rendering, prototyping, cad-general |
-| Internship – Audi Design Color Material Experience (all genders) | Ingolstadt, Bavaria, Germany | 2026-11-23 | 2026-11-27 | [link](https://justidjobs.com/jobs/a7a65a51-20af-4229-9159-5ec375900456) |  | blender, adobe-creative-cloud, color-cmf, trend-research |
 | Industrial Product Design - Working Student | Amsterdam, North Holland, Netherlands | 2026-11-21 | 2026-11-27 | [link](https://justidjobs.com/jobs/bd27e467-27eb-49c4-b22d-d1c425d5cb40) |  | prototyping, cad-general, packaging, collaboration |
 | Product Designer (1-year contract) | Singapore, Singapore | 2026-11-23 | 2026-11-24 | [link](https://justidjobs.com/jobs/b49daf94-5ae7-45fb-8dbd-6bb55e5fdbbc) |  | rhino, keyshot, illustrator, photoshop, cad-general, dfm |
 | CAS Digital Modeler \| YoE - 2+ \| Pune Location \| Urgent | Pune/Pimpri-Chinchwad Area | 2026-11-20 | 2026-11-22 | [link](https://justidjobs.com/jobs/810efd4c-cac6-455a-82f8-b822b570b6ca) |  | alias, subd-modeling |
 | 🎓STAGE - HARDWARE - Designer Produit / Designer Industriel (H/F) | Meylan, Auvergne-Rhône-Alpes, France | 2026-11-20 | 2026-11-22 | [link](https://justidjobs.com/jobs/eecc028d-dce3-4c25-be96-e997a82254b5) |  | hand-sketching, prototyping, cad-general, dfm, ergonomics |
 | Merchandising Displays, Design Co-op, Fall 2027 | Greensboro--Winston-Salem--High Point Area | 2026-11-20 | 2026-11-22 | [link](https://justidjobs.com/jobs/92597f74-f4b6-4bd2-9d56-e971480d44a2) |  | prototyping, dfm |
 | Leather Goods Design Intern | New York, NY | 2026-11-20 | 2026-11-22 | [link](https://justidjobs.com/jobs/d7372b97-0b4d-4081-b42e-ab94ee6a76f2) |  | illustrator, photoshop, hand-sketching, prototyping, cad-general |
-| EvoShield Design Intern | Chicago, IL | 2026-11-18 | 2026-11-22 | [link](https://justidjobs.com/jobs/714449f0-fda8-462c-b85a-bc07446738a2) |  | solidworks, keyshot, illustrator, hand-sketching, prototyping, color-cmf, user-research |
 | Junior Designer - Hardgoods | Long Beach, CA | 2026-11-18 | 2026-11-22 | [link](https://justidjobs.com/jobs/904b9047-31f3-4a12-a1ef-143dc9ca084a) |  | adobe-creative-cloud, hand-sketching, prototyping, cad-general, color-cmf, trend-research, dfm |
 | Summer 2027 Structural Design Intern | Shakopee, MN | 2026-11-18 | 2026-11-22 | [link](https://justidjobs.com/jobs/f0025702-b497-41a4-8c56-1cf950bf57cf) |  | solidworks, adobe-creative-cloud, prototyping, packaging, artioscad |
 | Assistant Designer, Home Textiles | Summit, NJ | 2026-11-17 | 2026-11-22 | [link](https://justidjobs.com/jobs/e30fef3c-b880-4ae5-8b53-a33e0403670c) |  | illustrator, photoshop, hand-sketching, color-cmf |
 | Associate Handbag Designer | New York, NY | 2026-11-15 | 2026-11-22 | [link](https://justidjobs.com/jobs/fd90f1e1-e7a9-4a71-ad1f-13bea950ce1a) |  | illustrator, photoshop, hand-sketching, cad-general, color-cmf |
-| Praktikum - Design mit Schwerpunkt Color Material Experience (w/m/d) | Ingolstadt, Bavaria, Germany | 2026-11-20 | 2026-11-21 | [link](https://justidjobs.com/jobs/116d2eb2-f168-42dc-b112-6d1826c25511) |  | blender, adobe-creative-cloud, cad-general, color-cmf |
 | Product Design Internship Jan/Feb 2027 | Amsterdam, North Holland, Netherlands | 2026-11-17 | 2026-11-21 | [link](https://justidjobs.com/jobs/426c3f08-f10e-4f3e-86f3-a447d34a44a0) |  | rhino, adobe-creative-cloud, hand-sketching, concept-development, dfm, grasshopper |
 | Industrial Design Trainee | Molde, Norway, NO | 2026-11-16 | 2026-11-21 | [link](https://glamox.teamtailor.com/jobs/8748023-industrial-design-trainee) |  | hand-sketching, prototyping, cad-general, user-research |
 | Industrial Design Trainee | Molde, NO | 2026-11-13 | 2026-11-21 | [link](https://moldenaeringsforum.teamtailor.com/jobs/8711727-industrial-design-trainee) |  | hand-sketching, prototyping, 3d-printing, cad-general, user-research |
@@ -874,7 +884,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Designer - MWP | Minneapolis, MN, USA | 2026-08-31 | 2026-11-17 | [link](https://playcore.rec.pro.ukg.net/PLA1500PLCN/JobBoard/8334be75-1d8a-4eb3-81ef-52822b3ba6a5/OpportunityDetail?opportunityId=91779a0d-fedd-4f9e-9ef2-c95fd2684b8c) | old | cad-general, dfm, technical-drawings |
 | Industrial Design Intern | Mansfield, TX | 2026-08-28 | 2026-11-17 | [link](https://justidjobs.com/jobs/93dbe5bd-9e49-409f-bae1-bb2ea1cfb071) | old | solidworks, keyshot, hand-sketching, rendering, prototyping, color-cmf, user-research, dfm |
 | Assistant Handbag Designer - NYC | New York, NY | 2026-11-15 | 2026-11-16 | [link](https://justidjobs.com/jobs/19655bce-af69-4464-b38c-34c4bbb312b9) |  | illustrator, photoshop, hand-sketching, cad-general, color-cmf |
-| Digital Designer | Milan, Lombardy, Italy | 2026-11-14 | 2026-11-16 | [link](https://justidjobs.com/jobs/c6988c6f-1bc3-4617-95c6-aba577ff9ce1) |  | rendering, motion-design |
 | Associate Product Designer (Cinmar) | West Chester, OH | 2026-11-13 | 2026-11-16 | [link](https://justidjobs.com/jobs/74972ab5-f357-4ab0-b516-f33297fa011f) |  | color-cmf, trend-research, dfm, print-production |
 | Folding Carton CAD Structural Designer | Bolingbrook, IL | 2026-11-12 | 2026-11-16 | [link](https://justidjobs.com/jobs/97113b05-9c03-430d-8841-697901c28794) |  | autocad, prototyping, cad-general, packaging, dfm, artioscad |
 | STAGE - ASSISTANT DESIGNER MAROQUINERIE | Paris, Île-de-France, France | 2026-11-09 | 2026-11-16 | [link](https://justidjobs.com/jobs/0a255f74-6fae-4d5b-a95e-8810260ba5a0) |  | illustrator, photoshop, hand-sketching, prototyping, cad-general, color-cmf |
@@ -889,7 +898,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | STAGE – Designer Produit Junior (M/F/X) – PROJET ADAPTIVE 2050 | Annecy, , France | 2026-11-03 | 2026-11-10 | [link](https://jobs.smartrecruiters.com/Salomon/744000159489387) |  | illustrator, photoshop, hand-sketching, rendering, prototyping, color-cmf, concept-development |
 | Industrial Designer | Overland Park, KS | 2026-11-02 | 2026-11-10 | [link](https://justidjobs.com/jobs/3665fabd-6e09-4ce5-bd36-f6df652e0f7f) |  | solidworks, keyshot, illustrator, hand-sketching, prototyping, color-cmf |
 | Industrial Designer | New York | 2026-10-30 | 2026-11-10 | [link](https://www.primestudio.com/careers/freelance-industrial-designer) |  | solidworks, illustrator, photoshop, hand-sketching, dfm |
-| Junior Footwear Designer & Product Developer | Los Angeles, CA | 2026-10-29 | 2026-11-10 | [link](https://justidjobs.com/jobs/c6f7be1f-6c23-4aeb-899c-2968e849e05f) |  | rhino, illustrator, procreate, hand-sketching, cad-general, color-cmf, technical-drawings |
 | Footwear Designer | Beverly Hills, CA | 2026-10-29 | 2026-11-10 | [link](https://justidjobs.com/jobs/e54e35da-bee5-40b9-8e4e-255a4b5e1caa) |  | illustrator, hand-sketching, dfm, technical-drawings |
 | Internship Industrial Design M/F/X | Obernai, Grand Est, France | 2026-10-29 | 2026-11-10 | [link](https://justidjobs.com/jobs/0b22c9b4-965c-439c-82b9-8ed7ced54696) |  | fusion-360, alias, keyshot, adobe-creative-cloud, hand-sketching, prototyping, cad-general, dfm |
 | Industrial Designer | Augusta, GA | 2026-10-28 | 2026-11-10 | [link](https://justidjobs.com/jobs/b534dd5c-90a5-4ab3-a8bd-7027247257b8) |  | keyshot, adobe-creative-cloud, hand-sketching, rendering, prototyping, cad-general, dfm, ergonomics |
@@ -904,7 +912,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Sculpting Intern | Medina, MN, USA | 2026-10-13 | 2026-11-10 | [link](https://polaris.wd5.myworkdayjobs.com/polarisjobs/job/Medina-MN-USA/Sculpting-Intern_R31550) |  | rhino, alias, blender, gravity-sketch, cad-general, dfm |
 | Digital Modeler | Dearborn, MI, United States | 2026-10-13 | 2026-11-10 | [link](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71547) |  | rhino, alias, blender, gravity-sketch, cad-general, dfm |
 | Industrial Designer | Dearborn, MI, United States | 2026-10-12 | 2026-11-10 | [link](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72128) |  | hand-sketching, rendering, cad-general, color-cmf, design-thinking, dfm |
-| Junior Product Designer | The Colony, TX | 2026-10-11 | 2026-11-10 | [link](https://justidjobs.com/jobs/b2a227a4-9c1e-4792-868b-6d2dbca69743) |  | solidworks, keyshot, autocad, rendering, prototyping, cad-general, technical-drawings |
 | Intership - Junior Product Designer | Paris, Île-de-France, France | 2026-10-07 | 2026-11-10 | [link](https://justidjobs.com/jobs/4d405d64-3eb6-411f-be56-414c74a7daee) |  | illustrator, hand-sketching, cad-general, color-cmf |
 | Studio Trainee/Intern for Industrial Design | Brières-les-Scellés, Île-de-France, France | 2026-10-07 | 2026-11-10 | [link](https://justidjobs.com/jobs/a86135c5-3aad-474c-b4f5-7687f6c327f1) |  | alias, blender, catia, hand-sketching, cad-general, concept-development |
 | Industrial Design Internship (2027 start) | United Kingdom | 2026-10-01 | 2026-11-10 | [link](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4970056101) |  | hand-sketching, rendering, prototyping, cad-general, user-research, concept-development, dfm |
@@ -942,17 +949,33 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
+| Retail Associate Store Manager, Head of Visual Merchandising & Product | Indianapolis, IN |  | **2026-12-22** | [link](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Indianapolis-IN/Retail-Associate-Store-Manager_JR11354) |  |  |
 | Designer II Accessories | Freeport, ME |  | 2026-11-30 | [link](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Designer-II-Accessories---Home_JR11236) |  |  |
 | Designer II, Footwear | Freeport, ME |  | 2026-11-30 | [link](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Designer-II--Footwear_JR11221-1) |  |  |
 | Designer II, Women's Apparel | Freeport, ME |  | 2026-11-30 | [link](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Designer-II--Women-s-Apparel_JR10993) |  |  |
 | Temporary Assistant Designer, Outerwear | Freeport, ME |  | 2026-11-30 | [link](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Temporary-Assistant-Designer--Outerwear_JR11295) |  |  |
 | Retail Associate Store Manager, Head of Visual Merchandising - NEW STORE OPENING Omaha, Nebraska! | Omaha, NE |  | 2026-11-30 | [link](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Omaha-NE/Retail-Associate-Store-Manager--Head-of-Visual-Merchandising---NEW-STORE-OPENING-Omaha--Nebraska-_JR11266) |  |  |
 
+## Logitech (logitech)
+
+| Title | Location | Posted | First listed | Link | Flags | Suggested skills |
+|---|---|---|---|---|---|---|
+| Senior Design Artificial Intelligence Technologist | Lausanne, Switzerland | Posted 14 Days Ago | **2026-12-22** | [link](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Lausanne-Switzerland/Senior-Hardware-Product-User-Experience-Designer_146581) |  |  |
+| Brand Intern | Cork, Ireland | Posted Yesterday | **2026-12-22** | [link](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Cork-Ireland/Brand-Intern_148958) |  |  |
+| Principal User Experience Designer | San Jose, California - USA | Posted 27 Days Ago | 2026-11-25 | [link](https://logitech.wd5.myworkdayjobs.com/Logitech/job/San-Jose-California---USA/Principal-User-Experience-Design-Engineer_148520) |  |  |
+| Senior User Experience Designer | Cork, Ireland | Posted 30+ Days Ago | 2026-11-18 | [link](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Cork-Ireland/Senior-User-Experience-Designer_148800) |  |  |
+| Sr. CMF Design Specialist(Fixed Term) | Shenzhen, China | Posted 30+ Days Ago | 2026-11-11 | [link](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Shenzhen-China/Senior-CMF-Design-Specialist--Color--Material--and-Finish----Fixed-Term-Contract_148749) |  |  |
+| Creative & Design Operations Intern | Cork, Ireland | Posted 30+ Days Ago | 2026-11-06 | [link](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Cork-Ireland/Creative---Design-Operations-Intern_148584) |  |  |
+| Senior Manager, Logitech G Design, C4C | Shanghai, China | Posted 30+ Days Ago | 2026-11-06 | [link](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Shanghai-China/Senior-Manager--Logitech-G-Design--C4C_148608) |  |  |
+| Sr. Creative Producer | Cork, Ireland | Posted 30+ Days Ago | 2026-11-06 | [link](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Cork-Ireland/Sr-Creative-Producer_148565) |  |  |
+| Manager, Brand | San Jose, California - USA | Posted 13 Days Ago | 2026-11-06 | [link](https://logitech.wd5.myworkdayjobs.com/Logitech/job/San-Jose-California---USA/Lead--Brand-Management_147651) |  |  |
+| CMF Technical Manager | Suzhou, China | Posted 30+ Days Ago | 2026-11-06 | [link](https://logitech.wd5.myworkdayjobs.com/Logitech/job/Suzhou-China/CMF-Technical-Manager_148199) |  |  |
+
 ## Longchamp (longchamp)
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| VISUAL MERCHANDISER & SALES ADVISOR (AMSTERDAM) | AMSTERDAM | Posted 7 Days Ago | **2026-12-21** | [link](https://longchamp.wd116.myworkdayjobs.com/Longchamp_Careers/job/AMSTERDAM/VISUAL-MERCHANDISER---SALES-ADVISOR--AMSTERDAM-_JR100426) |  |  |
+| VISUAL MERCHANDISER & SALES ADVISOR (AMSTERDAM) | AMSTERDAM | Posted 8 Days Ago | 2026-12-21 | [link](https://longchamp.wd116.myworkdayjobs.com/Longchamp_Careers/job/AMSTERDAM/VISUAL-MERCHANDISER---SALES-ADVISOR--AMSTERDAM-_JR100426) |  |  |
 
 ## Lucid Motors (lucid-motors)
 
@@ -962,26 +985,26 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Technical Specialist, Vehicle Motion Controls Architecture | Newark, CA | 2026-12-02 | 2026-12-08 | [link](https://lucidmotors.com/careers/search/5315211007?gh_jid=5315211007) |  | prototyping, motion-design, concept-development, problem-framing, collaboration, dfm, technical-drawings, accessibility, python, jira, lucid |
 | Lead Design CNC Programmer/Operator | Newark, CA | 2026-11-13 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5295346007?gh_jid=5295346007) |  | fusion-360, catia, prototyping, model-making, cad-general, collaboration, dfm, accessibility, lucid |
 | Lead Designer, Brand | Newark, CA | 2026-10-23 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5252581007?gh_jid=5252581007) |  | adobe-creative-cloud, figma, typography, layout, illustration, motion-design, photography, branding-identity, concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing, dfm, accessibility, lucid |
-| Part Time Brand Ambassador | McLean, VA | 2026-10-15 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5267094007?gh_jid=5267094007) |  | dfm, accessibility, lucid |
-| Part Time Brand Ambassador | San Jose, CA | 2026-10-20 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5246723007?gh_jid=5246723007) |  | dfm, accessibility, lucid |
-| Part Time Brand Ambassador | Miami, FL | 2026-09-16 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5239860007?gh_jid=5239860007) | old | dfm, accessibility, lucid |
 | Part Time Brand Ambassador | West Palm Beach, FL | 2026-09-21 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5243844007?gh_jid=5243844007) | old | dfm, accessibility, lucid |
 | Part Time Brand Ambassador | Pasadena, CA | 2026-10-30 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5280528007?gh_jid=5280528007) |  | dfm, accessibility, lucid |
-| Part Time Brand Ambassador | Newport Beach, CA | 2026-09-21 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5244081007?gh_jid=5244081007) | old | dfm, accessibility, lucid |
-| Part Time Brand Ambassador | Costa Mesa, CA | 2026-09-21 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5244654007?gh_jid=5244654007) | old | dfm, accessibility, lucid |
+| Part Time Brand Ambassador | San Jose, CA | 2026-10-20 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5246723007?gh_jid=5246723007) |  | dfm, accessibility, lucid |
+| Part Time Brand Ambassador | Denver, CO | 2026-10-20 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5267968007?gh_jid=5267968007) |  | dfm, accessibility, lucid |
+| Part Time Brand Ambassador | Newark, CA | 2026-10-21 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5271243007?gh_jid=5271243007) |  | dfm, accessibility, lucid |
+| Part Time Brand Ambassador | McLean, VA | 2026-10-15 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5267094007?gh_jid=5267094007) |  | dfm, accessibility, lucid |
+| Part Time Brand Ambassador | San Diego, CA | 2026-11-12 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5293910007?gh_jid=5293910007) |  | dfm, accessibility, lucid |
 | Part Time Brand Ambassador | Millbrae, CA | 2026-10-26 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5274982007?gh_jid=5274982007) |  | dfm, accessibility, lucid |
 | Part Time Brand Ambassador | Rocklin, CA | 2026-09-23 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5246733007?gh_jid=5246733007) |  | dfm, accessibility, lucid |
-| Part Time Brand Ambassador | Torrance, CA | 2026-09-22 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5244662007?gh_jid=5244662007) |  | dfm, accessibility, lucid |
 | Part Time Brand Ambassador | Corte Madera, CA | 2026-11-06 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5287942007?gh_jid=5287942007) |  | dfm, accessibility, lucid |
-| Part Time Brand Ambassador | Mission Viejo, CA | 2026-10-23 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5273084007?gh_jid=5273084007) |  | dfm, accessibility, lucid |
-| Part Time Brand Ambassador | San Diego, CA | 2026-11-12 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5293910007?gh_jid=5293910007) |  | dfm, accessibility, lucid |
-| Part Time Brand Ambassador | Newark, CA | 2026-10-21 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5271243007?gh_jid=5271243007) |  | dfm, accessibility, lucid |
-| Part Time Brand Ambassador | Denver, CO | 2026-10-20 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5267968007?gh_jid=5267968007) |  | dfm, accessibility, lucid |
+| Part Time Brand Ambassador | Torrance, CA | 2026-09-22 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5244662007?gh_jid=5244662007) | old | dfm, accessibility, lucid |
 | Part Time Brand Ambassador | Oak Brook, IL | 2026-09-16 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5239874007?gh_jid=5239874007) | old | dfm, accessibility, lucid |
+| Part Time Brand Ambassador | Miami, FL | 2026-09-16 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5239860007?gh_jid=5239860007) | old | dfm, accessibility, lucid |
+| Part Time Brand Ambassador | Costa Mesa, CA | 2026-09-21 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5244654007?gh_jid=5244654007) | old | dfm, accessibility, lucid |
+| Part Time Brand Ambassador | Newport Beach, CA | 2026-09-21 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5244081007?gh_jid=5244081007) | old | dfm, accessibility, lucid |
+| Part Time Brand Ambassador | Mission Viejo, CA | 2026-10-23 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5273084007?gh_jid=5273084007) |  | dfm, accessibility, lucid |
 | Part Time Brand Ambassador, Beverly Hills | Beverly Hills, CA | 2026-10-20 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5270423007?gh_jid=5270423007) |  | dfm, accessibility, lucid |
 | Part Time Brand Ambassador, Century City | Los Angeles, CA | 2026-11-18 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5301286007?gh_jid=5301286007) |  | dfm, accessibility, lucid |
 | Part Time Brand Ambassador (New Center Opening!) | Highland Park, IL | 2026-11-03 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5282076007?gh_jid=5282076007) |  | dfm, accessibility, lucid |
-| Part Time Brand Ambassador - New Center Opening (DTLA) | Los Angeles, CA | 2026-09-22 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5244679007?gh_jid=5244679007) |  | dfm, accessibility, lucid |
+| Part Time Brand Ambassador - New Center Opening (DTLA) | Los Angeles, CA | 2026-09-22 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5244679007?gh_jid=5244679007) | old | dfm, accessibility, lucid |
 | Part Time Brand Ambassador, Valley Fair | Santa Clara, CA | 2026-10-02 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5256095007?gh_jid=5256095007) |  | dfm, accessibility, lucid |
 | Sr. 3D Generalist, UX | Newark, CA | 2026-11-10 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5253175007?gh_jid=5253175007) |  | blender, cinema-4d, maya, unreal-engine, after-effects, rendering, prototyping, cad-general, motion-design, concept-development, collaboration, storytelling, marketing, dfm, accessibility, python, substance-3d, lucid |
 | Sr. Design Validation Technician | Newark, CA | 2026-11-20 | 2026-12-05 | [link](https://lucidmotors.com/careers/search/5256437007?gh_jid=5256437007) |  | microsoft-office, dfm, accessibility, lucid |
@@ -992,6 +1015,12 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
+| Sr Brand Desginer - Games | El Segundo, CALIFORNIA, us | 2026-12-22 | **2026-12-22** | [link](https://jobs.smartrecruiters.com/MattelInc/744000168625039) |  | illustrator, photoshop, indesign, after-effects, adobe-creative-cloud, microsoft-office, typography, layout, motion-design, branding-identity, packaging, color-cmf, presentation-skills, collaboration, storytelling, marketing, print-production, adobe-firefly |
+| Associate Manager, Brand Strategy & Marketing - Games | El Segundo, CALIFORNIA, us | 2026-12-22 | **2026-12-22** | [link](https://jobs.smartrecruiters.com/MattelInc/744000168622007) |  | microsoft-office, trend-research, presentation-skills, project-management, collaboration, storytelling, marketing |
+| Designer graphique, design de marque et d'emballage | Montréal, QUEBEC, ca | 2026-12-22 | **2026-12-22** | [link](https://jobs.smartrecruiters.com/MattelInc/744000168613530) |  | illustrator, photoshop, indesign, adobe-creative-cloud, acrobat, adobe-xd, microsoft-office, concept-development, collaboration, marketing |
+| Graphic Designer | Montréal, QUEBEC, ca | 2026-12-22 | **2026-12-22** | [link](https://jobs.smartrecruiters.com/MattelInc/744000168614509) |  | illustrator, photoshop, indesign, adobe-creative-cloud, acrobat, adobe-xd, microsoft-office, video-editing, branding-identity, packaging, concept-development, trend-research, collaboration, marketing |
+| Graphic Designer, Trading Cards | El Segundo, CALIFORNIA, us | 2026-12-22 | **2026-12-22** | [link](https://jobs.smartrecruiters.com/MattelInc/744000168576144) |  | illustrator, photoshop, indesign, typography, photography, concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing, production-prepress, print-production |
+| Lead Graphic Designer, Trading Cards | El Segundo, CALIFORNIA, us | 2026-12-22 | **2026-12-22** | [link](https://jobs.smartrecruiters.com/MattelInc/744000168573730) |  | illustrator, photoshop, indesign, typography, concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing, dfm, production-prepress, print-production, design-systems |
 | Senior Director, Global Consumer Products Creative | El Segundo, CALIFORNIA, us | 2026-12-10 | 2026-12-10 | [link](https://jobs.smartrecruiters.com/MattelInc/744000166520929) |  | illustration, branding-identity, packaging, trend-research, presentation-skills, collaboration, storytelling, marketing, dfm, design-systems |
 | Junior Brand Manager - Games | Warsaw, pl | 2026-11-27 | 2026-11-27 | [link](https://jobs.smartrecruiters.com/MattelInc/744000164014889) |  | trend-research, collaboration, marketing |
 | Senior Product Designer - Games | El Segundo, CALIFORNIA, us | 2026-10-28 | 2026-11-06 | [link](https://jobs.smartrecruiters.com/MattelInc/744000158359559) |  | hand-sketching, rendering, prototyping, model-making, cad-general, packaging, concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing, dfm, accessibility, ergonomics |
@@ -1004,8 +1033,8 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Graphic Design Intern | Brampton, Ontario | Posted 3 Days Ago | 2026-12-18 | [link](https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Brampton-Ontario/Graphic-Design-Intern_R17315) |  |  |
-| Graphic Prepress Technician | Neenah, Wisconsin | Posted 13 Days Ago | 2026-12-05 | [link](https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Neenah-Wisconsin/Graphic-Prepress-Technician_R17038) |  |  |
+| Graphic Design Intern | Brampton, Ontario | Posted 4 Days Ago | 2026-12-18 | [link](https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Brampton-Ontario/Graphic-Design-Intern_R17315) |  |  |
+| Graphic Prepress Technician | Neenah, Wisconsin | Posted 14 Days Ago | 2026-12-05 | [link](https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Neenah-Wisconsin/Graphic-Prepress-Technician_R17038) |  |  |
 | Application & Design Integration Intern (Spring 2027) | 2 Locations | Posted 30+ Days Ago | 2026-11-10 | [link](https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Northwood-Ohio/Custom-Packaging-Design-Engineer-Co-Op--Spring-2027-_R12880) |  |  |
 
 ## Mulberry (mulberry)
@@ -1021,18 +1050,18 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 |---|---|---|---|---|---|---|
 | Brand Marketing Lead | Mexico City |  | 2026-12-16 | [link](https://jobs.newellbrands.com/job/Mexico-City-Brand-Marketing-Lead/1459259300/) |  | microsoft-office, trend-research, presentation-skills, client-communication, collaboration, storytelling, marketing |
 | Sr. Brand Manager, Elmer's |  |  | 2026-12-14 | [link](https://jobs.newellbrands.com/job/Atlanta-Sr_-Brand-Manager%2C-Elmer&apos;s-Geor/1458547300/) |  | packaging, trend-research, presentation-skills, collaboration, marketing |
-| Associate Brand Manager, NUK | Atlanta |  | 2026-12-10 | [link](https://jobs.newellbrands.com/job/Atlanta-Associate-Brand-Manager%2C-NUK-Geor/1457599000/) |  | microsoft-office, presentation-skills, collaboration, marketing |
 | Associate Brand Manager, Rubbermaid Commercial | Huntersville |  | 2026-12-10 | [link](https://jobs.newellbrands.com/job/Huntersville-Associate-Brand-Manager%2C-Rubbermaid-Commercial-Nort/1457650400/) |  | trend-research, presentation-skills, collaboration, marketing, dfm |
+| Associate Brand Manager, NUK | Atlanta |  | 2026-12-10 | [link](https://jobs.newellbrands.com/job/Atlanta-Associate-Brand-Manager%2C-NUK-Geor/1457599000/) |  | microsoft-office, presentation-skills, collaboration, marketing |
 | Sr. Brand Manager, Mr. Coffee |  |  | 2026-12-08 | [link](https://jobs.newellbrands.com/job/Atlanta-Sr_-Brand-Manager%2C-Mr_-Coffee-Geor/1456879500/) |  | concept-development, collaboration, marketing |
 | Production Scheduler (Packaging Operations) | Lichfield |  | 2026-12-07 | [link](https://jobs.newellbrands.com/job/Lichfield-Production-Scheduler-%28Packaging-Operations%29/1456376900/) |  | illustrator, packaging, collaboration, dfm |
+| Brand Manager, Graco | Atlanta |  | 2026-12-05 | [link](https://jobs.newellbrands.com/job/Atlanta-Brand-Manager%2C-Graco-Geor/1452224300/) |  | concept-development, trend-research, presentation-skills, collaboration, marketing, dfm |
 | Senior Director, Brand Management - Graco | Atlanta |  | 2026-12-05 | [link](https://jobs.newellbrands.com/job/Atlanta-Senior-Director%2C-Brand-Management-Graco-Geor/1442274100/) |  | collaboration, marketing |
 | Associate Brand Manager, Oster (International Growth) | Atlanta |  | 2026-12-05 | [link](https://jobs.newellbrands.com/job/Atlanta-Associate-Brand-Manager%2C-Oster-%28International-Growth%29-Geor/1452325600/) |  | microsoft-office, packaging, trend-research, project-management, collaboration, marketing |
 | Associate Brand Manager - Yankee Candle | South Deerfield |  | 2026-12-05 | [link](https://jobs.newellbrands.com/job/South-Deerfield-Associate-Brand-Manager-Yankee-Candle-Mass/1432465200/) |  | microsoft-office, packaging, project-management, collaboration, marketing |
-| Brand Manager, Graco | Atlanta |  | 2026-12-05 | [link](https://jobs.newellbrands.com/job/Atlanta-Brand-Manager%2C-Graco-Geor/1452224300/) |  | concept-development, trend-research, presentation-skills, collaboration, marketing, dfm |
 | Associate Brand Manager, Oster | Atlanta |  | 2026-12-05 | [link](https://jobs.newellbrands.com/job/Atlanta-Associate-Brand-Manager%2C-Oster-Geor/1437910500/) |  | microsoft-office, packaging, trend-research, project-management, collaboration, marketing |
 | Brand Manager, Paper Mate | Atlanta |  | 2026-12-05 | [link](https://jobs.newellbrands.com/job/Atlanta-Brand-Manager%2C-Paper-Mate-Geor/1455997400/) |  | branding-identity, packaging, trend-research, collaboration, storytelling, marketing |
-| Associate Brand Manager, Graco | Atlanta |  | 2026-12-05 | [link](https://jobs.newellbrands.com/job/Atlanta-Associate-Brand-Manager%2C-Graco-Geor/1435393400/) |  | microsoft-office, packaging, presentation-skills, collaboration, marketing |
 | Associate Brand Manager, Elmer's + Prismacolor | Atlanta |  | 2026-12-05 | [link](https://jobs.newellbrands.com/job/Atlanta-Associate-Brand-Manager%2C-Elmer&apos;s-%2B-Prismacolor-Geor/1435465100/) |  | microsoft-office, packaging, presentation-skills, collaboration, marketing |
+| Associate Brand Manager, Graco | Atlanta |  | 2026-12-05 | [link](https://jobs.newellbrands.com/job/Atlanta-Associate-Brand-Manager%2C-Graco-Geor/1435393400/) |  | microsoft-office, packaging, presentation-skills, collaboration, marketing |
 
 ## PACCAR (paccar)
 
@@ -1046,8 +1075,8 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 |---|---|---|---|---|---|---|
 | Functional Test Systems - Design | Neenah, WI | 2026-12-07 | 2026-12-07 | [link](https://plexus.eightfold.ai/careers/job/1099557483632) |  | concept-development, dfm |
 | Intern - Design Assurance | Livingston, United Kingdom | 2026-12-04 | 2026-12-05 | [link](https://plexus.eightfold.ai/careers/job/1099556545618) |  | prototyping, dfm, accessibility |
-| Intern - User Centered Design (Summer 2027) | Neenah, WI | 2026-12-09 | 2026-12-05 | [link](https://plexus.eightfold.ai/careers/job/1099555386552) |  | solidworks, keyshot, illustrator, photoshop, indesign, adobe-creative-cloud, hand-sketching, rendering, prototyping, model-making, user-research, presentation-skills |
 | Senior People Partner - Design Center | Raleigh, NC | 2026-12-03 | 2026-12-05 | [link](https://plexus.eightfold.ai/careers/job/1099556603056) |  |  |
+| Intern - User Centered Design (Summer 2027) | Neenah, WI | 2026-12-09 | 2026-12-05 | [link](https://plexus.eightfold.ai/careers/job/1099555386552) |  | solidworks, keyshot, illustrator, photoshop, indesign, adobe-creative-cloud, hand-sketching, rendering, prototyping, model-making, user-research, presentation-skills |
 
 ## Product Ventures (product-ventures)
 
@@ -1060,7 +1089,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Assistant Store Manager - Visual, Full Time, San Ramon - Pottery Barn Kids and Teen | San Ramon, CA, United States | 2026-12-21 | **2026-12-21** | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21144) |  |  |
+| Assistant Store Manager - Visual, Full Time, San Ramon - Pottery Barn Kids and Teen | San Ramon, CA, United States | 2026-12-21 | 2026-12-21 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21144) |  |  |
 | Design Studio Specialist/Designer PT Lenox - Pottery Barn Kids & Teen | Atlanta, GA, United States | 2026-12-20 | 2026-12-20 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21142) |  |  |
 | PT Sales & Design, Pottey Barn 834, Evenings & Weekends, Leawood, KS | Leawood, KS, United States | 2026-12-19 | 2026-12-19 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20561) |  |  |
 | Visual Merch - Store, Full Time, West Elm Mockingbird Station | Dallas, TX, United States | 2026-12-18 | 2026-12-18 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21139) |  |  |
@@ -1165,20 +1194,16 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Design Sales Specialist/Home Stylist, Full Time, Pembroke Pines - West Elm | Pembroke Pines, FL, United States | 2026-10-19 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20732) |  |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, Pembroke Pines - West Elm | Pembroke Pines, FL, United States | 2026-10-19 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20734) |  |  |
 | Visual Associate, Part Time Flex, Pembroke Pines - West Elm | Pembroke Pines, FL, United States | 2026-10-19 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20736) |  |  |
-| Design Studio Spc/Home Stylist, Full Time, Washington Square- Pottery Barn | Portland, OR, United States | 2026-10-19 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20742) |  |  |
 | Vice President, Creative Services and Marketing - Rejuvenation | Portland, OR, United States | 2026-10-16 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19961) |  |  |
 | Design Sales Specialist/Home Stylist, Full Time, Sarasota - West Elm (New Store Opening!) | Sarasota, FL, United States | 2026-10-16 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20717) |  |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, Sarasota - West Elm (New Store Opening!) | Sarasota, FL, United States | 2026-10-16 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20716) |  |  |
-| Design Studio Spc/Home Stylist, PT, Pottery Barn Washington Square | Portland, OR, United States · Tigard, OR, United States | 2026-10-16 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20724) |  |  |
 | Lead Visual, FT, NW 23rd - Pottery Barn | Portland, OR, United States | 2026-10-16 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20720) |  |  |
 | Design Studio Spc/Home Stylist, PT, NW 23rd - Pottery Barn | Portland, OR, United States | 2026-10-16 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20721) |  |  |
-| Visual Associate, PT, Washington Square - Pottery Barn | Portland, OR, United States · Tigard, OR, United States | 2026-10-16 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20723) |  |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, Redbank - West Elm | Red Bank, NJ, United States | 2026-10-15 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20704) |  |  |
 | Visual Merchandising Assistant, Full-Time, Hill Center - West Elm | Nashville, TN, United States | 2026-10-13 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20664) |  |  |
 | Design Sales Specialist/Home Stylist, Full Time, Fairfax - Pottery Barn | Fairfax, VA, United States | 2026-10-13 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20667) |  |  |
 | Design Sales Specialist/Home Stylist, Full Time, Palo Alto - Pottery Barn | Palo Alto, CA, United States | 2026-10-12 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20657) |  |  |
 | Design Studio Specialist at Pottery Barn East Cobb (Full-Time) | Atlanta, GA, United States · Marietta, GA, United States | 2026-10-11 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20653) |  |  |
-| Design Studio Spc/Home Stylist, Full Time, Pottery Barn Washington Square | Tigard, OR, United States | 2026-10-09 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20642) |  |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, New York City - Pottery Barn Teen | New York, NY, United States | 2026-10-07 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20613) |  |  |
 | Design Sales Specialist/Home Stylist, Full Time, Richmond - West Elm | Richmond, CA, United States | 2026-10-07 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20615) |  |  |
 | Assistant Store Manager - Visual, Full Time, Paramus - West Elm | Paramus, NJ, United States | 2026-10-07 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20617) |  |  |
@@ -1196,7 +1221,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Designer, Textiles (Flooring) - West Elm | Brooklyn, NY, United States | 2026-09-30 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20563) |  |  |
 | Lead Visual, Full Time, Richmond - West Elm | Richmond, VA, United States | 2026-09-28 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20533) |  |  |
 | Director, Product Partnerships and Brand Marketing - Pottery Barn Kids & Teen | San Francisco, CA, United States | 2026-09-24 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20512) |  |  |
-| Lead Visual, Full Time, Park Meadow- Pottery Barn | Littleton, CO, United States | 2026-09-22 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20486) |  |  |
+| Lead Visual, Full Time, Park Meadow- Pottery Barn | Littleton, CO, United States | 2026-09-22 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20486) | old |  |
 | Merchandise Coordinator, Creative Services - Pottery Barn | Richmond, CA, United States | 2026-09-21 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20466) | old |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, Summit - West Elm | Summit, NJ, United States | 2026-09-19 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20443) | old |  |
 | Design Sales Specialist/Home Stylist, Full Time, Hingham - Pottery Barn | Hingham, MA, United States | 2026-09-18 | 2026-12-05 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20434) | old |  |
@@ -1264,8 +1289,8 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Lead PCB Designer (Starshield) | Hawthorne, CA | 2026-11-13 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8940602002?gh_jid=8940602002) |  | layout, concept-development, collaboration, dfm |
 | Mechanical Designer, Automation & Controls (Starship Launch Pad) | Starbase, TX | 2026-09-02 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8767266002?gh_jid=8767266002) | old | solidworks, fusion-360, catia, nx, cad-general, collaboration, dfm, sheet-metal |
 | Motion Graphics Producer | Hawthorne, CA | 2026-11-16 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8942070002?gh_jid=8942070002) |  | illustrator, photoshop, after-effects, premiere-pro, adobe-creative-cloud, figma, prototyping, motion-design, collaboration, javascript, python, lottie |
-| PCB Designer (Starlink) | Redmond, WA | 2026-10-27 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8918169002?gh_jid=8918169002) |  | cad-general, layout, project-management, collaboration, dfm, python |
 | PCB Designer (Starlink) | Bastrop, TX | 2026-11-09 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8931209002?gh_jid=8931209002) |  | cad-general, layout, project-management, collaboration, dfm, python |
+| PCB Designer (Starlink) | Redmond, WA | 2026-10-27 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8918169002?gh_jid=8918169002) |  | cad-general, layout, project-management, collaboration, dfm, python |
 | PCB Designer (Starlink) | Bastrop, TX | 2026-06-10 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8584326002?gh_jid=8584326002) | old | cad-general, layout, project-management, collaboration, dfm, python |
 | PCB Designer (Starmind) | Bastrop, TX | 2026-10-14 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8888740002?gh_jid=8888740002) |  | cad-general, layout, project-management, collaboration, dfm, python |
 | PCB Designer (Starshield) | Hawthorne, CA | 2026-08-10 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8676063002?gh_jid=8676063002) | old | layout, collaboration |
@@ -1276,8 +1301,8 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Spatial Interior Designer (Starlink) | Bastrop, TX | 2026-10-26 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8918126002?gh_jid=8918126002) |  | rhino, blender, v-ray, autocad, adobe-creative-cloud, hand-sketching, rendering, typography, concept-development, presentation-skills, collaboration, dfm, print-production, enscape |
 | Sr. Graphic Designer, Marketing & Communications | Hawthorne, CA | 2026-08-20 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8731862002?gh_jid=8731862002) | old | illustrator, photoshop, indesign, after-effects, adobe-creative-cloud, figma, microsoft-office, keynote, hand-sketching, prototyping, typography, layout, illustration, motion-design, photography, concept-development, project-management, collaboration, production-prepress, print-production |
 | Sr. Motion Designer | New York City, NY | 2026-11-30 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8946057002?gh_jid=8946057002) |  | blender, cinema-4d, after-effects, adobe-creative-cloud, figma, rendering, prototyping, cad-general, typography, motion-design, video-editing, presentation-skills, collaboration, storytelling, marketing, rive, lottie |
-| Sr. PCB Designer (Starlink) | Bastrop, TX | 2026-11-09 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8931232002?gh_jid=8931232002) |  | cad-general, layout, project-management, collaboration, dfm, python |
 | Sr. PCB Designer (Starlink) | Bastrop, TX | 2026-08-03 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8662843002?gh_jid=8662843002) | old | cad-general, layout, project-management, collaboration, dfm, python |
+| Sr. PCB Designer (Starlink) | Bastrop, TX | 2026-11-09 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8931232002?gh_jid=8931232002) |  | cad-general, layout, project-management, collaboration, dfm, python |
 | Sr. PCB Designer (Starshield) | Hawthorne, CA | 2026-11-20 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8941867002?gh_jid=8941867002) |  | layout, collaboration |
 | Sr. PCB Designer (Starship) | Hawthorne, CA | 2026-08-18 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8726753002?gh_jid=8726753002) | old | prototyping, cad-general, layout, project-management, collaboration, dfm, python |
 | Sr. RFIC Layout Designer (Starshield Silicon) | Hawthorne, CA | 2026-07-14 | 2026-11-30 | [link](https://boards.greenhouse.io/spacex/jobs/8633426002?gh_jid=8633426002) | old | layout, packaging, dfm, python |
@@ -1332,7 +1357,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Assistant Store Manager - Visual, Full Time, San Ramon - Pottery Barn Kids and Teen | San Ramon, CA, United States | 2026-12-21 | **2026-12-21** | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21144) |  |  |
+| Assistant Store Manager - Visual, Full Time, San Ramon - Pottery Barn Kids and Teen | San Ramon, CA, United States | 2026-12-21 | 2026-12-21 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21144) |  |  |
 | Design Studio Specialist/Designer PT Lenox - Pottery Barn Kids & Teen | Atlanta, GA, United States | 2026-12-20 | 2026-12-20 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21142) |  |  |
 | PT Sales & Design, Pottey Barn 834, Evenings & Weekends, Leawood, KS | Leawood, KS, United States | 2026-12-19 | 2026-12-19 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20561) |  |  |
 | Visual Merch - Store, Full Time, West Elm Mockingbird Station | Dallas, TX, United States | 2026-12-18 | 2026-12-18 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21139) |  |  |
@@ -1437,20 +1462,16 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Design Sales Specialist/Home Stylist, Full Time, Pembroke Pines - West Elm | Pembroke Pines, FL, United States | 2026-10-19 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20732) |  |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, Pembroke Pines - West Elm | Pembroke Pines, FL, United States | 2026-10-19 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20734) |  |  |
 | Visual Associate, Part Time Flex, Pembroke Pines - West Elm | Pembroke Pines, FL, United States | 2026-10-19 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20736) |  |  |
-| Design Studio Spc/Home Stylist, Full Time, Washington Square- Pottery Barn | Portland, OR, United States | 2026-10-19 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20742) |  |  |
 | Vice President, Creative Services and Marketing - Rejuvenation | Portland, OR, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19961) |  |  |
 | Design Sales Specialist/Home Stylist, Full Time, Sarasota - West Elm (New Store Opening!) | Sarasota, FL, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20717) |  |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, Sarasota - West Elm (New Store Opening!) | Sarasota, FL, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20716) |  |  |
-| Design Studio Spc/Home Stylist, PT, Pottery Barn Washington Square | Portland, OR, United States · Tigard, OR, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20724) |  |  |
 | Lead Visual, FT, NW 23rd - Pottery Barn | Portland, OR, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20720) |  |  |
 | Design Studio Spc/Home Stylist, PT, NW 23rd - Pottery Barn | Portland, OR, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20721) |  |  |
-| Visual Associate, PT, Washington Square - Pottery Barn | Portland, OR, United States · Tigard, OR, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20723) |  |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, Redbank - West Elm | Red Bank, NJ, United States | 2026-10-15 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20704) |  |  |
 | Visual Merchandising Assistant, Full-Time, Hill Center - West Elm | Nashville, TN, United States | 2026-10-13 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20664) |  |  |
 | Design Sales Specialist/Home Stylist, Full Time, Fairfax - Pottery Barn | Fairfax, VA, United States | 2026-10-13 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20667) |  |  |
 | Design Sales Specialist/Home Stylist, Full Time, Palo Alto - Pottery Barn | Palo Alto, CA, United States | 2026-10-12 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20657) |  |  |
 | Design Studio Specialist at Pottery Barn East Cobb (Full-Time) | Atlanta, GA, United States · Marietta, GA, United States | 2026-10-11 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20653) |  |  |
-| Design Studio Spc/Home Stylist, Full Time, Pottery Barn Washington Square | Tigard, OR, United States | 2026-10-09 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20642) |  |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, New York City - Pottery Barn Teen | New York, NY, United States | 2026-10-07 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20613) |  |  |
 | Design Sales Specialist/Home Stylist, Full Time, Richmond - West Elm | Richmond, CA, United States | 2026-10-07 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20615) |  |  |
 | Assistant Store Manager - Visual, Full Time, Paramus - West Elm | Paramus, NJ, United States | 2026-10-07 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20617) |  |  |
@@ -1468,7 +1489,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Designer, Textiles (Flooring) - West Elm | Brooklyn, NY, United States | 2026-09-30 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20563) |  |  |
 | Lead Visual, Full Time, Richmond - West Elm | Richmond, VA, United States | 2026-09-28 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20533) |  |  |
 | Director, Product Partnerships and Brand Marketing - Pottery Barn Kids & Teen | San Francisco, CA, United States | 2026-09-24 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20512) |  |  |
-| Lead Visual, Full Time, Park Meadow- Pottery Barn | Littleton, CO, United States | 2026-09-22 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20486) |  |  |
+| Lead Visual, Full Time, Park Meadow- Pottery Barn | Littleton, CO, United States | 2026-09-22 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20486) | old |  |
 | Merchandise Coordinator, Creative Services - Pottery Barn | Richmond, CA, United States | 2026-09-21 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20466) | old |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, Summit - West Elm | Summit, NJ, United States | 2026-09-19 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20443) | old |  |
 | Design Sales Specialist/Home Stylist, Full Time, Hingham - Pottery Barn | Hingham, MA, United States | 2026-09-18 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20434) | old |  |
@@ -1517,7 +1538,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Assistant Store Manager - Visual, Full Time, San Ramon - Pottery Barn Kids and Teen | San Ramon, CA, United States | 2026-12-21 | **2026-12-21** | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21144) |  |  |
+| Assistant Store Manager - Visual, Full Time, San Ramon - Pottery Barn Kids and Teen | San Ramon, CA, United States | 2026-12-21 | 2026-12-21 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21144) |  |  |
 | Design Studio Specialist/Designer PT Lenox - Pottery Barn Kids & Teen | Atlanta, GA, United States | 2026-12-20 | 2026-12-20 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21142) |  |  |
 | PT Sales & Design, Pottey Barn 834, Evenings & Weekends, Leawood, KS | Leawood, KS, United States | 2026-12-19 | 2026-12-19 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20561) |  |  |
 | Visual Merch - Store, Full Time, West Elm Mockingbird Station | Dallas, TX, United States | 2026-12-18 | 2026-12-18 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21139) |  |  |
@@ -1622,20 +1643,16 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Design Sales Specialist/Home Stylist, Full Time, Pembroke Pines - West Elm | Pembroke Pines, FL, United States | 2026-10-19 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20732) |  |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, Pembroke Pines - West Elm | Pembroke Pines, FL, United States | 2026-10-19 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20734) |  |  |
 | Visual Associate, Part Time Flex, Pembroke Pines - West Elm | Pembroke Pines, FL, United States | 2026-10-19 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20736) |  |  |
-| Design Studio Spc/Home Stylist, Full Time, Washington Square- Pottery Barn | Portland, OR, United States | 2026-10-19 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20742) |  |  |
 | Vice President, Creative Services and Marketing - Rejuvenation | Portland, OR, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19961) |  |  |
 | Design Sales Specialist/Home Stylist, Full Time, Sarasota - West Elm (New Store Opening!) | Sarasota, FL, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20717) |  |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, Sarasota - West Elm (New Store Opening!) | Sarasota, FL, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20716) |  |  |
-| Design Studio Spc/Home Stylist, PT, Pottery Barn Washington Square | Portland, OR, United States · Tigard, OR, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20724) |  |  |
 | Lead Visual, FT, NW 23rd - Pottery Barn | Portland, OR, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20720) |  |  |
 | Design Studio Spc/Home Stylist, PT, NW 23rd - Pottery Barn | Portland, OR, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20721) |  |  |
-| Visual Associate, PT, Washington Square - Pottery Barn | Portland, OR, United States · Tigard, OR, United States | 2026-10-16 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20723) |  |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, Redbank - West Elm | Red Bank, NJ, United States | 2026-10-15 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20704) |  |  |
 | Visual Merchandising Assistant, Full-Time, Hill Center - West Elm | Nashville, TN, United States | 2026-10-13 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20664) |  |  |
 | Design Sales Specialist/Home Stylist, Full Time, Fairfax - Pottery Barn | Fairfax, VA, United States | 2026-10-13 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20667) |  |  |
 | Design Sales Specialist/Home Stylist, Full Time, Palo Alto - Pottery Barn | Palo Alto, CA, United States | 2026-10-12 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20657) |  |  |
 | Design Studio Specialist at Pottery Barn East Cobb (Full-Time) | Atlanta, GA, United States · Marietta, GA, United States | 2026-10-11 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20653) |  |  |
-| Design Studio Spc/Home Stylist, Full Time, Pottery Barn Washington Square | Tigard, OR, United States | 2026-10-09 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20642) |  |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, New York City - Pottery Barn Teen | New York, NY, United States | 2026-10-07 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20613) |  |  |
 | Design Sales Specialist/Home Stylist, Full Time, Richmond - West Elm | Richmond, CA, United States | 2026-10-07 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20615) |  |  |
 | Assistant Store Manager - Visual, Full Time, Paramus - West Elm | Paramus, NJ, United States | 2026-10-07 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20617) |  |  |
@@ -1653,7 +1670,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Designer, Textiles (Flooring) - West Elm | Brooklyn, NY, United States | 2026-09-30 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20563) |  |  |
 | Lead Visual, Full Time, Richmond - West Elm | Richmond, VA, United States | 2026-09-28 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20533) |  |  |
 | Director, Product Partnerships and Brand Marketing - Pottery Barn Kids & Teen | San Francisco, CA, United States | 2026-09-24 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20512) |  |  |
-| Lead Visual, Full Time, Park Meadow- Pottery Barn | Littleton, CO, United States | 2026-09-22 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20486) |  |  |
+| Lead Visual, Full Time, Park Meadow- Pottery Barn | Littleton, CO, United States | 2026-09-22 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20486) | old |  |
 | Merchandise Coordinator, Creative Services - Pottery Barn | Richmond, CA, United States | 2026-09-21 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20466) | old |  |
 | Design Sales Specialist/Home Stylist, Part Time Flex, Summit - West Elm | Summit, NJ, United States | 2026-09-19 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20443) | old |  |
 | Design Sales Specialist/Home Stylist, Full Time, Hingham - Pottery Barn | Hingham, MA, United States | 2026-09-18 | 2026-12-06 | [link](https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20434) | old |  |
@@ -1704,22 +1721,20 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 |---|---|---|---|---|---|---|
 | CMF Designer (f/m/d) | Vienna, Vienna |  | 2026-12-01 | [link](https://woom.bamboohr.com/careers/193) |  | keyshot, illustrator, photoshop, indesign, adobe-creative-cloud, rendering, color-cmf, trend-research, collaboration, dfm, print-production, technical-drawings, google-workspace |
 
-## Zebra Technologies (zebra-technologies)
-
-| Title | Location | Posted | First listed | Link | Flags | Suggested skills |
-|---|---|---|---|---|---|---|
-| Technical Illustrator (GB), Support II | Preston, United Kingdom | Posted 5 Days Ago | **2026-12-21** | [link](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Preston-United-Kingdom/Technical-Illustrator--GB---Support-II_JR104272) |  |  |
-| UX Designer, Professional I | Bengaluru, India | Posted 30+ Days Ago | 2026-12-05 | [link](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/UX-Designer--Professional-I_JR103954) |  |  |
-| Occupancy Planner & Interior Designer | Mexico City, Mexico | Posted 30+ Days Ago | 2026-12-05 | [link](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Mexico-City-Mexico/Occupancy-Planner---Interior-Designer_JR103751) |  |  |
-
 ## Dogstudio / DEPT (dogstudio-dept)
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Principal, Visual Design | Gran Buenos Aires, Argentina; Capital Federal, Buenos Aires, Argentina | 2026-12-21 | **2026-12-21** | [link](https://job-boards.greenhouse.io/dept/jobs/8507024) |  | figma, layout, branding-identity, presentation-skills, client-communication, collaboration, marketing |
-| Sr, Visual Design | Gran Buenos Aires, Argentina; Capital Federal, Buenos Aires, Argentina | 2026-12-07 | **2026-12-21** | [link](https://job-boards.greenhouse.io/dept/jobs/8456508) |  | adobe-creative-cloud, figma, hand-sketching, prototyping, typography, motion-design, branding-identity, presentation-skills, client-communication, collaboration, storytelling, marketing, google-workspace |
-| UI Designer | Zagreb, Split | 2026-12-21 | **2026-12-21** | [link](https://job-boards.greenhouse.io/dept/jobs/8506004) |  | figma, typography, layout, motion-design, branding-identity, concept-development, presentation-skills, client-communication, collaboration, storytelling, marketing, html-css, accessibility, design-systems, framer, lottie |
-| UI Designer | Budapest | 2026-12-21 | **2026-12-21** | [link](https://job-boards.greenhouse.io/dept/jobs/8506005) |  | figma, typography, layout, motion-design, branding-identity, concept-development, presentation-skills, client-communication, collaboration, storytelling, marketing, html-css, accessibility, design-systems, framer, lottie |
+| Designer - Toronto/Vancouver (6 month FTC) | Toronto; Ontario, Vancouver; British Columbia | 2026-12-22 | **2026-12-22** | [link](https://job-boards.greenhouse.io/dept/jobs/8509045) |  | illustrator, photoshop, figma, cad-general, branding-identity, presentation-skills, client-communication, marketing, design-systems |
+| DMUS - Associate Director, Delivery (Creative) - Project Management & Delivery - US Remote | NY, US, CA, US, IL, US - Remote | 2026-12-22 | **2026-12-22** | [link](https://job-boards.greenhouse.io/dept/jobs/8506667) |  | adobe-creative-cloud, presentation-skills, client-communication, project-management, collaboration, marketing |
+| DMUS - Director, Delivery (Creative) - Project Management & Delivery - US Remote | NY, US, CA, US, IL, US - Remote | 2026-12-22 | **2026-12-22** | [link](https://job-boards.greenhouse.io/dept/jobs/8506583) |  | video-editing, client-communication, project-management, collaboration, marketing, jira |
+| Senior Creative Developer - 6 months FTC | Toronto | 2026-12-11 | **2026-12-22** | [link](https://job-boards.greenhouse.io/dept/jobs/8476365) |  | figma, cad-general, layout, motion-design, client-communication, collaboration, storytelling, marketing, html-css, accessibility, design-systems, angular, framer, typescript |
+| Senior Frontend Developer (Creative) - 6 months FTC | Toronto | 2026-12-11 | **2026-12-22** | [link](https://job-boards.greenhouse.io/dept/jobs/8476333) |  | figma, cad-general, layout, motion-design, client-communication, collaboration, storytelling, marketing, html-css, accessibility, design-systems, angular, framer, typescript |
+| Senior UX/UI Designer (6 months FTC) | Toronto | 2026-12-22 | **2026-12-22** | [link](https://job-boards.greenhouse.io/dept/jobs/8506023) |  | after-effects, figma, prototyping, cad-general, illustration, motion-design, branding-identity, presentation-skills, client-communication, collaboration, marketing, design-systems, lottie |
+| Principal, Visual Design | Gran Buenos Aires, Argentina; Capital Federal, Buenos Aires, Argentina | 2026-12-21 | 2026-12-21 | [link](https://job-boards.greenhouse.io/dept/jobs/8507024) |  | figma, layout, branding-identity, presentation-skills, client-communication, collaboration, marketing |
+| Sr, Visual Design | Gran Buenos Aires, Argentina; Capital Federal, Buenos Aires, Argentina | 2026-12-07 | 2026-12-21 | [link](https://job-boards.greenhouse.io/dept/jobs/8456508) |  | adobe-creative-cloud, figma, hand-sketching, prototyping, typography, motion-design, branding-identity, presentation-skills, client-communication, collaboration, storytelling, marketing, google-workspace |
+| UI Designer | Zagreb, Split | 2026-12-21 | 2026-12-21 | [link](https://job-boards.greenhouse.io/dept/jobs/8506004) |  | figma, typography, layout, motion-design, branding-identity, concept-development, presentation-skills, client-communication, collaboration, storytelling, marketing, html-css, accessibility, design-systems, framer, lottie |
+| UI Designer | Budapest | 2026-12-21 | 2026-12-21 | [link](https://job-boards.greenhouse.io/dept/jobs/8506005) |  | figma, typography, layout, motion-design, branding-identity, concept-development, presentation-skills, client-communication, collaboration, storytelling, marketing, html-css, accessibility, design-systems, framer, lottie |
 | Associate Director, Art Direction - Creative - US Remote | NY, US, CA, US, IL, US - Remote | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8501497) |  | adobe-creative-cloud, figma, layout, motion-design, photography, video-editing, branding-identity, concept-development, presentation-skills, client-communication, collaboration, storytelling, marketing, canva |
 | Associate Director, Copywriting- Creative - US Remote | NY, US, CA, US, IL, US - Remote | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8501364) |  | motion-design, concept-development, client-communication, collaboration, storytelling, marketing |
 | Associate Director, Visual Design - Creative - US Remote | NY, US, CA, US, IL, US - Remote | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8500635) |  | figma, layout, motion-design, presentation-skills, client-communication, project-management, collaboration, marketing, design-systems, google-workspace |
@@ -1730,8 +1745,8 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Director, Visual Design - Creative - US Remote | NY, US, CA, US, IL, US - Remote | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8500581) |  | adobe-creative-cloud, figma, layout, motion-design, usability-testing, presentation-skills, client-communication, collaboration, storytelling, marketing, design-systems |
 | Lead, Visual Design, E-commerce (6m FTC) | Toronto, Vancouver | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8502184) |  | after-effects, figma, prototyping, cad-general, typography, layout, motion-design, photography, presentation-skills, client-communication, collaboration, marketing, design-systems |
 | Principal, Art Direction - Creative - US Remote | NY, US, CA, US, IL, US - Remote | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8501569) |  | typography, layout, motion-design, video-editing, branding-identity, concept-development, presentation-skills, client-communication, collaboration, storytelling, marketing |
-| Principal, Motion Design  - Creative - US Remote | NY, US, CA, US, IL, US - Remote | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8501292) |  | blender, cinema-4d, illustrator, photoshop, after-effects, premiere-pro, figma, typography, motion-design, video-editing, presentation-skills, client-communication, project-management, collaboration, storytelling, marketing, design-systems, google-workspace, a-b-testing |
 | Principal, Motion Design  - Creative - US Remote | NY, US, CA, US, IL, US - Remote | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8501014) |  | blender, cinema-4d, illustrator, photoshop, after-effects, premiere-pro, figma, typography, motion-design, video-editing, presentation-skills, client-communication, project-management, collaboration, storytelling, marketing, design-systems, google-workspace, a-b-testing |
+| Principal, Motion Design  - Creative - US Remote | NY, US, CA, US, IL, US - Remote | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8501292) |  | blender, cinema-4d, illustrator, photoshop, after-effects, premiere-pro, figma, typography, motion-design, video-editing, presentation-skills, client-communication, project-management, collaboration, storytelling, marketing, design-systems, google-workspace, a-b-testing |
 | Principal, Motion Design (SMB, Performance Creative) - Freelance - US Remote | CA, US, OR, US, CO, US, WA, US, BC, CAN | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8500296) |  | blender, cinema-4d, illustrator, photoshop, after-effects, premiere-pro, figma, typography, motion-design, video-editing, presentation-skills, client-communication, project-management, collaboration, storytelling, marketing, design-systems, google-workspace, a-b-testing |
 | Principal, Visual Design | NY, US, CA, US, IL, US - Remote | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8500658) |  | figma, layout, motion-design, presentation-skills, client-communication, project-management, collaboration, storytelling, marketing, design-systems, google-workspace, a-b-testing |
 | Principal, Visual Design (B2B, Performance Creative) - Freelance - US Remote | CA, US, OR, US, CO, US, WA, US, BC, CAN | 2026-12-18 | 2026-12-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8500284) |  | figma, layout, motion-design, presentation-skills, client-communication, project-management, collaboration, storytelling, marketing, design-systems, google-workspace, a-b-testing |
@@ -1746,7 +1761,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Principal, Product Design | Gran Buenos Aires, Argentina; Capital Federal, Buenos Aires, Argentina | 2026-12-02 | 2026-12-03 | [link](https://job-boards.greenhouse.io/dept/jobs/8438206) |  | figma, prototyping, typography, layout, motion-design, user-research, presentation-skills, client-communication, collaboration, marketing, design-systems, wireframing |
 | UI Designer | Budapest | 2026-11-24 | 2026-11-24 | [link](https://job-boards.greenhouse.io/dept/jobs/8413757) |  | figma, prototyping, motion-design, branding-identity, design-thinking, concept-development, client-communication, collaboration, marketing, framer |
 | UX Designer (mid-level) | Zagreb, Budapest, Split | 2026-11-24 | 2026-11-24 | [link](https://job-boards.greenhouse.io/dept/jobs/8413802) |  | figma, motion-design, client-communication, collaboration, marketing, design-systems |
-| Director, Visual Design | United States | 2026-11-20 | 2026-11-21 | [link](https://job-boards.greenhouse.io/dept/jobs/8406229) |  | adobe-creative-cloud, figma, hand-sketching, prototyping, typography, layout, motion-design, concept-development, client-communication, collaboration, storytelling, marketing, design-systems, google-workspace |
 | Conversational UX Designer (d/f/m) | Hamburg, Berlin | 2026-11-20 | 2026-11-20 | [link](https://job-boards.greenhouse.io/dept/jobs/8405602) |  | figma, prototyping, client-communication, collaboration, marketing |
 | Senior Creative Strategist - US Remote | NY, US, CA, US, IL, US - Remote | 2026-11-18 | 2026-11-18 | [link](https://job-boards.greenhouse.io/dept/jobs/8399940) |  | concept-development, trend-research, presentation-skills, client-communication, collaboration, storytelling, marketing |
 | Associate Creative Director, Copy | London | 2026-04-14 | 2026-11-13 | [link](https://job-boards.greenhouse.io/dept/jobs/7674350) | old | figma, trend-research, presentation-skills, client-communication, collaboration, marketing |
@@ -1769,7 +1783,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Brand Manager, Campaigns | New York, NY |  | **2026-12-21** | [link](https://jobs.lever.co/elfbeauty/c35c1d4b-7854-4fe0-9061-a6fe66a80a7c) |  | trend-research, project-management, collaboration, storytelling, marketing |
+| Brand Manager, Campaigns | New York, NY |  | 2026-12-21 | [link](https://jobs.lever.co/elfbeauty/c35c1d4b-7854-4fe0-9061-a6fe66a80a7c) |  | trend-research, project-management, collaboration, storytelling, marketing |
 | Associate Manager, Packaging Development | Shanghai, China |  | 2026-11-30 | [link](https://jobs.lever.co/elfbeauty/e195d4c2-f131-4f48-94ad-86ffd6a68bc1) |  | packaging |
 | Director, Brand Partnerships | New York, NY |  | 2026-11-30 | [link](https://jobs.lever.co/elfbeauty/9214b7f2-8da5-4d9f-b18f-eca778ee29ff) |  | concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing |
 
@@ -1785,16 +1799,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Senior Visual Communication Designer | Chicago, IL | 2026-02-04 | 2026-11-06 | [link](https://job-boards.greenhouse.io/ideo/jobs/7589485) | old | after-effects, adobe-creative-cloud, figma, prototyping, typography, layout, motion-design, branding-identity, packaging, user-research, concept-development, presentation-skills, client-communication, collaboration, storytelling, figjam |
 | Visual Communication Design Lead | Chicago, IL | 2026-02-12 | 2026-11-06 | [link](https://job-boards.greenhouse.io/ideo/jobs/7612113) | old | adobe-creative-cloud, figma, prototyping, motion-design, branding-identity, packaging, concept-development, client-communication, collaboration, storytelling, figjam, data-visualization |
 
-## Kohl's (kohls)
-
-| Title | Location | Posted | First listed | Link | Flags | Suggested skills |
-|---|---|---|---|---|---|---|
-| Designer - Denim & Non-Denim Bottoms & Jackets (On-Site; Milwaukee) | Kohl's Corporate Offices (0900) | Posted 7 Days Ago | 2026-12-20 | [link](https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/Kohls-Corporate-Offices-0900/Designer---Denim---Non-Denim-Bottoms---Jackets--On-Site--Milwaukee-_R523086) |  |  |
-| Senior Brand Activation Coordinator | New York Design Office (0908) | Posted 11 Days Ago | 2026-12-20 | [link](https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/New-York-Design-Office-0908/Senior-Brand-Activation-Coordinator_R522947) |  |  |
-| Art Director - Women’s NYDO (On- site) | New York Design Office (0908) | Posted 11 Days Ago | 2026-11-23 | [link](https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/New-York-Design-Office-0908/Art-Director---Women-s-NYDO--On--site-_R508863) |  |  |
-| Designer | Kohl's Corporate Offices (0900) | Posted 30+ Days Ago | 2026-11-10 | [link](https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/Kohls-Corporate-Offices-0900/Designer_R508586) |  |  |
-| Early Talent - 2027 - Design - Assistant Designer Bench | Kohl's Corporate Offices (0900) | Posted 27 Days Ago | 2026-11-10 | [link](https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/Kohls-Corporate-Offices-0900/Early-Talent---2027---Design---Assistant-Designer-Bench_R475914-1) |  |  |
-
 ## Rush Street Interactive (rush-street-interactive)
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
@@ -1806,6 +1810,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
+| Creative Lead, Walmart Retail Media | United States | 2026-12-22 | **2026-12-22** | [link](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4737523006) |  | video-editing, presentation-skills, project-management, marketing, accessibility, a-b-testing |
 | Senior Designer, UX - Mobile Apps | Needham, MA, United States | 2026-04-21 | 2026-12-10 | [link](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4668832006) | old | adobe-creative-cloud, figma, prototyping, typography, color-cmf, user-research, concept-development, presentation-skills, collaboration |
 | Senior Director, Global UX/UI Design | Needham, MA, United States | 2026-11-16 | 2026-12-03 | [link](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727662006) |  | figma, prototyping, user-research, usability-testing, presentation-skills, collaboration, marketing, accessibility |
 | Director, UX - Hardware | Needham, MA, United States | 2026-09-16 | 2026-11-30 | [link](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4711954006) | old | adobe-creative-cloud, figma, color-cmf, user-research, design-thinking, project-management, collaboration |
@@ -1823,14 +1828,14 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Senior Technical Designer (contract/project based) | Everett, WA | 2026-12-21 | **2026-12-21** | [link](https://job-boards.greenhouse.io/teague/jobs/4737922006) |  | solidworks, prototyping, 3d-printing, cad-general, concept-development, project-management, collaboration, dfm, materials-knowledge, technical-drawings, accessibility |
+| Senior Technical Designer (contract/project based) | Everett, WA | 2026-12-21 | 2026-12-21 | [link](https://job-boards.greenhouse.io/teague/jobs/4737922006) |  | solidworks, prototyping, 3d-printing, cad-general, concept-development, project-management, collaboration, dfm, materials-knowledge, technical-drawings, accessibility |
 | Senior Industrial Designer | Seattle, WA | 2026-11-24 | 2026-11-24 | [link](https://job-boards.greenhouse.io/teague/jobs/4731037006) |  | hand-sketching, rendering, prototyping, cad-general, concept-development, trend-research, presentation-skills, client-communication, project-management, collaboration, accessibility |
 
 ## Zoox (zoox)
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Design Manager | Foster City, CA |  | **2026-12-21** | [link](https://jobs.lever.co/zoox/29cc39d1-823c-4789-a1ab-2d18e6f072fa) |  | collaboration |
+| Design Manager | Foster City, CA |  | 2026-12-21 | [link](https://jobs.lever.co/zoox/29cc39d1-823c-4789-a1ab-2d18e6f072fa) |  | collaboration |
 | UX Researcher Intern, Rider Experience [Summer 2027] | Foster City, CA |  | 2026-12-08 | [link](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d) |  | user-research, design-thinking, collaboration, sql, python |
 | Senior Clay Modeling Lead, Robot Industrial Design | Foster City, CA |  | 2026-11-30 | [link](https://jobs.lever.co/zoox/e20dd4bf-cceb-490c-90b6-53518c695b6f) |  | prototyping, model-making, cad-general, presentation-skills, project-management, collaboration, dfm, clay-modeling |
 | Senior Digital Modeler, Robot Industrial Design | Foster City, CA |  | 2026-11-30 | [link](https://jobs.lever.co/zoox/b2b98b5f-e2c9-47b4-9683-a14c102a83bd) |  | alias, hand-sketching, prototyping, cad-general, concept-development, collaboration, dfm |
@@ -1854,8 +1859,9 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Senior Product Designer, Mission Autonomy | Boston, Massachusetts, United States | 2026-12-16 | 2026-12-16 | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007) |  | prototyping, user-research, usability-testing, journey-mapping, collaboration, design-systems |
+| Senior Product Designer | Costa Mesa, California, United States | 2026-12-22 | **2026-12-22** | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329163007?gh_jid=5329163007) |  | prototyping, user-research, usability-testing, journey-mapping, collaboration, design-systems |
 | Senior Product Designer, Mission Autonomy | Seattle, Washington, United States | 2026-12-16 | 2026-12-16 | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329256007?gh_jid=5329256007) |  | prototyping, user-research, usability-testing, journey-mapping, collaboration, design-systems |
+| Senior Product Designer, Mission Autonomy | Boston, Massachusetts, United States | 2026-12-16 | 2026-12-16 | [link](https://boards.greenhouse.io/andurilindustries/jobs/5329257007?gh_jid=5329257007) |  | prototyping, user-research, usability-testing, journey-mapping, collaboration, design-systems |
 | 2027 Brand Marketing Intern | Costa Mesa, California, United States | 2026-11-13 | 2026-12-05 | [link](https://boards.greenhouse.io/andurilindustries/jobs/5261731007?gh_jid=5261731007) |  | collaboration, marketing, dfm |
 | 2027 Early Career Associate Product Designer | Costa Mesa, California, United States | 2026-10-13 | 2026-12-05 | [link](https://boards.greenhouse.io/andurilindustries/jobs/5265088007?gh_jid=5265088007) |  | figma, prototyping, typography, layout, concept-development, presentation-skills, collaboration |
 | 2027 Product Designer Intern | Costa Mesa, California, United States | 2026-10-13 | 2026-12-05 | [link](https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007) |  | figma, prototyping, typography, layout, concept-development, presentation-skills, collaboration |
@@ -1904,10 +1910,11 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Director, Design — Merchant Growth & Agentic Experiences | New York City, NY; San Francisco, CA; Seattle, WA | 2026-12-21 | **2026-12-21** | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8506709) |  | collaboration, marketing |
-| Industrial Designer (Hardware & Prototyping) - DoorDash Air | San Francisco, CA | 2026-12-21 | **2026-12-21** | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8506801) |  | solidworks, onshape, alias, blender, nx, hand-sketching, prototyping, model-making, 3d-printing, cad-general, user-research, usability-testing, concept-development, presentation-skills, collaboration, marketing, dfm, technical-drawings, injection-molding, ergonomics |
+| Design Sculptor (Digital & ID Hybrid) - DoorDash Air | San Francisco, CA | 2026-12-22 | **2026-12-22** | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8508861) |  | rhino, alias, blender, keyshot, nx, unreal-engine, hand-sketching, rendering, prototyping, 3d-printing, cad-general, motion-design, packaging, usability-testing, concept-development, collaboration, storytelling, marketing, dfm, cnc-milling, ergonomics, subd-modeling |
+| Director, Design — Merchant Growth & Agentic Experiences | New York City, NY; San Francisco, CA; Seattle, WA | 2026-12-21 | 2026-12-21 | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8506709) |  | collaboration, marketing |
+| Industrial Designer (Hardware & Prototyping) - DoorDash Air | San Francisco, CA | 2026-12-21 | 2026-12-21 | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8506801) |  | solidworks, onshape, alias, blender, nx, hand-sketching, prototyping, model-making, 3d-printing, cad-general, user-research, usability-testing, concept-development, presentation-skills, collaboration, marketing, dfm, technical-drawings, injection-molding, ergonomics |
 | Director, Product Design (IC), Merchant | New York City, NY; San Francisco, CA; Seattle, WA | 2026-11-16 | 2026-12-15 | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8393356) |  |  |
-| Design Lead | Los Angeles, CA; San Francisco, CA; New York, NY | 2026-09-22 | 2026-12-06 | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8157450) |  | after-effects, adobe-creative-cloud, figma, branding-identity, concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing, design-systems, a-b-testing |
+| Design Lead | Los Angeles, CA; San Francisco, CA; New York, NY | 2026-09-22 | 2026-12-06 | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8157450) | old | after-effects, adobe-creative-cloud, figma, branding-identity, concept-development, trend-research, presentation-skills, collaboration, storytelling, marketing, design-systems, a-b-testing |
 | Design Program Manager, Logistics | New York City, NY; San Francisco, CA; Seattle, WA | 2026-09-16 | 2026-12-06 | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8209943) | old | figma, prototyping, cursor |
 | Senior Data Scientist, Brand Analytics | San Francisco, CA; Seattle, WA; New York, NY; Los Angeles, CA; Chicago, IL; Austin, TX; Washington D.C. | 2026-11-13 | 2026-12-06 | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8386082) |  | concept-development, trend-research, presentation-skills, client-communication, marketing, generative-ai-tools, sql, python, a-b-testing, cursor |
 | Staff Product Designer, Dasher Growth | San Francisco, CA; New York, NY; Sunnyvale, CA | 2026-08-25 | 2026-12-06 | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8155049) | old | prototyping, presentation-skills, marketing |
@@ -1917,19 +1924,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Staff Product Designer, New Bets | New York City, NY; San Francisco, CA; Seattle, WA | 2026-09-24 | 2026-12-06 | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8230773) |  | prototyping, presentation-skills |
 | Staff Product Designer, Support | New York City, NY | 2026-08-24 | 2026-12-06 | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8155050) | old | prototyping, presentation-skills |
 | Staff Visual Designer- Studio Central | San Francisco, CA; Seattle, WA; New York, NY | 2026-11-06 | 2026-12-06 | [link](https://job-boards.greenhouse.io/doordashusa/jobs/8358145) |  | illustrator, figma, prototyping, marketing, design-systems |
-
-## Expedia Group (expedia-group)
-
-| Title | Location | Posted | First listed | Link | Flags | Suggested skills |
-|---|---|---|---|---|---|---|
-| Senior Product Designer | 2 Locations | Posted 3 Days Ago | 2026-12-20 | [link](https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Senior-Product-Designer_R-108349) |  |  |
-| Director, Product Design – Comms | 3 Locations | Posted 6 Days Ago | 2026-12-16 | [link](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Director--Product-Design---Comms_R-112096) |  |  |
-| Product Designer III - Supply | 2 Locations | Posted 7 Days Ago | 2026-12-16 | [link](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Product-Designer-III---Supply_R-111935) |  |  |
-| Senior Product Designer - Supply | 2 Locations | Posted 7 Days Ago | 2026-12-16 | [link](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Product-Designer---Supply_R-111936) |  |  |
-| Lead Product Designer, Personalization & AI Experiences – UGC, Reviews & Content Intelligence | 5 Locations | Posted 13 Days Ago | 2026-12-08 | [link](https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Lead-Product-Designer--Personalization---AI-Experiences---UGC--Reviews---Content-Intelligence_R-111557) |  |  |
-| Lead Product Designer – Personalization & AI Experiences | 3 Locations | Posted 19 Days Ago | 2026-12-05 | [link](https://expedia.wd108.myworkdayjobs.com/search/job/USA---California---San-Jose/Lead-Product-Designer---Personalization---AI-Experiences_R-110486-1) |  |  |
-| Creative Director - Creative Integration | USA - California - West Hollywood | Posted 19 Days Ago | 2026-12-05 | [link](https://expedia.wd108.myworkdayjobs.com/search/job/USA---California---West-Hollywood/Creative-Director---Creative-Integration_R-111044) |  |  |
-| Senior Product Designer, Ads Team - Measurement & Insights (Data Visualization / Information Design) | Washington - Seattle Campus | Posted 20 Days Ago | 2026-12-05 | [link](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Product-Designer--Ads-Team---Measurement---Insights--Data-Visualization---Information-Design-_R-110517) |  |  |
 
 ## Figma (figma)
 
@@ -1943,7 +1937,7 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Motion Designer - Figma Weave (Tel Aviv, Israel) | Tel Aviv, Israel | 2026-12-01 | 2026-12-01 | [link](https://boards.greenhouse.io/figma/jobs/6266114004?gh_jid=6266114004) |  | figma, prototyping, motion-design, video-editing, concept-development, collaboration, storytelling, marketing |
 | Designer Advocate (Berlin, Germany) | Berlin, Germany | 2026-09-24 | 2026-11-30 | [link](https://boards.greenhouse.io/figma/jobs/6203089004?gh_jid=6203089004) |  | figma, prototyping, video-editing, trend-research, presentation-skills, collaboration, marketing, design-systems |
 | Director, Creative Brand Experience | San Francisco, CA • New York, NY • United States | 2026-11-09 | 2026-11-30 | [link](https://boards.greenhouse.io/figma/jobs/6232528004?gh_jid=6232528004) |  | figma, hand-sketching, prototyping, video-editing, collaboration, storytelling, marketing |
-| Director, Product Design - AI & Context | San Francisco, CA • New York, NY • United States | 2026-09-22 | 2026-11-30 | [link](https://boards.greenhouse.io/figma/jobs/6201114004?gh_jid=6201114004) |  | figma, prototyping, video-editing, collaboration, marketing, design-systems |
+| Director, Product Design - AI & Context | San Francisco, CA • New York, NY • United States | 2026-09-22 | 2026-11-30 | [link](https://boards.greenhouse.io/figma/jobs/6201114004?gh_jid=6201114004) | old | figma, prototyping, video-editing, collaboration, marketing, design-systems |
 | Director, Product Design - Systems & Infrastructure | San Francisco, CA • New York, NY • United States | 2026-11-16 | 2026-11-30 | [link](https://boards.greenhouse.io/figma/jobs/6251950004?gh_jid=6251950004) |  | figma, prototyping, video-editing, collaboration, design-systems |
 | Product Designer, AI Models | San Francisco, CA • New York, NY • United States | 2025-11-21 | 2026-11-30 | [link](https://boards.greenhouse.io/figma/jobs/5711913004?gh_jid=5711913004) | old | figma, prototyping, video-editing, concept-development, collaboration |
 | Product Designer, CMS | San Francisco, CA • New York, NY • United States | 2026-07-29 | 2026-11-30 | [link](https://boards.greenhouse.io/figma/jobs/6126976004?gh_jid=6126976004) | old | figma, prototyping, video-editing, concept-development, collaboration |
@@ -1958,27 +1952,25 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
 | Product CAD Designer | Leeds |  | 2026-12-09 | [link](https://careers.hubbell.com/job/Leeds-Product-CAD-Designer-AL-35094/1457283100/) |  |  |
+| Computer-Aided Design (CAD) Supervisor - Leeds, AL | Leeds |  | 2026-12-05 | [link](https://careers.hubbell.com/job/Leeds-Computer-Aided-Design-%28CAD%29-Supervisor-Leeds%2C-AL-AL-35094/1453120000/) |  |  |
 | Design Drafter-Lenoir City, TN | Lenoir City |  | 2026-12-05 | [link](https://careers.hubbell.com/job/Lenoir-City-Design-Drafter-Lenoir-City%2C-TN-TN-37771/1452414600/) |  |  |
 | Product CAD Designer | Leeds |  | 2026-12-05 | [link](https://careers.hubbell.com/job/Leeds-Product-CAD-Designer-AL-35094/1420490300/) |  |  |
 | Product CAD Designer | Leeds |  | 2026-12-05 | [link](https://careers.hubbell.com/job/Leeds-Product-CAD-Designer-AL-35094/1427944300/) |  |  |
-| Designer | Edmonton |  | 2026-12-05 | [link](https://careers.hubbell.com/job/Edmonton-Designer-AB-T5M-3Z1/1454978900/) |  |  |
 | Designer | Edmonton |  | 2026-12-05 | [link](https://careers.hubbell.com/job/Edmonton-Designer-AB-T5M-3Z1/1454979200/) |  |  |
+| Designer | Edmonton |  | 2026-12-05 | [link](https://careers.hubbell.com/job/Edmonton-Designer-AB-T5M-3Z1/1454978900/) |  |  |
 | Designer | Edmonton |  | 2026-12-05 | [link](https://careers.hubbell.com/job/Edmonton-Designer-AB-T5M-3Z1/1454978500/) |  |  |
 | Design Drafter - LeRoy, NY | Leroy |  | 2026-12-05 | [link](https://careers.hubbell.com/job/LeRoy-Design-Drafter-LeRoy%2C-NY-NY-14482/1398011500/) |  |  |
 | Sr. CAD Designer - Manchester, NH |  |  | 2026-12-05 | [link](https://careers.hubbell.com/job/Manchester-Sr_-CAD-Designer-Manchester%2C-NH-NH-03109-5311/1396581900/) |  |  |
-| Computer-Aided Design (CAD) Supervisor - Leeds, AL | Leeds |  | 2026-12-05 | [link](https://careers.hubbell.com/job/Leeds-Computer-Aided-Design-%28CAD%29-Supervisor-Leeds%2C-AL-AL-35094/1453120000/) |  |  |
 
 ## Konrad Group (konrad-group)
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Associate UI/UX Designer | New York | 2026-12-21 | **2026-12-21** | [link](https://www.konrad.com/careers/job/8240185003?gh_jid=8240185003) |  | figma, typography, user-research, design-thinking, concept-development, journey-mapping, client-communication, collaboration, accessibility, information-architecture |
-| Senior UI/UX Designer | New York | 2026-12-21 | **2026-12-21** | [link](https://www.konrad.com/careers/job/8240203003?gh_jid=8240203003) |  | adobe-creative-cloud, figma, prototyping, motion-design, user-research, concept-development, presentation-skills, client-communication, collaboration, accessibility |
-| UI/UX Designer | New York | 2026-12-21 | **2026-12-21** | [link](https://www.konrad.com/careers/job/8240188003?gh_jid=8240188003) |  | adobe-creative-cloud, figma, prototyping, typography, motion-design, user-research, design-thinking, concept-development, client-communication, collaboration, accessibility |
+| Senior UI/UX Designer | New York | 2026-12-21 | 2026-12-21 | [link](https://www.konrad.com/careers/job/8240203003?gh_jid=8240203003) |  | adobe-creative-cloud, figma, prototyping, motion-design, user-research, concept-development, presentation-skills, client-communication, collaboration, accessibility |
 | Associate UI/UX Designer | Costa Rica | 2025-10-29 | 2026-12-05 | [link](https://www.konrad.com/careers/job/7512004003?gh_jid=7512004003) | old | figma, typography, user-research, design-thinking, concept-development, journey-mapping, client-communication, collaboration, accessibility, information-architecture |
 | Associate UX/UI Designer | Toronto | 2026-09-23 | 2026-12-05 | [link](https://www.konrad.com/careers/job/8003314003?gh_jid=8003314003) |  | figma, typography, user-research, design-thinking, concept-development, journey-mapping, client-communication, collaboration, accessibility, information-architecture |
-| Senior UX/UI Designer | Toronto | 2026-09-23 | 2026-12-05 | [link](https://www.konrad.com/careers/job/8003312003?gh_jid=8003312003) |  | figma, prototyping, user-research, usability-testing, concept-development, trend-research, presentation-skills, client-communication, collaboration, accessibility, design-systems |
 | Senior UX/UI Designer | Costa Rica | 2025-10-29 | 2026-12-05 | [link](https://www.konrad.com/careers/job/7512002003?gh_jid=7512002003) | old | figma, prototyping, user-research, usability-testing, concept-development, trend-research, presentation-skills, client-communication, collaboration, accessibility, design-systems |
+| Senior UX/UI Designer | Toronto | 2026-09-23 | 2026-12-05 | [link](https://www.konrad.com/careers/job/8003312003?gh_jid=8003312003) |  | figma, prototyping, user-research, usability-testing, concept-development, trend-research, presentation-skills, client-communication, collaboration, accessibility, design-systems |
 | UX/UI Designer | Costa Rica | 2025-12-23 | 2026-12-05 | [link](https://www.konrad.com/careers/job/7571333003?gh_jid=7571333003) | old | adobe-creative-cloud, figma, prototyping, typography, motion-design, user-research, design-thinking, concept-development, client-communication, collaboration, accessibility |
 | UX/UI Designer | Toronto | 2026-09-23 | 2026-12-05 | [link](https://www.konrad.com/careers/job/8003313003?gh_jid=8003313003) |  | adobe-creative-cloud, figma, prototyping, typography, motion-design, user-research, design-thinking, concept-development, client-communication, collaboration, accessibility |
 
@@ -1986,7 +1978,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 
 | Title | Location | Posted | First listed | Link | Flags | Suggested skills |
 |---|---|---|---|---|---|---|
-| Packaging Product Manager | Hybrid - San Francisco, California | 2026-10-06 | 2026-11-30 | [link](https://job-boards.greenhouse.io/oura/jobs/4434832009) |  | alias, prototyping, packaging, collaboration, marketing, dfm, materials-knowledge |
 | Principal Art Director, Product (Fixed-Term) | Hybrid - San Francisco, California | 2026-07-16 | 2026-11-30 | [link](https://job-boards.greenhouse.io/oura/jobs/4316873009) | old | alias, prototyping, illustration, motion-design, photography, collaboration, storytelling, marketing, accessibility, design-systems |
 | Principal Digital Sculptor - Fixed Term | Hybrid - San Francisco, California | 2026-11-24 | 2026-11-30 | [link](https://job-boards.greenhouse.io/oura/jobs/4519374009) |  | alias, keyshot, nx, rendering, prototyping, cad-general, concept-development, collaboration, dfm, substance-3d |
 | Senior AI-Native Product Designer | Hybrid - San Francisco, California | 2026-04-03 | 2026-11-30 | [link](https://job-boards.greenhouse.io/oura/jobs/4207833009) | old | alias, figma, prototyping, react, cursor, typescript |
@@ -2017,16 +2008,6 @@ Generated 2026-12-21T20:10-06:00 by the daily maintenance Action. 184 job lists 
 | Creative Director | San Mateo, CA, United States | 2026-09-09 | 2026-12-05 | [link](https://careers.roblox.com/jobs/8167425?gh_jid=8167425) | old | adobe-creative-cloud, figma, rendering, motion-design, concept-development, presentation-skills, collaboration, storytelling, marketing |
 | Product Designer, Creator Services | San Mateo, CA, United States | 2026-10-23 | 2026-12-05 | [link](https://careers.roblox.com/jobs/8304526?gh_jid=8304526) |  | figma, prototyping, presentation-skills, collaboration |
 | Product Designer, Marketing Systems | San Mateo, CA, United States | 2026-11-04 | 2026-12-05 | [link](https://careers.roblox.com/jobs/8240434?gh_jid=8240434) |  | adobe-creative-cloud, figma, prototyping, branding-identity, user-research, usability-testing, concept-development, trend-research, collaboration, marketing, design-systems |
-
-## Salesforce (salesforce)
-
-| Title | Location | Posted | First listed | Link | Flags | Suggested skills |
-|---|---|---|---|---|---|---|
-| Principal Content Designer, Agent Experiences | California - San Francisco | Posted 3 Days Ago | 2026-12-18 | [link](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Principal-Content-Designer--Agent-Experiences_JR372837) |  |  |
-| Senior Product Designer | 3 Locations | Posted 4 Days Ago | 2026-12-17 | [link](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Senior-Product-Designer_JR369058-2) |  |  |
-| Senior Motion Designer | 2 Locations | Posted Today | 2026-12-16 | [link](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Motion-Designer_JR370384) |  |  |
-| Sr Director Product Design , Messaging | California - San Francisco | Posted 6 Days Ago | 2026-12-16 | [link](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Sr-Director-Product-Design---Messaging_JR369201-1) |  |  |
-| Senior Marketing Designer | California - Remote | Posted 6 Days Ago | 2026-12-16 | [link](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Remote/Senior-Marketing-Designer_JR370382) |  |  |
 
 ## The Athletic (New York Times) (the-athletic-new-york-times)
 
