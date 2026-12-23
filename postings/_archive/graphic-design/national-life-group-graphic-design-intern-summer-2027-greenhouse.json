@@ -55,12 +55,12 @@
     "apply": "Apply on National Life's Greenhouse intern board."
   },
   "deadline": "",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-12-04",
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-23",
   "lastVerified": "2026-12-17",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-22",
+  "closedReason": "no longer listed (link check 2026-12-22, confirmed 2026-12-23)",
   "statusHistory": [
     {
       "date": "2026-12-04",
@@ -71,6 +71,11 @@
       "date": "2026-12-04",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-23",
+      "status": "closed",
+      "reason": "no longer listed (link check 2026-12-22, confirmed 2026-12-23)"
     }
   ],
   "previousStatus": "",

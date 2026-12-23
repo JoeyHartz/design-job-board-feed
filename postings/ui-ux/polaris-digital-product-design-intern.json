@@ -29,8 +29,8 @@
     "enrollment": "not-stated"
   },
   "firstSeen": "2026-11-10",
-  "lastUpdated": "2026-11-29",
-  "lastVerified": "2026-11-29",
+  "lastUpdated": "2026-12-23",
+  "lastVerified": "2026-12-23",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
@@ -62,5 +62,6 @@
   ],
   "previousStatus": "",
   "errorDetail": "",
-  "lastCheckFailed": "2026-12-08"
+  "lastCheckFailed": "2026-12-08",
+  "postedAt": "2026-10-15"
 }

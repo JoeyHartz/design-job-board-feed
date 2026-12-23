@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "fellowes-industrial-design-intern-schaumburg",
+  "title": "Industrial Design Intern",
+  "company": "Fellowes Brands",
+  "industry": "consumer-products",
+  "skills": [
+    "cad-general",
+    "keyshot",
+    "rendering",
+    "hand-sketching",
+    "concept-development",
+    "color-cmf",
+    "materials-knowledge",
+    "trend-research"
+  ],
+  "programs": [
+    "ID"
+  ],
+  "level": "Internship",
+  "term": "12 weeks, May–August (year not stated; posted December 2026)",
+  "location": "Schaumburg, IL (hybrid, on site 2 days a week)",
+  "region": "Chicago area",
+  "pay": "$23/hour",
+  "payDetail": {
+    "low": 23,
+    "high": 23,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "postedAt": "2026-12-22",
+  "url": "https://careers.fellowes.com/jobs/18597877-industrial-design-intern",
+  "source": "Watchlist · Just ID Jobs",
+  "note": "Supports the Fellowes Mobile product team in the Chicago suburbs; full-time, paid summer internship with an end-of-summer project presentation.",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "facts": {
+    "requirements": "Must be enrolled in an industrial design, product design or related degree and have a portfolio. Asks for 3D CAD and product visualization skills, sketching and concept development, basic knowledge of color, materials, finishes and manufacturing; KeyShot preferred.",
+    "summary": "Full-time 12-week paid internship: CAD work and design revisions on new and existing mobile-accessory products, KeyShot renderings for reviews, CMF exploration, competitive and trend research, early concept sketching and blue-sky projects, ending with a summer presentation."
+  },
+  "status": "pending",
+  "firstSeen": "2026-12-23",
+  "lastUpdated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-23",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ]
+}

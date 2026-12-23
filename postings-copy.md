@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**303 open jobs** · updated Dec 22, 2026 · [readable version](postings.md)
+**301 open jobs** · updated Dec 23, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (20) · [Industrial Design](#industrial-design) (168) · [Graphic Design](#graphic-design) (67) · [UI/UX & Digital Product](#uiux--digital-product) (57) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (9) · [Industrial Design](#industrial-design) (168) · [Graphic Design](#graphic-design) (66) · [UI/UX & Digital Product](#uiux--digital-product) (56) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -71,83 +71,6 @@ Wilson
 Team.Shop Visual Specialist
 Sparta, TN (on-site)
 https://careers-wilson.icims.com/jobs/5459/team.shop-visual-specialist/job
-````
-
-````text
-Baxter
-UI/UX Industrial Design Co-op
-Batesville, IN · hybrid (3 days in office)
-https://baxter.wd1.myworkdayjobs.com/baxter/job/Batesville-Indiana/UI-UX-Industrial-Design-Co-op_JR-213561-2
-````
-
-````text
-CASE Agency
-Intern, Graphic / Packaging Design
-New York, NY · hybrid
-https://job-boards.greenhouse.io/caseagency/jobs/4025148007
-````
-
-````text
-Centric Brands
-Design Intern (Cold Weather Accessories) - Summer 2027 Internship Program
-New York, NY
-https://careers-centricbrands.icims.com/jobs/24839/design-intern-%28cold-weather-accessories%29---summer-2027-internship-program/job
-````
-
-````text
-Centric Brands
-Design Intern (Handbag) - Summer 2027 Internship Program
-New York, NY
-https://careers-centricbrands.icims.com/jobs/24838/design-intern-%28handbag%29---summer-2027-internship-program/job
-````
-
-````text
-Centric Brands
-Design Intern (Kids Apparel) - Summer 2027 Internship Program
-New York, NY
-https://careers-centricbrands.icims.com/jobs/24837/design-intern-%28kids-apparel%29---summer-2027-internship-program/job
-````
-
-````text
-Centric Brands
-Packaging Design Intern - Summer 2027 Internship Program
-New York, NY
-https://careers-centricbrands.icims.com/jobs/24836/packaging-design-intern---summer-2027-internship-program/job
-````
-
-````text
-Fanatics Collectibles
-Junior Packaging Designer
-New York, NY
-https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4528562009
-````
-
-````text
-Insomniac Media (Emo Nite)
-Emo Nite - Design Intern
-Calabasas, CA · in office
-https://wellfound.com/jobs/4856010-emo-nite-design-intern
-````
-
-````text
-Intuit
-Summer 2027: Design Technologist Intern
-Mountain View, CA · hybrid
-https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912
-````
-
-````text
-JLL
-Graphic Designer
-Miami, FL · on-site
-https://jll.wd1.myworkdayjobs.com/jllcareers/job/Miami-FL/Graphic-Designer_REQ555000
-````
-
-````text
-PROPAIN Bicycles
-Junior Industrial Designer (gn) – Mountainbikes
-Vogt, Germany · on-site with 2 remote days a week
-https://propain-bikes.jobs.personio.com/job/2936700
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -1521,13 +1444,6 @@ https://www.riotgames.com/en/j/8356866
 ````
 
 ````text
-National Life Group
-Graphic Design Intern – Summer 2027
-Montpelier, VT or Addison, TX (on-site Mon–Thu, remote Fri)
-https://job-boards.greenhouse.io/nlginterns/jobs/4404977009
-````
-
-````text
 Centric Brands
 Assistant, Graphic Artist (Kids)
 New York, NY · hybrid
@@ -1720,7 +1636,7 @@ https://andersen.wd12.myworkdayjobs.com/Andersen_External_Career_Site/job/Baypor
 CHAMPRO Sports
 Creative Graphic Designer
 Bannockburn, IL (hybrid)
-https://careers.jobscore.com/careers/champrosports/jobs/creative-graphic-designer-b02ZvwtfHlBPBjNaSSsh97
+https://careers.jobscore.com/careers/champrosports/jobs/creative-graphic-designer-ajrzolUefiTyy2Ubs1yZja
 ````
 
 ````text
@@ -2056,13 +1972,6 @@ TEAMS Design
 Interaction Design Internship
 Amsterdam, Netherlands · on-site
 https://www.teamsdesign.com/en/careers/amsterdam-internship-interaction-design
-````
-
-````text
-Allegion
-Summer Intern - User Experience (UX)
-Golden, CO (hybrid)
-https://allegion.wd5.myworkdayjobs.com/careers/job/Golden-CO/Summer-Intern---User-Experience--UX-_JR37673-1
 ````
 
 ````text
