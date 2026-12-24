@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**301 open jobs** · updated Dec 23, 2026 · [readable version](postings.md)
+**297 open jobs** · updated Dec 24, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (9) · [Industrial Design](#industrial-design) (168) · [Graphic Design](#graphic-design) (66) · [UI/UX & Digital Product](#uiux--digital-product) (56) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (3) · [Industrial Design](#industrial-design) (167) · [Graphic Design](#graphic-design) (64) · [UI/UX & Digital Product](#uiux--digital-product) (55) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -29,48 +29,6 @@ L&M Corrugated Container Corp.
 Designer (Corrugated)
 Platteville, WI · on-site
 https://lmcorrugatedcontainer.applytojob.com/apply/ti5Xtvj4gx/Designer-Corrugated
-````
-
-````text
-BIG - Bjarke Ingels Group
-Industrial Design Assistant
-Copenhagen, Denmark (on-site)
-https://bjarkeingelsgroup.careers.hibob.com/jobs/f995e672-7b2b-42c4-8e9f-18882d3a49f6
-````
-
-````text
-PACCAR
-Digital Marketing Design Intern - Summer 2027
-Lewisville, TX
-https://jobs.paccar.com/job/Lewisville-Digital-Marketing-Design-Intern-Summer-2027-TX-75067/1466995333/
-````
-
-````text
-Valentino
-Interior & Product Design Intern
-Milan, Italy (on-site)
-https://jobs.valentino.com/job/Milano-Interior-&-Product-Design-Intern/1465587433/
-````
-
-````text
-Valentino
-Leathergoods Design Intern
-Rome, Italy (on-site)
-https://jobs.valentino.com/job/Rome-Leathergoods-Design-Intern/1455908233/
-````
-
-````text
-Whitney Museum of American Art
-[Summer 2027] Graphic Design Intern
-New York, NY (in person)
-https://jobs.whitney.org/apply/e73AXGMBfq/Summer-2027-Graphic-Design-Intern
-````
-
-````text
-Wilson
-Team.Shop Visual Specialist
-Sparta, TN (on-site)
-https://careers-wilson.icims.com/jobs/5459/team.shop-visual-specialist/job
 ````
 
 [Back to top](#copy-and-paste-job-list)
@@ -406,13 +364,6 @@ BSH Home Appliances Group
 Mandatory Internship – Industrial Design (m/f/d)
 Munich, Germany · Siemens Design Studio
 https://jobs.bsh-group.de/46206-mandatory-internship-industrial-design-m-f-d/en/job.html
-````
-
-````text
-Mous
-Junior Designer (Physical Products)
-London (Hoxton), UK · hybrid, at least three days a week in the office
-https://careers.mous.co/jobs/8790020-junior-designer-physical-products
 ````
 
 ````text
@@ -1395,13 +1346,6 @@ https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Neenah-Wisconsin/Graphic-
 ````
 
 ````text
-Viega
-Graphic Design & Creative Technology Marketing Intern - Summer 2027
-Broomfield, CO (on-site)
-https://careers.viega.com/us/en/job/18089
-````
-
-````text
 Elire
 Summer 2027 Multi-Media Graphic Design Internship
 Minneapolis, MN (on-site preferred)
@@ -1665,13 +1609,6 @@ Adobe
 2027 Intern - Brand Creative
 San Francisco, CA
 https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411
-````
-
-````text
-Bubba's LA
-Spring Paid Intern – Motion Design
-Burbank, CA (on-site)
-https://www.entertainmentcareers.net/bubba-s-la/spring-paid-intern-motion-design/job/535359/
 ````
 
 ````text
@@ -2084,13 +2021,6 @@ Databricks
 Product Design New Grad (2027 Start)
 San Francisco, CA or Seattle, WA
 https://www.databricks.com/company/careers/university-recruiting---product/product-design-new-grad-2027-start-8843577002
-````
-
-````text
-HDR
-User Experience Designer Intern
-Omaha, NE
-https://www.wayup.com/i-Engineering-j-User-Experience-Designer-Intern-HDR-Inc-318995044959383/
 ````
 
 ````text

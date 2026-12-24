@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "disney-ux-design-intern-san-francisco-summer-2027",
+  "title": "UX Design Intern, San Francisco CA, Summer 2027",
+  "company": "Disney Entertainment and ESPN Product & Technology",
+  "employer": "Disney",
+  "industry": "software-digital",
+  "skills": [
+    "figma",
+    "prototyping",
+    "generative-ai-tools",
+    "collaboration"
+  ],
+  "programs": [
+    "UX"
+  ],
+  "level": "Internship",
+  "term": "Summer 2027 (about May/June to August/September, full-time)",
+  "cycle": "Summer 2027",
+  "location": "San Francisco, CA (on-site)",
+  "region": "Elsewhere in US",
+  "pay": "$39.00/hour",
+  "payDetail": {
+    "low": 39,
+    "high": 39,
+    "period": "hour",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "postedAt": "2026-12-22",
+  "url": "https://www.disneycareers.com/en/job/san-francisco/ux-design-intern-san-francisco-ca-summer-2027/391/104937374656",
+  "source": "Web search",
+  "note": "Ad Platforms team internship designing advertiser tools; interns arrange their own housing.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
+  "firstSeen": "2026-12-24",
+  "lastUpdated": "2026-12-24",
+  "lastVerified": "2026-12-24",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-24",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Own scoped feature projects on Disney's ad platform, such as campaign-creation tools; make flows, prototypes and high-fidelity screens; join critiques and product discussions.",
+    "requirements": "Bachelor's student in product/UX design, communication design, HCI or similar, returning to school after the internship; portfolio of app or desktop work; strong Figma; comfort using AI tools; unrestricted US work authorization; 18 or older.",
+    "apply": "Apply on Disney Careers (job ID 10166043) with a portfolio."
+  },
+  "previousStatus": "",
+  "errorDetail": ""
+}
