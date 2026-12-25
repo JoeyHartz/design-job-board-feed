@@ -17,17 +17,17 @@
   "url": "https://www.lvmh.com/en/join-us/our-job-offers/CHAU01834",
   "source": "Watchlist · Chaumet",
   "note": "High-jewelry design studio internship in Paris starting 3 Jan 2027; posting is in French and a portfolio is mandatory.",
-  "status": "open",
+  "status": "closed",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "not-stated",
     "enrollment": "current-student"
   },
   "firstSeen": "2026-11-11",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-25",
   "lastVerified": "2026-12-10",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-25",
+  "closedReason": "no longer listed (re-checked 2026-12-25: page returns 404)",
   "statusHistory": [
     {
       "date": "2026-11-11",
@@ -38,6 +38,11 @@
       "date": "2026-11-11",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-25",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-25: page returns 404)"
     }
   ],
   "facts": {

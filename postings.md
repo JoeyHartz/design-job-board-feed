@@ -2,17 +2,17 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**297 open jobs** · updated Dec 24, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**292 open jobs** · updated Dec 25, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
-- [Closing soon](#closing-soon) (8)
-- [New this week](#new-this-week) (3)
-- **[Industrial Design](#industrial-design)** (167): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (90) · [International](#industrial-design--international) (41)
-- **[Graphic Design](#graphic-design)** (64): [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (33) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (55): [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (34) · [International](#uiux--digital-product--international) (8)
+- [Closing soon](#closing-soon) (11)
+- [New this week](#new-this-week) (0)
+- **[Industrial Design](#industrial-design)** (164): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (90) · [International](#industrial-design--international) (38)
+- **[Graphic Design](#graphic-design)** (63): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (33) · [International](#graphic-design--international) (3)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (54): [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (34) · [International](#uiux--digital-product--international) (7)
 - **[ID + GD](#id--gd)** (11): [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -22,7 +22,6 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 
 | Apply by | Job | Company | Program |
 |---|---|---|---|
-| Dec 24 | [Industrial Design Intern](https://jobs.smartrecruiters.com/DOCO1/744000166593449) | DO & CO | Industrial Design |
 | Dec 31 | [UI/UX Design Intern (Summer 2027)](https://www.paycomonline.net/v4/ats/web.php/portal/51FD92324C8B2195D32BD3DB9EACCD81/jobs/222486) | Dimensional Innovations | ID + GD |
 | Jan 4 | [Illustration Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/j/8356873) | Riot Games | Graphic Design |
 | Jan 4 | [Animation Art Intern - Summer 2027](https://www.riotgames.com/en/j/8356855) | Riot Games | Graphic Design |
@@ -30,6 +29,10 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 | Jan 4 | [Motion Graphics Art Intern - Summer 2027](https://www.riotgames.com/en/j/8356815) | Riot Games | Graphic Design |
 | Jan 6 | [Motion Designer Thrive Intern](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) | Duolingo | Graphic Design |
 | Jan 6 | [Technical Animator, Thrive Intern](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) | Duolingo | Graphic Design |
+| Jan 8 | [Design Intern (Cold Weather Accessories) - Summer 2027 Internship Program](https://careers-centricbrands.icims.com/jobs/24839/design-intern-%28cold-weather-accessories%29---summer-2027-internship-program/job) | Centric Brands | Industrial Design |
+| Jan 8 | [Design Intern (Handbag) - Summer 2027 Internship Program](https://careers-centricbrands.icims.com/jobs/24838/design-intern-%28handbag%29---summer-2027-internship-program/job) | Centric Brands | Industrial Design |
+| Jan 8 | [Design Intern (Kids Apparel) - Summer 2027 Internship Program](https://careers-centricbrands.icims.com/jobs/24837/design-intern-%28kids-apparel%29---summer-2027-internship-program/job) | Centric Brands | Industrial Design |
+| Jan 8 | [Packaging Design Intern - Summer 2027 Internship Program](https://careers-centricbrands.icims.com/jobs/24836/packaging-design-intern---summer-2027-internship-program/job) | Centric Brands | Graphic Design |
 
 [Back to top](#design-job-board)
 
@@ -37,26 +40,13 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 
 Added in the last 7 days, newest first.
 
-**[Industrial Design Intern](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496)**  
-Fluke Corporation · Industrial Design · Internship · Summer 2027 (12 weeks)  
-Everett, WA · on-site (posting says remote or hybrid possible) · Pay: not listed · Found Dec 18  
-_Design enclosures for Fluke's test and measurement tools, from customer research through sketches, models and CAD; projects are matched to the intern's interests._
-
-**[Internship - Industrial Design Summer 2027](https://jobs.jobvite.com/hnicareers/job/oS8eBfwz)**  
-HNI Workplace Furnishings · Industrial Design · Internship · Summer 2027  
-Muscatine, IA · on-site, hybrid possible · Pay: Paid (rate not listed) · Found Dec 18  
-_Commercial furniture design internship on HNI's industrial design team; company housing may be available for students who need it._
-
-**[Designer (Corrugated)](https://lmcorrugatedcontainer.applytojob.com/apply/ti5Xtvj4gx/Designer-Corrugated)**  
-L&M Corrugated Container Corp. · Industrial Design · Entry-level · Full-time  
-Platteville, WI · on-site · Pay: not listed · Found Dec 18  
-_Structural corrugated packaging design role at a box plant; asks for about six months of corrugated design experience._
+None this week.
 
 [Back to top](#design-job-board)
 
 ## Industrial Design
 
-167 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (90) · [International](#industrial-design--international) (41)
+164 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (90) · [International](#industrial-design--international) (38)
 
 ### Industrial Design · Chicago area
 
@@ -728,20 +718,10 @@ H&M Group · Entry-level · Full-time
 Stockholm, Sweden · Pay: not listed · Found Dec 15  
 _Men's footwear designer role at H&M's Stockholm head office; asks for 1–2 years of footwear design experience; materials in English._
 
-**[Industrial Design Intern](https://jobs.smartrecruiters.com/DOCO1/744000166593449)**  
-DO & CO · Internship · About 6 months, full-time  
-Vienna, Austria (city-center office) · Pay: €2,100/month (gross) · **Apply by Dec 24, 2026** · Found Dec 14  
-_Six-month internship at a hospitality and catering group in Vienna for ID students with at least two years of study done; send a PDF portfolio by December 24._
-
 **[Industrial Design Internship (Summer Semester 2027)](https://lemanoosh.com/jobs/industrial-design-internship-summer-semester-2027/)**  
 Studio Storti · Internship · At least 6 months from March 2027  
 Ludwigsburg (Stuttgart area), Germany · Pay: not listed · Found Dec 14  
 _Six-month studio internship near Stuttgart starting March 2027 for students with four or more semesters of ID or product design; apply by email with a PDF portfolio._
-
-**[Assistant Designer Footwear Color & Materials - BU Lifestyle (m/f/d)](https://jobs.adidas-group.com/job/Herzogenaurach-Assistant-Designer-Footwear-Color-&-Materials-BU-Lifestyle-%28mfd%29-BY/1454187333/)**  
-adidas · Entry-level · Full-time  
-Herzogenaurach, Germany (on-site) · Pay: not listed · Found Dec 9  
-_Footwear color and materials role at adidas headquarters in Germany; work-permit rules aren't stated._
 
 **[Internship Product Design or CMF](https://join.com/companies/modyn/17038320-internship-product-design-or-cmf)**  
 MODYN · Internship · From February 1, 2027 (40 hours/week)  
@@ -822,11 +802,6 @@ _Power-tool design internship; posting is in German and asks for fluent German, 
 VANMOKUM · Internship · Feb–Jun 2027 (5 months; other periods negotiable)  
 Amsterdam / Almere, Netherlands · on-site · Pay: Paid (rate not listed) · Found Nov 12  
 _Full-time, 40-hour internship at a Dutch lighting and furniture design house; open to industrial product design students (not a graduation internship), English required._
-
-**[Assistant Designer Intern, Studio Création (Stage)](https://www.lvmh.com/en/join-us/our-job-offers/CHAU01834)**  
-Chaumet · Internship · From January 2027  
-Paris, France · on-site · Pay: not listed · Found Nov 11  
-_High-jewelry design studio internship in Paris starting 3 Jan 2027; posting is in French and a portfolio is mandatory._
 
 **[Industrial Design Internship](https://inrecruiting.intervieweb.it/italdesign/jobs/industrial-design-internship-726449/en/)**  
 Italdesign · Internship · 6 months  
@@ -912,7 +887,7 @@ _Product design and innovation consultancy._
 
 ## Graphic Design
 
-64 jobs: [Chicago area](#graphic-design--chicago-area) (7) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (33) · [International](#graphic-design--international) (3)
+63 jobs: [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (33) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
 
@@ -920,11 +895,6 @@ _Product design and innovation consultancy._
 Vivid Seats · Entry-level · Full-time  
 Chicago, IL or remote (hybrid model) · Pay: From $43,000 per year · Found Dec 11  
 _Builds interactive venue seating charts in Illustrator for a Chicago ticket marketplace; three openings on different shift schedules._
-
-**[Graphic Design Intern](https://www.wayup.com/i-Engineering-j-Graphic-Design-Intern-AECOM-843650318834642/)**  
-AECOM · Internship · From May 2027  
-Chicago, IL; New York, NY; Los Angeles, CA; or Philadelphia, PA (hybrid) · Pay: $29–$35/hour · Found Dec 9  
-_Advisory team internship with a Chicago option; no visa sponsorship and no relocation help._
 
 **[2027 Ogilvy Creative Summer Internship (Chicago)](https://www.ogilvy.com/careers/4757364005?gh_jid=4757364005)**  
 Ogilvy · Internship · Summer 2027 (10 weeks, June–August)  
@@ -1256,7 +1226,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-55 jobs: [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (34) · [International](#uiux--digital-product--international) (8)
+54 jobs: [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (34) · [International](#uiux--digital-product--international) (7)
 
 ### UI/UX & Digital Product · Midwest
 
@@ -1521,11 +1491,6 @@ _UX/UI and prototyping internship on eBike displays and apps; must be enrolled a
 FLUID Design · Internship · Six months from March 2027  
 Munich, Germany · on-site · Pay: Paid (rate not listed) · Found Dec 1  
 _Six-month UI/experience design internship at a Munich design studio; must be an enrolled design student needing a mandatory internship; English is enough._
-
-**[UX Design Internship](https://above.teamtailor.com/jobs/7468027-ux-design-internship)**  
-Above · Internship · At least six months from February/March 2027  
-Stockholm or Malmö, Sweden (on-site) · Pay: Paid (rate not listed) · Found Nov 30  
-_Paid UX internship at a Swedish innovation studio, with visa and work-permit support for international candidates; a portfolio is required._
 
 **[Praktikum im Bereich User Experience – UX-Design oder User Research (UX Internship)](https://jobs.smartrecruiters.com/BoschGroup/744000164321632)**  
 Bosch Digital (Robert Bosch GmbH) · Internship · Six months from March 2027  

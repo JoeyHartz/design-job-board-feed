@@ -1,35 +1,16 @@
 # Copy-and-paste job list
 
-**297 open jobs** · updated Dec 24, 2026 · [readable version](postings.md)
+**292 open jobs** · updated Dec 25, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (3) · [Industrial Design](#industrial-design) (167) · [Graphic Design](#graphic-design) (64) · [UI/UX & Digital Product](#uiux--digital-product) (55) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (164) · [Graphic Design](#graphic-design) (63) · [UI/UX & Digital Product](#uiux--digital-product) (54) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
 Added in the last 7 days, newest first.
 
-````text
-Fluke Corporation
-Industrial Design Intern
-Everett, WA · on-site (posting says remote or hybrid possible)
-https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11496
-````
-
-````text
-HNI Workplace Furnishings
-Internship - Industrial Design Summer 2027
-Muscatine, IA · on-site, hybrid possible
-https://jobs.jobvite.com/hnicareers/job/oS8eBfwz
-````
-
-````text
-L&M Corrugated Container Corp.
-Designer (Corrugated)
-Platteville, WI · on-site
-https://lmcorrugatedcontainer.applytojob.com/apply/ti5Xtvj4gx/Designer-Corrugated
-````
+None right now.
 
 [Back to top](#copy-and-paste-job-list)
 
@@ -136,13 +117,6 @@ https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Lyndhurst-New-Jersey/Asso
 ````
 
 ````text
-DO & CO
-Industrial Design Intern
-Vienna, Austria (city-center office)
-https://jobs.smartrecruiters.com/DOCO1/744000166593449
-````
-
-````text
 Formlabs
 Industrial Design Intern (Summer 2027)
 Somerville, MA (on-site)
@@ -175,13 +149,6 @@ KiwiCo
 Product Design Specialist
 Mountain View, CA (hybrid, about 4 days on site)
 https://job-boards.greenhouse.io/kiwicoinc/jobs/5499420008
-````
-
-````text
-adidas
-Assistant Designer Footwear Color & Materials - BU Lifestyle (m/f/d)
-Herzogenaurach, Germany (on-site)
-https://jobs.adidas-group.com/job/Herzogenaurach-Assistant-Designer-Footwear-Color-&-Materials-BU-Lifestyle-%28mfd%29-BY/1454187333/
 ````
 
 ````text
@@ -637,13 +604,6 @@ Arteriors Home
 Junior Product Designer
 Lewisville, TX · on-site
 https://careers-arteriorshome.icims.com/jobs/2105/junior-product-designer/job
-````
-
-````text
-Chaumet
-Assistant Designer Intern, Studio Création (Stage)
-Paris, France · on-site
-https://www.lvmh.com/en/join-us/our-job-offers/CHAU01834
 ````
 
 ````text
@@ -1318,13 +1278,6 @@ https://www.riotgames.com/en/j/8356873
 ````
 
 ````text
-AECOM
-Graphic Design Intern
-Chicago, IL; New York, NY; Los Angeles, CA; or Philadelphia, PA (hybrid)
-https://www.wayup.com/i-Engineering-j-Graphic-Design-Intern-AECOM-843650318834642/
-````
-
-````text
 Duolingo
 Motion Designer Thrive Intern
 Detroit, MI (on-site)
@@ -1783,13 +1736,6 @@ FLUID Design
 Internship Experience Design (March 2027)
 Munich, Germany · on-site
 https://join.com/companies/fluid/17014191-internship-experience-design-march-2027-m-f-d
-````
-
-````text
-Above
-UX Design Internship
-Stockholm or Malmö, Sweden (on-site)
-https://above.teamtailor.com/jobs/7468027-ux-design-internship
 ````
 
 ````text

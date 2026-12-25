@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "pg-content-creation-designer-family-care",
+  "title": "Content Creation Designer",
+  "company": "Procter & Gamble",
+  "industry": "retail-consumer-brands",
+  "programs": [
+    "GD"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Cincinnati, OH (Winton Hill Business Center)",
+  "region": "Midwest",
+  "pay": "$92,000–$116,500/year",
+  "payDetail": {
+    "low": 92000,
+    "high": 116500,
+    "period": "year",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "url": "https://pg.wd5.myworkdayjobs.com/1000/job/WHBC---WINTON-HILL-BUS-CENTER/Content-Creation-Designer_R000165210",
+  "source": "Watchlist · Procter & Gamble",
+  "note": "Entry-level social content designer for Bounty, Charmin and Puffs, mixing graphic design, motion, photo and short video; recent graduates encouraged, no immigration sponsorship.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "graduate"
+  },
+  "postedAt": "2026-12-21",
+  "firstSeen": "2026-12-25",
+  "lastUpdated": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-25",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Concept, design, shoot and edit platform-native organic and paid social content (short video, motion, photo, static and carousel) for P&G family care brands, working with the social and community manager and media teams.",
+    "requirements": "Some experience in social content, digital or motion design (recent graduates with strong portfolios welcome) and a portfolio across graphic design, motion, photography and short-form video. Asks for Adobe Creative Cloud plus video editing or motion tools, mobile-first capture and editing, knowledge of social platforms, and openness to generative AI tools; immigration sponsorship is not available.",
+    "apply": "Apply on P&G's Workday posting with a portfolio."
+  },
+  "skills": [
+    "adobe-creative-cloud",
+    "motion-design",
+    "video-editing",
+    "photography",
+    "branding-identity",
+    "storytelling",
+    "concept-development",
+    "generative-ai-tools",
+    "design-thinking",
+    "collaboration"
+  ]
+}

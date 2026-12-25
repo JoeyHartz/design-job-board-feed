@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "pg-digital-designer-family-care",
+  "title": "Digital Designer",
+  "company": "Procter & Gamble",
+  "industry": "retail-consumer-brands",
+  "programs": [
+    "GD"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Cincinnati, OH (Winton Hill Business Center)",
+  "region": "Midwest",
+  "pay": "$92,000–$116,500/year",
+  "payDetail": {
+    "low": 92000,
+    "high": 116500,
+    "period": "year",
+    "currency": "USD"
+  },
+  "deadline": "",
+  "url": "https://pg.wd5.myworkdayjobs.com/1000/job/WHBC---WINTON-HILL-BUS-CENTER/Digital-Designer_R000165211",
+  "source": "Watchlist · Procter & Gamble",
+  "note": "Entry-level in-house studio role designing e-commerce content for Bounty, Charmin and Puffs; recent graduates with strong portfolios are encouraged, no immigration sponsorship.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "no-sponsorship",
+    "enrollment": "graduate"
+  },
+  "postedAt": "2026-12-21",
+  "firstSeen": "2026-12-25",
+  "lastUpdated": "2026-12-25",
+  "lastVerified": "2026-12-25",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-25",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "duties": "Design shopper-facing content for Amazon, Walmart, Target and other retail sites (product detail pages, mobile images, banners, retail media), plus brand.com work, and test new formats and AI tools in P&G's in-house studio.",
+    "requirements": "Some experience in digital commerce, graphic, content or UX design (recent graduates with strong portfolios welcome) and a portfolio showing typography, composition, hierarchy and brand identity. Asks for Adobe Creative Cloud with some Figma, knowledge of retailer content specs and mobile-first design, and curiosity about generative AI tools; immigration sponsorship is not available.",
+    "apply": "Apply on P&G's Workday posting with a portfolio."
+  },
+  "skills": [
+    "adobe-creative-cloud",
+    "figma",
+    "typography",
+    "layout",
+    "branding-identity",
+    "storytelling",
+    "responsive-design",
+    "generative-ai-tools",
+    "design-thinking",
+    "concept-development",
+    "collaboration"
+  ]
+}
