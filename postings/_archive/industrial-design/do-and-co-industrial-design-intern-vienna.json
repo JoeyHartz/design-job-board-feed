@@ -38,12 +38,12 @@
     "requirements": "Ongoing industrial design studies with at least two years completed; Adobe Creative Suite and Rhino; a strong sense of form and color, self-motivation and flexibility, and interest in hospitality, food trends and event design.",
     "apply": "Apply through the SmartRecruiters page with a PDF portfolio by December 24, 2026."
   },
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-12-14",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-25",
   "lastVerified": "2026-12-14",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-25",
+  "closedReason": "deadline passed (2026-12-24)",
   "statusHistory": [
     {
       "date": "2026-12-14",
@@ -54,6 +54,11 @@
       "date": "2026-12-16",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-25",
+      "status": "closed",
+      "reason": "deadline passed (2026-12-24)"
     }
   ],
   "previousStatus": "",
