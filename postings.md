@@ -2,13 +2,13 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**292 open jobs** · updated Dec 26, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**292 open jobs** · updated Dec 27, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
-- [Closing soon](#closing-soon) (11)
+- [Closing soon](#closing-soon) (12)
 - [New this week](#new-this-week) (0)
 - **[Industrial Design](#industrial-design)** (164): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (90) · [International](#industrial-design--international) (38)
 - **[Graphic Design](#graphic-design)** (63): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (33) · [International](#graphic-design--international) (3)
@@ -33,6 +33,7 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 | Jan 8 | [Design Intern (Handbag) - Summer 2027 Internship Program](https://careers-centricbrands.icims.com/jobs/24838/design-intern-%28handbag%29---summer-2027-internship-program/job) | Centric Brands | Industrial Design |
 | Jan 8 | [Design Intern (Kids Apparel) - Summer 2027 Internship Program](https://careers-centricbrands.icims.com/jobs/24837/design-intern-%28kids-apparel%29---summer-2027-internship-program/job) | Centric Brands | Industrial Design |
 | Jan 8 | [Packaging Design Intern - Summer 2027 Internship Program](https://careers-centricbrands.icims.com/jobs/24836/packaging-design-intern---summer-2027-internship-program/job) | Centric Brands | Graphic Design |
+| Jan 10 | [FOX News Media Internship – Graphic Design (Summer 2027)](https://www.wayup.com/i-Broadcast-Media-j-Summer-2027-FOX-News-Media-Internship-Program-Graphic-Design-New-York-FOX-Corporation-117265980895138/) | FOX Corporation | Graphic Design |
 
 [Back to top](#design-job-board)
 
