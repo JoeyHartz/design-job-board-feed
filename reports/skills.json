@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "taxonomyVersion": 1,
   "smallSampleBelow": 20,
   "postings": {
-    "counted": 614,
+    "counted": 613,
     "byProgram": {
-      "ID": 339,
+      "ID": 338,
       "GD": 184,
       "UX": 116
     },
     "byMonth": {
-      "2026-10": 287,
+      "2026-10": 286,
       "2026-11": 221,
       "2026-12": 106
     },
@@ -21,7 +21,7 @@
       "fashion-footwear-accessories": 78,
       "furniture-lighting-interiors": 29,
       "toys-sports-outdoor": 26,
-      "medical-industrial-building": 59,
+      "medical-industrial-building": 58,
       "design-studios-agencies": 79,
       "software-digital": 67,
       "media-entertainment-hospitality": 42,
@@ -90,23 +90,23 @@
     }
   ],
   "withIndustry": {
-    "count": 614,
-    "of": 614,
+    "count": 613,
+    "of": 613,
     "share": 1.0,
     "smallSample": false
   },
   "coverage": {
     "overall": {
       "count": 394,
-      "of": 614,
-      "share": 0.6417,
+      "of": 613,
+      "share": 0.6427,
       "smallSample": false
     },
     "byProgram": {
       "ID": {
         "count": 226,
-        "of": 339,
-        "share": 0.6667,
+        "of": 338,
+        "share": 0.6686,
         "smallSample": false
       },
       "GD": {
@@ -125,8 +125,8 @@
     "byMonth": {
       "2026-10": {
         "count": 96,
-        "of": 287,
-        "share": 0.3345,
+        "of": 286,
+        "share": 0.3357,
         "smallSample": false
       },
       "2026-11": {
@@ -181,8 +181,8 @@
       },
       "medical-industrial-building": {
         "count": 44,
-        "of": 59,
-        "share": 0.7458,
+        "of": 58,
+        "share": 0.7586,
         "smallSample": false
       },
       "design-studios-agencies": {
@@ -232,15 +232,15 @@
   "withAnySkill": {
     "overall": {
       "count": 465,
-      "of": 614,
-      "share": 0.7573,
+      "of": 613,
+      "share": 0.7586,
       "smallSample": false
     },
     "byProgram": {
       "ID": {
         "count": 248,
-        "of": 339,
-        "share": 0.7316,
+        "of": 338,
+        "share": 0.7337,
         "smallSample": false
       },
       "GD": {
@@ -259,8 +259,8 @@
     "byMonth": {
       "2026-10": {
         "count": 152,
-        "of": 287,
-        "share": 0.5296,
+        "of": 286,
+        "share": 0.5315,
         "smallSample": false
       },
       "2026-11": {
@@ -315,8 +315,8 @@
       },
       "medical-industrial-building": {
         "count": 49,
-        "of": 59,
-        "share": 0.8305,
+        "of": 58,
+        "share": 0.8448,
         "smallSample": false
       },
       "design-studios-agencies": {
@@ -366,22 +366,22 @@
   "sources": {
     "skillTags": {
       "overall": {
-        "count": 367,
-        "of": 614,
-        "share": 0.5977,
+        "count": 368,
+        "of": 613,
+        "share": 0.6003,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 208,
-          "of": 339,
-          "share": 0.6136,
+          "of": 338,
+          "share": 0.6154,
           "smallSample": false
         },
         "GD": {
-          "count": 98,
+          "count": 99,
           "of": 184,
-          "share": 0.5326,
+          "share": 0.538,
           "smallSample": false
         },
         "UX": {
@@ -394,14 +394,14 @@
       "byMonth": {
         "2026-10": {
           "count": 96,
-          "of": 287,
-          "share": 0.3345,
+          "of": 286,
+          "share": 0.3357,
           "smallSample": false
         },
         "2026-11": {
-          "count": 165,
+          "count": 166,
           "of": 221,
-          "share": 0.7466,
+          "share": 0.7511,
           "smallSample": false
         },
         "2026-12": {
@@ -443,15 +443,15 @@
           "smallSample": false
         },
         "toys-sports-outdoor": {
-          "count": 16,
+          "count": 17,
           "of": 26,
-          "share": 0.6154,
+          "share": 0.6538,
           "smallSample": false
         },
         "medical-industrial-building": {
           "count": 40,
-          "of": 59,
-          "share": 0.678,
+          "of": 58,
+          "share": 0.6897,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -501,15 +501,15 @@
     "keywordMatch": {
       "overall": {
         "count": 464,
-        "of": 614,
-        "share": 0.7557,
+        "of": 613,
+        "share": 0.7569,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 247,
-          "of": 339,
-          "share": 0.7286,
+          "of": 338,
+          "share": 0.7308,
           "smallSample": false
         },
         "GD": {
@@ -528,8 +528,8 @@
       "byMonth": {
         "2026-10": {
           "count": 151,
-          "of": 287,
-          "share": 0.5261,
+          "of": 286,
+          "share": 0.528,
           "smallSample": false
         },
         "2026-11": {
@@ -584,8 +584,8 @@
         },
         "medical-industrial-building": {
           "count": 49,
-          "of": 59,
-          "share": 0.8305,
+          "of": 58,
+          "share": 0.8448,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -634,22 +634,22 @@
     },
     "both": {
       "overall": {
-        "count": 359,
-        "of": 614,
-        "share": 0.5847,
+        "count": 360,
+        "of": 613,
+        "share": 0.5873,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 203,
-          "of": 339,
-          "share": 0.5988,
+          "of": 338,
+          "share": 0.6006,
           "smallSample": false
         },
         "GD": {
-          "count": 95,
+          "count": 96,
           "of": 184,
-          "share": 0.5163,
+          "share": 0.5217,
           "smallSample": false
         },
         "UX": {
@@ -662,14 +662,14 @@
       "byMonth": {
         "2026-10": {
           "count": 91,
-          "of": 287,
-          "share": 0.3171,
+          "of": 286,
+          "share": 0.3182,
           "smallSample": false
         },
         "2026-11": {
-          "count": 162,
+          "count": 163,
           "of": 221,
-          "share": 0.733,
+          "share": 0.7376,
           "smallSample": false
         },
         "2026-12": {
@@ -711,15 +711,15 @@
           "smallSample": false
         },
         "toys-sports-outdoor": {
-          "count": 16,
+          "count": 17,
           "of": 26,
-          "share": 0.6154,
+          "share": 0.6538,
           "smallSample": false
         },
         "medical-industrial-building": {
           "count": 39,
-          "of": 59,
-          "share": 0.661,
+          "of": 58,
+          "share": 0.6724,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -768,16 +768,16 @@
     },
     "neither": {
       "overall": {
-        "count": 142,
-        "of": 614,
-        "share": 0.2313,
+        "count": 141,
+        "of": 613,
+        "share": 0.23,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
-          "count": 87,
-          "of": 339,
-          "share": 0.2566,
+          "count": 86,
+          "of": 338,
+          "share": 0.2544,
           "smallSample": false
         },
         "GD": {
@@ -795,9 +795,9 @@
       },
       "byMonth": {
         "2026-10": {
-          "count": 131,
-          "of": 287,
-          "share": 0.4564,
+          "count": 130,
+          "of": 286,
+          "share": 0.4545,
           "smallSample": false
         },
         "2026-11": {
@@ -851,9 +851,9 @@
           "smallSample": false
         },
         "medical-industrial-building": {
-          "count": 9,
-          "of": 59,
-          "share": 0.1525,
+          "count": 8,
+          "of": 58,
+          "share": 0.1379,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -913,15 +913,15 @@
       ],
       "overall": {
         "count": 162,
-        "of": 614,
-        "share": 0.2638,
+        "of": 613,
+        "share": 0.2643,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 92,
-          "of": 339,
-          "share": 0.2714,
+          "of": 338,
+          "share": 0.2722,
           "smallSample": false
         },
         "GD": {
@@ -940,8 +940,8 @@
       "byMonth": {
         "2026-10": {
           "count": 31,
-          "of": 287,
-          "share": 0.108,
+          "of": 286,
+          "share": 0.1084,
           "smallSample": false
         },
         "2026-11": {
@@ -996,8 +996,8 @@
         },
         "medical-industrial-building": {
           "count": 12,
-          "of": 59,
-          "share": 0.2034,
+          "of": 58,
+          "share": 0.2069,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -1047,8 +1047,8 @@
         "ID": {
           "2026-10": {
             "count": 21,
-            "of": 155,
-            "share": 0.1355,
+            "of": 154,
+            "share": 0.1364,
             "smallSample": false
           },
           "2026-11": {
@@ -1116,15 +1116,15 @@
       ],
       "overall": {
         "count": 158,
-        "of": 614,
-        "share": 0.2573,
+        "of": 613,
+        "share": 0.2577,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 91,
-          "of": 339,
-          "share": 0.2684,
+          "of": 338,
+          "share": 0.2692,
           "smallSample": false
         },
         "GD": {
@@ -1143,8 +1143,8 @@
       "byMonth": {
         "2026-10": {
           "count": 29,
-          "of": 287,
-          "share": 0.101,
+          "of": 286,
+          "share": 0.1014,
           "smallSample": false
         },
         "2026-11": {
@@ -1199,8 +1199,8 @@
         },
         "medical-industrial-building": {
           "count": 11,
-          "of": 59,
-          "share": 0.1864,
+          "of": 58,
+          "share": 0.1897,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -1250,8 +1250,8 @@
         "ID": {
           "2026-10": {
             "count": 19,
-            "of": 155,
-            "share": 0.1226,
+            "of": 154,
+            "share": 0.1234,
             "smallSample": false
           },
           "2026-11": {
@@ -1320,15 +1320,15 @@
       ],
       "overall": {
         "count": 157,
-        "of": 614,
-        "share": 0.2557,
+        "of": 613,
+        "share": 0.2561,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 84,
-          "of": 339,
-          "share": 0.2478,
+          "of": 338,
+          "share": 0.2485,
           "smallSample": false
         },
         "GD": {
@@ -1347,8 +1347,8 @@
       "byMonth": {
         "2026-10": {
           "count": 42,
-          "of": 287,
-          "share": 0.1463,
+          "of": 286,
+          "share": 0.1469,
           "smallSample": false
         },
         "2026-11": {
@@ -1403,8 +1403,8 @@
         },
         "medical-industrial-building": {
           "count": 24,
-          "of": 59,
-          "share": 0.4068,
+          "of": 58,
+          "share": 0.4138,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -1454,8 +1454,8 @@
         "ID": {
           "2026-10": {
             "count": 23,
-            "of": 155,
-            "share": 0.1484,
+            "of": 154,
+            "share": 0.1494,
             "smallSample": false
           },
           "2026-11": {
@@ -1523,15 +1523,15 @@
       ],
       "overall": {
         "count": 154,
-        "of": 614,
-        "share": 0.2508,
+        "of": 613,
+        "share": 0.2512,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 87,
-          "of": 339,
-          "share": 0.2566,
+          "of": 338,
+          "share": 0.2574,
           "smallSample": false
         },
         "GD": {
@@ -1550,8 +1550,8 @@
       "byMonth": {
         "2026-10": {
           "count": 34,
-          "of": 287,
-          "share": 0.1185,
+          "of": 286,
+          "share": 0.1189,
           "smallSample": false
         },
         "2026-11": {
@@ -1606,8 +1606,8 @@
         },
         "medical-industrial-building": {
           "count": 18,
-          "of": 59,
-          "share": 0.3051,
+          "of": 58,
+          "share": 0.3103,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -1657,8 +1657,8 @@
         "ID": {
           "2026-10": {
             "count": 18,
-            "of": 155,
-            "share": 0.1161,
+            "of": 154,
+            "share": 0.1169,
             "smallSample": false
           },
           "2026-11": {
@@ -1725,15 +1725,15 @@
       ],
       "overall": {
         "count": 150,
-        "of": 614,
-        "share": 0.2443,
+        "of": 613,
+        "share": 0.2447,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 136,
-          "of": 339,
-          "share": 0.4012,
+          "of": 338,
+          "share": 0.4024,
           "smallSample": false
         },
         "GD": {
@@ -1752,8 +1752,8 @@
       "byMonth": {
         "2026-10": {
           "count": 33,
-          "of": 287,
-          "share": 0.115,
+          "of": 286,
+          "share": 0.1154,
           "smallSample": false
         },
         "2026-11": {
@@ -1808,8 +1808,8 @@
         },
         "medical-industrial-building": {
           "count": 20,
-          "of": 59,
-          "share": 0.339,
+          "of": 58,
+          "share": 0.3448,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -1859,8 +1859,8 @@
         "ID": {
           "2026-10": {
             "count": 30,
-            "of": 155,
-            "share": 0.1935,
+            "of": 154,
+            "share": 0.1948,
             "smallSample": false
           },
           "2026-11": {
@@ -1929,15 +1929,15 @@
       ],
       "overall": {
         "count": 148,
-        "of": 614,
-        "share": 0.241,
+        "of": 613,
+        "share": 0.2414,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 87,
-          "of": 339,
-          "share": 0.2566,
+          "of": 338,
+          "share": 0.2574,
           "smallSample": false
         },
         "GD": {
@@ -1956,8 +1956,8 @@
       "byMonth": {
         "2026-10": {
           "count": 26,
-          "of": 287,
-          "share": 0.0906,
+          "of": 286,
+          "share": 0.0909,
           "smallSample": false
         },
         "2026-11": {
@@ -2012,8 +2012,8 @@
         },
         "medical-industrial-building": {
           "count": 11,
-          "of": 59,
-          "share": 0.1864,
+          "of": 58,
+          "share": 0.1897,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -2063,8 +2063,8 @@
         "ID": {
           "2026-10": {
             "count": 15,
-            "of": 155,
-            "share": 0.0968,
+            "of": 154,
+            "share": 0.0974,
             "smallSample": false
           },
           "2026-11": {
@@ -2133,15 +2133,15 @@
       ],
       "overall": {
         "count": 138,
-        "of": 614,
-        "share": 0.2248,
+        "of": 613,
+        "share": 0.2251,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 77,
-          "of": 339,
-          "share": 0.2271,
+          "of": 338,
+          "share": 0.2278,
           "smallSample": false
         },
         "GD": {
@@ -2160,8 +2160,8 @@
       "byMonth": {
         "2026-10": {
           "count": 33,
-          "of": 287,
-          "share": 0.115,
+          "of": 286,
+          "share": 0.1154,
           "smallSample": false
         },
         "2026-11": {
@@ -2216,8 +2216,8 @@
         },
         "medical-industrial-building": {
           "count": 15,
-          "of": 59,
-          "share": 0.2542,
+          "of": 58,
+          "share": 0.2586,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -2267,8 +2267,8 @@
         "ID": {
           "2026-10": {
             "count": 18,
-            "of": 155,
-            "share": 0.1161,
+            "of": 154,
+            "share": 0.1169,
             "smallSample": false
           },
           "2026-11": {
@@ -2335,15 +2335,15 @@
       ],
       "overall": {
         "count": 122,
-        "of": 614,
-        "share": 0.1987,
+        "of": 613,
+        "share": 0.199,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 116,
-          "of": 339,
-          "share": 0.3422,
+          "of": 338,
+          "share": 0.3432,
           "smallSample": false
         },
         "GD": {
@@ -2362,8 +2362,8 @@
       "byMonth": {
         "2026-10": {
           "count": 31,
-          "of": 287,
-          "share": 0.108,
+          "of": 286,
+          "share": 0.1084,
           "smallSample": false
         },
         "2026-11": {
@@ -2418,8 +2418,8 @@
         },
         "medical-industrial-building": {
           "count": 23,
-          "of": 59,
-          "share": 0.3898,
+          "of": 58,
+          "share": 0.3966,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -2469,8 +2469,8 @@
         "ID": {
           "2026-10": {
             "count": 29,
-            "of": 155,
-            "share": 0.1871,
+            "of": 154,
+            "share": 0.1883,
             "smallSample": false
           },
           "2026-11": {
@@ -2537,15 +2537,15 @@
       ],
       "overall": {
         "count": 118,
-        "of": 614,
-        "share": 0.1922,
+        "of": 613,
+        "share": 0.1925,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 86,
-          "of": 339,
-          "share": 0.2537,
+          "of": 338,
+          "share": 0.2544,
           "smallSample": false
         },
         "GD": {
@@ -2564,8 +2564,8 @@
       "byMonth": {
         "2026-10": {
           "count": 17,
-          "of": 287,
-          "share": 0.0592,
+          "of": 286,
+          "share": 0.0594,
           "smallSample": false
         },
         "2026-11": {
@@ -2620,8 +2620,8 @@
         },
         "medical-industrial-building": {
           "count": 13,
-          "of": 59,
-          "share": 0.2203,
+          "of": 58,
+          "share": 0.2241,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -2671,8 +2671,8 @@
         "ID": {
           "2026-10": {
             "count": 15,
-            "of": 155,
-            "share": 0.0968,
+            "of": 154,
+            "share": 0.0974,
             "smallSample": false
           },
           "2026-11": {
@@ -2739,15 +2739,15 @@
       ],
       "overall": {
         "count": 107,
-        "of": 614,
-        "share": 0.1743,
+        "of": 613,
+        "share": 0.1746,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 101,
-          "of": 339,
-          "share": 0.2979,
+          "of": 338,
+          "share": 0.2988,
           "smallSample": false
         },
         "GD": {
@@ -2766,8 +2766,8 @@
       "byMonth": {
         "2026-10": {
           "count": 22,
-          "of": 287,
-          "share": 0.0767,
+          "of": 286,
+          "share": 0.0769,
           "smallSample": false
         },
         "2026-11": {
@@ -2822,8 +2822,8 @@
         },
         "medical-industrial-building": {
           "count": 11,
-          "of": 59,
-          "share": 0.1864,
+          "of": 58,
+          "share": 0.1897,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -2873,8 +2873,8 @@
         "ID": {
           "2026-10": {
             "count": 21,
-            "of": 155,
-            "share": 0.1355,
+            "of": 154,
+            "share": 0.1364,
             "smallSample": false
           },
           "2026-11": {
@@ -2942,15 +2942,15 @@
       ],
       "overall": {
         "count": 91,
-        "of": 614,
-        "share": 0.1482,
+        "of": 613,
+        "share": 0.1485,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 13,
-          "of": 339,
-          "share": 0.0383,
+          "of": 338,
+          "share": 0.0385,
           "smallSample": false
         },
         "GD": {
@@ -2969,8 +2969,8 @@
       "byMonth": {
         "2026-10": {
           "count": 21,
-          "of": 287,
-          "share": 0.0732,
+          "of": 286,
+          "share": 0.0734,
           "smallSample": false
         },
         "2026-11": {
@@ -3025,8 +3025,8 @@
         },
         "medical-industrial-building": {
           "count": 9,
-          "of": 59,
-          "share": 0.1525,
+          "of": 58,
+          "share": 0.1552,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -3076,8 +3076,8 @@
         "ID": {
           "2026-10": {
             "count": 4,
-            "of": 155,
-            "share": 0.0258,
+            "of": 154,
+            "share": 0.026,
             "smallSample": false
           },
           "2026-11": {
@@ -3144,15 +3144,15 @@
       ],
       "overall": {
         "count": 76,
-        "of": 614,
-        "share": 0.1238,
+        "of": 613,
+        "share": 0.124,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 72,
-          "of": 339,
-          "share": 0.2124,
+          "of": 338,
+          "share": 0.213,
           "smallSample": false
         },
         "GD": {
@@ -3171,8 +3171,8 @@
       "byMonth": {
         "2026-10": {
           "count": 20,
-          "of": 287,
-          "share": 0.0697,
+          "of": 286,
+          "share": 0.0699,
           "smallSample": false
         },
         "2026-11": {
@@ -3227,8 +3227,8 @@
         },
         "medical-industrial-building": {
           "count": 13,
-          "of": 59,
-          "share": 0.2203,
+          "of": 58,
+          "share": 0.2241,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -3278,8 +3278,8 @@
         "ID": {
           "2026-10": {
             "count": 20,
-            "of": 155,
-            "share": 0.129,
+            "of": 154,
+            "share": 0.1299,
             "smallSample": false
           },
           "2026-11": {
@@ -3347,15 +3347,15 @@
       ],
       "overall": {
         "count": 73,
-        "of": 614,
-        "share": 0.1189,
+        "of": 613,
+        "share": 0.1191,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 59,
-          "of": 339,
-          "share": 0.174,
+          "of": 338,
+          "share": 0.1746,
           "smallSample": false
         },
         "GD": {
@@ -3374,8 +3374,8 @@
       "byMonth": {
         "2026-10": {
           "count": 10,
-          "of": 287,
-          "share": 0.0348,
+          "of": 286,
+          "share": 0.035,
           "smallSample": false
         },
         "2026-11": {
@@ -3430,7 +3430,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -3481,8 +3481,8 @@
         "ID": {
           "2026-10": {
             "count": 9,
-            "of": 155,
-            "share": 0.0581,
+            "of": 154,
+            "share": 0.0584,
             "smallSample": false
           },
           "2026-11": {
@@ -3551,15 +3551,15 @@
       ],
       "overall": {
         "count": 71,
-        "of": 614,
-        "share": 0.1156,
+        "of": 613,
+        "share": 0.1158,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 39,
-          "of": 339,
-          "share": 0.115,
+          "of": 338,
+          "share": 0.1154,
           "smallSample": false
         },
         "GD": {
@@ -3578,8 +3578,8 @@
       "byMonth": {
         "2026-10": {
           "count": 17,
-          "of": 287,
-          "share": 0.0592,
+          "of": 286,
+          "share": 0.0594,
           "smallSample": false
         },
         "2026-11": {
@@ -3634,8 +3634,8 @@
         },
         "medical-industrial-building": {
           "count": 7,
-          "of": 59,
-          "share": 0.1186,
+          "of": 58,
+          "share": 0.1207,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -3685,8 +3685,8 @@
         "ID": {
           "2026-10": {
             "count": 9,
-            "of": 155,
-            "share": 0.0581,
+            "of": 154,
+            "share": 0.0584,
             "smallSample": false
           },
           "2026-11": {
@@ -3753,15 +3753,15 @@
       ],
       "overall": {
         "count": 71,
-        "of": 614,
-        "share": 0.1156,
+        "of": 613,
+        "share": 0.1158,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 68,
-          "of": 339,
-          "share": 0.2006,
+          "of": 338,
+          "share": 0.2012,
           "smallSample": false
         },
         "GD": {
@@ -3780,8 +3780,8 @@
       "byMonth": {
         "2026-10": {
           "count": 20,
-          "of": 287,
-          "share": 0.0697,
+          "of": 286,
+          "share": 0.0699,
           "smallSample": false
         },
         "2026-11": {
@@ -3836,8 +3836,8 @@
         },
         "medical-industrial-building": {
           "count": 7,
-          "of": 59,
-          "share": 0.1186,
+          "of": 58,
+          "share": 0.1207,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -3887,8 +3887,8 @@
         "ID": {
           "2026-10": {
             "count": 19,
-            "of": 155,
-            "share": 0.1226,
+            "of": 154,
+            "share": 0.1234,
             "smallSample": false
           },
           "2026-11": {
@@ -3955,15 +3955,15 @@
       ],
       "overall": {
         "count": 71,
-        "of": 614,
-        "share": 0.1156,
+        "of": 613,
+        "share": 0.1158,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 66,
-          "of": 339,
-          "share": 0.1947,
+          "of": 338,
+          "share": 0.1953,
           "smallSample": false
         },
         "GD": {
@@ -3982,8 +3982,8 @@
       "byMonth": {
         "2026-10": {
           "count": 18,
-          "of": 287,
-          "share": 0.0627,
+          "of": 286,
+          "share": 0.0629,
           "smallSample": false
         },
         "2026-11": {
@@ -4038,8 +4038,8 @@
         },
         "medical-industrial-building": {
           "count": 10,
-          "of": 59,
-          "share": 0.1695,
+          "of": 58,
+          "share": 0.1724,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -4089,8 +4089,8 @@
         "ID": {
           "2026-10": {
             "count": 17,
-            "of": 155,
-            "share": 0.1097,
+            "of": 154,
+            "share": 0.1104,
             "smallSample": false
           },
           "2026-11": {
@@ -4157,15 +4157,15 @@
       ],
       "overall": {
         "count": 69,
-        "of": 614,
-        "share": 0.1124,
+        "of": 613,
+        "share": 0.1126,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 23,
-          "of": 339,
-          "share": 0.0678,
+          "of": 338,
+          "share": 0.068,
           "smallSample": false
         },
         "GD": {
@@ -4184,8 +4184,8 @@
       "byMonth": {
         "2026-10": {
           "count": 11,
-          "of": 287,
-          "share": 0.0383,
+          "of": 286,
+          "share": 0.0385,
           "smallSample": false
         },
         "2026-11": {
@@ -4240,8 +4240,8 @@
         },
         "medical-industrial-building": {
           "count": 8,
-          "of": 59,
-          "share": 0.1356,
+          "of": 58,
+          "share": 0.1379,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -4291,8 +4291,8 @@
         "ID": {
           "2026-10": {
             "count": 4,
-            "of": 155,
-            "share": 0.0258,
+            "of": 154,
+            "share": 0.026,
             "smallSample": false
           },
           "2026-11": {
@@ -4359,15 +4359,15 @@
       ],
       "overall": {
         "count": 67,
-        "of": 614,
-        "share": 0.1091,
+        "of": 613,
+        "share": 0.1093,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 61,
-          "of": 339,
-          "share": 0.1799,
+          "of": 338,
+          "share": 0.1805,
           "smallSample": false
         },
         "GD": {
@@ -4386,8 +4386,8 @@
       "byMonth": {
         "2026-10": {
           "count": 13,
-          "of": 287,
-          "share": 0.0453,
+          "of": 286,
+          "share": 0.0455,
           "smallSample": false
         },
         "2026-11": {
@@ -4442,8 +4442,8 @@
         },
         "medical-industrial-building": {
           "count": 2,
-          "of": 59,
-          "share": 0.0339,
+          "of": 58,
+          "share": 0.0345,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -4493,8 +4493,8 @@
         "ID": {
           "2026-10": {
             "count": 11,
-            "of": 155,
-            "share": 0.071,
+            "of": 154,
+            "share": 0.0714,
             "smallSample": false
           },
           "2026-11": {
@@ -4561,15 +4561,15 @@
       ],
       "overall": {
         "count": 67,
-        "of": 614,
-        "share": 0.1091,
+        "of": 613,
+        "share": 0.1093,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 13,
-          "of": 339,
-          "share": 0.0383,
+          "of": 338,
+          "share": 0.0385,
           "smallSample": false
         },
         "GD": {
@@ -4588,8 +4588,8 @@
       "byMonth": {
         "2026-10": {
           "count": 14,
-          "of": 287,
-          "share": 0.0488,
+          "of": 286,
+          "share": 0.049,
           "smallSample": false
         },
         "2026-11": {
@@ -4644,8 +4644,8 @@
         },
         "medical-industrial-building": {
           "count": 6,
-          "of": 59,
-          "share": 0.1017,
+          "of": 58,
+          "share": 0.1034,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -4695,7 +4695,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -4763,15 +4763,15 @@
       ],
       "overall": {
         "count": 64,
-        "of": 614,
-        "share": 0.1042,
+        "of": 613,
+        "share": 0.1044,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 9,
-          "of": 339,
-          "share": 0.0265,
+          "of": 338,
+          "share": 0.0266,
           "smallSample": false
         },
         "GD": {
@@ -4790,8 +4790,8 @@
       "byMonth": {
         "2026-10": {
           "count": 13,
-          "of": 287,
-          "share": 0.0453,
+          "of": 286,
+          "share": 0.0455,
           "smallSample": false
         },
         "2026-11": {
@@ -4846,8 +4846,8 @@
         },
         "medical-industrial-building": {
           "count": 3,
-          "of": 59,
-          "share": 0.0508,
+          "of": 58,
+          "share": 0.0517,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -4897,7 +4897,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -4965,15 +4965,15 @@
       ],
       "overall": {
         "count": 59,
-        "of": 614,
-        "share": 0.0961,
+        "of": 613,
+        "share": 0.0962,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 10,
-          "of": 339,
-          "share": 0.0295,
+          "of": 338,
+          "share": 0.0296,
           "smallSample": false
         },
         "GD": {
@@ -4992,8 +4992,8 @@
       "byMonth": {
         "2026-10": {
           "count": 25,
-          "of": 287,
-          "share": 0.0871,
+          "of": 286,
+          "share": 0.0874,
           "smallSample": false
         },
         "2026-11": {
@@ -5048,8 +5048,8 @@
         },
         "medical-industrial-building": {
           "count": 12,
-          "of": 59,
-          "share": 0.2034,
+          "of": 58,
+          "share": 0.2069,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -5099,7 +5099,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -5167,15 +5167,15 @@
       ],
       "overall": {
         "count": 53,
-        "of": 614,
-        "share": 0.0863,
+        "of": 613,
+        "share": 0.0865,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 12,
-          "of": 339,
-          "share": 0.0354,
+          "of": 338,
+          "share": 0.0355,
           "smallSample": false
         },
         "GD": {
@@ -5194,8 +5194,8 @@
       "byMonth": {
         "2026-10": {
           "count": 19,
-          "of": 287,
-          "share": 0.0662,
+          "of": 286,
+          "share": 0.0664,
           "smallSample": false
         },
         "2026-11": {
@@ -5250,8 +5250,8 @@
         },
         "medical-industrial-building": {
           "count": 3,
-          "of": 59,
-          "share": 0.0508,
+          "of": 58,
+          "share": 0.0517,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -5301,8 +5301,8 @@
         "ID": {
           "2026-10": {
             "count": 3,
-            "of": 155,
-            "share": 0.0194,
+            "of": 154,
+            "share": 0.0195,
             "smallSample": false
           },
           "2026-11": {
@@ -5370,15 +5370,15 @@
       ],
       "overall": {
         "count": 53,
-        "of": 614,
-        "share": 0.0863,
+        "of": 613,
+        "share": 0.0865,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 19,
-          "of": 339,
-          "share": 0.056,
+          "of": 338,
+          "share": 0.0562,
           "smallSample": false
         },
         "GD": {
@@ -5397,8 +5397,8 @@
       "byMonth": {
         "2026-10": {
           "count": 16,
-          "of": 287,
-          "share": 0.0557,
+          "of": 286,
+          "share": 0.0559,
           "smallSample": false
         },
         "2026-11": {
@@ -5453,8 +5453,8 @@
         },
         "medical-industrial-building": {
           "count": 11,
-          "of": 59,
-          "share": 0.1864,
+          "of": 58,
+          "share": 0.1897,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -5504,8 +5504,8 @@
         "ID": {
           "2026-10": {
             "count": 6,
-            "of": 155,
-            "share": 0.0387,
+            "of": 154,
+            "share": 0.039,
             "smallSample": false
           },
           "2026-11": {
@@ -5574,15 +5574,15 @@
       ],
       "overall": {
         "count": 51,
-        "of": 614,
-        "share": 0.0831,
+        "of": 613,
+        "share": 0.0832,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 17,
-          "of": 339,
-          "share": 0.0501,
+          "of": 338,
+          "share": 0.0503,
           "smallSample": false
         },
         "GD": {
@@ -5601,8 +5601,8 @@
       "byMonth": {
         "2026-10": {
           "count": 13,
-          "of": 287,
-          "share": 0.0453,
+          "of": 286,
+          "share": 0.0455,
           "smallSample": false
         },
         "2026-11": {
@@ -5657,8 +5657,8 @@
         },
         "medical-industrial-building": {
           "count": 3,
-          "of": 59,
-          "share": 0.0508,
+          "of": 58,
+          "share": 0.0517,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -5708,8 +5708,8 @@
         "ID": {
           "2026-10": {
             "count": 4,
-            "of": 155,
-            "share": 0.0258,
+            "of": 154,
+            "share": 0.026,
             "smallSample": false
           },
           "2026-11": {
@@ -5776,15 +5776,15 @@
       ],
       "overall": {
         "count": 47,
-        "of": 614,
-        "share": 0.0765,
+        "of": 613,
+        "share": 0.0767,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 46,
-          "of": 339,
-          "share": 0.1357,
+          "of": 338,
+          "share": 0.1361,
           "smallSample": false
         },
         "GD": {
@@ -5803,8 +5803,8 @@
       "byMonth": {
         "2026-10": {
           "count": 6,
-          "of": 287,
-          "share": 0.0209,
+          "of": 286,
+          "share": 0.021,
           "smallSample": false
         },
         "2026-11": {
@@ -5859,8 +5859,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -5910,8 +5910,8 @@
         "ID": {
           "2026-10": {
             "count": 6,
-            "of": 155,
-            "share": 0.0387,
+            "of": 154,
+            "share": 0.039,
             "smallSample": false
           },
           "2026-11": {
@@ -5979,15 +5979,15 @@
       ],
       "overall": {
         "count": 46,
-        "of": 614,
-        "share": 0.0749,
+        "of": 613,
+        "share": 0.075,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 38,
-          "of": 339,
-          "share": 0.1121,
+          "of": 338,
+          "share": 0.1124,
           "smallSample": false
         },
         "GD": {
@@ -6006,8 +6006,8 @@
       "byMonth": {
         "2026-10": {
           "count": 10,
-          "of": 287,
-          "share": 0.0348,
+          "of": 286,
+          "share": 0.035,
           "smallSample": false
         },
         "2026-11": {
@@ -6062,8 +6062,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -6113,8 +6113,8 @@
         "ID": {
           "2026-10": {
             "count": 10,
-            "of": 155,
-            "share": 0.0645,
+            "of": 154,
+            "share": 0.0649,
             "smallSample": false
           },
           "2026-11": {
@@ -6181,15 +6181,15 @@
       ],
       "overall": {
         "count": 46,
-        "of": 614,
-        "share": 0.0749,
+        "of": 613,
+        "share": 0.075,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 339,
-          "share": 0.0088,
+          "of": 338,
+          "share": 0.0089,
           "smallSample": false
         },
         "GD": {
@@ -6208,8 +6208,8 @@
       "byMonth": {
         "2026-10": {
           "count": 15,
-          "of": 287,
-          "share": 0.0523,
+          "of": 286,
+          "share": 0.0524,
           "smallSample": false
         },
         "2026-11": {
@@ -6264,8 +6264,8 @@
         },
         "medical-industrial-building": {
           "count": 4,
-          "of": 59,
-          "share": 0.0678,
+          "of": 58,
+          "share": 0.069,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -6315,8 +6315,8 @@
         "ID": {
           "2026-10": {
             "count": 2,
-            "of": 155,
-            "share": 0.0129,
+            "of": 154,
+            "share": 0.013,
             "smallSample": false
           },
           "2026-11": {
@@ -6384,15 +6384,15 @@
       ],
       "overall": {
         "count": 44,
-        "of": 614,
-        "share": 0.0717,
+        "of": 613,
+        "share": 0.0718,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 21,
-          "of": 339,
-          "share": 0.0619,
+          "of": 338,
+          "share": 0.0621,
           "smallSample": false
         },
         "GD": {
@@ -6411,8 +6411,8 @@
       "byMonth": {
         "2026-10": {
           "count": 14,
-          "of": 287,
-          "share": 0.0488,
+          "of": 286,
+          "share": 0.049,
           "smallSample": false
         },
         "2026-11": {
@@ -6467,8 +6467,8 @@
         },
         "medical-industrial-building": {
           "count": 2,
-          "of": 59,
-          "share": 0.0339,
+          "of": 58,
+          "share": 0.0345,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -6518,8 +6518,8 @@
         "ID": {
           "2026-10": {
             "count": 9,
-            "of": 155,
-            "share": 0.0581,
+            "of": 154,
+            "share": 0.0584,
             "smallSample": false
           },
           "2026-11": {
@@ -6586,15 +6586,15 @@
       ],
       "overall": {
         "count": 43,
-        "of": 614,
-        "share": 0.07,
+        "of": 613,
+        "share": 0.0701,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 37,
-          "of": 339,
-          "share": 0.1091,
+          "of": 338,
+          "share": 0.1095,
           "smallSample": false
         },
         "GD": {
@@ -6613,7 +6613,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -6669,8 +6669,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -6720,7 +6720,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -6788,15 +6788,15 @@
       ],
       "overall": {
         "count": 42,
-        "of": 614,
-        "share": 0.0684,
+        "of": 613,
+        "share": 0.0685,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 41,
-          "of": 339,
-          "share": 0.1209,
+          "of": 338,
+          "share": 0.1213,
           "smallSample": false
         },
         "GD": {
@@ -6815,8 +6815,8 @@
       "byMonth": {
         "2026-10": {
           "count": 14,
-          "of": 287,
-          "share": 0.0488,
+          "of": 286,
+          "share": 0.049,
           "smallSample": false
         },
         "2026-11": {
@@ -6871,8 +6871,8 @@
         },
         "medical-industrial-building": {
           "count": 8,
-          "of": 59,
-          "share": 0.1356,
+          "of": 58,
+          "share": 0.1379,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -6922,8 +6922,8 @@
         "ID": {
           "2026-10": {
             "count": 13,
-            "of": 155,
-            "share": 0.0839,
+            "of": 154,
+            "share": 0.0844,
             "smallSample": false
           },
           "2026-11": {
@@ -6990,15 +6990,15 @@
       ],
       "overall": {
         "count": 36,
-        "of": 614,
-        "share": 0.0586,
+        "of": 613,
+        "share": 0.0587,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 35,
-          "of": 339,
-          "share": 0.1032,
+          "of": 338,
+          "share": 0.1036,
           "smallSample": false
         },
         "GD": {
@@ -7017,8 +7017,8 @@
       "byMonth": {
         "2026-10": {
           "count": 8,
-          "of": 287,
-          "share": 0.0279,
+          "of": 286,
+          "share": 0.028,
           "smallSample": false
         },
         "2026-11": {
@@ -7073,8 +7073,8 @@
         },
         "medical-industrial-building": {
           "count": 8,
-          "of": 59,
-          "share": 0.1356,
+          "of": 58,
+          "share": 0.1379,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -7124,8 +7124,8 @@
         "ID": {
           "2026-10": {
             "count": 8,
-            "of": 155,
-            "share": 0.0516,
+            "of": 154,
+            "share": 0.0519,
             "smallSample": false
           },
           "2026-11": {
@@ -7192,15 +7192,15 @@
       ],
       "overall": {
         "count": 36,
-        "of": 614,
-        "share": 0.0586,
+        "of": 613,
+        "share": 0.0587,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 10,
-          "of": 339,
-          "share": 0.0295,
+          "of": 338,
+          "share": 0.0296,
           "smallSample": false
         },
         "GD": {
@@ -7219,8 +7219,8 @@
       "byMonth": {
         "2026-10": {
           "count": 6,
-          "of": 287,
-          "share": 0.0209,
+          "of": 286,
+          "share": 0.021,
           "smallSample": false
         },
         "2026-11": {
@@ -7275,8 +7275,8 @@
         },
         "medical-industrial-building": {
           "count": 9,
-          "of": 59,
-          "share": 0.1525,
+          "of": 58,
+          "share": 0.1552,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -7326,7 +7326,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -7396,15 +7396,15 @@
       ],
       "overall": {
         "count": 35,
-        "of": 614,
-        "share": 0.057,
+        "of": 613,
+        "share": 0.0571,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 19,
-          "of": 339,
-          "share": 0.056,
+          "of": 338,
+          "share": 0.0562,
           "smallSample": false
         },
         "GD": {
@@ -7423,8 +7423,8 @@
       "byMonth": {
         "2026-10": {
           "count": 8,
-          "of": 287,
-          "share": 0.0279,
+          "of": 286,
+          "share": 0.028,
           "smallSample": false
         },
         "2026-11": {
@@ -7479,8 +7479,8 @@
         },
         "medical-industrial-building": {
           "count": 4,
-          "of": 59,
-          "share": 0.0678,
+          "of": 58,
+          "share": 0.069,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -7530,8 +7530,8 @@
         "ID": {
           "2026-10": {
             "count": 4,
-            "of": 155,
-            "share": 0.0258,
+            "of": 154,
+            "share": 0.026,
             "smallSample": false
           },
           "2026-11": {
@@ -7598,15 +7598,15 @@
       ],
       "overall": {
         "count": 34,
-        "of": 614,
-        "share": 0.0554,
+        "of": 613,
+        "share": 0.0555,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 11,
-          "of": 339,
-          "share": 0.0324,
+          "of": 338,
+          "share": 0.0325,
           "smallSample": false
         },
         "GD": {
@@ -7625,8 +7625,8 @@
       "byMonth": {
         "2026-10": {
           "count": 8,
-          "of": 287,
-          "share": 0.0279,
+          "of": 286,
+          "share": 0.028,
           "smallSample": false
         },
         "2026-11": {
@@ -7681,8 +7681,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -7732,8 +7732,8 @@
         "ID": {
           "2026-10": {
             "count": 4,
-            "of": 155,
-            "share": 0.0258,
+            "of": 154,
+            "share": 0.026,
             "smallSample": false
           },
           "2026-11": {
@@ -7800,14 +7800,14 @@
       ],
       "overall": {
         "count": 30,
-        "of": 614,
+        "of": 613,
         "share": 0.0489,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -7827,8 +7827,8 @@
       "byMonth": {
         "2026-10": {
           "count": 6,
-          "of": 287,
-          "share": 0.0209,
+          "of": 286,
+          "share": 0.021,
           "smallSample": false
         },
         "2026-11": {
@@ -7883,8 +7883,8 @@
         },
         "medical-industrial-building": {
           "count": 2,
-          "of": 59,
-          "share": 0.0339,
+          "of": 58,
+          "share": 0.0345,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -7934,7 +7934,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -8002,15 +8002,15 @@
       ],
       "overall": {
         "count": 27,
-        "of": 614,
+        "of": 613,
         "share": 0.044,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 26,
-          "of": 339,
-          "share": 0.0767,
+          "of": 338,
+          "share": 0.0769,
           "smallSample": false
         },
         "GD": {
@@ -8029,8 +8029,8 @@
       "byMonth": {
         "2026-10": {
           "count": 7,
-          "of": 287,
-          "share": 0.0244,
+          "of": 286,
+          "share": 0.0245,
           "smallSample": false
         },
         "2026-11": {
@@ -8085,8 +8085,8 @@
         },
         "medical-industrial-building": {
           "count": 2,
-          "of": 59,
-          "share": 0.0339,
+          "of": 58,
+          "share": 0.0345,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -8136,8 +8136,8 @@
         "ID": {
           "2026-10": {
             "count": 7,
-            "of": 155,
-            "share": 0.0452,
+            "of": 154,
+            "share": 0.0455,
             "smallSample": false
           },
           "2026-11": {
@@ -8204,15 +8204,15 @@
       ],
       "overall": {
         "count": 25,
-        "of": 614,
-        "share": 0.0407,
+        "of": 613,
+        "share": 0.0408,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 339,
-          "share": 0.0088,
+          "of": 338,
+          "share": 0.0089,
           "smallSample": false
         },
         "GD": {
@@ -8231,8 +8231,8 @@
       "byMonth": {
         "2026-10": {
           "count": 9,
-          "of": 287,
-          "share": 0.0314,
+          "of": 286,
+          "share": 0.0315,
           "smallSample": false
         },
         "2026-11": {
@@ -8287,8 +8287,8 @@
         },
         "medical-industrial-building": {
           "count": 2,
-          "of": 59,
-          "share": 0.0339,
+          "of": 58,
+          "share": 0.0345,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -8338,8 +8338,8 @@
         "ID": {
           "2026-10": {
             "count": 3,
-            "of": 155,
-            "share": 0.0194,
+            "of": 154,
+            "share": 0.0195,
             "smallSample": false
           },
           "2026-11": {
@@ -8406,15 +8406,15 @@
       ],
       "overall": {
         "count": 21,
-        "of": 614,
-        "share": 0.0342,
+        "of": 613,
+        "share": 0.0343,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -8433,7 +8433,7 @@
       "byMonth": {
         "2026-10": {
           "count": 3,
-          "of": 287,
+          "of": 286,
           "share": 0.0105,
           "smallSample": false
         },
@@ -8489,8 +8489,8 @@
         },
         "medical-industrial-building": {
           "count": 5,
-          "of": 59,
-          "share": 0.0847,
+          "of": 58,
+          "share": 0.0862,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -8540,7 +8540,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -8608,15 +8608,15 @@
       ],
       "overall": {
         "count": 19,
-        "of": 614,
-        "share": 0.0309,
+        "of": 613,
+        "share": 0.031,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 19,
-          "of": 339,
-          "share": 0.056,
+          "of": 338,
+          "share": 0.0562,
           "smallSample": false
         },
         "GD": {
@@ -8635,8 +8635,8 @@
       "byMonth": {
         "2026-10": {
           "count": 7,
-          "of": 287,
-          "share": 0.0244,
+          "of": 286,
+          "share": 0.0245,
           "smallSample": false
         },
         "2026-11": {
@@ -8691,8 +8691,8 @@
         },
         "medical-industrial-building": {
           "count": 4,
-          "of": 59,
-          "share": 0.0678,
+          "of": 58,
+          "share": 0.069,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -8742,8 +8742,8 @@
         "ID": {
           "2026-10": {
             "count": 7,
-            "of": 155,
-            "share": 0.0452,
+            "of": 154,
+            "share": 0.0455,
             "smallSample": false
           },
           "2026-11": {
@@ -8812,15 +8812,15 @@
       ],
       "overall": {
         "count": 19,
-        "of": 614,
-        "share": 0.0309,
+        "of": 613,
+        "share": 0.031,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 9,
-          "of": 339,
-          "share": 0.0265,
+          "of": 338,
+          "share": 0.0266,
           "smallSample": false
         },
         "GD": {
@@ -8839,8 +8839,8 @@
       "byMonth": {
         "2026-10": {
           "count": 4,
-          "of": 287,
-          "share": 0.0139,
+          "of": 286,
+          "share": 0.014,
           "smallSample": false
         },
         "2026-11": {
@@ -8895,7 +8895,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -8946,8 +8946,8 @@
         "ID": {
           "2026-10": {
             "count": 2,
-            "of": 155,
-            "share": 0.0129,
+            "of": 154,
+            "share": 0.013,
             "smallSample": false
           },
           "2026-11": {
@@ -9014,15 +9014,15 @@
       ],
       "overall": {
         "count": 19,
-        "of": 614,
-        "share": 0.0309,
+        "of": 613,
+        "share": 0.031,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -9041,7 +9041,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -9097,8 +9097,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -9148,7 +9148,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -9216,15 +9216,15 @@
       ],
       "overall": {
         "count": 19,
-        "of": 614,
-        "share": 0.0309,
+        "of": 613,
+        "share": 0.031,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -9243,8 +9243,8 @@
       "byMonth": {
         "2026-10": {
           "count": 6,
-          "of": 287,
-          "share": 0.0209,
+          "of": 286,
+          "share": 0.021,
           "smallSample": false
         },
         "2026-11": {
@@ -9299,8 +9299,8 @@
         },
         "medical-industrial-building": {
           "count": 3,
-          "of": 59,
-          "share": 0.0508,
+          "of": 58,
+          "share": 0.0517,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -9350,7 +9350,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -9418,14 +9418,14 @@
       ],
       "overall": {
         "count": 18,
-        "of": 614,
-        "share": 0.0293,
+        "of": 613,
+        "share": 0.0294,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -9445,8 +9445,8 @@
       "byMonth": {
         "2026-10": {
           "count": 4,
-          "of": 287,
-          "share": 0.0139,
+          "of": 286,
+          "share": 0.014,
           "smallSample": false
         },
         "2026-11": {
@@ -9501,8 +9501,8 @@
         },
         "medical-industrial-building": {
           "count": 2,
-          "of": 59,
-          "share": 0.0339,
+          "of": 58,
+          "share": 0.0345,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -9552,7 +9552,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -9620,14 +9620,14 @@
       ],
       "overall": {
         "count": 17,
-        "of": 614,
+        "of": 613,
         "share": 0.0277,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -9647,8 +9647,8 @@
       "byMonth": {
         "2026-10": {
           "count": 5,
-          "of": 287,
-          "share": 0.0174,
+          "of": 286,
+          "share": 0.0175,
           "smallSample": false
         },
         "2026-11": {
@@ -9703,7 +9703,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -9754,7 +9754,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -9822,15 +9822,15 @@
       ],
       "overall": {
         "count": 17,
-        "of": 614,
+        "of": 613,
         "share": 0.0277,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 5,
-          "of": 339,
-          "share": 0.0147,
+          "of": 338,
+          "share": 0.0148,
           "smallSample": false
         },
         "GD": {
@@ -9849,7 +9849,7 @@
       "byMonth": {
         "2026-10": {
           "count": 3,
-          "of": 287,
+          "of": 286,
           "share": 0.0105,
           "smallSample": false
         },
@@ -9905,8 +9905,8 @@
         },
         "medical-industrial-building": {
           "count": 3,
-          "of": 59,
-          "share": 0.0508,
+          "of": 58,
+          "share": 0.0517,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -9956,7 +9956,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -10024,14 +10024,14 @@
       ],
       "overall": {
         "count": 17,
-        "of": 614,
+        "of": 613,
         "share": 0.0277,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -10051,8 +10051,8 @@
       "byMonth": {
         "2026-10": {
           "count": 4,
-          "of": 287,
-          "share": 0.0139,
+          "of": 286,
+          "share": 0.014,
           "smallSample": false
         },
         "2026-11": {
@@ -10107,8 +10107,8 @@
         },
         "medical-industrial-building": {
           "count": 4,
-          "of": 59,
-          "share": 0.0678,
+          "of": 58,
+          "share": 0.069,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -10158,7 +10158,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -10228,15 +10228,15 @@
       ],
       "overall": {
         "count": 15,
-        "of": 614,
-        "share": 0.0244,
+        "of": 613,
+        "share": 0.0245,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 6,
-          "of": 339,
-          "share": 0.0177,
+          "of": 338,
+          "share": 0.0178,
           "smallSample": false
         },
         "GD": {
@@ -10255,8 +10255,8 @@
       "byMonth": {
         "2026-10": {
           "count": 4,
-          "of": 287,
-          "share": 0.0139,
+          "of": 286,
+          "share": 0.014,
           "smallSample": false
         },
         "2026-11": {
@@ -10311,8 +10311,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -10362,7 +10362,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -10430,15 +10430,15 @@
       ],
       "overall": {
         "count": 14,
-        "of": 614,
+        "of": 613,
         "share": 0.0228,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 339,
-          "share": 0.0088,
+          "of": 338,
+          "share": 0.0089,
           "smallSample": false
         },
         "GD": {
@@ -10457,7 +10457,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -10513,7 +10513,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -10564,7 +10564,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -10633,15 +10633,15 @@
       ],
       "overall": {
         "count": 14,
-        "of": 614,
+        "of": 613,
         "share": 0.0228,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 11,
-          "of": 339,
-          "share": 0.0324,
+          "of": 338,
+          "share": 0.0325,
           "smallSample": false
         },
         "GD": {
@@ -10660,7 +10660,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -10716,8 +10716,8 @@
         },
         "medical-industrial-building": {
           "count": 3,
-          "of": 59,
-          "share": 0.0508,
+          "of": 58,
+          "share": 0.0517,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -10767,8 +10767,8 @@
         "ID": {
           "2026-10": {
             "count": 2,
-            "of": 155,
-            "share": 0.0129,
+            "of": 154,
+            "share": 0.013,
             "smallSample": false
           },
           "2026-11": {
@@ -10836,15 +10836,15 @@
       ],
       "overall": {
         "count": 12,
-        "of": 614,
-        "share": 0.0195,
+        "of": 613,
+        "share": 0.0196,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 5,
-          "of": 339,
-          "share": 0.0147,
+          "of": 338,
+          "share": 0.0148,
           "smallSample": false
         },
         "GD": {
@@ -10863,8 +10863,8 @@
       "byMonth": {
         "2026-10": {
           "count": 4,
-          "of": 287,
-          "share": 0.0139,
+          "of": 286,
+          "share": 0.014,
           "smallSample": false
         },
         "2026-11": {
@@ -10919,8 +10919,8 @@
         },
         "medical-industrial-building": {
           "count": 2,
-          "of": 59,
-          "share": 0.0339,
+          "of": 58,
+          "share": 0.0345,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -10970,8 +10970,8 @@
         "ID": {
           "2026-10": {
             "count": 2,
-            "of": 155,
-            "share": 0.0129,
+            "of": 154,
+            "share": 0.013,
             "smallSample": false
           },
           "2026-11": {
@@ -11038,15 +11038,15 @@
       ],
       "overall": {
         "count": 12,
-        "of": 614,
-        "share": 0.0195,
+        "of": 613,
+        "share": 0.0196,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 5,
-          "of": 339,
-          "share": 0.0147,
+          "of": 338,
+          "share": 0.0148,
           "smallSample": false
         },
         "GD": {
@@ -11065,8 +11065,8 @@
       "byMonth": {
         "2026-10": {
           "count": 5,
-          "of": 287,
-          "share": 0.0174,
+          "of": 286,
+          "share": 0.0175,
           "smallSample": false
         },
         "2026-11": {
@@ -11121,7 +11121,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -11172,8 +11172,8 @@
         "ID": {
           "2026-10": {
             "count": 4,
-            "of": 155,
-            "share": 0.0258,
+            "of": 154,
+            "share": 0.026,
             "smallSample": false
           },
           "2026-11": {
@@ -11240,14 +11240,14 @@
       ],
       "overall": {
         "count": 12,
-        "of": 614,
-        "share": 0.0195,
+        "of": 613,
+        "share": 0.0196,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -11267,8 +11267,8 @@
       "byMonth": {
         "2026-10": {
           "count": 4,
-          "of": 287,
-          "share": 0.0139,
+          "of": 286,
+          "share": 0.014,
           "smallSample": false
         },
         "2026-11": {
@@ -11323,7 +11323,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -11374,8 +11374,8 @@
         "ID": {
           "2026-10": {
             "count": 2,
-            "of": 155,
-            "share": 0.0129,
+            "of": 154,
+            "share": 0.013,
             "smallSample": false
           },
           "2026-11": {
@@ -11442,14 +11442,14 @@
       ],
       "overall": {
         "count": 11,
-        "of": 614,
+        "of": 613,
         "share": 0.0179,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -11469,7 +11469,7 @@
       "byMonth": {
         "2026-10": {
           "count": 3,
-          "of": 287,
+          "of": 286,
           "share": 0.0105,
           "smallSample": false
         },
@@ -11525,8 +11525,8 @@
         },
         "medical-industrial-building": {
           "count": 3,
-          "of": 59,
-          "share": 0.0508,
+          "of": 58,
+          "share": 0.0517,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -11576,7 +11576,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -11644,14 +11644,14 @@
       ],
       "overall": {
         "count": 11,
-        "of": 614,
+        "of": 613,
         "share": 0.0179,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -11671,8 +11671,8 @@
       "byMonth": {
         "2026-10": {
           "count": 4,
-          "of": 287,
-          "share": 0.0139,
+          "of": 286,
+          "share": 0.014,
           "smallSample": false
         },
         "2026-11": {
@@ -11727,8 +11727,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -11778,7 +11778,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -11846,15 +11846,15 @@
       ],
       "overall": {
         "count": 11,
-        "of": 614,
+        "of": 613,
         "share": 0.0179,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -11873,7 +11873,7 @@
       "byMonth": {
         "2026-10": {
           "count": 3,
-          "of": 287,
+          "of": 286,
           "share": 0.0105,
           "smallSample": false
         },
@@ -11929,8 +11929,8 @@
         },
         "medical-industrial-building": {
           "count": 2,
-          "of": 59,
-          "share": 0.0339,
+          "of": 58,
+          "share": 0.0345,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -11980,7 +11980,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -12049,14 +12049,14 @@
       ],
       "overall": {
         "count": 10,
-        "of": 614,
+        "of": 613,
         "share": 0.0163,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 4,
-          "of": 339,
+          "of": 338,
           "share": 0.0118,
           "smallSample": false
         },
@@ -12076,7 +12076,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -12132,7 +12132,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -12183,7 +12183,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -12251,15 +12251,15 @@
       ],
       "overall": {
         "count": 9,
-        "of": 614,
+        "of": 613,
         "share": 0.0147,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -12278,7 +12278,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -12334,8 +12334,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -12385,7 +12385,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -12453,15 +12453,15 @@
       ],
       "overall": {
         "count": 9,
-        "of": 614,
+        "of": 613,
         "share": 0.0147,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 9,
-          "of": 339,
-          "share": 0.0265,
+          "of": 338,
+          "share": 0.0266,
           "smallSample": false
         },
         "GD": {
@@ -12480,8 +12480,8 @@
       "byMonth": {
         "2026-10": {
           "count": 5,
-          "of": 287,
-          "share": 0.0174,
+          "of": 286,
+          "share": 0.0175,
           "smallSample": false
         },
         "2026-11": {
@@ -12536,8 +12536,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -12587,8 +12587,8 @@
         "ID": {
           "2026-10": {
             "count": 5,
-            "of": 155,
-            "share": 0.0323,
+            "of": 154,
+            "share": 0.0325,
             "smallSample": false
           },
           "2026-11": {
@@ -12647,6 +12647,208 @@
       }
     },
     {
+      "id": "adobe-xd",
+      "name": "Adobe XD",
+      "category": "Software",
+      "programs": [
+        "UX"
+      ],
+      "overall": {
+        "count": 8,
+        "of": 613,
+        "share": 0.0131,
+        "smallSample": false
+      },
+      "byProgram": {
+        "ID": {
+          "count": 0,
+          "of": 338,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "GD": {
+          "count": 3,
+          "of": 184,
+          "share": 0.0163,
+          "smallSample": false
+        },
+        "UX": {
+          "count": 5,
+          "of": 116,
+          "share": 0.0431,
+          "smallSample": false
+        }
+      },
+      "byMonth": {
+        "2026-10": {
+          "count": 1,
+          "of": 286,
+          "share": 0.0035,
+          "smallSample": false
+        },
+        "2026-11": {
+          "count": 5,
+          "of": 221,
+          "share": 0.0226,
+          "smallSample": false
+        },
+        "2026-12": {
+          "count": 2,
+          "of": 106,
+          "share": 0.0189,
+          "smallSample": false
+        }
+      },
+      "byIndustry": {
+        "consumer-products": {
+          "count": 0,
+          "of": 43,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "consumer-electronics": {
+          "count": 0,
+          "of": 23,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "transportation": {
+          "count": 1,
+          "of": 76,
+          "share": 0.0132,
+          "smallSample": false
+        },
+        "fashion-footwear-accessories": {
+          "count": 0,
+          "of": 78,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "furniture-lighting-interiors": {
+          "count": 0,
+          "of": 29,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "toys-sports-outdoor": {
+          "count": 1,
+          "of": 26,
+          "share": 0.0385,
+          "smallSample": false
+        },
+        "medical-industrial-building": {
+          "count": 1,
+          "of": 58,
+          "share": 0.0172,
+          "smallSample": false
+        },
+        "design-studios-agencies": {
+          "count": 0,
+          "of": 79,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "software-digital": {
+          "count": 4,
+          "of": 67,
+          "share": 0.0597,
+          "smallSample": false
+        },
+        "media-entertainment-hospitality": {
+          "count": 0,
+          "of": 42,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "retail-consumer-brands": {
+          "count": 1,
+          "of": 29,
+          "share": 0.0345,
+          "smallSample": false
+        },
+        "packaging-print-signage": {
+          "count": 0,
+          "of": 32,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "corporate-institutions": {
+          "count": 0,
+          "of": 29,
+          "share": 0.0,
+          "smallSample": false
+        },
+        "other": {
+          "count": 0,
+          "of": 2,
+          "share": null,
+          "smallSample": true
+        }
+      },
+      "byProgramMonth": {
+        "ID": {
+          "2026-10": {
+            "count": 0,
+            "of": 154,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 0,
+            "of": 131,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-12": {
+            "count": 0,
+            "of": 53,
+            "share": 0.0,
+            "smallSample": false
+          }
+        },
+        "GD": {
+          "2026-10": {
+            "count": 1,
+            "of": 87,
+            "share": 0.0115,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 1,
+            "of": 57,
+            "share": 0.0175,
+            "smallSample": false
+          },
+          "2026-12": {
+            "count": 1,
+            "of": 40,
+            "share": 0.025,
+            "smallSample": false
+          }
+        },
+        "UX": {
+          "2026-10": {
+            "count": 0,
+            "of": 56,
+            "share": 0.0,
+            "smallSample": false
+          },
+          "2026-11": {
+            "count": 4,
+            "of": 40,
+            "share": 0.1,
+            "smallSample": false
+          },
+          "2026-12": {
+            "count": 1,
+            "of": 20,
+            "share": 0.05,
+            "smallSample": false
+          }
+        }
+      }
+    },
+    {
       "id": "creo",
       "name": "Creo",
       "category": "Software",
@@ -12655,15 +12857,15 @@
       ],
       "overall": {
         "count": 8,
-        "of": 614,
-        "share": 0.013,
+        "of": 613,
+        "share": 0.0131,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 7,
-          "of": 339,
-          "share": 0.0206,
+          "of": 338,
+          "share": 0.0207,
           "smallSample": false
         },
         "GD": {
@@ -12682,8 +12884,8 @@
       "byMonth": {
         "2026-10": {
           "count": 4,
-          "of": 287,
-          "share": 0.0139,
+          "of": 286,
+          "share": 0.014,
           "smallSample": false
         },
         "2026-11": {
@@ -12738,8 +12940,8 @@
         },
         "medical-industrial-building": {
           "count": 3,
-          "of": 59,
-          "share": 0.0508,
+          "of": 58,
+          "share": 0.0517,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -12789,8 +12991,8 @@
         "ID": {
           "2026-10": {
             "count": 3,
-            "of": 155,
-            "share": 0.0194,
+            "of": 154,
+            "share": 0.0195,
             "smallSample": false
           },
           "2026-11": {
@@ -12859,15 +13061,15 @@
       ],
       "overall": {
         "count": 8,
-        "of": 614,
-        "share": 0.013,
+        "of": 613,
+        "share": 0.0131,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 7,
-          "of": 339,
-          "share": 0.0206,
+          "of": 338,
+          "share": 0.0207,
           "smallSample": false
         },
         "GD": {
@@ -12886,7 +13088,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -12942,7 +13144,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -12993,7 +13195,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -13053,208 +13255,6 @@
       }
     },
     {
-      "id": "adobe-xd",
-      "name": "Adobe XD",
-      "category": "Software",
-      "programs": [
-        "UX"
-      ],
-      "overall": {
-        "count": 7,
-        "of": 614,
-        "share": 0.0114,
-        "smallSample": false
-      },
-      "byProgram": {
-        "ID": {
-          "count": 0,
-          "of": 339,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "GD": {
-          "count": 2,
-          "of": 184,
-          "share": 0.0109,
-          "smallSample": false
-        },
-        "UX": {
-          "count": 5,
-          "of": 116,
-          "share": 0.0431,
-          "smallSample": false
-        }
-      },
-      "byMonth": {
-        "2026-10": {
-          "count": 1,
-          "of": 287,
-          "share": 0.0035,
-          "smallSample": false
-        },
-        "2026-11": {
-          "count": 4,
-          "of": 221,
-          "share": 0.0181,
-          "smallSample": false
-        },
-        "2026-12": {
-          "count": 2,
-          "of": 106,
-          "share": 0.0189,
-          "smallSample": false
-        }
-      },
-      "byIndustry": {
-        "consumer-products": {
-          "count": 0,
-          "of": 43,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "consumer-electronics": {
-          "count": 0,
-          "of": 23,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "transportation": {
-          "count": 1,
-          "of": 76,
-          "share": 0.0132,
-          "smallSample": false
-        },
-        "fashion-footwear-accessories": {
-          "count": 0,
-          "of": 78,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "furniture-lighting-interiors": {
-          "count": 0,
-          "of": 29,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "toys-sports-outdoor": {
-          "count": 0,
-          "of": 26,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "medical-industrial-building": {
-          "count": 1,
-          "of": 59,
-          "share": 0.0169,
-          "smallSample": false
-        },
-        "design-studios-agencies": {
-          "count": 0,
-          "of": 79,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "software-digital": {
-          "count": 4,
-          "of": 67,
-          "share": 0.0597,
-          "smallSample": false
-        },
-        "media-entertainment-hospitality": {
-          "count": 0,
-          "of": 42,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "retail-consumer-brands": {
-          "count": 1,
-          "of": 29,
-          "share": 0.0345,
-          "smallSample": false
-        },
-        "packaging-print-signage": {
-          "count": 0,
-          "of": 32,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "corporate-institutions": {
-          "count": 0,
-          "of": 29,
-          "share": 0.0,
-          "smallSample": false
-        },
-        "other": {
-          "count": 0,
-          "of": 2,
-          "share": null,
-          "smallSample": true
-        }
-      },
-      "byProgramMonth": {
-        "ID": {
-          "2026-10": {
-            "count": 0,
-            "of": 155,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 131,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-12": {
-            "count": 0,
-            "of": 53,
-            "share": 0.0,
-            "smallSample": false
-          }
-        },
-        "GD": {
-          "2026-10": {
-            "count": 1,
-            "of": 87,
-            "share": 0.0115,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 0,
-            "of": 57,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-12": {
-            "count": 1,
-            "of": 40,
-            "share": 0.025,
-            "smallSample": false
-          }
-        },
-        "UX": {
-          "2026-10": {
-            "count": 0,
-            "of": 56,
-            "share": 0.0,
-            "smallSample": false
-          },
-          "2026-11": {
-            "count": 4,
-            "of": 40,
-            "share": 0.1,
-            "smallSample": false
-          },
-          "2026-12": {
-            "count": 1,
-            "of": 20,
-            "share": 0.05,
-            "smallSample": false
-          }
-        }
-      }
-    },
-    {
       "id": "autocad",
       "name": "AutoCAD",
       "category": "Software",
@@ -13263,15 +13263,15 @@
       ],
       "overall": {
         "count": 7,
-        "of": 614,
+        "of": 613,
         "share": 0.0114,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 6,
-          "of": 339,
-          "share": 0.0177,
+          "of": 338,
+          "share": 0.0178,
           "smallSample": false
         },
         "GD": {
@@ -13290,7 +13290,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -13346,7 +13346,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -13397,7 +13397,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -13465,15 +13465,15 @@
       ],
       "overall": {
         "count": 7,
-        "of": 614,
+        "of": 613,
         "share": 0.0114,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 6,
-          "of": 339,
-          "share": 0.0177,
+          "of": 338,
+          "share": 0.0178,
           "smallSample": false
         },
         "GD": {
@@ -13492,7 +13492,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -13548,8 +13548,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -13599,8 +13599,8 @@
         "ID": {
           "2026-10": {
             "count": 2,
-            "of": 155,
-            "share": 0.0129,
+            "of": 154,
+            "share": 0.013,
             "smallSample": false
           },
           "2026-11": {
@@ -13668,15 +13668,15 @@
       ],
       "overall": {
         "count": 7,
-        "of": 614,
+        "of": 613,
         "share": 0.0114,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 6,
-          "of": 339,
-          "share": 0.0177,
+          "of": 338,
+          "share": 0.0178,
           "smallSample": false
         },
         "GD": {
@@ -13695,7 +13695,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -13751,7 +13751,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -13802,7 +13802,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -13870,14 +13870,14 @@
       ],
       "overall": {
         "count": 6,
-        "of": 614,
+        "of": 613,
         "share": 0.0098,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -13897,7 +13897,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -13953,7 +13953,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -14004,8 +14004,8 @@
         "ID": {
           "2026-10": {
             "count": 2,
-            "of": 155,
-            "share": 0.0129,
+            "of": 154,
+            "share": 0.013,
             "smallSample": false
           },
           "2026-11": {
@@ -14072,15 +14072,15 @@
       ],
       "overall": {
         "count": 6,
-        "of": 614,
+        "of": 613,
         "share": 0.0098,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 5,
-          "of": 339,
-          "share": 0.0147,
+          "of": 338,
+          "share": 0.0148,
           "smallSample": false
         },
         "GD": {
@@ -14099,7 +14099,7 @@
       "byMonth": {
         "2026-10": {
           "count": 3,
-          "of": 287,
+          "of": 286,
           "share": 0.0105,
           "smallSample": false
         },
@@ -14155,7 +14155,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -14206,8 +14206,8 @@
         "ID": {
           "2026-10": {
             "count": 3,
-            "of": 155,
-            "share": 0.0194,
+            "of": 154,
+            "share": 0.0195,
             "smallSample": false
           },
           "2026-11": {
@@ -14274,14 +14274,14 @@
       ],
       "overall": {
         "count": 6,
-        "of": 614,
+        "of": 613,
         "share": 0.0098,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 4,
-          "of": 339,
+          "of": 338,
           "share": 0.0118,
           "smallSample": false
         },
@@ -14301,7 +14301,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -14357,8 +14357,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -14408,7 +14408,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -14476,14 +14476,14 @@
       ],
       "overall": {
         "count": 6,
-        "of": 614,
+        "of": 613,
         "share": 0.0098,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 4,
-          "of": 339,
+          "of": 338,
           "share": 0.0118,
           "smallSample": false
         },
@@ -14503,7 +14503,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -14559,7 +14559,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -14610,7 +14610,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -14679,15 +14679,15 @@
       ],
       "overall": {
         "count": 6,
-        "of": 614,
+        "of": 613,
         "share": 0.0098,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -14706,7 +14706,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -14762,7 +14762,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -14813,7 +14813,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -14881,15 +14881,15 @@
       ],
       "overall": {
         "count": 5,
-        "of": 614,
-        "share": 0.0081,
+        "of": 613,
+        "share": 0.0082,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 339,
-          "share": 0.0088,
+          "of": 338,
+          "share": 0.0089,
           "smallSample": false
         },
         "GD": {
@@ -14908,7 +14908,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -14964,7 +14964,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -15015,7 +15015,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -15083,14 +15083,14 @@
       ],
       "overall": {
         "count": 5,
-        "of": 614,
-        "share": 0.0081,
+        "of": 613,
+        "share": 0.0082,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -15110,7 +15110,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -15166,8 +15166,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -15217,7 +15217,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -15285,15 +15285,15 @@
       ],
       "overall": {
         "count": 5,
-        "of": 614,
-        "share": 0.0081,
+        "of": 613,
+        "share": 0.0082,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 5,
-          "of": 339,
-          "share": 0.0147,
+          "of": 338,
+          "share": 0.0148,
           "smallSample": false
         },
         "GD": {
@@ -15312,7 +15312,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -15368,7 +15368,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -15419,7 +15419,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -15487,15 +15487,15 @@
       ],
       "overall": {
         "count": 5,
-        "of": 614,
-        "share": 0.0081,
+        "of": 613,
+        "share": 0.0082,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -15514,7 +15514,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -15570,7 +15570,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -15621,7 +15621,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -15689,14 +15689,14 @@
       ],
       "overall": {
         "count": 5,
-        "of": 614,
-        "share": 0.0081,
+        "of": 613,
+        "share": 0.0082,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -15716,7 +15716,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -15772,7 +15772,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -15823,7 +15823,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -15891,15 +15891,15 @@
       ],
       "overall": {
         "count": 5,
-        "of": 614,
-        "share": 0.0081,
+        "of": 613,
+        "share": 0.0082,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 5,
-          "of": 339,
-          "share": 0.0147,
+          "of": 338,
+          "share": 0.0148,
           "smallSample": false
         },
         "GD": {
@@ -15918,7 +15918,7 @@
       "byMonth": {
         "2026-10": {
           "count": 3,
-          "of": 287,
+          "of": 286,
           "share": 0.0105,
           "smallSample": false
         },
@@ -15974,7 +15974,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -16025,8 +16025,8 @@
         "ID": {
           "2026-10": {
             "count": 3,
-            "of": 155,
-            "share": 0.0194,
+            "of": 154,
+            "share": 0.0195,
             "smallSample": false
           },
           "2026-11": {
@@ -16093,14 +16093,14 @@
       ],
       "overall": {
         "count": 5,
-        "of": 614,
-        "share": 0.0081,
+        "of": 613,
+        "share": 0.0082,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 4,
-          "of": 339,
+          "of": 338,
           "share": 0.0118,
           "smallSample": false
         },
@@ -16120,7 +16120,7 @@
       "byMonth": {
         "2026-10": {
           "count": 3,
-          "of": 287,
+          "of": 286,
           "share": 0.0105,
           "smallSample": false
         },
@@ -16176,8 +16176,8 @@
         },
         "medical-industrial-building": {
           "count": 2,
-          "of": 59,
-          "share": 0.0339,
+          "of": 58,
+          "share": 0.0345,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -16227,8 +16227,8 @@
         "ID": {
           "2026-10": {
             "count": 3,
-            "of": 155,
-            "share": 0.0194,
+            "of": 154,
+            "share": 0.0195,
             "smallSample": false
           },
           "2026-11": {
@@ -16295,14 +16295,14 @@
       ],
       "overall": {
         "count": 5,
-        "of": 614,
-        "share": 0.0081,
+        "of": 613,
+        "share": 0.0082,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 4,
-          "of": 339,
+          "of": 338,
           "share": 0.0118,
           "smallSample": false
         },
@@ -16322,7 +16322,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -16378,7 +16378,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -16429,7 +16429,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -16497,15 +16497,15 @@
       ],
       "overall": {
         "count": 4,
-        "of": 614,
+        "of": 613,
         "share": 0.0065,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -16524,7 +16524,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -16580,8 +16580,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -16631,7 +16631,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -16699,14 +16699,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 614,
+        "of": 613,
         "share": 0.0065,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 4,
-          "of": 339,
+          "of": 338,
           "share": 0.0118,
           "smallSample": false
         },
@@ -16726,7 +16726,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -16782,7 +16782,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -16833,7 +16833,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -16901,14 +16901,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 614,
+        "of": 613,
         "share": 0.0065,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 4,
-          "of": 339,
+          "of": 338,
           "share": 0.0118,
           "smallSample": false
         },
@@ -16928,7 +16928,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -16984,7 +16984,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -17035,8 +17035,8 @@
         "ID": {
           "2026-10": {
             "count": 2,
-            "of": 155,
-            "share": 0.0129,
+            "of": 154,
+            "share": 0.013,
             "smallSample": false
           },
           "2026-11": {
@@ -17103,14 +17103,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 614,
+        "of": 613,
         "share": 0.0065,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -17130,7 +17130,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -17186,7 +17186,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -17237,7 +17237,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -17305,14 +17305,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 614,
+        "of": 613,
         "share": 0.0065,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -17332,7 +17332,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -17388,7 +17388,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -17439,7 +17439,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -17507,14 +17507,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 614,
+        "of": 613,
         "share": 0.0065,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -17534,7 +17534,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -17590,7 +17590,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -17641,8 +17641,8 @@
         "ID": {
           "2026-10": {
             "count": 2,
-            "of": 155,
-            "share": 0.0129,
+            "of": 154,
+            "share": 0.013,
             "smallSample": false
           },
           "2026-11": {
@@ -17709,14 +17709,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 614,
+        "of": 613,
         "share": 0.0065,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 4,
-          "of": 339,
+          "of": 338,
           "share": 0.0118,
           "smallSample": false
         },
@@ -17736,7 +17736,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -17792,7 +17792,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -17843,7 +17843,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -17911,14 +17911,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 614,
+        "of": 613,
         "share": 0.0065,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -17938,7 +17938,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -17994,8 +17994,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -18045,7 +18045,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -18113,14 +18113,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 614,
+        "of": 613,
         "share": 0.0065,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -18140,7 +18140,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -18196,7 +18196,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -18247,7 +18247,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -18315,15 +18315,15 @@
       ],
       "overall": {
         "count": 4,
-        "of": 614,
+        "of": 613,
         "share": 0.0065,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 339,
-          "share": 0.0088,
+          "of": 338,
+          "share": 0.0089,
           "smallSample": false
         },
         "GD": {
@@ -18342,7 +18342,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -18398,7 +18398,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -18449,7 +18449,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -18517,14 +18517,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 614,
+        "of": 613,
         "share": 0.0065,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -18544,7 +18544,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -18600,8 +18600,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -18651,7 +18651,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -18719,14 +18719,14 @@
       ],
       "overall": {
         "count": 4,
-        "of": 614,
+        "of": 613,
         "share": 0.0065,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 4,
-          "of": 339,
+          "of": 338,
           "share": 0.0118,
           "smallSample": false
         },
@@ -18746,7 +18746,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -18802,7 +18802,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -18853,7 +18853,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -18922,15 +18922,15 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -18949,7 +18949,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -19005,7 +19005,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -19056,7 +19056,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -19124,15 +19124,15 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 339,
-          "share": 0.0088,
+          "of": 338,
+          "share": 0.0089,
           "smallSample": false
         },
         "GD": {
@@ -19151,7 +19151,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -19207,8 +19207,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -19258,7 +19258,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -19326,14 +19326,14 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -19353,7 +19353,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -19409,7 +19409,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -19460,7 +19460,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -19529,14 +19529,14 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -19556,7 +19556,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -19612,7 +19612,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -19663,7 +19663,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -19731,14 +19731,14 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -19758,7 +19758,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -19814,7 +19814,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -19865,7 +19865,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -19933,15 +19933,15 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 339,
-          "share": 0.0088,
+          "of": 338,
+          "share": 0.0089,
           "smallSample": false
         },
         "GD": {
@@ -19960,7 +19960,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -20016,7 +20016,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -20067,8 +20067,8 @@
         "ID": {
           "2026-10": {
             "count": 2,
-            "of": 155,
-            "share": 0.0129,
+            "of": 154,
+            "share": 0.013,
             "smallSample": false
           },
           "2026-11": {
@@ -20135,15 +20135,15 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -20162,7 +20162,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -20218,8 +20218,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -20269,7 +20269,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -20337,15 +20337,15 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -20364,7 +20364,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -20420,8 +20420,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -20471,7 +20471,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -20540,15 +20540,15 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -20567,7 +20567,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -20623,8 +20623,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -20674,7 +20674,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -20742,14 +20742,14 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -20769,7 +20769,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -20825,7 +20825,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -20876,7 +20876,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -20944,14 +20944,14 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -20971,7 +20971,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -21027,7 +21027,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -21078,7 +21078,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -21146,15 +21146,15 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 339,
-          "share": 0.0088,
+          "of": 338,
+          "share": 0.0089,
           "smallSample": false
         },
         "GD": {
@@ -21173,7 +21173,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -21229,7 +21229,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -21280,7 +21280,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -21348,15 +21348,15 @@
       ],
       "overall": {
         "count": 3,
-        "of": 614,
+        "of": 613,
         "share": 0.0049,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 3,
-          "of": 339,
-          "share": 0.0088,
+          "of": 338,
+          "share": 0.0089,
           "smallSample": false
         },
         "GD": {
@@ -21375,7 +21375,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -21431,7 +21431,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -21482,8 +21482,8 @@
         "ID": {
           "2026-10": {
             "count": 2,
-            "of": 155,
-            "share": 0.0129,
+            "of": 154,
+            "share": 0.013,
             "smallSample": false
           },
           "2026-11": {
@@ -21550,14 +21550,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -21577,7 +21577,7 @@
       "byMonth": {
         "2026-10": {
           "count": 2,
-          "of": 287,
+          "of": 286,
           "share": 0.007,
           "smallSample": false
         },
@@ -21633,7 +21633,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -21684,7 +21684,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -21752,14 +21752,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -21779,7 +21779,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -21835,7 +21835,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -21886,7 +21886,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -21954,14 +21954,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -21981,7 +21981,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -22037,7 +22037,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -22088,7 +22088,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -22156,14 +22156,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -22183,7 +22183,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -22239,7 +22239,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -22290,7 +22290,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -22358,14 +22358,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -22385,7 +22385,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -22441,7 +22441,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -22492,7 +22492,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -22560,14 +22560,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -22587,7 +22587,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -22643,8 +22643,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -22694,7 +22694,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -22762,14 +22762,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -22789,7 +22789,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -22845,7 +22845,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -22896,7 +22896,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -22964,14 +22964,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -22991,7 +22991,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -23047,8 +23047,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -23098,7 +23098,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -23166,14 +23166,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -23193,7 +23193,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -23249,7 +23249,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -23300,7 +23300,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -23368,14 +23368,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -23395,7 +23395,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -23451,7 +23451,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -23502,7 +23502,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -23570,14 +23570,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -23597,7 +23597,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -23653,7 +23653,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -23704,7 +23704,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -23772,14 +23772,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -23799,7 +23799,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -23855,7 +23855,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -23906,7 +23906,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -23974,14 +23974,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -24001,7 +24001,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -24057,7 +24057,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -24108,7 +24108,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -24176,14 +24176,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -24203,7 +24203,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -24259,8 +24259,8 @@
         },
         "medical-industrial-building": {
           "count": 2,
-          "of": 59,
-          "share": 0.0339,
+          "of": 58,
+          "share": 0.0345,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -24310,7 +24310,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -24378,15 +24378,15 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -24405,7 +24405,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -24461,7 +24461,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -24512,7 +24512,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -24580,14 +24580,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -24607,7 +24607,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -24663,7 +24663,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -24714,7 +24714,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -24782,14 +24782,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 2,
-          "of": 339,
+          "of": 338,
           "share": 0.0059,
           "smallSample": false
         },
@@ -24809,7 +24809,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -24865,8 +24865,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -24916,7 +24916,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -24985,14 +24985,14 @@
       ],
       "overall": {
         "count": 2,
-        "of": 614,
+        "of": 613,
         "share": 0.0033,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -25012,7 +25012,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -25068,8 +25068,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -25119,7 +25119,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -25187,14 +25187,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -25214,7 +25214,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -25270,7 +25270,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -25321,7 +25321,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -25389,14 +25389,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -25416,7 +25416,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -25472,7 +25472,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -25523,7 +25523,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -25591,14 +25591,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -25618,7 +25618,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -25674,7 +25674,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -25725,7 +25725,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -25793,15 +25793,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -25820,7 +25820,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -25876,7 +25876,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -25927,7 +25927,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -25995,15 +25995,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -26022,7 +26022,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -26078,8 +26078,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -26129,7 +26129,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -26197,15 +26197,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -26224,7 +26224,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -26280,7 +26280,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -26331,7 +26331,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -26399,15 +26399,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -26426,7 +26426,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -26482,7 +26482,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -26533,7 +26533,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -26601,14 +26601,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -26628,7 +26628,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -26684,7 +26684,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -26735,7 +26735,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -26803,15 +26803,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -26830,7 +26830,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -26886,7 +26886,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -26937,7 +26937,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -27005,14 +27005,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -27032,7 +27032,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -27088,7 +27088,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -27139,7 +27139,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -27207,15 +27207,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -27234,7 +27234,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -27290,7 +27290,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -27341,7 +27341,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -27409,14 +27409,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -27436,7 +27436,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -27492,7 +27492,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -27543,7 +27543,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -27611,15 +27611,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -27638,7 +27638,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -27694,7 +27694,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -27745,7 +27745,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -27813,14 +27813,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -27840,7 +27840,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -27896,7 +27896,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -27947,7 +27947,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -28015,15 +28015,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -28042,7 +28042,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -28098,7 +28098,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -28149,7 +28149,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -28217,14 +28217,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -28244,7 +28244,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -28300,7 +28300,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -28351,7 +28351,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -28419,14 +28419,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -28446,7 +28446,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -28502,7 +28502,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -28553,7 +28553,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -28621,14 +28621,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -28648,7 +28648,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -28704,7 +28704,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -28755,7 +28755,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -28823,14 +28823,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -28850,7 +28850,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -28906,7 +28906,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -28957,7 +28957,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -29025,14 +29025,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -29052,7 +29052,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -29108,7 +29108,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -29159,7 +29159,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -29228,14 +29228,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -29255,7 +29255,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -29311,7 +29311,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -29362,7 +29362,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -29430,14 +29430,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -29457,7 +29457,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -29513,7 +29513,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -29564,7 +29564,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -29632,14 +29632,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -29659,7 +29659,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -29715,7 +29715,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -29766,7 +29766,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -29834,14 +29834,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -29861,7 +29861,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -29917,8 +29917,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -29968,7 +29968,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -30036,15 +30036,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -30063,7 +30063,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -30119,7 +30119,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -30170,7 +30170,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -30238,15 +30238,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -30265,7 +30265,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -30321,7 +30321,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -30372,7 +30372,7 @@
         "ID": {
           "2026-10": {
             "count": 1,
-            "of": 155,
+            "of": 154,
             "share": 0.0065,
             "smallSample": false
           },
@@ -30440,14 +30440,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -30467,7 +30467,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -30523,7 +30523,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -30574,7 +30574,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -30642,14 +30642,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -30669,7 +30669,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -30725,7 +30725,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -30776,7 +30776,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -30846,15 +30846,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -30873,7 +30873,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -30929,8 +30929,8 @@
         },
         "medical-industrial-building": {
           "count": 1,
-          "of": 59,
-          "share": 0.0169,
+          "of": 58,
+          "share": 0.0172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -30980,7 +30980,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -31048,15 +31048,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -31075,7 +31075,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -31131,7 +31131,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -31182,7 +31182,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -31250,14 +31250,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -31277,7 +31277,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -31333,7 +31333,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -31384,7 +31384,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -31452,14 +31452,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -31479,7 +31479,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -31535,7 +31535,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -31586,7 +31586,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -31654,15 +31654,15 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 1,
-          "of": 339,
-          "share": 0.0029,
+          "of": 338,
+          "share": 0.003,
           "smallSample": false
         },
         "GD": {
@@ -31681,7 +31681,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -31737,7 +31737,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -31788,7 +31788,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -31856,14 +31856,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -31883,7 +31883,7 @@
       "byMonth": {
         "2026-10": {
           "count": 1,
-          "of": 287,
+          "of": 286,
           "share": 0.0035,
           "smallSample": false
         },
@@ -31939,7 +31939,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -31990,7 +31990,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -32058,14 +32058,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -32085,7 +32085,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -32141,7 +32141,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -32192,7 +32192,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -32260,14 +32260,14 @@
       ],
       "overall": {
         "count": 1,
-        "of": 614,
+        "of": 613,
         "share": 0.0016,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -32287,7 +32287,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -32343,7 +32343,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -32394,7 +32394,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -32463,14 +32463,14 @@
       ],
       "overall": {
         "count": 0,
-        "of": 614,
+        "of": 613,
         "share": 0.0,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -32490,7 +32490,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -32546,7 +32546,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -32597,7 +32597,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -32665,14 +32665,14 @@
       ],
       "overall": {
         "count": 0,
-        "of": 614,
+        "of": 613,
         "share": 0.0,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 0,
-          "of": 339,
+          "of": 338,
           "share": 0.0,
           "smallSample": false
         },
@@ -32692,7 +32692,7 @@
       "byMonth": {
         "2026-10": {
           "count": 0,
-          "of": 287,
+          "of": 286,
           "share": 0.0,
           "smallSample": false
         },
@@ -32748,7 +32748,7 @@
         },
         "medical-industrial-building": {
           "count": 0,
-          "of": 59,
+          "of": 58,
           "share": 0.0,
           "smallSample": false
         },
@@ -32799,7 +32799,7 @@
         "ID": {
           "2026-10": {
             "count": 0,
-            "of": 155,
+            "of": 154,
             "share": 0.0,
             "smallSample": false
           },
@@ -32865,15 +32865,15 @@
       "skills": 94,
       "overall": {
         "count": 342,
-        "of": 614,
-        "share": 0.557,
+        "of": 613,
+        "share": 0.5579,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 185,
-          "of": 339,
-          "share": 0.5457,
+          "of": 338,
+          "share": 0.5473,
           "smallSample": false
         },
         "GD": {
@@ -32892,8 +32892,8 @@
       "byMonth": {
         "2026-10": {
           "count": 79,
-          "of": 287,
-          "share": 0.2753,
+          "of": 286,
+          "share": 0.2762,
           "smallSample": false
         },
         "2026-11": {
@@ -32948,8 +32948,8 @@
         },
         "medical-industrial-building": {
           "count": 30,
-          "of": 59,
-          "share": 0.5085,
+          "of": 58,
+          "share": 0.5172,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -33001,15 +33001,15 @@
       "skills": 35,
       "overall": {
         "count": 409,
-        "of": 614,
-        "share": 0.6661,
+        "of": 613,
+        "share": 0.6672,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 230,
-          "of": 339,
-          "share": 0.6785,
+          "of": 338,
+          "share": 0.6805,
           "smallSample": false
         },
         "GD": {
@@ -33028,8 +33028,8 @@
       "byMonth": {
         "2026-10": {
           "count": 119,
-          "of": 287,
-          "share": 0.4146,
+          "of": 286,
+          "share": 0.4161,
           "smallSample": false
         },
         "2026-11": {
@@ -33084,8 +33084,8 @@
         },
         "medical-industrial-building": {
           "count": 43,
-          "of": 59,
-          "share": 0.7288,
+          "of": 58,
+          "share": 0.7414,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -33137,15 +33137,15 @@
       "skills": 13,
       "overall": {
         "count": 220,
-        "of": 614,
-        "share": 0.3583,
+        "of": 613,
+        "share": 0.3589,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 138,
-          "of": 339,
-          "share": 0.4071,
+          "of": 338,
+          "share": 0.4083,
           "smallSample": false
         },
         "GD": {
@@ -33164,8 +33164,8 @@
       "byMonth": {
         "2026-10": {
           "count": 43,
-          "of": 287,
-          "share": 0.1498,
+          "of": 286,
+          "share": 0.1503,
           "smallSample": false
         },
         "2026-11": {
@@ -33220,8 +33220,8 @@
         },
         "medical-industrial-building": {
           "count": 25,
-          "of": 59,
-          "share": 0.4237,
+          "of": 58,
+          "share": 0.431,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -33273,15 +33273,15 @@
       "skills": 7,
       "overall": {
         "count": 281,
-        "of": 614,
-        "share": 0.4577,
+        "of": 613,
+        "share": 0.4584,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 139,
-          "of": 339,
-          "share": 0.41,
+          "of": 338,
+          "share": 0.4112,
           "smallSample": false
         },
         "GD": {
@@ -33300,8 +33300,8 @@
       "byMonth": {
         "2026-10": {
           "count": 75,
-          "of": 287,
-          "share": 0.2613,
+          "of": 286,
+          "share": 0.2622,
           "smallSample": false
         },
         "2026-11": {
@@ -33356,8 +33356,8 @@
         },
         "medical-industrial-building": {
           "count": 28,
-          "of": 59,
-          "share": 0.4746,
+          "of": 58,
+          "share": 0.4828,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -33409,15 +33409,15 @@
       "skills": 9,
       "overall": {
         "count": 155,
-        "of": 614,
-        "share": 0.2524,
+        "of": 613,
+        "share": 0.2529,
         "smallSample": false
       },
       "byProgram": {
         "ID": {
           "count": 94,
-          "of": 339,
-          "share": 0.2773,
+          "of": 338,
+          "share": 0.2781,
           "smallSample": false
         },
         "GD": {
@@ -33436,8 +33436,8 @@
       "byMonth": {
         "2026-10": {
           "count": 28,
-          "of": 287,
-          "share": 0.0976,
+          "of": 286,
+          "share": 0.0979,
           "smallSample": false
         },
         "2026-11": {
@@ -33492,8 +33492,8 @@
         },
         "medical-industrial-building": {
           "count": 12,
-          "of": 59,
-          "share": 0.2034,
+          "of": 58,
+          "share": 0.2069,
           "smallSample": false
         },
         "design-studios-agencies": {
@@ -33541,7 +33541,15 @@
       }
     }
   ],
-  "proposedSkills": [],
+  "proposedSkills": [
+    {
+      "name": "Dreamweaver",
+      "count": 1,
+      "postings": [
+        "radio-flyer-graphic-design-marketing-intern-summer-2027"
+      ]
+    }
+  ],
   "noSkillMatched": [
     "above-industrial-design-internship",
     "adidas-internship-footwear-design",
@@ -33601,7 +33609,6 @@
     "fox-news-graphic-design-intern-summer-2027",
     "garmin-industrial-designer-intern-spring-2027",
     "gemline-associate-industrial-designer",
-    "generac-industrial-design-intern",
     "general-motors-2027-summer-intern-clay-sculpting",
     "general-motors-2027-summer-intern-digital-sculpting",
     "general-motors-summer-2027-intern-computational-design",
