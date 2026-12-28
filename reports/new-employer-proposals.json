@@ -16,7 +16,7 @@
    "sourceUrl": "https://careers.hmgics.com",
    "board": "successfactors:careers.hmgics.com",
    "verdict": "new-check-name",
-   "jobCount": 27,
+   "jobCount": 22,
    "designJobs": 1,
    "levelJobs": 0,
    "sampleTitles": [
@@ -45,7 +45,7 @@
    "sourceUrl": "https://jobs.sephora.com",
    "board": "successfactors:jobs.sephora.com",
    "verdict": "new",
-   "jobCount": 679,
+   "jobCount": 692,
    "designJobs": 9,
    "levelJobs": 0,
    "sampleTitles": [
@@ -78,14 +78,13 @@
    "sourceUrl": "https://jobs.valentino.com",
    "board": "successfactors:jobs.valentino.com",
    "verdict": "new",
-   "jobCount": 61,
-   "designJobs": 5,
-   "levelJobs": 4,
+   "jobCount": 60,
+   "designJobs": 4,
+   "levelJobs": 3,
    "sampleTitles": [
     "Graphic Design Intern",
     "Interior & Product Design Intern",
     "Leathergoods Design Intern",
-    "Man Knit & Jersey Design Intern",
     "Store Manager - Serravalle Designer Outlet"
    ],
    "evidence": [
@@ -106,9 +105,9 @@
     "committed": "2026-12-05",
     "rows": 48635
    },
-   "generated": "2026-12-21T15:42-06:00",
+   "generated": "2026-12-28T17:24-06:00",
    "proposals": 3
   }
  },
- "generated": "2026-12-21T15:42-06:00"
+ "generated": "2026-12-28T17:24-06:00"
 }
