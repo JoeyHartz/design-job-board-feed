@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**292 open jobs** · updated Dec 27, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**290 open jobs** · updated Dec 28, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -10,9 +10,9 @@ Open internships, co-ops and entry-level jobs for industrial design, graphic des
 
 - [Closing soon](#closing-soon) (12)
 - [New this week](#new-this-week) (0)
-- **[Industrial Design](#industrial-design)** (164): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (90) · [International](#industrial-design--international) (38)
+- **[Industrial Design](#industrial-design)** (163): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (89) · [International](#industrial-design--international) (38)
 - **[Graphic Design](#graphic-design)** (63): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (33) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (54): [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (34) · [International](#uiux--digital-product--international) (7)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (53): [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (33) · [International](#uiux--digital-product--international) (7)
 - **[ID + GD](#id--gd)** (11): [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -47,7 +47,7 @@ None this week.
 
 ## Industrial Design
 
-164 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (90) · [International](#industrial-design--international) (38)
+163 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (89) · [International](#industrial-design--international) (38)
 
 ### Industrial Design · Chicago area
 
@@ -626,11 +626,6 @@ _Housewares and consumer products consultancy. Recent grads welcome; strong Soli
 Ravenhill Studio · Entry-level  
 Los Angeles, CA · Pay: $28–32/hr (about $60–68K) · Found Oct 23  
 _Lighting and furniture studio. Asks for 2+ years of work or school experience, so new grads qualify. Rhino/SketchUp/SolidWorks, model making. Apply by email: careers@ravenhillstudio.com. Posted Aug 25._
-
-**[Technical Intern – CMF Designer, Vehicle Studio](https://www.wayup.com/i-Automotive-j-Technical-Intern-CMF-Designer-Vehicle-Studio-Rivian-891532255720733/)**  
-Rivian · Internship  
-Irvine, CA (on-site) · Pay: $24.00–51.00 (unit not stated) · Found Oct 23  
-_Vehicle CMF design; expected graduation May 2028–Dec 2029; no visa sponsorship._
 
 **[Industrial Design Intern](https://www.bould.com/careers)**  
 bould design · Internship · Rolling  
@@ -1227,7 +1222,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-54 jobs: [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (34) · [International](#uiux--digital-product--international) (7)
+53 jobs: [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (33) · [International](#uiux--digital-product--international) (7)
 
 ### UI/UX & Digital Product · Midwest
 
@@ -1468,11 +1463,6 @@ _Graduating Fall 2026 or Spring 2027. Asks for some SQL or Python._
 Intuit · Internship · Summer 2027  
 Mountain View, CA (hybrid) · Pay: $32.41–70.70/hr · Found Oct 23  
 _12-week program in two cohorts (May or June start); online portfolio required; relocation stipend._
-
-**[Product Design Intern – Summer 2027](https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849)**  
-Patreon · Internship · 12 weeks, Summer 2027  
-San Francisco or New York (hybrid) · Pay: not listed · Found Oct 23  
-_Graduating Dec 2027–Jun 2028; product, interaction or UI/UX design students._
 
 [Back to top](#design-job-board)
 

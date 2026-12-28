@@ -13,16 +13,25 @@
   "location": "Chicago, IL · on-site",
   "region": "Chicago area",
   "pay": "USD 21–25/hour",
-  "payDetail": {"low": 21, "high": 25, "period": "hour", "currency": "USD"},
+  "payDetail": {
+    "low": 21,
+    "high": 25,
+    "period": "hour",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8f7904d5-afa2-4f7b-994a-d4aaec6c669f&ccId=19000101_000001&jobId=539522&lang=en_US&source=CC2",
   "source": "Watchlist · Physical Design Internships",
   "note": "Paid brand-communications internship for juniors or seniors in graphic design, visual communication or marketing; a PDF or online portfolio is required.",
   "status": "open",
-  "eligibility": {"classStanding": "junior", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "eligibility": {
+    "classStanding": "junior",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-11-11",
-  "lastUpdated": "2026-11-11",
-  "lastVerified": "2026-11-11",
+  "lastUpdated": "2026-12-28",
+  "lastVerified": "2026-12-28",
   "lastCheckFailed": "2026-12-11",
   "closedAt": "",
   "closedReason": "",
@@ -45,5 +54,18 @@
     "apply": "Apply through Radio Flyer's ADP careers page with a resume and a PDF portfolio or portfolio link. A relocation stipend may be offered to applicants from outside Chicagoland."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "indesign",
+    "after-effects",
+    "adobe-xd"
+  ],
+  "newSkills": [
+    "Dreamweaver"
+  ],
+  "newSkillCategories": {
+    "Dreamweaver": "Software"
+  }
 }

@@ -4,7 +4,19 @@
   "title": "2027 Graduate Industrial Designer",
   "company": "PA Consulting (Essential Design)",
   "industry": "design-studios-agencies",
-  "skills": ["hand-sketching", "model-making", "rhino", "solidworks", "keyshot", "miro", "figma", "adobe-creative-cloud", "storytelling", "presentation-skills", "dfm"],
+  "skills": [
+    "hand-sketching",
+    "model-making",
+    "rhino",
+    "solidworks",
+    "keyshot",
+    "miro",
+    "figma",
+    "adobe-creative-cloud",
+    "storytelling",
+    "presentation-skills",
+    "dfm"
+  ],
   "programs": [
     "ID"
   ],
@@ -19,10 +31,14 @@
   "source": "Watchlist · Essential Design",
   "note": "Graduate-level role at PA's Irish design studio near Dublin; a bachelor's in industrial design (or one underway) is required.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "either"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "either"
+  },
   "firstSeen": "2026-11-11",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-12-11",
+  "lastVerified": "2026-12-28",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [

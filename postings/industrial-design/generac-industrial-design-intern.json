@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "generac-industrial-design-intern",
+  "title": "Industrial Design Intern",
+  "company": "Generac",
+  "industry": "medical-industrial-building",
+  "programs": [
+    "ID"
+  ],
+  "level": "Internship",
+  "term": "",
+  "location": "Waukesha, WI (full time, at least 35 hours a week)",
+  "region": "Midwest",
+  "pay": "",
+  "deadline": "",
+  "url": "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Industrial-Design-Intern_JR15337",
+  "source": "Watchlist · Physical Design Internships",
+  "note": "Design intern/co-op supporting product, innovation and marketing teams at a maker of generators and power equipment.",
+  "status": "pending",
+  "firstSeen": "2026-10-22",
+  "lastUpdated": "2026-12-28",
+  "lastVerified": "2026-12-28",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-11-05",
+      "status": "open",
+      "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-11-26",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-11-26)"
+    },
+    {
+      "date": "2026-12-28",
+      "status": "pending",
+      "reason": "reopened: listed again, waiting for approval"
+    }
+  ],
+  "facts": {
+    "requirements": "Must be enrolled in a bachelor's program in industrial design or a related field. Prefers exposure to SolidWorks, Creo or similar CAD, Adobe Creative Suite and Procreate, plus strong communication, creativity and problem solving; must work at least 35 hours a week for the full term.",
+    "summary": "Supports graphic and industrial design needs across product development, innovation and marketing teams: hand and digital renderings, illustrations, 3D models and physical prototypes, visual brand language (VBL) documentation and brand guideline work."
+  },
+  "previousStatus": "",
+  "errorDetail": "",
+  "postedAt": "2026-12-18",
+  "skills": [
+    "solidworks",
+    "creo",
+    "cad-general",
+    "adobe-creative-cloud",
+    "procreate",
+    "hand-sketching",
+    "rendering",
+    "illustration",
+    "prototyping",
+    "branding-identity"
+  ],
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  }
+}

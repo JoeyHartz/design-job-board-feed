@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**292 open jobs** · updated Dec 27, 2026 · [readable version](postings.md)
+**290 open jobs** · updated Dec 28, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (164) · [Graphic Design](#graphic-design) (63) · [UI/UX & Digital Product](#uiux--digital-product) (54) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (163) · [Graphic Design](#graphic-design) (63) · [UI/UX & Digital Product](#uiux--digital-product) (53) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -891,13 +891,6 @@ Ravenhill Studio
 Design Specialist
 Los Angeles, CA
 https://www.coroflot.com/design-jobs/Design-Specialist-Ravenhill-Studio-Los-Angeles-CA-682101
-````
-
-````text
-Rivian
-Technical Intern – CMF Designer, Vehicle Studio
-Irvine, CA (on-site)
-https://www.wayup.com/i-Automotive-j-Technical-Intern-CMF-Designer-Vehicle-Studio-Rivian-891532255720733/
 ````
 
 ````text
@@ -1981,13 +1974,6 @@ O'Reilly Auto Parts
 User Experience (UX) Designer I
 Springfield, MO (on-site)
 https://builtin.com/job/user-experience-ux-designer-i/11791741
-````
-
-````text
-Patreon
-Product Design Intern – Summer 2027
-San Francisco or New York (hybrid)
-https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849
 ````
 
 ````text

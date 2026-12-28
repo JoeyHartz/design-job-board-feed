@@ -4,7 +4,9 @@
   "title": "Product Design Intern – Summer 2027",
   "company": "Patreon",
   "industry": "software-digital",
-  "skills": ["prototyping"],
+  "skills": [
+    "prototyping"
+  ],
   "programs": [
     "UX"
   ],
@@ -18,22 +20,33 @@
   "url": "https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849",
   "source": "Ashby",
   "note": "Graduating Dec 2027–Jun 2028; product, interaction or UI/UX design students.",
-  "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "current-student"},
+  "status": "closed",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "current-student"
+  },
   "firstSeen": "2026-10-23",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-28",
   "lastVerified": "2026-12-01",
   "lastCheckFailed": "2026-12-11",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-28",
+  "closedReason": "no longer listed (re-checked 2026-12-28)",
   "statusHistory": [
     {
       "date": "2026-11-05",
       "status": "open",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-28",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-28)"
     }
   ],
-  "facts": {"requirements": "Bachelor's or Master's student graduating December 2027 to June 2028, studying product or interaction design, UI/UX, HCI or similar. Needs a portfolio of user-centered work that links product strategy to execution, and grounding in visual and interaction design and in prototyping."},
+  "facts": {
+    "requirements": "Bachelor's or Master's student graduating December 2027 to June 2028, studying product or interaction design, UI/UX, HCI or similar. Needs a portfolio of user-centered work that links product strategy to execution, and grounding in visual and interaction design and in prototyping."
+  },
   "previousStatus": "",
   "errorDetail": ""
 }

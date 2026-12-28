@@ -4,7 +4,12 @@
   "title": "Assistant Designer, Accessories",
   "company": "Tecovas",
   "industry": "fashion-footwear-accessories",
-  "skills": ["hand-sketching", "illustrator", "technical-drawings", "plm-software"],
+  "skills": [
+    "hand-sketching",
+    "illustrator",
+    "technical-drawings",
+    "plm-software"
+  ],
   "programs": [
     "ID"
   ],
@@ -14,16 +19,25 @@
   "location": "Austin, TX · on-site",
   "region": "Elsewhere in US",
   "pay": "$65,000–$70,000 per year",
-  "payDetail": {"low": 65000, "high": 70000, "period": "year", "currency": "USD"},
+  "payDetail": {
+    "low": 65000,
+    "high": 70000,
+    "period": "year",
+    "currency": "USD"
+  },
   "deadline": "",
   "url": "https://job-boards.greenhouse.io/tecovas/jobs/8932467002",
   "source": "Watchlist · Just ID Jobs",
   "note": "Assistant-level design role for bags, belts, small leather goods, hats and gifting at a western boot and leather goods brand.",
   "status": "open",
-  "eligibility": {"classStanding": "not-stated", "workAuthorization": "not-stated", "enrollment": "not-stated"},
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
   "firstSeen": "2026-11-11",
   "lastUpdated": "2026-11-30",
-  "lastVerified": "2026-12-11",
+  "lastVerified": "2026-12-28",
   "closedAt": "",
   "closedReason": "",
   "statusHistory": [
