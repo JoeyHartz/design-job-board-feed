@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**290 open jobs** · updated Dec 28, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**288 open jobs** · updated Dec 29, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -10,7 +10,7 @@ Open internships, co-ops and entry-level jobs for industrial design, graphic des
 
 - [Closing soon](#closing-soon) (12)
 - [New this week](#new-this-week) (0)
-- **[Industrial Design](#industrial-design)** (163): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (89) · [International](#industrial-design--international) (38)
+- **[Industrial Design](#industrial-design)** (161): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (38)
 - **[Graphic Design](#graphic-design)** (63): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (33) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (53): [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (33) · [International](#uiux--digital-product--international) (7)
 - **[ID + GD](#id--gd)** (11): [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
@@ -47,7 +47,7 @@ None this week.
 
 ## Industrial Design
 
-163 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (89) · [International](#industrial-design--international) (38)
+161 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (38)
 
 ### Industrial Design · Chicago area
 
@@ -392,11 +392,6 @@ Crown Equipment · Co-op · Summer 2027
 Kinston, NC · Pay: not listed · Found Nov 27  
 _Forklift and material-handling ID co-op at Crown's Kinston, NC site for students in a bachelor's Industrial Design program; no visa sponsorship._
 
-**[Spring 2027: Industrial Design Co-op (January through June) – New York, NY](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006)**  
-SharkNinja · Co-op · January–June 2027  
-New York, NY · on-site 5 days a week · Pay: $30–$36/hour · Found Nov 27  
-_New York-based requisition of the Spring 2027 ID co-op (the Needham, MA one is listed separately); one line in the posting still says Needham, so confirm the location with the recruiter._
-
 **[Intern, Exterior Design, Summer 2027](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007)**  
 Lucid Motors · Internship · Summer 2027 (12 weeks, May–August or June–September)  
 Newark, CA (on-site) · Pay: $35–$51 (as listed; unit not stated) · Found Nov 23  
@@ -541,11 +536,6 @@ _Running footwear design; temporary role that may convert._
 Revelyst (Giro) · Entry-level · Full-time  
 Irvine, CA · Pay: $65,000–$75,000 a year · Found Nov 10  
 _Cycling helmets and gear; 0–2 years of experience._
-
-**[Spring 2027: CMF Industrial Design Co-op (January through June)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4722306006)**  
-SharkNinja · Co-op · January–June 2027  
-Needham, MA (on-site) · Pay: $28–$34/hour · Found Nov 10  
-_Color, materials and finish for home appliances._
 
 **[Summer 2027: Industrial Design Intern (May through August)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720355006)**  
 SharkNinja · Internship · May–August 2027  
@@ -1349,7 +1339,7 @@ Hubbell · Internship · Summer 2027 (10–12 weeks)
 Farmington, CT · Pay: $22.50–$29.00/hour · Found Dec 2  
 _Digital design and UX internship on Hubbell's marketing team; needs full-time enrollment and a 3.0 GPA, with pay set by academic standing._
 
-**[2027 Intern – Experience Design](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804)**  
+**[2027 Intern – Product Designer](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804)**  
 Adobe · Internship · 2027 (dates not stated)  
 San Francisco or San Jose, CA · Pay: $30–36/hour · Found Dec 1  
 _Product/experience design internship for students graduating between December 2027 and June 2028; portfolio required._

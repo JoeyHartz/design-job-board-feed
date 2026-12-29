@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**290 open jobs** · updated Dec 28, 2026 · [readable version](postings.md)
+**288 open jobs** · updated Dec 29, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (163) · [Graphic Design](#graphic-design) (63) · [UI/UX & Digital Product](#uiux--digital-product) (53) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (161) · [Graphic Design](#graphic-design) (63) · [UI/UX & Digital Product](#uiux--digital-product) (53) · [ID + GD](#id--gd) (11)
 
 ## New this week
 
@@ -345,13 +345,6 @@ PriestmanGoode
 Internships 2027/28 – Industrial Design / CMF / Transportation Design (Year Placement)
 London, United Kingdom
 https://www.priestmangoode.com/work-with-us/internships-2027-28/
-````
-
-````text
-SharkNinja
-Spring 2027: Industrial Design Co-op (January through June) – New York, NY
-New York, NY · on-site 5 days a week
-https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006
 ````
 
 ````text
@@ -723,13 +716,6 @@ Revelyst (Giro)
 Associate Industrial Designer
 Irvine, CA
 https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Associate-Industrial-Designer_R0013444
-````
-
-````text
-SharkNinja
-Spring 2027: CMF Industrial Design Co-op (January through June)
-Needham, MA (on-site)
-https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4722306006
 ````
 
 ````text
@@ -1705,7 +1691,7 @@ https://careers.hubbell.com/job/Farmington-2027-Summer-Intern-Marketing-Design-C
 
 ````text
 Adobe
-2027 Intern – Experience Design
+2027 Intern – Product Designer
 San Francisco or San Jose, CA
 https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804
 ````

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "dnam-brands-graphic-designer",
+  "title": "Graphic Designer",
+  "company": "DNAM Brands",
+  "industry": "retail-consumer-brands",
+  "skills": [
+    "illustrator",
+    "photoshop",
+    "indesign",
+    "microsoft-office",
+    "google-workspace",
+    "typography",
+    "layout",
+    "branding-identity",
+    "print-production",
+    "presentation-skills",
+    "figma",
+    "motion-design"
+  ],
+  "newSkills": [
+    "Photo retouching"
+  ],
+  "newSkillCategories": {
+    "Photo retouching": "Making and craft"
+  },
+  "programs": [
+    "GD"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "Beverly Hills, CA · on-site",
+  "region": "Elsewhere in US",
+  "pay": "",
+  "deadline": "",
+  "url": "https://jobs.lever.co/silhouette/a8723710-6b28-477c-9b78-6d72f75f7e4b",
+  "source": "Watchlist · DNAM Brands",
+  "note": "In-house designer for a fashion and lifestyle group (Von Dutch, Ed Hardy, Allbirds); asks for about 2 years of experience.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "not-stated",
+    "workAuthorization": "not-stated",
+    "enrollment": "not-stated"
+  },
+  "firstSeen": "2026-12-29",
+  "lastUpdated": "2026-12-29",
+  "lastVerified": "2026-12-29",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-29",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "summary": "In-house graphic designer working across DNAM Brands' fashion and lifestyle labels.",
+    "duties": "Make campaign and pitch decks, email, social and paid-ad graphics, web banners, event invites and signage, and print pieces; retouch product and campaign photos; prepare files for production; work with marketing, events, creative and e-commerce teams.",
+    "requirements": "About 2+ years of graphic design work (fashion, lifestyle, events or e-commerce preferred); Photoshop, Illustrator and InDesign; editable decks in PowerPoint or Google Slides; typography, layout and brand identity; photo retouching and compositing; print and digital file prep. Figma, motion graphics or experiential rendering are a plus.",
+    "apply": "Apply through the Lever posting."
+  },
+  "previousStatus": "",
+  "errorDetail": ""
+}
