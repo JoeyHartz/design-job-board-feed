@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "salesforce-slack-associate-product-designer-early-career",
+  "title": "Associate Product Designer, Slack (Early Career)",
+  "company": "Salesforce",
+  "industry": "software-digital",
+  "skills": [
+    "typography",
+    "layout",
+    "prototyping",
+    "generative-ai-tools",
+    "accessibility"
+  ],
+  "programs": [
+    "UX"
+  ],
+  "level": "Entry-level",
+  "term": "Full-time",
+  "cycle": "Full-time",
+  "location": "San Francisco, CA or New York, NY",
+  "region": "Elsewhere in US",
+  "pay": "$108,400–125,400/year base (San Francisco and New York: $130,500)",
+  "deadline": "",
+  "postedAt": "2026-12-29",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Associate-Product-Designer--Slack--Early-Career-_JR371696",
+  "source": "Watchlist · Salesforce",
+  "note": "New-grad UX role on Slack's meetings and third-party tools team; for people who finished a design or HCI degree in the past 12 months.",
+  "status": "pending",
+  "eligibility": {
+    "classStanding": "recent-graduate",
+    "workAuthorization": "not-stated",
+    "enrollment": "graduate"
+  },
+  "firstSeen": "2026-12-30",
+  "lastUpdated": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "closedAt": "",
+  "closedReason": "",
+  "statusHistory": [
+    {
+      "date": "2026-12-30",
+      "status": "pending",
+      "reason": "added, waiting for approval"
+    }
+  ],
+  "facts": {
+    "summary": "Early-career product designer on a new Slack team that connects calendars, email, files and AI tools to Slack, starting with meetings.",
+    "duties": "Design well-scoped features end to end (flows, states, edge cases, final UI) alongside a senior designer; prototype, including AI-assisted coded prototypes; work in the Slack design system across desktop and mobile; join crits, research sessions and reviews.",
+    "requirements": "A bachelor's or master's in design, HCI, human factors or a related field earned within the past 12 months; a portfolio showing typography, layout, interaction and visual design craft; comfort prototyping; some use of AI tools in the design process; basic knowledge of accessible design. Product-team internships or AI design experience are a plus. Work authorization is not stated.",
+    "apply": "Apply through the Salesforce Workday posting with a résumé and portfolio link."
+  },
+  "previousStatus": "",
+  "errorDetail": ""
+}

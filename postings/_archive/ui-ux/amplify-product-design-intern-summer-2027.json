@@ -42,17 +42,17 @@
   "url": "https://jobs.ashbyhq.com/amplify/0b593144-07c5-45be-b979-6c37879e6300",
   "source": "Web search",
   "note": "Paid remote K–12 edtech product design internship; must be returning to school in Fall 2027 and live in the US during the program.",
-  "status": "open",
+  "status": "closed",
   "eligibility": {
     "classStanding": "not-stated",
     "workAuthorization": "not-stated",
     "enrollment": "current-student"
   },
   "firstSeen": "2026-11-16",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-30",
   "lastVerified": "2026-12-03",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-30",
+  "closedReason": "no longer listed (re-checked 2026-12-30)",
   "statusHistory": [
     {
       "date": "2026-11-16",
@@ -63,6 +63,11 @@
       "date": "2026-11-16",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-30)"
     }
   ],
   "facts": {

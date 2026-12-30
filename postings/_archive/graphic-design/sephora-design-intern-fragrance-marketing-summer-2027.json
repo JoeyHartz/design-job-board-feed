@@ -43,12 +43,12 @@
     "requirements": "Graduating in 2027 or 2028; Illustrator, Photoshop and InDesign, plus Figma; After Effects a plus; strong organization under tight deadlines; must live and be able to work in the US and be available June 14–August 20, 2027.",
     "apply": "Apply on Sephora's careers site."
   },
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-12-14",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-30",
   "lastVerified": "2026-12-14",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-30",
+  "closedReason": "no longer listed (re-checked 2026-12-30)",
   "statusHistory": [
     {
       "date": "2026-12-14",
@@ -59,6 +59,11 @@
       "date": "2026-12-16",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-30)"
     }
   ],
   "previousStatus": "",

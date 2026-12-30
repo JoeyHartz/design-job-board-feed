@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**288 open jobs** · updated Dec 29, 2026 · [readable version](postings.md)
+**283 open jobs** · updated Dec 30, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (161) · [Graphic Design](#graphic-design) (63) · [UI/UX & Digital Product](#uiux--digital-product) (53) · [ID + GD](#id--gd) (11)
+Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (161) · [Graphic Design](#graphic-design) (60) · [UI/UX & Digital Product](#uiux--digital-product) (52) · [ID + GD](#id--gd) (10)
 
 ## New this week
 
@@ -1215,27 +1215,6 @@ https://www.ycombinator.com/companies/flick/jobs/Dfvekvd-ai-creative-intern-soci
 ````
 
 ````text
-Sephora
-Intern, Design, Fragrance Marketing
-San Francisco, CA
-https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design%2C-Fragrance-Marketing-CA-USA_519969/1380694155/
-````
-
-````text
-Sephora
-Intern, Design Intern, Hair Category Marketing
-San Francisco, CA
-https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design-Intern%2C-Hair-Category-Marketing-CA-USA_519957/1373842455/
-````
-
-````text
-Sephora
-Intern, Marketing, Loyalty Creative
-San Francisco, CA (hybrid)
-https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Marketing%2C-Loyalty-Creative-CA-USA_519957/1380696355/
-````
-
-````text
 Vivid Seats
 Graphic Mapping Associate
 Chicago, IL or remote (hybrid model)
@@ -1809,13 +1788,6 @@ https://www.uline.jobs/JobDetails?culture=en&jobid=R268775
 ````
 
 ````text
-Amplify
-Summer 2027: Product Design Intern
-Remote, US (includes 2-day in-person visit to Brooklyn, NY)
-https://jobs.ashbyhq.com/amplify/0b593144-07c5-45be-b979-6c37879e6300
-````
-
-````text
 Chanel
 UI/UX Designer Intern (Stage – UI/UX Designer, Fashion)
 Paris, France · on-site
@@ -2015,13 +1987,6 @@ Crocs
 Personalization Design Intern
 Broomfield, CO (hybrid, 4 office days a week)
 https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Personalization-Design-Intern-CO-80021/1455048800/
-````
-
-````text
-Haworth
-Technical Graphic Design Intern
-Holland, MI · on-site
-https://careers.haworth.com/job/Holland-Technical-Graphic-Design-Intern-MI-49423/1438345200/
 ````
 
 ````text

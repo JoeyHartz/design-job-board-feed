@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**288 open jobs** · updated Dec 29, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**283 open jobs** · updated Dec 30, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -11,9 +11,9 @@ Open internships, co-ops and entry-level jobs for industrial design, graphic des
 - [Closing soon](#closing-soon) (12)
 - [New this week](#new-this-week) (0)
 - **[Industrial Design](#industrial-design)** (161): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (38)
-- **[Graphic Design](#graphic-design)** (63): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (33) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (53): [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (33) · [International](#uiux--digital-product--international) (7)
-- **[ID + GD](#id--gd)** (11): [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
+- **[Graphic Design](#graphic-design)** (60): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (30) · [International](#graphic-design--international) (3)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (52): [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (1) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (33) · [International](#uiux--digital-product--international) (7)
+- **[ID + GD](#id--gd)** (10): [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
 ## Closing soon
@@ -873,7 +873,7 @@ _Product design and innovation consultancy._
 
 ## Graphic Design
 
-63 jobs: [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (33) · [International](#graphic-design--international) (3)
+60 jobs: [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (30) · [International](#graphic-design--international) (3)
 
 ### Graphic Design · Chicago area
 
@@ -1064,21 +1064,6 @@ JLL · Entry-level · Full-time
 Miami, FL · on-site · Pay: not listed · Found Dec 16  
 _In-house graphic designer for JLL's commercial real estate marketing in Miami; asks for at least 1 year of experience; no visa sponsorship._
 
-**[Intern, Design, Fragrance Marketing](https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design%2C-Fragrance-Marketing-CA-USA_519969/1380694155/)**  
-Sephora · Internship · June 14–August 20, 2027 (10 weeks, 36 hours/week)  
-San Francisco, CA · Pay: $27/hour · Found Dec 14  
-_Ten-week paid design internship on Sephora's fragrance marketing creative team in San Francisco for students graduating in 2027 or 2028._
-
-**[Intern, Design Intern, Hair Category Marketing](https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design-Intern%2C-Hair-Category-Marketing-CA-USA_519957/1373842455/)**  
-Sephora · Internship · June 14–August 20, 2027 (10 weeks, 36 hours/week)  
-San Francisco, CA · Pay: $27/hour · Found Dec 14  
-_Ten-week paid design internship on Sephora's hair category marketing team in San Francisco for students graduating in 2027 or 2028._
-
-**[Intern, Marketing, Loyalty Creative](https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Marketing%2C-Loyalty-Creative-CA-USA_519957/1380696355/)**  
-Sephora · Internship · June 14–August 20, 2027 (10 weeks, 36 hours/week)  
-San Francisco, CA (hybrid) · Pay: $27/hour · Found Dec 14  
-_Ten-week paid graphic design internship creating Beauty Insider loyalty campaign assets, reporting to a senior art director; for students graduating in 2027 or 2028._
-
 **[Illustration Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/j/8356873)**  
 Riot Games · Internship · Summer 2027 (12 weeks, full-time)  
 Los Angeles, CA (posting also says remote only) · Pay: $40.34/hour · **Apply by Jan 4, 2027** · Found Dec 10  
@@ -1212,7 +1197,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-53 jobs: [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (2) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (33) · [International](#uiux--digital-product--international) (7)
+52 jobs: [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (1) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (33) · [International](#uiux--digital-product--international) (7)
 
 ### UI/UX & Digital Product · Midwest
 
@@ -1274,11 +1259,6 @@ _Medical devices: product and interface design for acute care. Industrial design
 [Back to top](#design-job-board)
 
 ### UI/UX & Digital Product · Remote
-
-**[Summer 2027: Product Design Intern](https://jobs.ashbyhq.com/amplify/0b593144-07c5-45be-b979-6c37879e6300)**  
-Amplify · Internship · Summer 2027 (10 weeks, Jun 7–Aug 13)  
-Remote, US (includes 2-day in-person visit to Brooklyn, NY) · Pay: $30–$35/hour · Found Nov 16  
-_Paid remote K–12 edtech product design internship; must be returning to school in Fall 2027 and live in the US during the program._
 
 **[UX Designer Trainee](https://www.builtinchicago.org/job/ux-designer-trainee/10816187)**  
 Accuknox · Entry-level  
@@ -1497,7 +1477,7 @@ _UI/interaction internship for students currently enrolled full-time in an indus
 
 ## ID + GD
 
-11 jobs: [Midwest](#id--gd--midwest) (5) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
+10 jobs: [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 
 ### ID + GD · Midwest
 
@@ -1505,11 +1485,6 @@ _UI/interaction internship for students currently enrolled full-time in an indus
 Baxter · Co-op  
 Batesville, IN · hybrid (3 days in office) · Pay: not listed · Found Dec 16  
 _Medical device design co-op with Baxter's Global Design team; open to industrial design, visual communication design and HCI majors._
-
-**[Technical Graphic Design Intern](https://careers.haworth.com/job/Holland-Technical-Graphic-Design-Intern-MI-49423/1438345200/)**  
-Haworth · Internship · Summer 2027 (12 weeks, May–Aug)  
-Holland, MI · on-site · Pay: Paid (rate not listed) · Found Nov 13  
-_Open to Industrial Design or Technical Graphic Design majors with junior standing by Fall 2027; focuses on 3D animation of architectural products._
 
 **[UI/UX Design Intern (Summer 2027)](https://www.paycomonline.net/v4/ats/web.php/portal/51FD92324C8B2195D32BD3DB9EACCD81/jobs/222486)**  
 Dimensional Innovations · Internship · Jun 7 – Aug 6, 2027  

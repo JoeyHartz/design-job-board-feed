@@ -41,12 +41,12 @@
     "requirements": "Graduating in 2027 or 2028; a solid graphic design and typography background; Illustrator, Photoshop and other creative tools, Figma a plus; detail-oriented with leadership experience; must live and be able to work in the US.",
     "apply": "Apply on Sephora's careers site."
   },
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-12-14",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-30",
   "lastVerified": "2026-12-14",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-30",
+  "closedReason": "no longer listed (re-checked 2026-12-30)",
   "statusHistory": [
     {
       "date": "2026-12-14",
@@ -57,6 +57,11 @@
       "date": "2026-12-16",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-30)"
     }
   ],
   "previousStatus": "",
