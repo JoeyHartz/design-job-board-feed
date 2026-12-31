@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**283 open jobs** · updated Dec 30, 2026 · [readable version](postings.md)
+**276 open jobs** · updated Dec 31, 2026 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (161) · [Graphic Design](#graphic-design) (60) · [UI/UX & Digital Product](#uiux--digital-product) (52) · [ID + GD](#id--gd) (10)
+Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (156) · [Graphic Design](#graphic-design) (60) · [UI/UX & Digital Product](#uiux--digital-product) (50) · [ID + GD](#id--gd) (10)
 
 ## New this week
 
@@ -86,13 +86,6 @@ PROPAIN Bicycles
 Junior Industrial Designer (gn) – Mountainbikes
 Vogt, Germany · on-site with 2 remote days a week
 https://propain-bikes.jobs.personio.com/job/2936700
-````
-
-````text
-H&M Group
-Footwear Designer – H&M Men's
-Stockholm, Sweden
-https://jobs.smartrecruiters.com/HMGroup/744000166403659
 ````
 
 ````text
@@ -453,13 +446,6 @@ https://longchamp.wd116.myworkdayjobs.com/Longchamp_Careers/job/PARIS/Designer-M
 ````
 
 ````text
-Lowe's
-Industrial Design (Global Merchandising) – Undergrad Internship – Summer 2027
-Mooresville, NC · on-site (headquarters)
-https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mooresville-NC-SSC-1999/Industrial-Design--Global-Merchandising----Undergrad-Internship---Summer-2027_JR-02700515
-````
-
-````text
 Nike
 NIKE, Inc. Apparel Design Internship
 Beaverton, OR · on-site
@@ -772,27 +758,6 @@ Muuto
 Design Intern
 Copenhagen, Denmark
 https://lemanoosh.com/jobs/design-intern-4/
-````
-
-````text
-David Yurman
-Men's Design Intern
-New York, NY
-https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Men-s-Design-Intern-_R-101171
-````
-
-````text
-David Yurman
-Women's Design, High Jewelry Intern
-New York, NY (on-site, 5 days a week)
-https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Women-s-Design-Intern--High-Jewelry_R-101128
-````
-
-````text
-David Yurman
-Women's Design, Design Projects Intern
-New York, NY (hybrid)
-https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Women-s-Design-Intern_R-101149
 ````
 
 ````text
@@ -1883,20 +1848,6 @@ Accuknox
 UX Designer Trainee
 Remote (US)
 https://www.builtinchicago.org/job/ux-designer-trainee/10816187
-````
-
-````text
-Target
-UX Design Internship – Minneapolis, MN (Summer 2027)
-Minneapolis, MN (hybrid/flex)
-https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Design-Internship---Minneapolis--MN--Starting-Summer--2027-_R0000451077
-````
-
-````text
-DICK'S Sporting Goods
-Product Design (UX) – Summer 2027 Corporate Internship
-Pittsburgh (Coraopolis), PA · hybrid
-https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Product-Design--UX----Summer-2027-Corporate-Internship_202608790-1
 ````
 
 ````text

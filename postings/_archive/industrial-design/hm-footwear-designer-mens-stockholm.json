@@ -36,12 +36,12 @@
     "apply": "Apply on H&M Group's SmartRecruiters page with a CV and an English PDF portfolio."
   },
   "deadline": "",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-12-15",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-31",
   "lastVerified": "2026-12-15",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-31",
+  "closedReason": "no longer listed (re-checked 2026-12-31)",
   "statusHistory": [
     {
       "date": "2026-12-15",
@@ -52,6 +52,11 @@
       "date": "2026-12-16",
       "status": "open",
       "reason": "approved by JoeyHartz"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-31)"
     }
   ],
   "previousStatus": "",

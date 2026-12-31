@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**283 open jobs** · updated Dec 30, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**276 open jobs** · updated Dec 31, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -10,9 +10,9 @@ Open internships, co-ops and entry-level jobs for industrial design, graphic des
 
 - [Closing soon](#closing-soon) (12)
 - [New this week](#new-this-week) (0)
-- **[Industrial Design](#industrial-design)** (161): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (38)
+- **[Industrial Design](#industrial-design)** (156): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (83) · [International](#industrial-design--international) (37)
 - **[Graphic Design](#graphic-design)** (60): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (30) · [International](#graphic-design--international) (3)
-- **[UI/UX & Digital Product](#uiux--digital-product)** (52): [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (1) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (33) · [International](#uiux--digital-product--international) (7)
+- **[UI/UX & Digital Product](#uiux--digital-product)** (50): [Midwest](#uiux--digital-product--midwest) (10) · [Remote](#uiux--digital-product--remote) (1) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (32) · [International](#uiux--digital-product--international) (7)
 - **[ID + GD](#id--gd)** (10): [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
@@ -47,7 +47,7 @@ None this week.
 
 ## Industrial Design
 
-161 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (87) · [International](#industrial-design--international) (38)
+156 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (83) · [International](#industrial-design--international) (37)
 
 ### Industrial Design · Chicago area
 
@@ -432,11 +432,6 @@ DNAM Brands · Entry-level · Full-time
 Beverly Hills, CA · on-site · Pay: not listed · Found Nov 16  
 _Open to candidates with 1–2 years of experience or a relevant internship in accessories or fashion design._
 
-**[Industrial Design (Global Merchandising) – Undergrad Internship – Summer 2027](https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mooresville-NC-SSC-1999/Industrial-Design--Global-Merchandising----Undergrad-Internship---Summer-2027_JR-02700515)**  
-Lowe's · Internship · Summer 2027 (10 weeks, May 24 – Jul 30)  
-Mooresville, NC · on-site (headquarters) · Pay: Paid (rate not listed) · Found Nov 16  
-_For Industrial Design (or Product / Human-Centered Design) bachelor's students graduating Dec 2027 or May 2028; housing benefit eligible._
-
 **[NIKE, Inc. Apparel Design Internship](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE--Inc-Apparel-Design-Internship_R-97433)**  
 Nike · Internship · 10 weeks (2027)  
 Beaverton, OR · on-site · Pay: Paid (rate not listed) · Found Nov 16  
@@ -567,21 +562,6 @@ PACCAR · Internship · Summer 2027
 Denton, TX (on-site) · Pay: not listed · Found Nov 6  
 _Truck concept and production design (Kenworth/Peterbilt). For students in transportation or industrial design; pay described only as competitive._
 
-**[Men's Design Intern](https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Men-s-Design-Intern-_R-101171)**  
-David Yurman · Internship  
-New York, NY · Pay: $25/hr · Found Nov 4  
-_Men's jewelry design._
-
-**[Women's Design, High Jewelry Intern](https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Women-s-Design-Intern--High-Jewelry_R-101128)**  
-David Yurman · Internship · Summer 2027 (June 7–August 6)  
-New York, NY (on-site, 5 days a week) · Pay: $25/hr · Found Nov 4  
-_Jewelry design support, including gemstone management; for students in jewelry design or a closely related field._
-
-**[Women's Design, Design Projects Intern](https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Women-s-Design-Intern_R-101149)**  
-David Yurman · Internship  
-New York, NY (hybrid) · Pay: $25/hr · Found Nov 4  
-_Women's jewelry design projects._
-
 **[Footwear Designer I, Running](https://careercentral.pitt.edu/jobs/under-armour-footwear-designer-i-running-baltimore/)**  
 Under Armour · Entry-level · Full-time  
 Baltimore, MD (hybrid, 4 days in office) · Pay: $65,000–90,000 · Found Nov 4  
@@ -698,11 +678,6 @@ _Handbag design internship in Maison Valentino's women's leather goods departmen
 PROPAIN Bicycles · Entry-level · Full-time  
 Vogt, Germany · on-site with 2 remote days a week · Pay: not listed · Found Dec 16  
 _Permanent junior mountain bike designer role at PROPAIN's Vogt office; 0–2 years of experience; very good German required._
-
-**[Footwear Designer – H&M Men's](https://jobs.smartrecruiters.com/HMGroup/744000166403659)**  
-H&M Group · Entry-level · Full-time  
-Stockholm, Sweden · Pay: not listed · Found Dec 15  
-_Men's footwear designer role at H&M's Stockholm head office; asks for 1–2 years of footwear design experience; materials in English._
 
 **[Industrial Design Internship (Summer Semester 2027)](https://lemanoosh.com/jobs/industrial-design-internship-summer-semester-2027/)**  
 Studio Storti · Internship · At least 6 months from March 2027  
@@ -1197,7 +1172,7 @@ _Print and stationery company. Entry level; design degree expected._
 
 ## UI/UX & Digital Product
 
-52 jobs: [Midwest](#uiux--digital-product--midwest) (11) · [Remote](#uiux--digital-product--remote) (1) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (33) · [International](#uiux--digital-product--international) (7)
+50 jobs: [Midwest](#uiux--digital-product--midwest) (10) · [Remote](#uiux--digital-product--remote) (1) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (32) · [International](#uiux--digital-product--international) (7)
 
 ### UI/UX & Digital Product · Midwest
 
@@ -1240,11 +1215,6 @@ _UX/UI for marine propulsion products; must be authorized to work in the US._
 Stanley Black & Decker · Internship · Summer 2027  
 Valley City, OH · Pay: Posted salary range $38,600–$62,200 per year (full-time scale) · Found Nov 9  
 _UX/UI for physical products (controls and interfaces) across DEWALT, CRAFTSMAN and other tool brands._
-
-**[UX Design Internship – Minneapolis, MN (Summer 2027)](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Design-Internship---Minneapolis--MN--Starting-Summer--2027-_R0000451077)**  
-Target · Internship · Summer 2027  
-Minneapolis, MN (hybrid/flex) · Pay: $34/hr · Found Oct 30  
-_10-week paid internship for students working toward a 4-year degree in HCI, design, psychology, computer science or related._
 
 **[User Experience (UX) Designer I](https://builtin.com/job/user-experience-ux-designer-i/11791741)**  
 O'Reilly Auto Parts · Entry-level · Full-time  
@@ -1408,11 +1378,6 @@ _Audio product UX; for undergraduates in HCI, interaction or visual communicatio
 Nebo Agency · Entry-level · Full-time  
 Atlanta, GA (in-office or hybrid) · Pay: not listed · Found Nov 3  
 _Digital agency. Bachelor's required in HCI, UX, interaction or industrial design, or a related field._
-
-**[Product Design (UX) – Summer 2027 Corporate Internship](https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Product-Design--UX----Summer-2027-Corporate-Internship_202608790-1)**  
-DICK'S Sporting Goods · Internship · Summer 2027 (May 17–Jul 29, 2027)  
-Pittsburgh (Coraopolis), PA · hybrid · Pay: not listed · Found Oct 29  
-_Sporting goods retailer; for design or technology majors graduating Dec 2027–May 2028, portfolio required._
 
 **[Product Design Intern (2027 Start)](https://www.databricks.com/company/careers/university-recruiting---product/product-design-intern-2027-start-8787352002)**  
 Databricks · Internship · Summer 2027 (12 weeks)  

@@ -23,17 +23,22 @@
   "url": "https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Women-s-Design-Intern--High-Jewelry_R-101128",
   "source": "Watchlist · Physical Design Internships",
   "note": "Jewelry design support, including gemstone management; for students in jewelry design or a closely related field.",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-04",
-  "lastUpdated": "2026-11-04",
+  "lastUpdated": "2026-12-31",
   "lastVerified": "2026-11-19",
-  "closedAt": "",
-  "closedReason": "",
+  "closedAt": "2026-12-31",
+  "closedReason": "no longer listed (re-checked 2026-12-31)",
   "statusHistory": [
     {
       "date": "2026-11-05",
       "status": "open",
       "reason": "imported from artifact"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "closed",
+      "reason": "no longer listed (re-checked 2026-12-31)"
     }
   ],
   "facts": {},

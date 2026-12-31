@@ -44,5 +44,6 @@
     "requirements": "Aimed at newcomers with up to one year of experience and a strong portfolio, a grasp of UX/UI and user-centered design basics, familiarity with Figma, and good communication and collaboration. Basic HTML/CSS and exposure to B2B SaaS or dashboard design are a bonus."
   },
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2026-12-31"
 }
