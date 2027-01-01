@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**275 open jobs** · updated Jan 1, 2027 · [readable version](postings.md)
+**272 open jobs** · updated Jan 1, 2027 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (156) · [Graphic Design](#graphic-design) (60) · [UI/UX & Digital Product](#uiux--digital-product) (50) · [ID + GD](#id--gd) (9)
+Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (155) · [Graphic Design](#graphic-design) (60) · [UI/UX & Digital Product](#uiux--digital-product) (50) · [ID + GD](#id--gd) (7)
 
 ## New this week
 
@@ -464,13 +464,6 @@ Steve Madden
 Assistant Handbag Designer – NYC
 New York, NY · on-site 4 days/week
 https://myjobs.adp.com/stevemaddencareers/cx/job-details?reqId=5001232887206
-````
-
-````text
-Under Armour
-Professional, Innovation Prototyping
-Baltimore, MD · on-site
-https://careers.underarmour.com/job/Baltimore-Professional%2C-Innovation-Prototyping-MD-21230/1430764400/
 ````
 
 ````text
@@ -1914,23 +1907,9 @@ https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Design-In
 
 ````text
 Smurfit Westrock
-Merchandising Displays, Design Co-op, Fall 2027
-Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site)
-https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-FA-2027/34672
-````
-
-````text
-Smurfit Westrock
 Merchandising Displays, Design Co-op, Spring 2027
 Bethel, CT; Winston-Salem, NC; Marlton or Totowa, NJ; West Chester, OH; or Aston, PA (on-site)
 https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SP-2027/31769
-````
-
-````text
-Smurfit Westrock
-Merchandising Displays, Design Co-op, Summer 2027
-Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site)
-https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SU-2027/31840
 ````
 
 ````text

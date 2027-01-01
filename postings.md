@@ -2,7 +2,7 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**275 open jobs** · updated Jan 1, 2027 · download as [CSV](postings.csv) or [JSON](postings.json)
+**272 open jobs** · updated Jan 1, 2027 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
@@ -10,10 +10,10 @@ Open internships, co-ops and entry-level jobs for industrial design, graphic des
 
 - [Closing soon](#closing-soon) (11)
 - [New this week](#new-this-week) (0)
-- **[Industrial Design](#industrial-design)** (156): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (83) · [International](#industrial-design--international) (37)
+- **[Industrial Design](#industrial-design)** (155): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (82) · [International](#industrial-design--international) (37)
 - **[Graphic Design](#graphic-design)** (60): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (30) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (50): [Midwest](#uiux--digital-product--midwest) (10) · [Remote](#uiux--digital-product--remote) (1) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (32) · [International](#uiux--digital-product--international) (7)
-- **[ID + GD](#id--gd)** (9): [Midwest](#id--gd--midwest) (3) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
+- **[ID + GD](#id--gd)** (7): [Midwest](#id--gd--midwest) (3) · [Elsewhere in US](#id--gd--elsewhere-in-us) (3) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
 ## Closing soon
@@ -46,7 +46,7 @@ None this week.
 
 ## Industrial Design
 
-156 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (83) · [International](#industrial-design--international) (37)
+155 jobs: [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (82) · [International](#industrial-design--international) (37)
 
 ### Industrial Design · Chicago area
 
@@ -445,11 +445,6 @@ _For final-year students graduating Spring–Winter 2027 in footwear, fashion, i
 Steve Madden · Entry-level · Full-time  
 New York, NY · on-site 4 days/week · Pay: $26–$28 per hour · Found Nov 16  
 _Asks for 1–3 years of handbag or accessories design experience and a related bachelor's degree._
-
-**[Professional, Innovation Prototyping](https://careers.underarmour.com/job/Baltimore-Professional%2C-Innovation-Prototyping-MD-21230/1430764400/)**  
-Under Armour · Entry-level · Full-time  
-Baltimore, MD · on-site · Pay: $75,000–$100,000/year base · Found Nov 16  
-_Hands-on soft-goods prototyping role building garment samples; typically 2 years of experience with a bachelor's; no visa sponsorship._
 
 **[Industrial Design Intern \[Summer 2027\]](https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd)**  
 Zoox · Internship · Summer 2027 (12 weeks)  
@@ -1441,7 +1436,7 @@ _UI/interaction internship for students currently enrolled full-time in an indus
 
 ## ID + GD
 
-9 jobs: [Midwest](#id--gd--midwest) (3) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
+7 jobs: [Midwest](#id--gd--midwest) (3) · [Elsewhere in US](#id--gd--elsewhere-in-us) (3) · [International](#id--gd--international) (1)
 
 ### ID + GD · Midwest
 
@@ -1469,20 +1464,10 @@ Revelyst (Giro) · Internship · Summer 2027 (90 days from June 1, 2027)
 Irvine, CA (headquarters) · Pay: $25/hour · Found Dec 5  
 _Paid summer internship on the cycling and outdoor design team, open to industrial, product, transportation and graphic design students._
 
-**[Merchandising Displays, Design Co-op, Fall 2027](https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-FA-2027/34672)**  
-Smurfit Westrock · Co-op · Fall 2027  
-Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
-_Paid POP display design co-op open to ID, GD and packaging majors at one of five US sites, including West Chester, Ohio._
-
 **[Merchandising Displays, Design Co-op, Spring 2027](https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SP-2027/31769)**  
 Smurfit Westrock · Co-op · Spring 2027  
 Bethel, CT; Winston-Salem, NC; Marlton or Totowa, NJ; West Chester, OH; or Aston, PA (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
 _Paid POP display design co-op open to ID, GD and packaging majors at one of six US sites, including West Chester, Ohio._
-
-**[Merchandising Displays, Design Co-op, Summer 2027](https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SU-2027/31840)**  
-Smurfit Westrock · Co-op · Summer 2027  
-Bethel, CT; Winston-Salem, NC; Marlton, NJ; West Chester, OH; or Aston, PA (on-site) · Pay: Paid (rate not listed) · Found Dec 5  
-_Paid POP display design co-op open to ID, GD and packaging majors at one of five US sites, including West Chester, Ohio._
 
 **[Personalization Design Intern](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Personalization-Design-Intern-CO-80021/1455048800/)**  
 Crocs · Internship · Summer 2027 (June 7 – August 13, 10 weeks)  

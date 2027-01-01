@@ -64,5 +64,6 @@
     }
   ],
   "previousStatus": "",
-  "errorDetail": ""
+  "errorDetail": "",
+  "lastCheckFailed": "2027-01-01"
 }
