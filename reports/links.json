@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "generated": "2026-12-30T21:13-06:00",
+ "date": "2026-12-31",
+ "generated": "2026-12-31T20:33-06:00",
  "postings": [
   {
    "id": "3m-brand-design-intern-sibg-2027",
@@ -16,7 +16,7 @@
    "company": "Abercrombie & Fitch Co.",
    "title": "Assistant Graphic Designer, Creative Marketing – A&F Co. (Remote)",
    "url": "https://abercrombie.wd108.myworkdayjobs.com/anf/job/Columbus-Ohio/Assistant-Graphic-Designer--Creative-Marketing---A-F-Co--Remote-_JR103385",
-   "lastVerified": "2026-12-16",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "Workday lists this job"
   },
@@ -26,8 +26,8 @@
    "title": "2027 Intern - Brand Creative",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Brand-Creative_R173411",
    "lastVerified": "2026-12-22",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "alpinestars-junior-graphic-designer",
@@ -178,7 +178,7 @@
    "company": "Flick",
    "title": "AI Creative Intern (Social Media)",
    "url": "https://www.ycombinator.com/companies/flick/jobs/Dfvekvd-ai-creative-intern-social-media",
-   "lastVerified": "2026-12-15",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -206,8 +206,8 @@
    "title": "Graphic Designer",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Graphic-Designer_JR-202624022",
    "lastVerified": "2026-12-05",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "harman-graphic-design-intern-spring-2027",
@@ -322,9 +322,9 @@
    "company": "Nike",
    "title": "NIKE, Inc. Product Graphics Design Internship",
    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE--Inc-Product-Graphics-Design-Internship_R-97437",
-   "lastVerified": "2026-11-16",
+   "lastVerified": "2026-12-31",
    "result": "ok",
-   "detail": "HTTP 200"
+   "detail": "Workday lists this job"
   },
   {
    "id": "ogilvy-creative-summer-internship-2027-chicago",
@@ -368,8 +368,8 @@
    "title": "Graphic Designer – Beauty",
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Graphic-Designer---Beauty_R000154182",
    "lastVerified": "2026-12-28",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "pottery-barn-associate-designer-design-studio",
@@ -386,8 +386,8 @@
    "title": "Junior Graphic Designer Sportstyle RCC Apparel",
    "url": "https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Graphic-Designer-Sportstyle-RCC-Apparel_R42519",
    "lastVerified": "2026-12-05",
-   "result": "unreachable",
-   "detail": "HTTP 429, blocked by the site's bot protection"
+   "result": "ok",
+   "detail": "HTTP 200"
   },
   {
    "id": "radio-flyer-graphic-design-marketing-intern-summer-2027",
@@ -440,8 +440,8 @@
    "title": "Junior Graphic Designer",
    "url": "https://roguefitness.wd1.myworkdayjobs.com/RogueFitness_External_Careers/job/Columbus-Ohio/Junior-Graphic-Designer_R-102974",
    "lastVerified": "2026-12-25",
-   "result": "unreachable",
-   "detail": "HTTP 429, blocked by the site's bot protection"
+   "result": "ok",
+   "detail": "Workday lists this job"
   },
   {
    "id": "spacex-graphic-designer-starlink",
@@ -458,8 +458,8 @@
    "title": "Early Career Level Graphic Designer",
    "url": "https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Level-Graphic-Designer_R0012114-1",
    "lastVerified": "2026-12-29",
-   "result": "ok",
-   "detail": "Workday lists this job"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "spx-graphic-design-intern",
@@ -738,8 +738,8 @@
    "title": "Associate Product Designer (Cinmar) – Color, Print & Pattern",
    "url": "https://qvc.wd5.myworkdayjobs.com/QRG/job/USA-OH-West-Chester/Associate-Product-Designer--Cinmar-_R84084",
    "lastVerified": "2026-11-16",
-   "result": "ok",
-   "detail": "Workday lists this job"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "crate-and-barrel-kids-assistant-designer",
@@ -764,7 +764,7 @@
    "company": "Crocs",
    "title": "Footwear Design Intern",
    "url": "https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Footwear-Design-Intern-CO-80021/1455049900/",
-   "lastVerified": "2026-12-15",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -792,33 +792,6 @@
    "title": "Industrial Design Co-op – Summer 2027",
    "url": "https://us-careers.crown.com/job/New-Bremen-Industrial-Design-Co-op-Summer-2027-OH-45869/1443169200/",
    "lastVerified": "2026-12-25",
-   "result": "ok",
-   "detail": "HTTP 200"
-  },
-  {
-   "id": "david-yurman-mens-design-intern",
-   "company": "David Yurman",
-   "title": "Men's Design Intern",
-   "url": "https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Men-s-Design-Intern-_R-101171",
-   "lastVerified": "2026-11-19",
-   "result": "ok",
-   "detail": "HTTP 200"
-  },
-  {
-   "id": "david-yurman-womens-design-high-jewelry-intern",
-   "company": "David Yurman",
-   "title": "Women's Design, High Jewelry Intern",
-   "url": "https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Women-s-Design-Intern--High-Jewelry_R-101128",
-   "lastVerified": "2026-11-19",
-   "result": "unreachable",
-   "detail": "HTTP 429, blocked by the site's bot protection"
-  },
-  {
-   "id": "david-yurman-womens-design-projects-intern",
-   "company": "David Yurman",
-   "title": "Women's Design, Design Projects Intern",
-   "url": "https://davidyurman.wd1.myworkdayjobs.com/DavidYurmanCareers/job/New-York-NY/Women-s-Design-Intern_R-101149",
-   "lastVerified": "2026-11-19",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -926,7 +899,7 @@
    "company": "fuseproject",
    "title": "Industrial Design Intern",
    "url": "https://lemanoosh.com/jobs/industrial-design-intern-40/",
-   "lastVerified": "2026-12-15",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -963,8 +936,8 @@
    "title": "Intern, Industrial Design",
    "url": "https://harman.wd3.myworkdayjobs.com/HARMAN/job/Shenzhen---Guangdong-China/Intern--Industrial-Design_R-54021-2026",
    "lastVerified": "2026-12-21",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "harman-intern-product-design",
@@ -972,8 +945,8 @@
    "title": "Intern, Product Design",
    "url": "https://harman.wd3.myworkdayjobs.com/HARMAN/job/Shenzhen---Guangdong-China/Intern--Product-Design_R-55923-2026",
    "lastVerified": "2026-12-21",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "hatch-duo-industrial-designer",
@@ -990,15 +963,6 @@
    "title": "Industrial Design Intern (May–Dec 2027)",
    "url": "https://www.henkel.com/careers/find-your-job-apply/2239486-2239486",
    "lastVerified": "2026-12-21",
-   "result": "unreachable",
-   "detail": "HTTP 400, blocked by the site's bot protection"
-  },
-  {
-   "id": "hm-footwear-designer-mens-stockholm",
-   "company": "H&M Group",
-   "title": "Footwear Designer – H&M Men's",
-   "url": "https://jobs.smartrecruiters.com/HMGroup/744000166403659",
-   "lastVerified": "2026-12-15",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -1034,7 +998,7 @@
    "company": "Hyundai America Technical Center (Hyundai Design North America)",
    "title": "GDC CMF Design Intern (Summer 2027)",
    "url": "https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-CMF-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458245200/",
-   "lastVerified": "2026-12-15",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -1052,7 +1016,7 @@
    "company": "Hyundai America Technical Center (Hyundai Design North America)",
    "title": "GDC Interior Design Intern (Summer 2027)",
    "url": "https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-Interior-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458246700/",
-   "lastVerified": "2026-12-15",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -1160,7 +1124,7 @@
    "company": "LF Studios (LifeFormations)",
    "title": "Animatronic Intern (Spring 2027) – Surface/Integration Designer",
    "url": "https://lifeformations.betterteam.com/animatronic-intern-%28spring-2027%29-surface-integration-designer",
-   "lastVerified": "2026-12-15",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -1170,8 +1134,8 @@
    "title": "Associate Designer Hardgoods",
    "url": "https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Associate-Designer-Hardgoods_JR11239",
    "lastVerified": "2026-12-23",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "lm-corrugated-designer-platteville",
@@ -1187,18 +1151,9 @@
    "company": "Longchamp",
    "title": "Designer Maroquinerie Junior (Junior Leather Goods Designer)",
    "url": "https://longchamp.wd116.myworkdayjobs.com/Longchamp_Careers/job/PARIS/Designer-Maroquinerie-Junior_JR100321",
-   "lastVerified": "2026-12-15",
-   "result": "unreachable",
-   "detail": "HTTP 429, blocked by the site's bot protection"
-  },
-  {
-   "id": "lowes-industrial-design-intern-summer-2027",
-   "company": "Lowe's",
-   "title": "Industrial Design (Global Merchandising) – Undergrad Internship – Summer 2027",
-   "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mooresville-NC-SSC-1999/Industrial-Design--Global-Merchandising----Undergrad-Internship---Summer-2027_JR-02700515",
-   "lastVerified": "2026-11-16",
-   "result": "unreachable",
-   "detail": "HTTP 429, blocked by the site's bot protection"
+   "lastVerified": "2026-12-31",
+   "result": "ok",
+   "detail": "Workday lists this job"
   },
   {
    "id": "lucid-motors-automotive-interior-design-intern-summer-2027",
@@ -1241,7 +1196,7 @@
    "company": "Menasha",
    "title": "Associate Structural Designer",
    "url": "https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Lyndhurst-New-Jersey/Associate-Structural-Designer_R17214",
-   "lastVerified": "2026-12-15",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "Workday lists this job"
   },
@@ -1260,15 +1215,15 @@
    "title": "Industrial Design Intern",
    "url": "https://brunswick.wd1.myworkdayjobs.com/search/job/Fond-du-Lac-WI/Mercury-Marine--Industrial-Design-Intern_JR-051217",
    "lastVerified": "2026-12-21",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "milwaukee-tool-associate-industrial-designer-2027",
    "company": "Milwaukee Tool",
    "title": "Associate Industrial Designer (2027)",
    "url": "https://tti.yello.co/external/requisitions/JAuxM7k4NIUVf_V0q9_VKQ",
-   "lastVerified": "2026-12-16",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -1278,8 +1233,8 @@
    "title": "Associate Industrial Designer (Fastening)",
    "url": "https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Associate-Industrial-Designer_R79384",
    "lastVerified": "2026-12-29",
-   "result": "ok",
-   "detail": "Workday lists this job"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "milwaukee-tool-design-researcher-intern",
@@ -1340,7 +1295,7 @@
    "company": "Morph",
    "title": "Design Intern (Industrial / Mechanical)",
    "url": "https://job-boards.greenhouse.io/morph/jobs/4467371009",
-   "lastVerified": "2026-12-16",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -1376,16 +1331,16 @@
    "company": "Nike",
    "title": "NIKE, Inc. Apparel Design Internship",
    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE--Inc-Apparel-Design-Internship_R-97433",
-   "lastVerified": "2026-11-16",
-   "result": "ok",
-   "detail": "Workday lists this job"
+   "lastVerified": "2026-12-31",
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "nike-footwear-design-internship-2027",
    "company": "Nike",
    "title": "NIKE, Inc. Footwear Design Internship",
    "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/NIKE--Inc-Footwear-Design-Internship_R-97436",
-   "lastVerified": "2026-11-16",
+   "lastVerified": "2026-12-31",
    "result": "unreachable",
    "detail": "HTTP 429, blocked by the site's bot protection"
   },
@@ -1422,8 +1377,8 @@
    "title": "Industrial Design Internship – Shaving Experience Design",
    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Shenzhen/Industrial-Design-Internship---Shaving-Experience-Design_592810",
    "lastVerified": "2026-11-26",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "pilotfish-industrial-design-intern",
@@ -1521,8 +1476,8 @@
    "title": "Junior Designer Training Footwear",
    "url": "https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/PUMA-Way-Headquarters/Junior-Designer-Training-Footwear_R43784",
    "lastVerified": "2026-12-11",
-   "result": "unreachable",
-   "detail": "HTTP 429, blocked by the site's bot protection"
+   "result": "ok",
+   "detail": "HTTP 200"
   },
   {
    "id": "ravenhill-studio-design-specialist",
@@ -1558,8 +1513,8 @@
    "title": "Associate Industrial Designer",
    "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Associate-Industrial-Designer_R0013444",
    "lastVerified": "2026-12-23",
-   "result": "unreachable",
-   "detail": "HTTP 429, blocked by the site's bot protection"
+   "result": "ok",
+   "detail": "HTTP 200"
   },
   {
    "id": "rivian-technical-intern-vehicle-design-studio-interiors",
@@ -1602,7 +1557,7 @@
    "company": "SharkNinja",
    "title": "Spring 2027: Industrial Design Co-op (January through June)",
    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006",
-   "lastVerified": "2026-12-16",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -1927,8 +1882,8 @@
    "title": "Associate Industrial Designer - Lacrosse",
    "url": "https://newbalance.wd1.myworkdayjobs.com/Warrior_Careers/job/Shelby-Township-MI---Warrior-Headquarters/Associate-Industrial-Designer--Lacrosse_R41397",
    "lastVerified": "2026-11-30",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "weave-robotics-industrial-designer-cmf-intern",
@@ -2007,7 +1962,7 @@
    "company": "Crocs",
    "title": "Personalization Design Intern",
    "url": "https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Personalization-Design-Intern-CO-80021/1455048800/",
-   "lastVerified": "2026-12-15",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -2044,8 +1999,8 @@
    "title": "UI/UX Design Intern (Summer 2027)",
    "url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/USA-San-Mateo-CA/UI-UX-Designer-Intern--Summer-2027-_JR112956",
    "lastVerified": "2026-12-23",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "revelyst-giro-design-intern-summer-2027",
@@ -2062,8 +2017,9 @@
    "title": "Merchandising Displays, Design Co-op, Fall 2027",
    "url": "https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-FA-2027/34672",
    "lastVerified": "2026-12-21",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "gone",
+   "detail": "HTTP 404",
+   "goneSince": "2026-12-31"
   },
   {
    "id": "smurfit-westrock-merch-displays-design-co-op-spring-2027",
@@ -2080,8 +2036,9 @@
    "title": "Merchandising Displays, Design Co-op, Summer 2027",
    "url": "https://smurfitwestrockta.avature.net/en_US/careers/FolderDetail/Merch-Displays-Design-Intern-Co-op-SU-2027/31840",
    "lastVerified": "2026-12-21",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "gone",
+   "detail": "HTTP 404",
+   "goneSince": "2026-12-31"
   },
   {
    "id": "target-designer-intern-owned-brands-2027",
@@ -2125,8 +2082,8 @@
    "title": "2027 Intern – Product Designer",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804",
    "lastVerified": "2026-12-29",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "amazon-ux-designer-intern-summer-2027",
@@ -2237,15 +2194,6 @@
    "detail": "HTTP 200"
   },
   {
-   "id": "dicks-sporting-goods-product-design-ux-intern-summer-2027",
-   "company": "DICK'S Sporting Goods",
-   "title": "Product Design (UX) – Summer 2027 Corporate Internship",
-   "url": "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG/job/Customer-Support-Center/Product-Design--UX----Summer-2027-Corporate-Internship_202608790-1",
-   "lastVerified": "2026-11-18",
-   "result": "unreachable",
-   "detail": "HTTP 429, blocked by the site's bot protection"
-  },
-  {
    "id": "doordash-product-design-entry-level-2027",
    "company": "DoorDash",
    "title": "Product Design, Entry-Level (2027 start)",
@@ -2277,7 +2225,7 @@
    "company": "FLUID Design",
    "title": "Internship Experience Design (March 2027)",
    "url": "https://join.com/companies/fluid/17014191-internship-experience-design-march-2027-m-f-d",
-   "lastVerified": "2026-12-15",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -2287,8 +2235,8 @@
    "title": "Interaction Design Internship (Year-Long)",
    "url": "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422",
    "lastVerified": "2026-12-28",
-   "result": "ok",
-   "detail": "HTTP 200"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "gentex-ui-ux-design-intern-summer-2027",
@@ -2304,7 +2252,7 @@
    "company": "Hubbell",
    "title": "2027 Summer Intern: Marketing - Design",
    "url": "https://careers.hubbell.com/job/Farmington-2027-Summer-Intern-Marketing-Design-CT-06032/1427560800/",
-   "lastVerified": "2026-12-15",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -2376,7 +2324,7 @@
    "company": "Nebo Agency",
    "title": "User Experience (UX) Designer",
    "url": "https://builtin.com/job/user-experience-ux-designer/76396",
-   "lastVerified": "2026-12-16",
+   "lastVerified": "2026-12-31",
    "result": "ok",
    "detail": "HTTP 200"
   },
@@ -2413,8 +2361,8 @@
    "title": "Digital Product Design Intern",
    "url": "https://polaris.wd5.myworkdayjobs.com/PolarisJobs/job/Novi-MI-USA/Digital-Product-Design-Intern_R31548",
    "lastVerified": "2026-12-23",
-   "result": "ok",
-   "detail": "Workday lists this job"
+   "result": "unreachable",
+   "detail": "HTTP 429, blocked by the site's bot protection"
   },
   {
    "id": "sharkninja-hw-ux-ui-design-co-op-spring-2027",
@@ -2449,8 +2397,8 @@
    "title": "UX/UI Design Intern - Summer 2027",
    "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Valley-City-OH-United-States/UX-UI-Design-Intern---Summer-2027_REQ-1000052835",
    "lastVerified": "2026-12-23",
-   "result": "unreachable",
-   "detail": "HTTP 429, blocked by the site's bot protection"
+   "result": "ok",
+   "detail": "HTTP 200"
   },
   {
    "id": "stanley-black-and-decker-ux-ui-designer-towson",
@@ -2476,15 +2424,6 @@
    "title": "Summer 2027 Internship - Interaction Design - Washington",
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Redmond-Washington/Summer-2027-Internship---Interaction-Design---Washington_R572870",
    "lastVerified": "2026-11-10",
-   "result": "ok",
-   "detail": "HTTP 200"
-  },
-  {
-   "id": "target-ux-design-intern-summer-2027",
-   "company": "Target",
-   "title": "UX Design Internship – Minneapolis, MN (Summer 2027)",
-   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/UX-Design-Internship---Minneapolis--MN--Starting-Summer--2027-_R0000451077",
-   "lastVerified": "2026-11-18",
    "result": "unreachable",
    "detail": "HTTP 429, blocked by the site's bot protection"
   },
