@@ -1,10 +1,10 @@
 # Copy-and-paste job list
 
-**276 open jobs** · updated Dec 31, 2026 · [readable version](postings.md)
+**275 open jobs** · updated Jan 1, 2027 · [readable version](postings.md)
 
 Each job is in its own box as four lines: company, role title, location, link. On GitHub, hover over a box and click its copy button (top right) to copy that job.
 
-Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (156) · [Graphic Design](#graphic-design) (60) · [UI/UX & Digital Product](#uiux--digital-product) (50) · [ID + GD](#id--gd) (10)
+Jump to: [New this week](#new-this-week) (0) · [Industrial Design](#industrial-design) (156) · [Graphic Design](#graphic-design) (60) · [UI/UX & Digital Product](#uiux--digital-product) (50) · [ID + GD](#id--gd) (9)
 
 ## New this week
 
@@ -1938,13 +1938,6 @@ Crocs
 Personalization Design Intern
 Broomfield, CO (hybrid, 4 office days a week)
 https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Personalization-Design-Intern-CO-80021/1455048800/
-````
-
-````text
-Dimensional Innovations
-UI/UX Design Intern (Summer 2027)
-Overland Park, KS · on-site
-https://www.paycomonline.net/v4/ats/web.php/portal/51FD92324C8B2195D32BD3DB9EACCD81/jobs/222486
 ````
 
 ````text

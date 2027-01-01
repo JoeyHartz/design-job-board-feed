@@ -2,18 +2,18 @@
 
 Open internships, co-ops and entry-level jobs for industrial design, graphic design and UI/UX students.
 
-**276 open jobs** · updated Dec 31, 2026 · download as [CSV](postings.csv) or [JSON](postings.json)
+**275 open jobs** · updated Jan 1, 2027 · download as [CSV](postings.csv) or [JSON](postings.json)
 
 > Every job here was checked against our criteria and approved by a person before it was listed, but jobs can close without notice. Always confirm the details on the employer's site before you apply.
 
 ## Contents
 
-- [Closing soon](#closing-soon) (12)
+- [Closing soon](#closing-soon) (11)
 - [New this week](#new-this-week) (0)
 - **[Industrial Design](#industrial-design)** (156): [Chicago area](#industrial-design--chicago-area) (3) · [Midwest](#industrial-design--midwest) (32) · [Remote](#industrial-design--remote) (1) · [Elsewhere in US](#industrial-design--elsewhere-in-us) (83) · [International](#industrial-design--international) (37)
 - **[Graphic Design](#graphic-design)** (60): [Chicago area](#graphic-design--chicago-area) (6) · [Midwest](#graphic-design--midwest) (17) · [Remote](#graphic-design--remote) (4) · [Elsewhere in US](#graphic-design--elsewhere-in-us) (30) · [International](#graphic-design--international) (3)
 - **[UI/UX & Digital Product](#uiux--digital-product)** (50): [Midwest](#uiux--digital-product--midwest) (10) · [Remote](#uiux--digital-product--remote) (1) · [Elsewhere in US](#uiux--digital-product--elsewhere-in-us) (32) · [International](#uiux--digital-product--international) (7)
-- **[ID + GD](#id--gd)** (10): [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
+- **[ID + GD](#id--gd)** (9): [Midwest](#id--gd--midwest) (3) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 - [About this list](#about-this-list)
 
 ## Closing soon
@@ -22,7 +22,6 @@ Jobs with an apply-by date in the next 14 days, soonest first.
 
 | Apply by | Job | Company | Program |
 |---|---|---|---|
-| Dec 31 | [UI/UX Design Intern (Summer 2027)](https://www.paycomonline.net/v4/ats/web.php/portal/51FD92324C8B2195D32BD3DB9EACCD81/jobs/222486) | Dimensional Innovations | ID + GD |
 | Jan 4 | [Illustration Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/j/8356873) | Riot Games | Graphic Design |
 | Jan 4 | [Animation Art Intern - Summer 2027](https://www.riotgames.com/en/j/8356855) | Riot Games | Graphic Design |
 | Jan 4 | [Concept Art Intern, Teamfight Tactics - Summer 2027](https://www.riotgames.com/en/j/8356866) | Riot Games | Graphic Design |
@@ -1442,7 +1441,7 @@ _UI/interaction internship for students currently enrolled full-time in an indus
 
 ## ID + GD
 
-10 jobs: [Midwest](#id--gd--midwest) (4) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
+9 jobs: [Midwest](#id--gd--midwest) (3) · [Elsewhere in US](#id--gd--elsewhere-in-us) (5) · [International](#id--gd--international) (1)
 
 ### ID + GD · Midwest
 
@@ -1450,11 +1449,6 @@ _UI/interaction internship for students currently enrolled full-time in an indus
 Baxter · Co-op  
 Batesville, IN · hybrid (3 days in office) · Pay: not listed · Found Dec 16  
 _Medical device design co-op with Baxter's Global Design team; open to industrial design, visual communication design and HCI majors._
-
-**[UI/UX Design Intern (Summer 2027)](https://www.paycomonline.net/v4/ats/web.php/portal/51FD92324C8B2195D32BD3DB9EACCD81/jobs/222486)**  
-Dimensional Innovations · Internship · Jun 7 – Aug 6, 2027  
-Overland Park, KS · on-site · Pay: Paid (rate not listed) · **Apply by Dec 31, 2026** · Found Nov 12  
-_UX for interactive installations in museums, venues and branded spaces; open to UI/UX, interaction, graphic and industrial design students; portfolio required._
 
 **[Design Co-op, Summer 2027 (Graphic, Industrial or Digital)](https://www.wayup.com/i-Pharmaceuticals-j-Design-Co-op-Summer-2027-Proctor-Gamble-26806816433071/)**  
 Procter & Gamble · Co-op · May–Aug 2027  
